@@ -1,0 +1,1531 @@
+{
+ "id": "parkinsons-disease",
+ "lang": "es",
+ "strings": {
+  "$.name": {
+   "src": "9cd54fc196",
+   "text": "Enfermedad de Parkinson"
+  },
+  "$.therapeutic_area": {
+   "src": "1af157eb1f",
+   "text": "Neurología"
+  },
+  "$.overview.summary": {
+   "src": "ed4d4af050",
+   "text": "La enfermedad de Parkinson (EP) es un trastorno neurodegenerativo progresivo definido clínicamente por bradicinesia con temblor de reposo o rigidez, y patológicamente por la pérdida de neuronas dopaminérgicas de la sustancia negra con agregados de alfa-sinucleína. El reemplazo de dopamina (levodopa), las terapias asistidas por dispositivos y la estimulación cerebral profunda controlan los síntomas durante años, pero a fecha de 2026 no se ha demostrado que ninguna terapia ralentice o detenga la progresión. Los anticuerpos anti-alfa-sinucleína, los agonistas del receptor de GLP-1, los moduladores de las vías de GBA1 y LRRK2 y la quelación del hierro han dado ensayos aleatorizados en su mayoría negativos o no concluyentes, mientras que prasinezumab, ambroxol, la inhibición de LRRK2 y los injertos de neuronas dopaminérgicas derivadas de células madre están en fases avanzadas de evaluación. Los ensayos de amplificación de semillas de alfa-sinucleína están permitiendo definiciones biológicas de la enfermedad que podrían facilitar ensayos más tempranos y seleccionados por biomarcadores."
+  },
+  "$.overview.status_line": {
+   "src": "d121554251",
+   "text": "A fecha de 2026-11-30: no hay ninguna terapia modificadora de la enfermedad aprobada; unos 786 ensayos intervencionistas activos registrados en ClinicalTrials.gov (consulta que excluye falsas coincidencias de oncología con PD-1); las vías de modificación de la enfermedad más avanzadas son prasinezumab (anti-alfa-sinucleína), ambroxol (vía de GBA1) y bemdaneprocel (neuronas dopaminérgicas derivadas de células madre), todos en fase 3."
+  },
+  "$.overview.claims[0].text": {
+   "src": "622ba35ba1",
+   "text": "Según revisiones de 2021, ninguna terapia puede ralentizar o detener la progresión de la enfermedad de Parkinson."
+  },
+  "$.overview.claims[1].text": {
+   "src": "819b272053",
+   "text": "A fecha de 2024, no existían tratamientos modificadores de la enfermedad de Parkinson, aunque la base biológica de terapias neuroprotectoras racionales se considera sólida."
+  },
+  "$.overview.claims[2].text": {
+   "src": "9a4e8e2e46",
+   "text": "La terapia de reemplazo de dopamina sigue siendo un componente central del tratamiento, y las fluctuaciones motoras y las discinesias requieren a menudo abordajes médicos y quirúrgicos."
+  },
+  "$.overview.claims[3].text": {
+   "src": "3064463944",
+   "text": "La enfermedad de Parkinson se describe como el trastorno neurológico de más rápido crecimiento a nivel mundial."
+  },
+  "$.overview.claims[4].text": {
+   "src": "0c9e6879c8",
+   "text": "Se ha propuesto la enfermedad neuronal por alfa-sinucleína como una redefinición biológica de la enfermedad de Parkinson y de la demencia con cuerpos de Lewy, para uso en investigación."
+  },
+  "$.identity.epidemiology[0].text": {
+   "src": "32edd7c496",
+   "text": "Las estimaciones del Global Burden of Disease mostraron que el número de personas con enfermedad de Parkinson más que se duplicó entre 1990 y 2016, debido al envejecimiento y posiblemente a otros factores."
+  },
+  "$.identity.epidemiology[1].text": {
+   "src": "3139b6aea4",
+   "text": "Entre 1990 y 2016, la prevalencia estandarizada por edad de la enfermedad de Parkinson también aumentó, de modo que el incremento no se debió únicamente al envejecimiento de la población."
+  },
+  "$.identity.epidemiology[2].text": {
+   "src": "1db34d40ee",
+   "text": "Un estudio de modelización del Global Burden of Disease 2021 proyectó unos 25,2 millones de personas con enfermedad de Parkinson en todo el mundo en 2050."
+  },
+  "$.identity.epidemiology[3].text": {
+   "src": "e13f0ff10c",
+   "text": "En esa proyección, el envejecimiento de la población fue el principal motor del aumento de casos de 2021 a 2050."
+  },
+  "$.identity.epidemiology[4].text": {
+   "src": "9757fe4bc7",
+   "text": "La prevalencia ha aumentado a nivel internacional más de lo que explica el cambio demográfico por sí solo, y la enfermedad es más frecuente en personas mayores y en hombres."
+  },
+  "$.identity.epidemiology[5].text": {
+   "src": "df9c030427",
+   "text": "La enfermedad de Parkinson es el segundo trastorno neurodegenerativo más frecuente y afecta a más del 1 % de las personas de 65 años o más."
+  },
+  "$.identity.epidemiology[6].text": {
+   "src": "7b60f12c3f",
+   "text": "Los factores de riesgo revisados incluyen la exposición a pesticidas, el traumatismo craneoencefálico y la contaminación del aire; entre los posibles factores protectores figuran la actividad física y el consumo de tabaco, algunos de los cuales pueden reflejar causalidad inversa."
+  },
+  "$.identity.epidemiology[7].text": {
+   "src": "23da2888ff",
+   "text": "Tener un familiar con enfermedad de Parkinson o temblor, el estreñimiento y no fumar duplican, cada uno, al menos el riesgo de enfermedad de Parkinson."
+  },
+  "$.identity.genetics[0].text": {
+   "src": "849bab42c7",
+   "text": "En la mayoría de las poblaciones, el 3-5 % de la enfermedad de Parkinson se explica por genes conocidos de la enfermedad de Parkinson (enfermedad monogénica)."
+  },
+  "$.identity.genetics[1].text": {
+   "src": "9337e3d88a",
+   "text": "Unas 90 variantes genéticas de riesgo explican colectivamente el 16-36 % del riesgo heredable de la enfermedad de Parkinson no monogénica."
+  },
+  "$.identity.genetics[2].text": {
+   "src": "d0d5389fda",
+   "text": "Un metanálisis de GWAS de ascendencia europea identificó 90 señales de riesgo independientes con significación en todo el genoma."
+  },
+  "$.identity.genetics[3].text": {
+   "src": "db7f02f8db",
+   "text": "Un metanálisis de GWAS multiancestral (49.049 casos) identificó 12 loci potencialmente nuevos, ampliando el descubrimiento más allá de la ascendencia europea."
+  },
+  "$.identity.genetics[4].text": {
+   "src": "2405c5d66c",
+   "text": "Se han asociado mutaciones en más de 20 genes con la enfermedad de Parkinson, la mayoría de ellas de alta penetrancia y que a menudo causan síntomas de inicio precoz o atípicos."
+  },
+  "$.identity.genetics[5].text": {
+   "src": "248ba3e082",
+   "text": "Las mutaciones de LRRK2 son los factores de riesgo genéticos más frecuentes de la enfermedad de Parkinson."
+  },
+  "$.identity.genetics[6].text": {
+   "src": "e10ecf78df",
+   "text": "Las variantes de GBA1 se cuentan entre los factores de riesgo genéticos más frecuentes de la enfermedad de Parkinson y se asocian con una progresión más rápida de la enfermedad."
+  },
+  "$.identity.genetics[7].text": {
+   "src": "d434f306af",
+   "text": "El locus de riesgo GPNMB se vincula con la biología de la alfa-sinucleína: GPNMB interactúa con la alfa-sinucleína, y la pérdida de GPNMB impidió la captación neuronal de fibrillas de alfa-sinucleína en modelos celulares."
+  },
+  "$.identity.clinical_course[0].text": {
+   "src": "71effbd230",
+   "text": "La enfermedad de Parkinson clínicamente manifiesta está precedida por un período prodrómico potencialmente largo."
+  },
+  "$.identity.clinical_course[1].text": {
+   "src": "4bc682da56",
+   "text": "La presentación clínica es multifacética e incluye muchos síntomas no motores además del síndrome motor."
+  },
+  "$.identity.clinical_course[2].text": {
+   "src": "bde261ce10",
+   "text": "Los criterios de investigación de la MDS para la EP prodrómica proporcionan un marco basado en la evidencia, que incluye una calculadora de riesgo en línea, para estimar la probabilidad de enfermedad prodrómica."
+  },
+  "$.identity.clinical_course[3].text": {
+   "src": "7e2529acbc",
+   "text": "Un metanálisis de 32 estudios estimó una incidencia agrupada de demencia de aproximadamente 4,45 por 100 personas-año en la enfermedad de Parkinson, un riesgo relativo de 3,25 veces frente a los controles."
+  },
+  "$.identity.clinical_course[4].text": {
+   "src": "fdf477d49c",
+   "text": "Dos cohortes prospectivas sugirieron que la demencia en la EP aparece con menos frecuencia o más tarde que la estimación antigua de hasta el 80 %, con probabilidades a 10 años de entre aproximadamente el 9 % y el 27 % según la cohorte."
+  },
+  "$.identity.clinical_course[5].text": {
+   "src": "e37626cdf7",
+   "text": "Las dificultades de la marcha y del equilibrio, el deterioro cognitivo y la demencia, y las alteraciones del habla y de la deglución son los síntomas refractarios más incapacitantes."
+  },
+  "$.identity.clinical_course[6].text": {
+   "src": "44c5b52c2e",
+   "text": "Con la progresión surgen síntomas resistentes a la levodopa y complicaciones relacionadas con el tratamiento, que plantean importantes desafíos de manejo."
+  },
+  "$.identity.clinical_course[7].text": {
+   "src": "b6ec39bf8b",
+   "text": "El asesoramiento pronóstico se guía por el conocimiento de los subtipos de la enfermedad."
+  },
+  "$.identity.diagnosis[0].text": {
+   "src": "4f4fa53f84",
+   "text": "El diagnóstico de la enfermedad de Parkinson es clínico; las pruebas complementarias se reservan para presentaciones atípicas."
+  },
+  "$.identity.diagnosis[1].text": {
+   "src": "971be037b5",
+   "text": "Los criterios clínicos de la MDS mantienen el parkinsonismo motor, definido como bradicinesia más temblor de reposo o rigidez, como característica central."
+  },
+  "$.identity.diagnosis[2].text": {
+   "src": "d0cf9a7839",
+   "text": "Los criterios de la MDS definen dos niveles de certeza, EP clínicamente establecida (que maximiza la especificidad) y EP probable, mediante criterios de exclusión, señales de alarma y criterios de apoyo."
+  },
+  "$.identity.diagnosis[3].text": {
+   "src": "cb16d2d43f",
+   "text": "Una clasificación biológica SynNeurGe combina la patología de alfa-sinucleína (S), la neurodegeneración (N), las variantes genéticas (G) y las características clínicas (C), propuesta solo para investigación."
+  },
+  "$.identity.diagnosis[4].text": {
+   "src": "45c33336ba",
+   "text": "El sistema de estadificación integrado de la enfermedad neuronal por alfa-sinucleína (NSD-ISS) estadifica la enfermedad según anclajes biológicos y deterioro funcional y está pensado solo para uso en investigación."
+  },
+  "$.identity.diagnosis[5].text": {
+   "src": "fe6960a1df",
+   "text": "En la cohorte PPMI, el ensayo de amplificación de semillas de alfa-sinucleína en LCR clasificó a las personas con EP con alta sensibilidad y especificidad y detectó a individuos prodrómicos."
+  },
+  "$.identity.diagnosis[6].text": {
+   "src": "11a0b34313",
+   "text": "La positividad en la amplificación de semillas es menor en la enfermedad de Parkinson por LRRK2 y en la enfermedad esporádica sin déficit olfatorio."
+  },
+  "$.identity.diagnosis[7].text": {
+   "src": "583446963c",
+   "text": "Los ensayos de biomarcadores de alfa-sinucleína existentes siguen limitados al ámbito de la investigación debido a su sensibilidad y especificidad variables y a los escasos datos de validación."
+  },
+  "$.identity.diagnosis[8].text": {
+   "src": "ce5010e92b",
+   "text": "A fecha de 2026, no existe un marco diagnóstico validado basado en biomarcadores para la enfermedad de Parkinson."
+  },
+  "$.identity.unmet_need[0].text": {
+   "src": "59cafb63f2",
+   "text": "Se necesitan urgentemente terapias modificadoras de la enfermedad para prevenir la aparición de los síntomas refractarios más incapacitantes (problemas de la marcha, cognitivos y del habla)."
+  },
+  "$.identity.unmet_need[1].text": {
+   "src": "3700df072f",
+   "text": "Muchos ensayos dirigidos a la alfa-sinucleína han dado resultados decepcionantes a pesar de hallazgos preclínicos positivos."
+  },
+  "$.identity.unmet_need[2].text": {
+   "src": "67dc564fbe",
+   "text": "Solo un número limitado de tratamientos modificadores de la enfermedad pasa a la fase 3; de 136 ensayos activos de fármacos de fase 1-3 en enero de 2024, el 44 % eran modificadores de la enfermedad."
+  },
+  "$.identity.unmet_need[3].text": {
+   "src": "18b1a37f7c",
+   "text": "El camino hacia la modificación de la enfermedad se ve obstaculizado por una fisiopatología multifacética y por mecanismos subyacentes diversos."
+  },
+  "$.identity.unmet_need[4].text": {
+   "src": "d8d58af5c1",
+   "text": "Se necesitan biomarcadores sensibles y criterios de valoración robustos para evaluar los tratamientos modificadores de la enfermedad."
+  },
+  "$.identity.unmet_need[5].text": {
+   "src": "0acede5d5a",
+   "text": "En el deterioro cognitivo de la enfermedad de Parkinson, la inhibición de la colinesterasa es el único tratamiento disponible con evidencia de alto nivel, e identificar terapias modificadoras de la enfermedad es un desafío."
+  },
+  "$.mechanisms[0].name": {
+   "src": "701882a99c",
+   "text": "Agregación y propagación de la alfa-sinucleína"
+  },
+  "$.mechanisms[0].description": {
+   "src": "ba5fc6f774",
+   "text": "Se cree que la agregación anómala de la alfa-sinucleína en patología de Lewy y su propagación entre regiones interconectadas (incluidos el intestino, el tronco encefálico y la corteza) subyacen al inicio y la progresión de la enfermedad. La estadificación de Braak describe un patrón ascendente estereotipado, y una hipótesis de cerebro primero frente a cuerpo primero propone al menos dos subtipos. Este es el principal objetivo de los programas de anticuerpos, vacunas e inhibidores de la agregación."
+  },
+  "$.mechanisms[0].claims[0].text": {
+   "src": "86b8863c90",
+   "text": "La agregación anómala de la alfa-sinucleína y la propagación de la patología entre el intestino, el tronco encefálico y las regiones cerebrales superiores probablemente subyacen al desarrollo y la progresión de la EP."
+  },
+  "$.mechanisms[0].claims[1].text": {
+   "src": "f93e1f1c44",
+   "text": "La estadificación de Braak describe una patología que comienza en el núcleo motor dorsal del vago y el núcleo olfatorio y asciende por el tronco encefálico hasta la corteza."
+  },
+  "$.mechanisms[0].claims[2].text": {
+   "src": "3ca5d4d735",
+   "text": "Una hipótesis de cerebro primero frente a cuerpo primero (SNP primero) divide la EP en subtipos, estando este último estrechamente asociado con el trastorno de conducta del sueño REM prodrómico."
+  },
+  "$.mechanisms[0].claims[3].text": {
+   "src": "4f21e109b2",
+   "text": "Los ensayos de amplificación de semillas detectan alfa-sinucleína mal plegada en el LCR, lo que respalda una definición biológica de la enfermedad."
+  },
+  "$.mechanisms[1].name": {
+   "src": "b8e77c64ce",
+   "text": "Disfunción lisosomal (GBA1, LRRK2)"
+  },
+  "$.mechanisms[1].description": {
+   "src": "434c3912f1",
+   "text": "La reducción de la actividad de la glucocerebrosidasa por variantes de GBA1 y el aumento de la actividad cinasa de LRRK2 se vinculan ambos con una función lisosomal alterada, que favorece la acumulación de alfa-sinucleína. Las variantes de GBA1 y LRRK2 se cuentan entre los factores de riesgo genéticos más frecuentes. Estos subgrupos genéticos sustentan los ensayos de medicina de precisión."
+  },
+  "$.mechanisms[1].claims[0].text": {
+   "src": "64f22ae220",
+   "text": "Se cree que el aumento de la actividad cinasa de LRRK2 altera la función lisosomal y puede contribuir a la patogenia de la EP."
+  },
+  "$.mechanisms[1].claims[1].text": {
+   "src": "22333e1fbe",
+   "text": "En organoides de mesencéfalo derivados de pacientes con GBA1, la retención de glucocerebrosidasa mutante y el aumento de glucosilceramida fueron determinantes de la agregación de alfa-sinucleína en inclusiones similares a cuerpos de Lewy."
+  },
+  "$.mechanisms[1].claims[2].text": {
+   "src": "45b8ce2984",
+   "text": "Se producen alteraciones de la función mitocondrial, lisosomal y endosomal tanto en la EP monogénica como en la esporádica."
+  },
+  "$.mechanisms[1].claims[3].text": {
+   "src": "db1dbc60de",
+   "text": "Las variantes genéticas de riesgo se sitúan cerca de genes conocidos de la EP y de genes relacionados con los lisosomas."
+  },
+  "$.mechanisms[2].name": {
+   "src": "8a7ce48112",
+   "text": "Disfunción mitocondrial y estrés oxidativo"
+  },
+  "$.mechanisms[2].description": {
+   "src": "2c78422183",
+   "text": "La alteración de la función mitocondrial y el estrés oxidativo se describen de forma constante en las formas monogénicas y esporádicas y en los modelos con toxinas. Motivan estrategias de rescate mitocondrial y de reposición de NAD, que hasta ahora solo han llegado a pequeños ensayos de fase temprana."
+  },
+  "$.mechanisms[2].claims[0].text": {
+   "src": "8b32efdabd",
+   "text": "El rescate de la función mitocondrial se considera una estrategia neuroprotectora prometedora para la EP."
+  },
+  "$.mechanisms[2].claims[1].text": {
+   "src": "29f59223f8",
+   "text": "El nicotinamida ribósido oral elevó los niveles cerebrales de NAD en un ensayo de fase 1 y propuso la reposición de NAD como posible terapia neuroprotectora."
+  },
+  "$.mechanisms[2].claims[2].text": {
+   "src": "c88a9aa871",
+   "text": "Se observa disfunción mitocondrial en la EP monogénica y esporádica, lo que sugiere múltiples posibles abordajes terapéuticos."
+  },
+  "$.mechanisms[3].name": {
+   "src": "488f1ece53",
+   "text": "Neuroinflamación y desregulación inmunitaria"
+  },
+  "$.mechanisms[3].description": {
+   "src": "1376966e63",
+   "text": "La activación microglial, los cambios inmunitarios periféricos y las respuestas de los linfocitos T a péptidos de alfa-sinucleína apuntan a un componente inmunitario que puede acelerar la patogenia, posiblemente desencadenado en el intestino. Se están probando abordajes antiinflamatorios (agonistas de GLP-1, inhibidores de NLRP3) con resultados dispares."
+  },
+  "$.mechanisms[3].claims[0].text": {
+   "src": "acfcc48a4c",
+   "text": "Las respuestas inmunitarias e inflamatorias desadaptativas, posiblemente desencadenadas en el intestino, pueden acelerar la patogenia de la EP."
+  },
+  "$.mechanisms[3].claims[1].text": {
+   "src": "f49f520a50",
+   "text": "Los estudios neurohistológicos y de neuroimagen respaldan una neuroinflamación continua en la EP, con marcadores inmunitarios alterados en sangre y LCR."
+  },
+  "$.mechanisms[3].claims[2].text": {
+   "src": "069183bd83",
+   "text": "Los linfocitos T de pacientes con EP reconocen péptidos de alfa-sinucleína."
+  },
+  "$.mechanisms[4].name": {
+   "src": "3008fd2c58",
+   "text": "Acumulación de hierro y ferroptosis"
+  },
+  "$.mechanisms[4].description": {
+   "src": "4d9d2235c5",
+   "text": "El contenido de hierro en la sustancia negra está aumentado en la EP y los análisis genéticos respaldan un papel causal de un mayor contenido regional de hierro cerebral, pero el primer ensayo aleatorizado de quelación del hierro en la EP temprana empeoró los resultados, lo que muestra que la vía es más compleja que la simple eliminación de hierro."
+  },
+  "$.mechanisms[4].claims[0].text": {
+   "src": "676b494ca2",
+   "text": "El contenido de hierro está aumentado en la sustancia negra de las personas con EP y puede contribuir a la fisiopatología."
+  },
+  "$.mechanisms[4].claims[1].text": {
+   "src": "df16fdd0f4",
+   "text": "La aleatorización mendeliana en UK Biobank respalda un efecto causal de un mayor depósito de hierro en regiones subcorticales específicas sobre el riesgo de EP."
+  },
+  "$.mechanisms[5].name": {
+   "src": "dad3b14e9a",
+   "text": "Eje intestino-cerebro y microbioma"
+  },
+  "$.mechanisms[5].description": {
+   "src": "34ef1e734f",
+   "text": "La patología de alfa-sinucleína puede comenzar en el sistema nervioso entérico y llegar al cerebro por el nervio vago en un subgrupo de pacientes. Se encuentra una microbiota intestinal alterada en la EP temprana e incluso en el trastorno de conducta del sueño REM prodrómico y en familiares, aunque la causalidad no está demostrada."
+  },
+  "$.mechanisms[5].claims[0].text": {
+   "src": "149e6029f9",
+   "text": "Una disbiosis intestinal similar a la de la EP, que incluye la depleción de bacterias productoras de butirato, ya está presente en el trastorno de conducta del sueño REM y en familiares de primer grado."
+  },
+  "$.mechanisms[5].claims[1].text": {
+   "src": "707c186399",
+   "text": "Hipótesis: los agregados patológicos iniciales de alfa-sinucleína se originan en el sistema nervioso entérico o periférico e invaden el SNC por transporte vagal retrógrado, pero no todos los pacientes se ajustan a este modelo."
+  },
+  "$.mechanisms[6].name": {
+   "src": "3a0d8fc473",
+   "text": "Pérdida de neuronas dopaminérgicas nigroestriatales"
+  },
+  "$.mechanisms[6].description": {
+   "src": "7a83d9f28c",
+   "text": "El síndrome motor resulta de la degeneración de las neuronas dopaminérgicas del mesencéfalo y de sus proyecciones estriatales, lo que explica la respuesta al reemplazo de dopamina y motiva las terapias de reemplazo celular y génicas. Los sistemas no dopaminérgicos (colinérgico y otros) subyacen a muchas características resistentes a la levodopa."
+  },
+  "$.mechanisms[6].claims[0].text": {
+   "src": "73c78f5939",
+   "text": "La EP está causada por la pérdida de neuronas dopaminérgicas, que provoca los síntomas motores."
+  },
+  "$.mechanisms[6].claims[1].text": {
+   "src": "130fe94c41",
+   "text": "Los cambios del sistema colinérgico se correlacionan con características motoras y no motoras refractarias a la terapia dopaminérgica."
+  },
+  "$.current_treatments[0].name": {
+   "src": "32f34d4c04",
+   "text": "Ninguna terapia modificadora de la enfermedad aprobada"
+  },
+  "$.current_treatments[0].summary": {
+   "src": "57e22b9dfe",
+   "text": "No se ha demostrado en un ensayo aleatorizado confirmado que ninguna intervención ralentice o detenga la progresión de la EP; todos los fármacos y dispositivos aprobados tratan los síntomas."
+  },
+  "$.current_treatments[0].claims[0].text": {
+   "src": "183381bc69",
+   "text": "Actualmente ninguna terapia puede ralentizar o detener la progresión de la enfermedad de Parkinson."
+  },
+  "$.current_treatments[0].claims[1].text": {
+   "src": "b6b57792de",
+   "text": "Una revisión de los ensayos de modificación de la enfermedad en la EP a fecha de 2025 informó de resultados decepcionantes hasta ahora con los abordajes dirigidos a la alfa-sinucleína."
+  },
+  "$.current_treatments[1].name": {
+   "src": "1423f44a17",
+   "text": "Levodopa (con un inhibidor de la descarboxilasa)"
+  },
+  "$.current_treatments[1].approvals[0].status": {
+   "src": "c9560d94ee",
+   "text": "aprobado"
+  },
+  "$.current_treatments[1].summary": {
+   "src": "7f4124d7f9",
+   "text": "La levodopa es la terapia sintomática más eficaz y el medicamento de primera línea más habitual. Con la progresión de la enfermedad, en muchos pacientes aparecen fluctuaciones motoras y discinesias, lo que lleva a añadir fármacos complementarios, formulaciones de liberación prolongada o en infusión, o a recurrir a la cirugía."
+  },
+  "$.current_treatments[1].claims[0].text": {
+   "src": "58aaea8dad",
+   "text": "La levodopa es el medicamento más habitual utilizado como tratamiento de primera línea de la enfermedad de Parkinson."
+  },
+  "$.current_treatments[1].claims[1].text": {
+   "src": "17d7b104d9",
+   "text": "La levodopa es la terapia sintomática más eficaz, pero los pacientes con enfermedad avanzada desarrollan fluctuaciones motoras con el tratamiento oral crónico."
+  },
+  "$.current_treatments[1].claims[2].text": {
+   "src": "083e4953fe",
+   "text": "No hay motivo para posponer el tratamiento sintomático en personas que desarrollan discapacidad por la EP."
+  },
+  "$.current_treatments[1].claims[3].text": {
+   "src": "b6ddeac489",
+   "text": "Las fórmulas de equivalencia de dosis de levodopa se actualizaron por consenso en 2023 para comparar pautas entre estudios."
+  },
+  "$.current_treatments[2].name": {
+   "src": "9514497aef",
+   "text": "Fármacos orales complementarios: agonistas dopaminérgicos, inhibidores de la MAO-B y de la COMT, antagonistas de adenosina A2A, levodopa de liberación prolongada"
+  },
+  "$.current_treatments[2].approvals[0].status": {
+   "src": "c9560d94ee",
+   "text": "aprobado"
+  },
+  "$.current_treatments[2].approvals[1].status": {
+   "src": "c9560d94ee",
+   "text": "aprobado"
+  },
+  "$.current_treatments[2].summary": {
+   "src": "dddfdf8e11",
+   "text": "Para las fluctuaciones motoras con levodopa, una revisión basada en la evidencia de la MDS califica varias opciones orales como eficaces (pramipexol, ropinirol, rotigotina, opicapona, safinamida, levodopa de liberación prolongada) o probablemente eficaces (entacapona, rasagilina, istradefilina, amantadina de liberación prolongada). Los años de aprobación indicados corresponden a opicapona (EMA 2016, FDA 2020); los agentes individuales difieren según la región."
+  },
+  "$.current_treatments[2].claims[0].text": {
+   "src": "b170648efd",
+   "text": "La revisión basada en la evidencia de la MDS de 2025 sobre las fluctuaciones motoras calificó como eficaces la levodopa de liberación prolongada, el pramipexol, el ropinirol, la rotigotina, la opicapona, la safinamida y la ECP bilateral del NST."
+  },
+  "$.current_treatments[2].claims[1].text": {
+   "src": "92bb4957d0",
+   "text": "La misma revisión calificó la entacapona, la rasagilina, la istradefilina, la amantadina de liberación prolongada y otros como probablemente eficaces para las fluctuaciones motoras."
+  },
+  "$.current_treatments[2].claims[2].text": {
+   "src": "294215c49c",
+   "text": "En un ensayo aleatorizado de 24 semanas, la opicapona como complemento de la levodopa mejoró la gravedad motora frente a placebo en pacientes sin complicaciones motoras."
+  },
+  "$.current_treatments[2].claims[3].text": {
+   "src": "2debbef263",
+   "text": "La revisión de 2025 incluyó 102 estudios aleatorizados de tratamientos para las fluctuaciones motoras."
+  },
+  "$.current_treatments[3].name": {
+   "src": "15c0b95a6b",
+   "text": "Terapias de infusión asistidas por dispositivos (foslevodopa-foscarbidopa subcutánea, levodopa intestinal, apomorfina subcutánea)"
+  },
+  "$.current_treatments[3].approvals[0].status": {
+   "src": "c9560d94ee",
+   "text": "aprobado"
+  },
+  "$.current_treatments[3].approvals[1].status": {
+   "src": "c9560d94ee",
+   "text": "aprobado"
+  },
+  "$.current_treatments[3].summary": {
+   "src": "9cd3914e02",
+   "text": "La administración continua de fármacos dopaminérgicos reduce el tiempo \"off\" en la enfermedad avanzada. La infusión subcutánea de foslevodopa-foscarbidopa mejoró el tiempo \"on\" sin discinesia molesta y redujo el tiempo \"off\" frente a la levodopa oral en un ensayo de fase 3 de 12 semanas, con frecuentes eventos en el lugar de la infusión."
+  },
+  "$.current_treatments[3].claims[0].text": {
+   "src": "5ec0dfdd2e",
+   "text": "En un ensayo de fase 3, la foslevodopa-foscarbidopa subcutánea aumentó el tiempo \"on\" sin discinesia molesta en unas 1,75 horas y redujo el tiempo \"off\" en unas 1,79 horas frente a la levodopa-carbidopa oral."
+  },
+  "$.current_treatments[3].claims[1].text": {
+   "src": "4ca49920e8",
+   "text": "Los eventos en el lugar de la infusión fueron frecuentes y el 22 % de los participantes con foslevodopa-foscarbidopa abandonaron por eventos adversos en el ensayo de fase 3."
+  },
+  "$.current_treatments[3].claims[2].text": {
+   "src": "71f145d6f1",
+   "text": "La foslevodopa/foscarbidopa está aprobada para las fluctuaciones motoras en la EP avanzada (Produodopa en la UE; Vyalev en EE. UU., Canadá y Japón)."
+  },
+  "$.current_treatments[3].claims[3].text": {
+   "src": "7202f7ff84",
+   "text": "La infusión intestinal continua de levodopa, la levodopa subcutánea continua y la apomorfina subcutánea continua se calificaron como probablemente eficaces para las fluctuaciones motoras."
+  },
+  "$.current_treatments[4].name": {
+   "src": "2849570236",
+   "text": "Estimulación cerebral profunda (núcleo subtalámico, globo pálido, tálamo)"
+  },
+  "$.current_treatments[4].approvals[0].status": {
+   "src": "c9560d94ee",
+   "text": "aprobado"
+  },
+  "$.current_treatments[4].summary": {
+   "src": "a86ed6e962",
+   "text": "La ECP es una terapia neuroquirúrgica sintomática establecida para pacientes seleccionados con enfermedad avanzada mal controlada con medicación o con discinesias graves. La estimulación del NST trata el temblor, la acinesia, la rigidez y la discinesia y permite reducir la medicación; las características axiales y no dopaminérgicas responden menos a medida que la enfermedad progresa."
+  },
+  "$.current_treatments[4].claims[0].text": {
+   "src": "274b9f5d09",
+   "text": "La ECP es una terapia neuroquirúrgica sintomática establecida y segura para pacientes elegibles con enfermedad avanzada en los que fracasa el tratamiento médico o que tienen discinesias graves."
+  },
+  "$.current_treatments[4].claims[1].text": {
+   "src": "5d6fd106cb",
+   "text": "La ECP del NST puede tratar el temblor, la acinesia, la rigidez y las discinesias y permite reducir las dosis de medicación, lo que la convierte en la diana preferida."
+  },
+  "$.current_treatments[4].claims[2].text": {
+   "src": "d872d8b1b9",
+   "text": "Con la progresión de la enfermedad, las características axiales no dopaminérgicas responden menos a la ECP, y la disartria es el efecto secundario más frecuente."
+  },
+  "$.current_treatments[5].name": {
+   "src": "32cfb43e6a",
+   "text": "Ablación con ultrasonido focalizado guiado por RM"
+  },
+  "$.current_treatments[5].summary": {
+   "src": "67506d116e",
+   "text": "La termoablación sin incisión ha mostrado seguridad y eficacia sintomática en ensayos aleatorizados para el temblor esencial y la enfermedad de Parkinson y se está expandiendo en todo el mundo. La situación regulatoria difiere según el país y la indicación."
+  },
+  "$.current_treatments[5].claims[0].text": {
+   "src": "a843cfb12d",
+   "text": "Varios ensayos aleatorizados han demostrado la seguridad y la eficacia sintomática de la ablación con ultrasonido focalizado, en particular para el temblor esencial o la enfermedad de Parkinson."
+  },
+  "$.current_treatments[5].claims[1].text": {
+   "src": "e5f42160d6",
+   "text": "Se está explorando el ultrasonido focalizado de baja intensidad, con apertura transitoria de la barrera hematoencefálica y neuromodulación, para las enfermedades neurodegenerativas."
+  },
+  "$.current_treatments[6].name": {
+   "src": "98d07ad400",
+   "text": "Tratamientos de los síntomas no motores (pimavanserina, clozapina, inhibidores de la colinesterasa, otros)"
+  },
+  "$.current_treatments[6].approvals[0].status": {
+   "src": "c9560d94ee",
+   "text": "aprobado"
+  },
+  "$.current_treatments[6].summary": {
+   "src": "f986bc0e66",
+   "text": "La pimavanserina está aprobada para las alucinaciones y los delirios de la psicosis de la EP; la clozapina tiene la mayor eficacia en el metanálisis en red. Los inhibidores de la colinesterasa son la única opción con evidencia alta para el deterioro cognitivo de la EP. Otros problemas no motores (sueño, autonómicos, dolor, depresión) dependen de una atención sintomática adaptada."
+  },
+  "$.current_treatments[6].claims[0].text": {
+   "src": "742408564f",
+   "text": "La pimavanserina está aprobada para los delirios y las alucinaciones asociados a la psicosis de la enfermedad de Parkinson."
+  },
+  "$.current_treatments[6].claims[1].text": {
+   "src": "d1d90b22cc",
+   "text": "Un metaanálisis en red sugirió que la clozapina podría reducir sustancialmente los síntomas psicóticos con un mínimo de movimientos anormales; la pimavanserina, y no la quetiapina, podría ser una alternativa."
+  },
+  "$.current_treatments[6].claims[2].text": {
+   "src": "e4c3442649",
+   "text": "En un subgrupo de un ensayo de suspensión de pimavanserina, el riesgo de recaída de la psicosis fue menor con pimavanserina que con placebo en la demencia de la EP."
+  },
+  "$.current_treatments[6].claims[3].text": {
+   "src": "a5f7ccc2b9",
+   "text": "La inhibición de la colinesterasa es el único tratamiento con evidencia de alto nivel para el deterioro cognitivo asociado a la EP."
+  },
+  "$.current_treatments[6].claims[4].text": {
+   "src": "db5756ca95",
+   "text": "Los síntomas no motores pueden tener un gran impacto en la calidad de vida y requieren un manejo multidisciplinar cuidadoso."
+  },
+  "$.current_treatments[7].name": {
+   "src": "3878f07b51",
+   "text": "Ejercicio y rehabilitación multidisciplinar"
+  },
+  "$.current_treatments[7].summary": {
+   "src": "20a106a890",
+   "text": "Un metanálisis en red Cochrane de 156 ensayos aleatorizados encontró efectos beneficiosos sobre la gravedad motora y la calidad de vida con la mayoría de los tipos de ejercicio frente al control pasivo, con poca evidencia de diferencias entre tipos. Los efectos son sintomáticos y se midieron con un seguimiento corto."
+  },
+  "$.current_treatments[7].claims[0].text": {
+   "src": "3f0de14396",
+   "text": "Un metanálisis en red Cochrane encontró efectos beneficiosos sobre los signos motores y la calidad de vida con la mayoría de los tipos de ejercicio físico en la EP."
+  },
+  "$.current_treatments[7].claims[1].text": {
+   "src": "9215a4c7bc",
+   "text": "La revisión encontró poca evidencia de diferencias entre los tipos de ejercicio."
+  },
+  "$.current_treatments[7].claims[2].text": {
+   "src": "a7b5487155",
+   "text": "El manejo óptimo comienza en el diagnóstico y requiere un equipo multidisciplinar con un repertorio creciente de intervenciones no farmacológicas."
+  },
+  "$.pipeline[0].approach": {
+   "src": "848a06e5b9",
+   "text": "Anticuerpos monoclonales anti-alfa-sinucleína"
+  },
+  "$.pipeline[0].target": {
+   "src": "02879d3553",
+   "text": "Alfa-sinucleína agregada (extracelular)"
+  },
+  "$.pipeline[0].modality": {
+   "src": "5b0d4be101",
+   "text": "anticuerpo"
+  },
+  "$.pipeline[0].rationale": {
+   "src": "10934c12da",
+   "text": "Los anticuerpos contra la alfa-sinucleína agregada buscan reducir la propagación de la patología de célula a célula."
+  },
+  "$.pipeline[0].latest_result": {
+   "src": "9474717487",
+   "text": "El ensayo de fase 2b PADOVA no alcanzó su criterio de valoración principal (HR 0,84, p=0,066), pero la evidencia exploratoria de actividad respalda el ensayo de fase 3 PARAISO; cinpanemab fracasó en la fase 2."
+  },
+  "$.pipeline[0].claims[0].text": {
+   "src": "0b25f3a142",
+   "text": "Prasinezumab se une a la alfa-sinucleína agregada; en el estudio de fase 2 PASADENA no se alcanzó el criterio de valoración principal, y las personas tratadas con prasinezumab mostraron una progresión más lenta en la parte III del MDS-UPDRS."
+  },
+  "$.pipeline[0].claims[1].text": {
+   "src": "ed99561c76",
+   "text": "En PADOVA (fase 2b, n=586), no se alcanzó el criterio de valoración principal, pero la evidencia exploratoria sugirió actividad clínica que respalda el ensayo de fase 3 PARAISO en curso."
+  },
+  "$.pipeline[0].claims[2].text": {
+   "src": "eb5cd08e24",
+   "text": "Un estudio de fase 3 (NCT07174310) de prasinezumab intravenoso en la enfermedad de Parkinson en estadio temprano está reclutando (unos 900 participantes)."
+  },
+  "$.pipeline[0].claims[3].text": {
+   "src": "5177d528da",
+   "text": "Lu AF82422 fue seguro en un ensayo aleatorizado de fase 1 y mostró acoplamiento central a la diana en la EP con la dosis más alta."
+  },
+  "$.pipeline[0].claims[4].text": {
+   "src": "3a73bc7101",
+   "text": "Exidavnemab, un anticuerpo de alta afinidad contra la alfa-sinucleína agregada, fue en general bien tolerado en estudios de fase 1 de dosis única creciente en voluntarios sanos."
+  },
+  "$.pipeline[0].claims[5].text": {
+   "src": "c0f1e14e81",
+   "text": "Una simulación de farmacología de sistemas cuantitativa sugiere que la unión a la alfa-sinucleína monomérica en la hendidura sináptica es baja (1-2 %), mientras que se predice que la unión a la alfa-sinucleína agregada es alta."
+  },
+  "$.pipeline[1].approach": {
+   "src": "f79e94cd95",
+   "text": "Inmunización activa contra la alfa-sinucleína"
+  },
+  "$.pipeline[1].target": {
+   "src": "9b3f1b2b5a",
+   "text": "Alfa-sinucleína patológica"
+  },
+  "$.pipeline[1].modality": {
+   "src": "7f5b51b6f7",
+   "text": "vacuna"
+  },
+  "$.pipeline[1].rationale": {
+   "src": "14f6976c0a",
+   "text": "Una vacuna podría inducir anticuerpos de larga duración contra la alfa-sinucleína patológica."
+  },
+  "$.pipeline[1].latest_result": {
+   "src": "44eb3c9642",
+   "text": "UB-312 fue inmunógeno en la fase 1 y redujo las semillas de alfa-sinucleína en el LCR en un subgrupo de pacientes (exploratorio)."
+  },
+  "$.pipeline[1].claims[0].text": {
+   "src": "bccf025b25",
+   "text": "UB-312 indujo anticuerpos anti-alfa-sinucleína en suero y LCR en un ensayo aleatorizado de fase 1, con una reducción de las semillas en el LCR en un subgrupo de pacientes tratados (exploratorio)."
+  },
+  "$.pipeline[1].claims[1].text": {
+   "src": "eb17daa068",
+   "text": "Las vacunas y los anticuerpos contra la alfa-sinucleína revisados se enfrentan a una eficacia variable y a interrupciones de ensayos."
+  },
+  "$.pipeline[2].approach": {
+   "src": "67a6e99402",
+   "text": "Inhibición de la cinasa LRRK2 y antisentido de LRRK2"
+  },
+  "$.pipeline[2].target": {
+   "src": "923034af51",
+   "text": "LRRK2"
+  },
+  "$.pipeline[2].modality": {
+   "src": "8612099e03",
+   "text": "molécula pequeña"
+  },
+  "$.pipeline[2].rationale": {
+   "src": "8d6fe90a6a",
+   "text": "Las variantes patogénicas de LRRK2 elevan la actividad cinasa; la inhibición puede corregir la disfunción lisosomal en la EP genética y posiblemente en la esporádica."
+  },
+  "$.pipeline[2].latest_result": {
+   "src": "f831e4a314",
+   "text": "BIIB122 logró una inhibición sustancial de LRRK2 periférica y central en los estudios iniciales; el estudio de fase 2b LUMA (n=650) figura como completado a fecha de 2026 y en esta búsqueda no se encontraron resultados de eficacia revisados por pares."
+  },
+  "$.pipeline[2].claims[0].text": {
+   "src": "e5bd70a870",
+   "text": "BIIB122 logró una inhibición sustancial de la cinasa LRRK2 periférica y una modulación de las vías lisosomales, con evidencia de inhibición de la diana en el SNC a dosis bien toleradas."
+  },
+  "$.pipeline[2].claims[1].text": {
+   "src": "cb5bc06a18",
+   "text": "DNL201 inhibió LRRK2 y modificó biomarcadores lisosomales con penetración en el LCR en estudios de fase 1 y 1b."
+  },
+  "$.pipeline[2].claims[2].text": {
+   "src": "e9965dc09b",
+   "text": "El estudio de fase 2b NCT05348785 de BIIB122 (650 participantes, enfermedad de Parkinson en estadio temprano) está registrado como completado."
+  },
+  "$.pipeline[2].claims[3].text": {
+   "src": "c54144cf92",
+   "text": "Los inhibidores de LRRK2 y el oligonucleótido antisentido BIIB094 fueron seguros en estudios de dosis única y múltiple creciente, y se espera que su aprobación, si los resultados son positivos, introduzca la medicina personalizada."
+  },
+  "$.pipeline[3].approach": {
+   "src": "976bb6b817",
+   "text": "Potenciación de la vía GBA1 / glucocerebrosidasa"
+  },
+  "$.pipeline[3].target": {
+   "src": "a34ea69192",
+   "text": "Glucocerebrosidasa (GCasa)"
+  },
+  "$.pipeline[3].modality": {
+   "src": "8612099e03",
+   "text": "molécula pequeña"
+  },
+  "$.pipeline[3].rationale": {
+   "src": "4d9481f333",
+   "text": "Aumentar la actividad de la GCasa (chaperona) o reducir el sustrato puede disminuir la acumulación de alfa-sinucleína, especialmente en portadores de GBA1."
+  },
+  "$.pipeline[3].latest_result": {
+   "src": "a177fe2870",
+   "text": "Ambroxol mostró acoplamiento a la diana pero ningún beneficio cognitivo en la demencia de la EP (fase 2); el ensayo de fase 3 ASPro-PD en la EP temprana está reclutando; venglustat fracasó en la EP con GBA1."
+  },
+  "$.pipeline[3].claims[0].text": {
+   "src": "bde6aa4636",
+   "text": "El ambroxol en abierto alcanzó el LCR, aumentó la proteína GCasa en el LCR y fue bien tolerado en pacientes con y sin mutaciones de GBA1."
+  },
+  "$.pipeline[3].claims[1].text": {
+   "src": "c4f4bdd161",
+   "text": "En un ensayo de fase 2 en la demencia de la EP, el ambroxol fue seguro y alcanzó su diana, pero no se confirmaron efectos cognitivos."
+  },
+  "$.pipeline[3].claims[2].text": {
+   "src": "f8795130ff",
+   "text": "Un ensayo de fase 3 en el Reino Unido de ambroxol para ralentizar la progresión de la enfermedad de Parkinson (330 participantes) está reclutando."
+  },
+  "$.pipeline[3].claims[3].text": {
+   "src": "0bcfa41f5f",
+   "text": "Figura registrado un ensayo de fase 2/3 neerlandés de ambroxol en la EP temprana (80 participantes)."
+  },
+  "$.pipeline[4].approach": {
+   "src": "d8c015af28",
+   "text": "Agonistas del receptor de GLP-1 y terapias basadas en incretinas"
+  },
+  "$.pipeline[4].target": {
+   "src": "6b1239851a",
+   "text": "Receptor de GLP-1"
+  },
+  "$.pipeline[4].modality": {
+   "src": "8612099e03",
+   "text": "molécula pequeña"
+  },
+  "$.pipeline[4].rationale": {
+   "src": "1269d42e1f",
+   "text": "Los agonistas del receptor de GLP-1 mostraron efectos neuroprotectores y antiinflamatorios en modelos preclínicos de EP y vínculos epidemiológicos entre el tratamiento de la diabetes y el riesgo de EP."
+  },
+  "$.pipeline[4].latest_result": {
+   "src": "c6a0144670",
+   "text": "Lixisenatida redujo la progresión en la parte III de la MDS-UPDRS en un ensayo de fase 2 con 156 personas; los ensayos de fase 3 de exenatida y de fase 2 de NLY01 fueron negativos."
+  },
+  "$.pipeline[4].claims[0].text": {
+   "src": "74ddb1aad9",
+   "text": "En el ensayo de fase 2 LIXIPARK, la lixisenatida produjo menos progresión de la discapacidad motora que el placebo a los 12 meses, pero con efectos secundarios gastrointestinales."
+  },
+  "$.pipeline[4].claims[1].text": {
+   "src": "e766b62a65",
+   "text": "Una revisión de 2024 presenta los agonistas del receptor de GLP-1 como una nueva vía de tratamiento en la EP."
+  },
+  "$.pipeline[4].claims[2].text": {
+   "src": "0c15ce67de",
+   "text": "El ensayo de fase 3 de exenatida del Reino Unido de 2025 no encontró evidencia que respalde la exenatida como tratamiento modificador de la enfermedad."
+  },
+  "$.pipeline[5].approach": {
+   "src": "062c0c9772",
+   "text": "Reemplazo celular dopaminérgico (neuronas derivadas de células madre)"
+  },
+  "$.pipeline[5].target": {
+   "src": "8d50faf7f2",
+   "text": "Neuronas dopaminérgicas nigroestriatales"
+  },
+  "$.pipeline[5].modality": {
+   "src": "733c0e2d7e",
+   "text": "terapia celular"
+  },
+  "$.pipeline[5].rationale": {
+   "src": "c12f567856",
+   "text": "Reemplazar las neuronas dopaminérgicas perdidas mediante el injerto de progenitores derivados de células madre en el putamen."
+  },
+  "$.pipeline[5].latest_result": {
+   "src": "2a6fbadd5a",
+   "text": "Dos ensayos de fase 1/2 publicados en Nature en 2025 (productos de células iPS y de células madre embrionarias humanas) mostraron supervivencia del injerto en la PET con 18F-DOPA y ausencia de tumores, lo que respalda ensayos definitivos; un ensayo de fase 3 controlado con simulación (bemdaneprocel) está reclutando."
+  },
+  "$.pipeline[5].claims[0].text": {
+   "src": "baf2c3b734",
+   "text": "En un ensayo de fase I/II en Kioto, siete pacientes recibieron progenitores dopaminérgicos alogénicos derivados de células iPS; los injertos sobrevivieron, produjeron dopamina y no formaron tumores."
+  },
+  "$.pipeline[5].claims[1].text": {
+   "src": "ad35f253de",
+   "text": "En el ensayo de fase I de bemdaneprocel (12 pacientes), el producto cumplió los objetivos de seguridad y la captación putaminal de 18F-DOPA aumentó a los 18 meses, sin discinesias inducidas por el injerto."
+  },
+  "$.pipeline[5].claims[2].text": {
+   "src": "be06b4a8ab",
+   "text": "Un ensayo de fase 1/2a de progenitores dopaminérgicos A9 derivados de células madre embrionarias humanas en 12 pacientes no encontró eventos adversos relacionados con el injerto y mejoró las puntuaciones motoras sin medicación."
+  },
+  "$.pipeline[5].claims[3].text": {
+   "src": "31f28d0df8",
+   "text": "Un ensayo de fase 3 doble ciego, controlado con cirugía simulada, de bemdaneprocel (unos 102 adultos) está reclutando."
+  },
+  "$.pipeline[5].claims[4].text": {
+   "src": "31e4531aea",
+   "text": "Las células madre neurales ANGE-S003 por vía intranasal fueron factibles y en general seguras en un estudio abierto de fase 1, y los autores reclaman un ensayo aleatorizado de fase 2."
+  },
+  "$.pipeline[5].claims[5].text": {
+   "src": "fbe109089a",
+   "text": "En roedores, el traumatismo de la aguja mató a la mayoría de las neuronas dopaminérgicas injertadas, y el cotrasplante de células Treg mejoró la supervivencia del injerto."
+  },
+  "$.pipeline[6].approach": {
+   "src": "d361d41f07",
+   "text": "Terapia génica (factor neurotrófico, enzimas de síntesis de dopamina)"
+  },
+  "$.pipeline[6].target": {
+   "src": "d05aee128a",
+   "text": "GDNF; tirosina hidroxilasa y AADC"
+  },
+  "$.pipeline[6].modality": {
+   "src": "eeafabed98",
+   "text": "terapia génica"
+  },
+  "$.pipeline[6].rationale": {
+   "src": "ec6cb24c8b",
+   "text": "La administración viral local en el putamen podría aportar apoyo neurotrófico o restablecer la síntesis autónoma de dopamina."
+  },
+  "$.pipeline[6].latest_result": {
+   "src": "a8c909830c",
+   "text": "Los estudios de fase 1 notificaron una seguridad aceptable; la eficacia no está establecida."
+  },
+  "$.pipeline[6].claims[0].text": {
+   "src": "b3d91a3c31",
+   "text": "Un ensayo de fase 1b de AAV2-GDNF intraputaminal a dosis más altas en 11 participantes mostró buena tolerabilidad y estabilidad o mejoría numéricas a los 18 meses (abierto, de un solo brazo)."
+  },
+  "$.pipeline[6].claims[1].text": {
+   "src": "5a2c419427",
+   "text": "Un ensayo de fase 1 de terapia génica de doble diana TH/AADC (BBM-P002) en 10 participantes alcanzó su criterio de valoración principal de seguridad."
+  },
+  "$.pipeline[7].approach": {
+   "src": "ba2f5b2c01",
+   "text": "Moduladores de la neuroinflamación (inhibidores de NLRP3 y de TYK2/JAK1)"
+  },
+  "$.pipeline[7].target": {
+   "src": "4bb1480700",
+   "text": "Inflamasoma NLRP3; TYK2/JAK1"
+  },
+  "$.pipeline[7].modality": {
+   "src": "8612099e03",
+   "text": "molécula pequeña"
+  },
+  "$.pipeline[7].rationale": {
+   "src": "573bb7252f",
+   "text": "La inflamación microglial y sistémica crónica puede acelerar la neurodegeneración; se están probando antiinflamatorios que penetran en el SNC para la EP."
+  },
+  "$.pipeline[7].latest_result": {
+   "src": "3609eac0f5",
+   "text": "NT-0796 redujo los marcadores inflamatorios en el LCR y sistémicos en un pequeño estudio de fase 1b; BHV-8000 está en un ensayo de fase 2/3 en la EP temprana."
+  },
+  "$.pipeline[7].claims[0].text": {
+   "src": "4c4dcdf51f",
+   "text": "NT-0796, un inhibidor de NLRP3 que penetra en el sistema nervioso central, redujo los marcadores inflamatorios sistémicos y la neuroinflamación, incluida la IL-1 beta, durante 28 días en un pequeño estudio abierto de fase 1b en la enfermedad de Parkinson."
+  },
+  "$.pipeline[7].claims[1].text": {
+   "src": "1612b20251",
+   "text": "Un ensayo de fase 2/3 de BHV-8000 con 550 participantes en la enfermedad de Parkinson temprana está reclutando."
+  },
+  "$.pipeline[8].approach": {
+   "src": "4112f8c2e9",
+   "text": "Neuroprotección metabólica y con fármacos reposicionados en ensayos de plataforma multibrazo"
+  },
+  "$.pipeline[8].target": {
+   "src": "54b0eca900",
+   "text": "Múltiples (bioenergética mitocondrial, glucólisis, inflamación, vías de la presión arterial)"
+  },
+  "$.pipeline[8].modality": {
+   "src": "8612099e03",
+   "text": "molécula pequeña"
+  },
+  "$.pipeline[8].rationale": {
+   "src": "a720231419",
+   "text": "Cribado eficiente de fármacos aprobados o bien caracterizados para la modificación de la enfermedad en una única plataforma."
+  },
+  "$.pipeline[8].latest_result": {
+   "src": "f92cbed3dc",
+   "text": "La plataforma MAMS ACT-PD (1.200 participantes) está reclutando; UDCA y nicotinamida ribósido mostraron acoplamiento a la diana en pequeños estudios iniciales."
+  },
+  "$.pipeline[8].claims[0].text": {
+   "src": "5ed4b22ff4",
+   "text": "El ensayo de plataforma de fase 3 multibrazo y multietapa Edmond J. Safra ACT-PD (unos 1.200 participantes) está reclutando, con brazos de telmisartán y terazosina."
+  },
+  "$.pipeline[8].claims[1].text": {
+   "src": "dc18326710",
+   "text": "El UDCA a dosis altas fue seguro y mejoró los marcadores de hidrólisis de ATP en el mesencéfalo en un estudio de fase 2 con 30 personas, pero la MDS-UPDRS III no mostró diferencias."
+  },
+  "$.pipeline[8].claims[2].text": {
+   "src": "faf8bdfe86",
+   "text": "El nicotinamida ribósido elevó los niveles cerebrales de NAD y redujo las citocinas inflamatorias en un ensayo de fase 1 con 30 personas."
+  },
+  "$.pipeline[9].approach": {
+   "src": "70dd664d56",
+   "text": "Terapias dopaminérgicas sintomáticas de nueva generación"
+  },
+  "$.pipeline[9].target": {
+   "src": "8c56eb3e36",
+   "text": "Receptores de dopamina D1/D5; modulación alostérica positiva de M4; administración continua de levodopa"
+  },
+  "$.pipeline[9].modality": {
+   "src": "8612099e03",
+   "text": "molécula pequeña"
+  },
+  "$.pipeline[9].rationale": {
+   "src": "82a878aca8",
+   "text": "Mejorar el control motor con menos complicaciones motoras o efectos adversos que las opciones dopaminérgicas actuales."
+  },
+  "$.pipeline[9].latest_result": {
+   "src": "c27f0fa9d7",
+   "text": "Los ensayos de fase 3 TEMPO-2 (EP temprana) y TEMPO-3 (complemento de la levodopa) fueron positivos para tavapadon, con náuseas, discinesia y mareo como eventos adversos frecuentes."
+  },
+  "$.pipeline[9].claims[0].text": {
+   "src": "2615ad6600",
+   "text": "En el ensayo de fase 3 TEMPO-2, tavapadon mejoró significativamente las partes II+III de la MDS-UPDRS frente a placebo en la EP temprana, con más abandonos por eventos adversos."
+  },
+  "$.pipeline[9].claims[1].text": {
+   "src": "7b49faee24",
+   "text": "En TEMPO-3, tavapadon como complemento de la levodopa aumentó el tiempo \"on\" bueno en 1,10 horas frente a placebo."
+  },
+  "$.pipeline[9].claims[2].text": {
+   "src": "9a625b64c2",
+   "text": "Un ensayo de fase 3 de CVN424 en la EP con complicaciones motoras está activo, sin reclutar."
+  },
+  "$.pipeline[9].claims[3].text": {
+   "src": "5243e361b7",
+   "text": "Figura registrado un ensayo de fase 3 de ND0612 frente a levodopa/carbidopa oral en pacientes con fluctuaciones motoras."
+  },
+  "$.pipeline[10].approach": {
+   "src": "04b97fd288",
+   "text": "Inhibidores de la traducción y estudios de seguridad a largo plazo de moléculas pequeñas orales"
+  },
+  "$.pipeline[10].target": {
+   "src": "06a8f8173a",
+   "text": "Traducción de proteínas neurotóxicas (alfa-sinucleína)"
+  },
+  "$.pipeline[10].modality": {
+   "src": "8612099e03",
+   "text": "molécula pequeña"
+  },
+  "$.pipeline[10].rationale": {
+   "src": "ad0009a834",
+   "text": "Reducir la producción de proteínas neurotóxicas que se agregan, incluida la alfa-sinucleína."
+  },
+  "$.pipeline[10].latest_result": {
+   "src": "dfcc93804c",
+   "text": "Figura registrado un estudio de seguridad abierto de 36 meses (500 participantes); la eficacia sigue sin establecerse."
+  },
+  "$.pipeline[10].claims[0].text": {
+   "src": "3ad6ff3e2e",
+   "text": "Un estudio abierto de seguridad a largo plazo de 36 meses de buntanetap en la EP está reclutando."
+  },
+  "$.failures[0].intervention": {
+   "src": "83a113c943",
+   "text": "Cinpanemab (anticuerpo anti-alfa-sinucleína)"
+  },
+  "$.failures[0].target": {
+   "src": "9299aa1e56",
+   "text": "Alfa-sinucleína agregada"
+  },
+  "$.failures[0].phase": {
+   "src": "f51cadd513",
+   "text": "fase 2 (SPARK)"
+  },
+  "$.failures[0].outcome": {
+   "src": "f9fe481acb",
+   "text": "Se detuvo tras el análisis intermedio de la semana 72 por falta de eficacia; sin diferencias con el placebo en la MDS-UPDRS ni en el DaT-SPECT."
+  },
+  "$.failures[0].lesson": {
+   "src": "e975df9706",
+   "text": "Un acoplamiento sólido a la diana en el LCR no se tradujo en efecto clínico; importan el epítopo, el momento y la selección de pacientes."
+  },
+  "$.failures[0].claims[0].text": {
+   "src": "e5fd7e24cc",
+   "text": "SPARK reclutó a 357 participantes y se detuvo por falta de eficacia."
+  },
+  "$.failures[0].claims[1].text": {
+   "src": "eb0e4d483e",
+   "text": "Los efectos sobre las medidas clínicas y de DaT-SPECT de progresión no difirieron del placebo."
+  },
+  "$.failures[1].intervention": {
+   "src": "15c2d5b635",
+   "text": "Prasinezumab (PASADENA y PADOVA)"
+  },
+  "$.failures[1].target": {
+   "src": "9299aa1e56",
+   "text": "Alfa-sinucleína agregada"
+  },
+  "$.failures[1].phase": {
+   "src": "8560863b57",
+   "text": "fase 2 y 2b"
+  },
+  "$.failures[1].outcome": {
+   "src": "4d9dbd6d0b",
+   "text": "No se alcanzaron los criterios de valoración principales en ambos ensayos; las señales sobre la progresión motora en análisis exploratorios y de subgrupos condujeron a una fase 3."
+  },
+  "$.failures[1].lesson": {
+   "src": "01b9c600cf",
+   "text": "Incluso un criterio de valoración principal fallido puede mostrar actividad biológica; los subgrupos de progresión rápida pueden ser más sensibles en ensayos de 1 año."
+  },
+  "$.failures[1].claims[0].text": {
+   "src": "61837c4f65",
+   "text": "PASADENA no encontró ningún efecto significativo sobre las medidas globales o de imagen de progresión y se produjeron reacciones a la infusión."
+  },
+  "$.failures[1].claims[1].text": {
+   "src": "eafd683271",
+   "text": "En análisis exploratorios, el efecto sobre la progresión motora fue mayor en los subgrupos de progresión rápida; los resultados post hoc necesitan validación."
+  },
+  "$.failures[1].claims[2].text": {
+   "src": "bf64b0ca8b",
+   "text": "PADOVA no alcanzó su criterio de valoración principal (HR 0,84, p=0,066)."
+  },
+  "$.failures[2].intervention": {
+   "src": "8d893d131a",
+   "text": "Venglustat (inhibidor de la glucosilceramida sintasa)"
+  },
+  "$.failures[2].target": {
+   "src": "6680a1331c",
+   "text": "Glucosilceramida sintasa en la EP con GBA1"
+  },
+  "$.failures[2].phase": {
+   "src": "1922c7baae",
+   "text": "fase 2 (MOVES-PD)"
+  },
+  "$.failures[2].outcome": {
+   "src": "4c95768c65",
+   "text": "Ningún beneficio frente a placebo durante 52 semanas en 221 portadores de GBA1."
+  },
+  "$.failures[2].lesson": {
+   "src": "95dc495824",
+   "text": "La reducción de sustrato puede no ser viable en la EP con GBA1; se siguen estudiando la potenciación de la actividad de la GCasa u otros mecanismos."
+  },
+  "$.failures[2].claims[0].text": {
+   "src": "027ceaf7f2",
+   "text": "Venglustat tuvo un perfil de seguridad satisfactorio pero ningún efecto beneficioso del tratamiento frente a placebo."
+  },
+  "$.failures[2].claims[1].text": {
+   "src": "5662e9050d",
+   "text": "Los autores concluyeron que la inhibición de la glucosilceramida sintasa podría no ser un abordaje viable en la EP con GBA1."
+  },
+  "$.failures[3].intervention": {
+   "src": "dc9117436b",
+   "text": "Exenatida una vez por semana (agonista del receptor de GLP-1)"
+  },
+  "$.failures[3].target": {
+   "src": "6b1239851a",
+   "text": "Receptor de GLP-1"
+  },
+  "$.failures[3].phase": {
+   "src": "dbcdf3a8ac",
+   "text": "fase 3 (Exenatide-PD3)"
+  },
+  "$.failures[3].outcome": {
+   "src": "ee47f1c00e",
+   "text": "Sin diferencias a las 96 semanas en la MDS-UPDRS III sin medicación (194 participantes). Posteriormente, en 2026, la revista emitió una Expresión de Preocupación."
+  },
+  "$.failures[3].lesson": {
+   "src": "44ce421023",
+   "text": "Los resultados positivos anteriores de fase 2 no se replicaron; el acoplamiento a la diana cerebral y la selección de subgrupos siguen sin resolverse. Interprete el resultado teniendo en cuenta el aviso de la revista."
+  },
+  "$.failures[3].claims[0].text": {
+   "src": "7649b8f8ac",
+   "text": "A las 96 semanas, las puntuaciones de la MDS-UPDRS III sin medicación empeoraron 5,7 puntos con exenatida y 4,5 puntos con placebo (p=0,47)."
+  },
+  "$.failures[3].claims[1].text": {
+   "src": "d83f5a3c38",
+   "text": "The Lancet publicó una Expresión de Preocupación sobre el artículo de fase 3 de exenatida en 2026 (el contenido de la preocupación no está disponible en el registro de PubMed)."
+  },
+  "$.failures[4].intervention": {
+   "src": "db4ffe84b1",
+   "text": "NLY01 (agonista del receptor de GLP-1 de acción prolongada)"
+  },
+  "$.failures[4].target": {
+   "src": "3f5bcf6fe8",
+   "text": "Receptor de GLP-1 / microglía"
+  },
+  "$.failures[4].phase": {
+   "src": "6dcdc235f4",
+   "text": "fase 2"
+  },
+  "$.failures[4].outcome": {
+   "src": "cb34894861",
+   "text": "Sin diferencias con el placebo en las partes II+III de la MDS-UPDRS a las 36 semanas en 255 participantes con EP temprana sin tratar."
+  },
+  "$.failures[4].lesson": {
+   "src": "ed02926e52",
+   "text": "El mecanismo antimicroglial del GLP-1 no se confirmó clínicamente en un ensayo corto; la señal en subgrupos de participantes más jóvenes es exploratoria."
+  },
+  "$.failures[4].claims[0].text": {
+   "src": "1429d174c1",
+   "text": "NLY01 a 2,5 y 5,0 mg no difirió del placebo en las partes II y III de la MDS-UPDRS."
+  },
+  "$.failures[5].intervention": {
+   "src": "f406d62b26",
+   "text": "Isradipino (antagonista del calcio dihidropiridínico)"
+  },
+  "$.failures[5].target": {
+   "src": "5f52949167",
+   "text": "Canales de calcio de tipo L"
+  },
+  "$.failures[5].phase": {
+   "src": "efad4bb661",
+   "text": "fase 3 (STEADY-PD III)"
+  },
+  "$.failures[5].outcome": {
+   "src": "7e12174ced",
+   "text": "Sin ralentización de la progresión clínica durante 36 meses en 336 pacientes."
+  },
+  "$.failures[5].lesson": {
+   "src": "f95ec63fdf",
+   "text": "Las asociaciones protectoras observacionales no predijeron beneficio; la dosis pudo ser insuficiente para alcanzar la diana."
+  },
+  "$.failures[5].claims[0].text": {
+   "src": "d992f9b61b",
+   "text": "El tratamiento a largo plazo con isradipino de liberación inmediata no ralentizó la progresión clínica de la EP temprana."
+  },
+  "$.failures[5].claims[1].text": {
+   "src": "11cf35606a",
+   "text": "La dosis de isradipino pudo ser insuficiente para alcanzar los canales de calcio diana."
+  },
+  "$.failures[6].intervention": {
+   "src": "2792f871ee",
+   "text": "Deferiprona (quelante del hierro)"
+  },
+  "$.failures[6].target": {
+   "src": "95a5cf4f6d",
+   "text": "Hierro nigroestriatal"
+  },
+  "$.failures[6].phase": {
+   "src": "3998157e1a",
+   "text": "fase 2 (FAIRPARK-II)"
+  },
+  "$.failures[6].outcome": {
+   "src": "b2c1c17f48",
+   "text": "Parkinsonismo peor que con placebo a las 36 semanas (MDS-UPDRS total +9,3 puntos); más participantes necesitaron levodopa."
+  },
+  "$.failures[6].lesson": {
+   "src": "55ea8c094b",
+   "text": "Reducir el hierro cerebral puede causar daño; la biología de la diana y la dosis requieren cautela."
+  },
+  "$.failures[6].claims[0].text": {
+   "src": "1383b0a1c6",
+   "text": "La deferiprona se asoció con peores puntuaciones en las medidas de parkinsonismo que el placebo durante 36 semanas."
+  },
+  "$.failures[6].claims[1].text": {
+   "src": "54f5251bff",
+   "text": "Los eventos adversos graves con deferiprona incluyeron agranulocitosis y neutropenia."
+  },
+  "$.failures[6].claims[2].text": {
+   "src": "3cb993a00c",
+   "text": "Los estudios de fase 2 SKY y EMBARK tampoco mostraron beneficio en conjunto, con empeoramiento en los participantes de EMBARK sin tratamiento previo."
+  },
+  "$.failures[7].intervention": {
+   "src": "a309cbc892",
+   "text": "Ambroxol en la demencia de la enfermedad de Parkinson"
+  },
+  "$.failures[7].target": {
+   "src": "565e52f3ee",
+   "text": "Chaperona de la GCasa"
+  },
+  "$.failures[7].phase": {
+   "src": "6dcdc235f4",
+   "text": "fase 2"
+  },
+  "$.failures[7].outcome": {
+   "src": "05dca3083a",
+   "text": "Sin diferencias frente a placebo en la ADAS-Cog-13 ni en la CGIC a pesar del acoplamiento a la diana."
+  },
+  "$.failures[7].lesson": {
+   "src": "78a3c26758",
+   "text": "La activación de la GCasa no mejoró la cognición en la demencia establecida; los ensayos en estadios tempranos pueden ser más informativos."
+  },
+  "$.failures[7].claims[0].text": {
+   "src": "13d9b85077",
+   "text": "No hubo evidencia de diferencias entre los grupos en los resultados principales o secundarios, a pesar del aumento de los niveles de GCasa."
+  },
+  "$.repurposing[0].approved_for": {
+   "src": "cb6c8de575",
+   "text": "Diabetes de tipo 2"
+  },
+  "$.repurposing[0].rationale": {
+   "src": "985ca3944a",
+   "text": "Efectos neuroprotectores y antiinflamatorios en modelos de EP, vínculos epidemiológicos entre la diabetes y la EP; resultados dispares en los ensayos (fase 2 positiva con lixisenatida, fase 3 negativa con exenatida)."
+  },
+  "$.repurposing[0].evidence_stage": {
+   "src": "34356a0bb9",
+   "text": "ensayo clínico"
+  },
+  "$.repurposing[0].claims[0].text": {
+   "src": "98e8af7098",
+   "text": "La diabetes mellitus y la resistencia a la insulina aumentan la posibilidad de desarrollar EP y pueden influir en la progresión, lo que abre la puerta al reposicionamiento de medicamentos antidiabéticos."
+  },
+  "$.repurposing[0].claims[1].text": {
+   "src": "3b8cfb6fb0",
+   "text": "La diana en los receptores de incretinas se considera una de las estrategias más prometedoras para el reposicionamiento de agentes en la EA/EP."
+  },
+  "$.repurposing[0].claims[2].text": {
+   "src": "9d48445da0",
+   "text": "Un ensayo de fase 2 de lixisenatida informó de menor progresión de la discapacidad motora que con placebo a los 12 meses."
+  },
+  "$.repurposing[1].approved_for": {
+   "src": "f8f5facff7",
+   "text": "Mucolítico respiratorio"
+  },
+  "$.repurposing[1].rationale": {
+   "src": "badb299068",
+   "text": "Chaperona de la glucocerebrosidasa que elevó los niveles de GCasa y, en trabajos anteriores, redujo la alfa-sinucleína en modelos celulares y animales; se está probando para ralentizar la progresión en la EP temprana."
+  },
+  "$.repurposing[1].evidence_stage": {
+   "src": "34356a0bb9",
+   "text": "ensayo clínico"
+  },
+  "$.repurposing[1].claims[0].text": {
+   "src": "9c637e507e",
+   "text": "El ambroxol es una chaperona de la beta-glucocerebrosidasa, y elevar los niveles de beta-glucocerebrosidasa reduce la alfa-sinucleína en estudios celulares y animales."
+  },
+  "$.repurposing[1].claims[1].text": {
+   "src": "45da71c4b7",
+   "text": "Un ensayo de fase 3 de ambroxol autorizado para ralentizar la progresión de la EP está reclutando en el Reino Unido."
+  },
+  "$.repurposing[2].approved_for": {
+   "src": "952dafd61a",
+   "text": "Hipertensión; hiperplasia benigna de próstata"
+  },
+  "$.repurposing[2].rationale": {
+   "src": "049c09aa94",
+   "text": "Seleccionados entre los candidatos de reposicionamiento para el ensayo de plataforma ACT-PD; la terazosina activa la glucólisis en trabajos preclínicos."
+  },
+  "$.repurposing[2].evidence_stage": {
+   "src": "34356a0bb9",
+   "text": "ensayo clínico"
+  },
+  "$.repurposing[2].claims[0].text": {
+   "src": "8dad53e0eb",
+   "text": "Telmisartán y terazosina son brazos del ensayo de plataforma de fase 3 ACT-PD, que está reclutando."
+  },
+  "$.repurposing[3].approved_for": {
+   "src": "cb6c8de575",
+   "text": "Diabetes de tipo 2"
+  },
+  "$.repurposing[3].rationale": {
+   "src": "f505f6f097",
+   "text": "Vínculos epidemiológicos y mecanísticos entre la señalización de la insulina y la EP; hay pequeños ensayos registrados."
+  },
+  "$.repurposing[3].evidence_stage": {
+   "src": "34356a0bb9",
+   "text": "ensayo clínico"
+  },
+  "$.repurposing[3].claims[0].text": {
+   "src": "e1dc65935f",
+   "text": "Figura registrado como aún sin reclutar un ensayo de fase 4 de metformina en la EP (seguridad y eficacia)."
+  },
+  "$.repurposing[3].claims[1].text": {
+   "src": "b0715301f7",
+   "text": "Las revisiones vinculan los agentes antidiabéticos con el reposicionamiento de tratamientos para la EP."
+  },
+  "$.repurposing[4].approved_for": {
+   "src": "cb6c8de575",
+   "text": "Diabetes de tipo 2"
+  },
+  "$.repurposing[4].rationale": {
+   "src": "2c0766178d",
+   "text": "En un modelo murino de rotenona del eje intestino-cerebro, la sitagliptina redujo la acumulación de alfa-sinucleína y la pérdida neuronal."
+  },
+  "$.repurposing[4].evidence_stage": {
+   "src": "b499462378",
+   "text": "preclínico"
+  },
+  "$.repurposing[4].claims[0].text": {
+   "src": "c841da206c",
+   "text": "La sitagliptina alivió el depósito de alfa-sinucleína en el intestino y el cerebro en un modelo murino."
+  },
+  "$.repurposing[5].approved_for": {
+   "src": "4d99e40a03",
+   "text": "Neuropatía periférica diabética"
+  },
+  "$.repurposing[5].rationale": {
+   "src": "d644989006",
+   "text": "Activa la señalización KEAP1/Nrf2 y protege a las neuronas dopaminérgicas en células MPP+ y ratones MPTP."
+  },
+  "$.repurposing[5].evidence_stage": {
+   "src": "b499462378",
+   "text": "preclínico"
+  },
+  "$.repurposing[5].claims[0].text": {
+   "src": "d7f57d1105",
+   "text": "Epalrestat mostró una potente actividad antiparkinsoniana en modelos celulares y murinos de EP mediante la activación de KEAP1/Nrf2."
+  },
+  "$.repurposing[6].approved_for": {
+   "src": "2320d45fde",
+   "text": "Enfermedad hepática colestásica"
+  },
+  "$.repurposing[6].rationale": {
+   "src": "96fcf5d0bb",
+   "text": "Agente de rescate mitocondrial en modelos preclínicos de EP; la fase 2 mostró acoplamiento a la diana."
+  },
+  "$.repurposing[6].evidence_stage": {
+   "src": "34356a0bb9",
+   "text": "ensayo clínico"
+  },
+  "$.repurposing[6].claims[0].text": {
+   "src": "ae715cfbd0",
+   "text": "El UDCA ha mostrado considerable potencial como agente de rescate mitocondrial en modelos preclínicos de EP."
+  },
+  "$.repurposing[7].approved_for": {
+   "src": "472c9e7be6",
+   "text": "Suplemento dietético (no es un fármaco aprobado)"
+  },
+  "$.repurposing[7].rationale": {
+   "src": "326eeee879",
+   "text": "Reposición de NAD; elevó el NAD cerebral y alteró el metabolismo cerebral en un ensayo de fase 1."
+  },
+  "$.repurposing[7].evidence_stage": {
+   "src": "34356a0bb9",
+   "text": "ensayo clínico"
+  },
+  "$.repurposing[7].claims[0].text": {
+   "src": "474b12599a",
+   "text": "El NR aumentó los niveles cerebrales de NAD y se propuso como posible terapia neuroprotectora que necesita ensayos más grandes."
+  },
+  "$.research_landscape.biomarkers[0].text": {
+   "src": "54c03d4e56",
+   "text": "Ensayo de amplificación de semillas de alfa-sinucleína en LCR: 87,7 % de sensibilidad y 96,3 % de especificidad en la PPMI, con menor positividad en la enfermedad de Parkinson asociada a LRRK2; el 86 % de los participantes prodrómicos y el 8 % de los portadores sin manifestaciones fueron positivos."
+  },
+  "$.research_landscape.biomarkers[1].text": {
+   "src": "bc21d1a570",
+   "text": "Las medidas cinéticas del SAA predijeron el deterioro cognitivo en la enfermedad de Parkinson y podrían ayudar a diferenciar la enfermedad de Parkinson de la PSP con copatología de cuerpos de Lewy."
+  },
+  "$.research_landscape.biomarkers[2].text": {
+   "src": "6c3ce179ad",
+   "text": "Un panel proteómico en plasma de ocho proteínas clasificó al 79 % de los individuos con TCSR premotor hasta 7 años antes del inicio motor."
+  },
+  "$.research_landscape.biomarkers[3].text": {
+   "src": "ffc265da9e",
+   "text": "La proteómica plasmática de UK Biobank identificó 38 proteínas relacionadas con la EP y mostró disfunción del metabolismo lipídico 15 años antes del inicio de la EP."
+  },
+  "$.research_landscape.biomarkers[4].text": {
+   "src": "b6f15158d9",
+   "text": "GPNMB está elevado en el plasma de la EP y se asocia con la gravedad de la enfermedad."
+  },
+  "$.research_landscape.biomarkers[5].text": {
+   "src": "29a75bff91",
+   "text": "Se están considerando nuevos abordajes de imagen y biomarcadores en fluidos (amplificación de semillas, vesículas extracelulares) dentro de los sistemas de estadificación biológica."
+  },
+  "$.research_landscape.biomarkers[6].text": {
+   "src": "29c3cec3cf",
+   "text": "La imagen del transportador de dopamina, utilizada como criterio de valoración secundario en ensayos de anticuerpos, no mostró diferencias con el tratamiento activo."
+  },
+  "$.research_landscape.models[0].text": {
+   "src": "7e2d0c7934",
+   "text": "Las inyecciones de fibrillas preformadas de alfa-sinucleína en ratones recapitulan los procesos patológicos observados en la EP humana."
+  },
+  "$.research_landscape.models[1].text": {
+   "src": "d1d7e38044",
+   "text": "Los modelos habituales de EP incluyen modelos con neurotoxinas (MPTP, 6-OHDA, rotenona, paraquat), farmacológicos y genéticos (alfa-sinucleína, LRRK2, DJ-1, PINK1, Parkin)."
+  },
+  "$.research_landscape.models[2].text": {
+   "src": "5d6c1536a7",
+   "text": "Los organoides de mesencéfalo de iPSC con GBA1 derivadas de pacientes reproducen la pérdida de neuronas dopaminérgicas y una patología similar a la de Lewy."
+  },
+  "$.research_landscape.models[3].text": {
+   "src": "0141b73c81",
+   "text": "Los ensayos dirigidos a la alfa-sinucleína han dado hasta ahora resultados clínicos decepcionantes, a pesar de los hallazgos preclínicos positivos."
+  },
+  "$.research_landscape.cohorts_registries[0].text": {
+   "src": "4fc9c02cd1",
+   "text": "La Parkinson's Progression Markers Initiative (PPMI) es una cohorte observacional internacional multicéntrica (33 sitios) con controles sanos, portadores prodrómicos y genéticos."
+  },
+  "$.research_landscape.cohorts_registries[1].text": {
+   "src": "51e0e61181",
+   "text": "La PPMI y una cohorte de larga trayectoria de la Universidad de Pensilvania se han utilizado para estimar el riesgo de demencia en la EP a lo largo del tiempo."
+  },
+  "$.research_landscape.cohorts_registries[2].text": {
+   "src": "3b2bcc9d60",
+   "text": "UK Biobank (51.804 participantes con proteómica plasmática) permite estudios de biomarcadores y genéticos de EP incidente."
+  },
+  "$.research_landscape.cohorts_registries[3].text": {
+   "src": "21f4019b6b",
+   "text": "Los datos de la PPMI sirvieron como brazo comparador externo para la extensión abierta de PASADENA."
+  },
+  "$.research_landscape.consortia_funders[0].text": {
+   "src": "4cee4faace",
+   "text": "La PPMI está financiada por la Michael J Fox Foundation for Parkinson's Research y numerosos socios de la industria."
+  },
+  "$.research_landscape.consortia_funders[1].text": {
+   "src": "0d827eb3a6",
+   "text": "Los metanálisis de GWAS fueron financiados por el US National Institute on Aging, The Michael J Fox Foundation y The Parkinson's Foundation."
+  },
+  "$.research_landscape.consortia_funders[2].text": {
+   "src": "c4b9b575b2",
+   "text": "El ensayo de fase 3 de exenatida del Reino Unido fue financiado por NIHR y Cure Parkinson's."
+  },
+  "$.research_landscape.consortia_funders[3].text": {
+   "src": "a2b5af3c7e",
+   "text": "El ensayo de plataforma Edmond J. Safra ACT-PD se dirige desde University College London."
+  },
+  "$.research_landscape.consortia_funders[4].text": {
+   "src": "60dfabb0dc",
+   "text": "El ensayo LIXIPARK fue financiado por el Ministerio de Sanidad francés y otros."
+  },
+  "$.open_questions[0].question": {
+   "src": "6ecc5f5669",
+   "text": "¿Puede alguna intervención ralentizar la progresión de la enfermedad de Parkinson en un ensayo aleatorizado confirmado?"
+  },
+  "$.open_questions[0].why_it_matters": {
+   "src": "a628538685",
+   "text": "No existe ninguna terapia modificadora de la enfermedad; las señales positivas de fase 2 (lixisenatida, subgrupos de prasinezumab) no se han confirmado, y la fase 3 de exenatida fue negativa."
+  },
+  "$.open_questions[0].claims[0].text": {
+   "src": "817073615d",
+   "text": "Solo un número limitado de tratamientos modificadores de la enfermedad pasa a la fase 3."
+  },
+  "$.open_questions[0].claims[1].text": {
+   "src": "247ee7ee4e",
+   "text": "Se necesitan ensayos más largos y más grandes para determinar los efectos y la seguridad de la lixisenatida."
+  },
+  "$.open_questions[1].question": {
+   "src": "ba6c1e6891",
+   "text": "¿Debería definirse la enfermedad de Parkinson de forma biológica (semillas de alfa-sinucleína) en lugar de clínica?"
+  },
+  "$.open_questions[1].why_it_matters": {
+   "src": "d2f486200b",
+   "text": "Las definiciones biológicas permitirían ensayos en las etapas prodrómica o presintomática, pero los ensayos analíticos aún no están validados para uso clínico y pueden pasar por alto LRRK2 y otros subgrupos."
+  },
+  "$.open_questions[1].claims[0].text": {
+   "src": "266d1a2306",
+   "text": "Se propone una definición y un sistema de estadificación biológicos como esenciales para permitir ensayos intervencionistas en las etapas tempranas de la enfermedad."
+  },
+  "$.open_questions[1].claims[1].text": {
+   "src": "a9a21e3fbb",
+   "text": "La positividad del SAA es menor en la enfermedad de Parkinson por LRRK2 y en la EP esporádica sin déficit olfatorio."
+  },
+  "$.open_questions[2].question": {
+   "src": "5a5ef2d7fd",
+   "text": "¿Cómo deben abordarse la heterogeneidad y los subtipos de la enfermedad en el diseño de los ensayos?"
+  },
+  "$.open_questions[2].why_it_matters": {
+   "src": "89a83054b4",
+   "text": "Los efectos específicos de subtipo (p. ej., progresión rápida, GBA1, LRRK2) pueden quedar enmascarados en ensayos no seleccionados; se esperan ensayos de precisión."
+  },
+  "$.open_questions[2].claims[0].text": {
+   "src": "46522502d2",
+   "text": "En análisis exploratorios, el beneficio de prasinezumab fue mayor en los subgrupos de progresión rápida, lo que necesita validación."
+  },
+  "$.open_questions[2].claims[1].text": {
+   "src": "90281c79bc",
+   "text": "Se esperan en los próximos años los resultados de ensayos de precisión dirigidos a GBA y LRRK2."
+  },
+  "$.open_questions[3].question": {
+   "src": "7d34b2dfc4",
+   "text": "¿Qué criterios de valoración y biomarcadores pueden medir de forma sensible la progresión y el acoplamiento a la diana?"
+  },
+  "$.open_questions[3].why_it_matters": {
+   "src": "6c03b246ec",
+   "text": "Las escalas clínicas poco sensibles y la falta de biomarcadores de progresión aumentan el tamaño y la duración de los ensayos y dificultan las decisiones en fases tempranas."
+  },
+  "$.open_questions[3].claims[0].text": {
+   "src": "95567026f6",
+   "text": "Los esfuerzos de modificación de la enfermedad dependen de criterios de valoración sólidos, tecnología y biomarcadores fiables para el diagnóstico temprano y el seguimiento de la progresión."
+  },
+  "$.open_questions[3].claims[1].text": {
+   "src": "0ba59ae9fa",
+   "text": "Se necesitan biomarcadores para un diagnóstico preciso, la estratificación de pacientes y el seguimiento de la progresión."
+  },
+  "$.open_questions[4].question": {
+   "src": "2498e46e1e",
+   "text": "¿Se puede prevenir o retrasar la EP en la fase prodrómica?"
+  },
+  "$.open_questions[4].why_it_matters": {
+   "src": "bdb5e8ef82",
+   "text": "Un período prodrómico largo con marcadores identificables (TCSR, hiposmia) ofrece una ventana, pero su reconocimiento actualmente no tiene implicaciones clínicas más allá de la supresión de los síntomas."
+  },
+  "$.open_questions[4].claims[0].text": {
+   "src": "754f7b30ee",
+   "text": "Actualmente, el establecimiento de los síntomas prodrómicos no tiene implicaciones clínicas aparte de la supresión de los síntomas."
+  },
+  "$.open_questions[4].claims[1].text": {
+   "src": "043d5450d1",
+   "text": "Se requieren estrategias de prevención multifacéticas, que incluyan la prevención primaria, secundaria y terciaria."
+  },
+  "$.open_questions[5].question": {
+   "src": "784269d4b0",
+   "text": "¿Producirán los injertos de neuronas dopaminérgicas derivadas de células madre un beneficio duradero y clínicamente significativo en ensayos aleatorizados controlados con simulación?"
+  },
+  "$.open_questions[5].why_it_matters": {
+   "src": "1537042854",
+   "text": "Los primeros datos abiertos de fase 1 son alentadores pero no controlados, con requisitos de inmunosupresión y un beneficio a largo plazo desconocido sobre los síntomas no dopaminérgicos."
+  },
+  "$.open_questions[5].claims[0].text": {
+   "src": "f8c39ecd2b",
+   "text": "Los datos de fase I de bemdaneprocel respaldan futuros estudios clínicos definitivos."
+  },
+  "$.open_questions[5].claims[1].text": {
+   "src": "38a08f2754",
+   "text": "Está justificado un ensayo aleatorizado controlado de fase 2 más grande para las células madre neurales intranasales."
+  },
+  "$.open_questions[6].question": {
+   "src": "377e576c86",
+   "text": "¿Por qué los ensayos con agonistas del receptor de GLP-1 dan resultados discordantes, y qué pacientes podrían beneficiarse?"
+  },
+  "$.open_questions[6].why_it_matters": {
+   "src": "12ff5735ce",
+   "text": "La lixisenatida fue positiva en la fase 2, mientras que la exenatida y NLY01 fueron negativos; comprender la exposición cerebral y los subgrupos orienta los próximos ensayos."
+  },
+  "$.open_questions[6].claims[0].text": {
+   "src": "b983e844de",
+   "text": "Se necesitan estudios de agentes con mejor acoplamiento a la diana o en subgrupos específicos para establecer algún respaldo a los agonistas del receptor de GLP-1."
+  },
+  "$.for_patients.plain_summary": {
+   "src": "315b233ffd",
+   "text": "La enfermedad de Parkinson es una condición en la que el cerebro va perdiendo poco a poco las células que producen dopamina, una sustancia química que ayuda a controlar el movimiento. Las personas pueden notar lentitud, rigidez y temblores, y también problemas como mal sueño, estado de ánimo bajo o dificultades de memoria. Medicamentos como la levodopa, las bombas más nuevas que administran el medicamento de forma constante y una operación llamada estimulación cerebral profunda pueden ayudar con muchos síntomas durante años. El ejercicio y el trabajo con un equipo de profesionales de la salud también ayudan. Por ahora, no hay ningún tratamiento que se haya demostrado que frene la enfermedad en sí. Los científicos están probando anticuerpos contra una proteína pegajosa llamada alfa-sinucleína, fármacos para las formas genéticas y trasplantes de células que reemplazan las células de dopamina perdidas. Varios ensayos fueron negativos, y algunos resultados iniciales aún se están verificando. Esta página resume investigaciones y no es un consejo médico."
+  },
+  "$.for_patients.organizations[0].scope": {
+   "src": "fb6a6a2367",
+   "text": "Financiador internacional de investigación; patrocinador de la cohorte PPMI"
+  },
+  "$.for_patients.organizations[1].scope": {
+   "src": "1dd2fc96c0",
+   "text": "Con sede en EE. UU.; investigación, Centros de Excelencia, educación"
+  },
+  "$.for_patients.organizations[2].scope": {
+   "src": "6d8ba51423",
+   "text": "Organización paraguas de organizaciones de pacientes a escala europea"
+  },
+  "$.for_patients.organizations[3].scope": {
+   "src": "8f620017f7",
+   "text": "Sociedad profesional; guías y revisiones de la evidencia"
+  },
+  "$.for_patients.organizations[4].scope": {
+   "src": "e2051cf0a1",
+   "text": "Con sede en el Reino Unido, reposicionamiento de fármacos y ensayos"
+  },
+  "$.for_patients.organizations[5].scope": {
+   "src": "1704fbc45f",
+   "text": "Organización benéfica de pacientes y financiadora de investigación del Reino Unido"
+  },
+  "$.for_patients.organizations[6].scope": {
+   "src": "3c1a417a3b",
+   "text": "Asociación de pacientes francesa"
+  },
+  "$.for_patients.organizations[7].scope": {
+   "src": "e8eacc22ff",
+   "text": "Organización de pacientes canadiense"
+  },
+  "$.for_patients.organizations[8].scope": {
+   "src": "8fe0d51734",
+   "text": "Organización de pacientes australiana"
+  },
+  "$.for_patients.finding_trials": {
+   "src": "f357aa8845",
+   "text": "Busque en ClinicalTrials.gov (https://clinicaltrials.gov, condición: Parkinson Disease; filtre por reclutamiento) y en el EU Clinical Trials Register / CTIS (https://euclinicaltrials.eu). Organizaciones de pacientes como la Michael J. Fox Foundation (Fox Trial Finder), Parkinson's UK (Take Part Hub) y Cure Parkinson's mantienen herramientas de emparejamiento con ensayos. Hable primero de cualquier ensayo con su propio neurólogo. Esta página resume investigaciones y no es un consejo médico."
+  },
+  "$.quality.known_gaps[0]": {
+   "src": "53210027e6",
+   "text": "Recuento de registros: la consulta simple 'Parkinson Disease' en ClinicalTrials.gov devolvió 850 ensayos intervencionistas activos, incluidos ensayos de oncología erróneamente asociados por 'PD'; el dossier usa una consulta que excluye PD-1 (786), que aún puede incluir algunos ensayos que no son de EP. Solo se enumeran los 40 principales ensayos por fase y número de participantes."
+  },
+  "$.quality.known_gaps[1]": {
+   "src": "f957806dae",
+   "text": "No se extrajeron las cifras de supervivencia y esperanza de vida en la EP; las estadísticas de mortalidad no están cubiertas por afirmaciones con fuentes."
+  },
+  "$.quality.known_gaps[2]": {
+   "src": "6939ce1e73",
+   "text": "No se encontraron los resultados de eficacia revisados por pares del ensayo de fase 2b LUMA de BIIB122 ni del seguimiento de subgrupos de exenatide-PD3; el artículo de fase 3 de exenatida tiene una Expresión de Preocupación de 2026 cuyo contenido no se pudo leer."
+  },
+  "$.quality.known_gaps[3]": {
+   "src": "7bcd52e487",
+   "text": "Varios programas en fase avanzada (por ejemplo, otros agentes de LRRK2, buntanetap, programas chinos de células madre y de terapia génica, terapia génica AAV-GAD) están cubiertos solo parcialmente."
+  },
+  "$.quality.known_gaps[4]": {
+   "src": "bb11eb46a2",
+   "text": "Los años de aprobación de algunos fármacos (FDA/EMA) no están verificados automáticamente y se basan en el conocimiento de los reguladores en lugar de citas de PubMed; verifique con las fichas técnicas de los reguladores."
+  },
+  "$.quality.known_gaps[5]": {
+   "src": "06f0c91c9b",
+   "text": "El manejo de los síntomas no motores (autonómicos, sueño, dolor, depresión) y de los parkinsonismos atípicos está cubierto solo brevemente."
+  },
+  "$.quality.known_gaps[6]": {
+   "src": "f8cbc471d4",
+   "text": "Los modelos preclínicos y la genética no europea podrían ampliarse."
+  }
+ },
+ "updated_at": "2026-11-30T09:50:38Z"
+}

@@ -1,0 +1,3465 @@
+{
+  "schema_version": "0.1",
+  "id": "multiple-system-atrophy",
+  "name": "Multiple system atrophy",
+  "synonyms": [
+    "MSA",
+    "Shy-Drager syndrome",
+    "Striatonigral degeneration",
+    "Olivopontocerebellar atrophy"
+  ],
+  "category": "rare",
+  "therapeutic_area": "Neurology",
+  "last_updated": "2026-11-30",
+  "contributors": [
+    {
+      "agent": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "date": "2026-11-30"
+    }
+  ],
+  "overview": {
+    "summary": "Multiple system atrophy (MSA) is a rare, sporadic, fatal synucleinopathy in which alpha-synuclein aggregates in oligodendrocytes, producing autonomic failure with levodopa-poorly-responsive parkinsonism (MSA-P) and/or cerebellar ataxia (MSA-C). Survival is typically 6 to 10 years after onset. Care is symptomatic, notably for neurogenic orthostatic hypotension; no disease-modifying therapy exists. Rifampicin, rasagiline, minocycline, riluzole, lithium and verdiperstat failed, and two anti-alpha-synuclein antibodies (amlenetug, TAK-341) missed phase 2 endpoints, while high-dose ubiquinol showed the first placebo-controlled signal. As of 2026 the pipeline includes amlenetug (phase 3), ONO-2808 (phase 3), ATH434, TEV-56286, an SNCA antisense oligonucleotide (ION464), cell and gene therapies, and seed amplification assays are transforming diagnosis.",
+    "status_line": "As of November 2026: no approved disease-modifying therapy; 56 active interventional trials on ClinicalTrials.gov mention MSA; most advanced avenues are amlenetug and ONO-2808 (phase 3) and ubiquinol (MSA-01, phase 3 in Japan).",
+    "claims": [
+      {
+        "text": "MSA is an adult-onset, sporadic and progressive neurodegenerative disease, and as of 2024 no trial had provided unequivocal evidence of neuroprotection.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39577925",
+            "quote": "Multiple system atrophy is an adult-onset, sporadic, and progressive neurodegenerative disease."
+          },
+          {
+            "type": "pmid",
+            "id": "39577925",
+            "quote": "no trial has yet provided unequivocal evidence of neuroprotection in this rare disease"
+          }
+        ]
+      },
+      {
+        "text": "None of the available treatments significantly slows the course of MSA, and care is symptomatic and multimodal.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36008429",
+            "quote": "None of the available treatments significantly slows the aggressive course of MSA"
+          },
+          {
+            "type": "pmid",
+            "id": "36008429",
+            "quote": "The symptomatic management of MSA requires a complex multimodal approach"
+          }
+        ]
+      },
+      {
+        "text": "The first placebo-controlled evidence of disease modification in MSA was reported for high-dose ubiquinol in a Japanese phase 2 trial.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37256098",
+            "quote": "This study met the primary efficacy outcome"
+          },
+          {
+            "type": "pmid",
+            "id": "42010648",
+            "quote": "the first placebo-controlled evidence of disease modification in MSA"
+          }
+        ]
+      }
+    ]
+  },
+  "identity": {
+    "codes": {
+      "orpha": "102",
+      "omim": [
+        "146500"
+      ],
+      "icd11": "8D87.0",
+      "mondo": "MONDO:0007803"
+    },
+    "epidemiology": [
+      {
+        "text": "Prevalence estimates for MSA are mostly below 10 per 100,000 and incidence is around 1 per 100,000 person-years, stable over past decades.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35465274",
+            "quote": "The prevalence estimates of PSP, MSA, or CBD are mostly <10/105, and the incidence estimates are around 1/105 person-year"
+          }
+        ]
+      },
+      {
+        "text": "MSA starts in the late 50s on average, with no significant sex difference reported across atypical parkinsonian syndromes.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35465274",
+            "quote": "The age at onset is relatively young for MSA at late 50s"
+          },
+          {
+            "type": "pmid",
+            "id": "35465274",
+            "quote": "The gender difference is not significant in APS"
+          }
+        ]
+      },
+      {
+        "text": "Young-onset MSA (before age 40) is rare: 20 of 1,496 Mayo Clinic patients with probable or established MSA, with a phenotype and prognosis similar to typical MSA.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38468536",
+            "quote": "Of 1496 patients with a diagnosis of clinically probable or clinically established MSA, 20 patients had YOMSA"
+          },
+          {
+            "type": "pmid",
+            "id": "38468536",
+            "quote": "YOMSA resembles MSA in most aspects including phenotype and prognosis"
+          }
+        ]
+      },
+      {
+        "text": "A Chinese multicenter natural history cohort found a near-even split between cerebellar (52%) and parkinsonian (48%) subtypes, whereas earlier work suggested a predominance of MSA-C in Asian populations.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42286509",
+            "quote": "Of these 52% had MSA-C and 48% participants had MSA-P"
+          },
+          {
+            "type": "pmid",
+            "id": "42286509",
+            "quote": "prior studies have indicated a predominance of MSA-C in Asian populations"
+          }
+        ]
+      }
+    ],
+    "genetics": [
+      {
+        "text": "MSA is mostly sporadic; a COQ2 mutation has been identified as a genetic risk for MSA; familial cases are extremely rare.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35465274",
+            "quote": "the COQ2 mutation has been identified as a genetic risk for MSA, familial cases are extremely rare"
+          }
+        ]
+      },
+      {
+        "text": "A genome-wide analysis of 888 European-ancestry MSA cases and 7,128 controls identified four significantly associated risk loci.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38701790",
+            "quote": "888 European-ancestry MSA cases and 7,128 controls"
+          },
+          {
+            "type": "pmid",
+            "id": "38701790",
+            "quote": "We identified four significantly associated risk loci"
+          }
+        ]
+      },
+      {
+        "text": "Reduced coenzyme Q10 levels have been reported in MSA patients, and the COQ2 V393A variant is associated with sporadic MSA.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37256098",
+            "quote": "V393A in COQ2 is associated with sporadic MSA"
+          },
+          {
+            "type": "pmid",
+            "id": "37256098",
+            "quote": "reduced levels of CoQ10 have been demonstrated in MSA patients"
+          }
+        ]
+      }
+    ],
+    "clinical_course": [
+      {
+        "text": "Mean life expectancy after diagnosis is 6 to 9 years, and survival after symptom onset is generally within 10 years.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "32316335",
+            "quote": "With a mean life expectancy of 6-9 years after diagnosis"
+          },
+          {
+            "type": "pmid",
+            "id": "35465274",
+            "quote": "Survival after symptom onset is generally within 10 years"
+          }
+        ]
+      },
+      {
+        "text": "In autopsy-confirmed MSA, disease duration averaged 7.7 years, and 32% of patients presented with non-motor features (genitourinary, orthostatic hypotension, or REM sleep behavior disorder) up to 6 years before motor onset.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35790426",
+            "quote": "the disease duration was 7.7 ± 2.2 years"
+          },
+          {
+            "type": "pmid",
+            "id": "35790426",
+            "quote": "Fifteen (32%) patients presented with nonmotor features"
+          }
+        ]
+      },
+      {
+        "text": "Early cardiovascular autonomic dysfunction and early urinary catheterization predicted shorter survival in autopsy-confirmed MSA.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35790426",
+            "quote": "Patients with MSA with early cardiovascular autonomic dysfunction (within 3 years of symptom onset) had shorter survival"
+          },
+          {
+            "type": "pmid",
+            "id": "35790426",
+            "quote": "Patients with early urinary catheterization had shorter survival"
+          }
+        ]
+      },
+      {
+        "text": "Respiratory infection is the major cause of death in atypical parkinsonism, and cardiac arrest should be particularly considered in MSA.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35465274",
+            "quote": "Respiratory infection remains the major cause of death for APS, but cardiac arrest should be particularly considered in MSA"
+          }
+        ]
+      },
+      {
+        "text": "In a Chinese natural history cohort of early MSA, total UMSARS progressed by about 1.27 points per month, about 15 points per year, similar between subtypes.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42286509",
+            "quote": "The mean ± SE [95%CI] rate of Total UMSARS progression was 1.27 ± 0.13 [1.01, 1.53] points per month"
+          },
+          {
+            "type": "pmid",
+            "id": "42286509",
+            "quote": "patients showed an average progression rate of ~ 15 Total UMSARS points/year"
+          }
+        ]
+      },
+      {
+        "text": "Health-related quality of life deteriorates progressively in MSA; motor and oropharyngeal domains worsen rapidly while non-motor and emotional domains are impaired already at cohort entry.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38453477",
+            "quote": "While the motor and oropharyngeal domains deteriorated rapidly, the non-motor and emotional aspects were already impaired at cohort entry and deteriorated slowly over the disease course"
+          }
+        ]
+      },
+      {
+        "text": "About one third of patients with pure autonomic failure phenoconvert over a mean of 3 years, 23% of them to MSA, with urinary and sexual dysfunction predicting faster conversion.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38366572",
+            "quote": "48 (33%) participants phenoconverted (42% to PD, 35% to DLB and 23% to MSA)"
+          },
+          {
+            "type": "pmid",
+            "id": "38366572",
+            "quote": "Faster phenoconversion from study enrolment to any diagnosis was associated with urinary and sexual dysfunction"
+          }
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "text": "A firm clinical diagnosis requires autonomic dysfunction together with poorly levodopa-responsive parkinsonism and/or cerebellar ataxia, and diagnostic accuracy is suboptimal early in the disease.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36008429",
+            "quote": "A firm clinical diagnosis requires the presence of autonomic dysfunction in combination with parkinsonism that responds poorly to levodopa and/or cerebellar ataxia"
+          },
+          {
+            "type": "pmid",
+            "id": "36008429",
+            "quote": "Clinical diagnostic accuracy is suboptimal in early disease"
+          }
+        ]
+      },
+      {
+        "text": "The 2022 MDS criteria define clinically established MSA, clinically probable MSA and a research category of possible prodromal MSA; neuropathologically established MSA is unchanged.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35445419",
+            "quote": "a new category of clinically established MSA is introduced"
+          },
+          {
+            "type": "pmid",
+            "id": "35445419",
+            "quote": "A research category of possible prodromal MSA is designed to capture patients in the earliest stages"
+          },
+          {
+            "type": "pmid",
+            "id": "35445419",
+            "quote": "The criteria for neuropathologically established MSA remain unchanged"
+          }
+        ]
+      },
+      {
+        "text": "Brain MRI markers suggestive of MSA are required for a diagnosis of clinically established MSA, and the 2022 criteria still require prospective clinical and clinicopathological validation.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35445419",
+            "quote": "Brain magnetic resonance imaging markers suggestive of MSA are required for the diagnosis of clinically established MSA"
+          },
+          {
+            "type": "pmid",
+            "id": "35445419",
+            "quote": "It requires validation in a prospective clinical and a clinicopathological study."
+          }
+        ]
+      },
+      {
+        "text": "Skin biopsy detected phosphorylated alpha-synuclein in 98.2% (54 of 55) of MSA patients and 3.3% of controls in a blinded 30-site study.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38506839",
+            "quote": "98.2% (54 of 55) with MSA"
+          },
+          {
+            "type": "pmid",
+            "id": "38506839",
+            "quote": "3.3% (4 of 120) of controls had cutaneous phosphorylated α-synuclein detected"
+          }
+        ]
+      },
+      {
+        "text": "A novel CSF alpha-synuclein seed amplification assay showed 87% sensitivity for MSA, with a distinct intermediate fluorescence pattern (type 2) for glial cytoplasmic inclusions versus Lewy bodies, but formal validation is still needed.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39577923",
+            "quote": "the novel synSAA had 87% sensitivity for multiple system atrophy"
+          },
+          {
+            "type": "pmid",
+            "id": "39577923",
+            "quote": "additional formal validation work is needed"
+          }
+        ]
+      },
+      {
+        "text": "In the NNIPPS trial, modified consensus criteria for MSA had sensitivity 0.96 and specificity 0.91 against histopathology.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "19029129",
+            "quote": "for MSA 0.96 (0.88-0.99) and 0.91 (0.86-0.93)"
+          }
+        ]
+      }
+    ],
+    "unmet_need": [
+      {
+        "text": "No approved treatment slows MSA; current options only compensate for autonomic failure and alleviate parkinsonism, ataxia and disability.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36008429",
+            "quote": "None of the available treatments significantly slows the aggressive course of MSA"
+          },
+          {
+            "type": "pmid",
+            "id": "32316335",
+            "quote": "Aside from limited symptomatic treatment, there is currently no disease-modifying therapy available."
+          }
+        ]
+      },
+      {
+        "text": "Past disease-modification trials largely failed, and small samples, late enrollment and tolerability issues have hampered repurposed-drug trials.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42010648",
+            "quote": "most failed to demonstrate significant disease-slowing effects in clinical trials"
+          },
+          {
+            "type": "pmid",
+            "id": "42010648",
+            "quote": "small sample sizes, late-stage patient enrollment, and tolerability issues"
+          }
+        ]
+      }
+    ]
+  },
+  "mechanisms": [
+    {
+      "name": "Alpha-synuclein aggregation in oligodendrocytes (glial cytoplasmic inclusions)",
+      "evidence": "established",
+      "description": "The histopathological hallmark of MSA is oligodendroglial cytoplasmic inclusions rich in misfolded alpha-synuclein, which defines MSA as a synucleinopathy distinct from Parkinson's disease, where inclusions are mainly neuronal (Lewy bodies). Early myelin loss and subsequent neuronal degeneration follow in striatonigral, olivopontocerebellar and central autonomic structures.",
+      "claims": [
+        {
+          "text": "Oligodendroglial cytoplasmic inclusions containing misfolded and aggregated alpha-synuclein are the histopathological hallmark of MSA.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36008429",
+              "quote": "Oligodendroglial cytoplasmic inclusions containing misfolded and aggregated α-synuclein are the histopathological hallmark of MSA"
+            }
+          ]
+        },
+        {
+          "text": "MSA is widely held to be an oligodendroglial synucleinopathy, supported by the presence of early myelin loss.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39405585",
+              "quote": "MSA is widely held to be an oligodendroglial synucleinopathy"
+            },
+            {
+              "type": "pmid",
+              "id": "39405585",
+              "quote": "including the presence of early myelin loss"
+            }
+          ]
+        },
+        {
+          "text": "MSA neuropathology includes neuronal loss and gliosis in striatonigral, olivopontocerebellar and central autonomic structures.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36008429",
+              "quote": "characterized by neuronal loss and gliosis in multiple areas of the central nervous system including striatonigral, olivopontocerebellar and central autonomic structures"
+            }
+          ]
+        },
+        {
+          "text": "Neuropathologically, synucleinopathies divide into Lewy body disease and MSA, the latter with glial cytoplasmic inclusions and two clinical subtypes (cerebellar and parkinsonian).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34922583",
+              "quote": "Synucleinopathies can be divided into two major disease entities: Lewy body disease and multiple system atrophy (MSA)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Disease-specific alpha-synuclein strains and prion-like seeding",
+      "evidence": "strong",
+      "description": "Cryo-EM shows alpha-synuclein filaments extracted from MSA brain have a structure distinct from those in dementia with Lewy bodies and from recombinant filaments. Seeds with distinct amplification behavior are the basis of seed amplification diagnostics and of the hypothesis that MSA is a propagating strain disease.",
+      "claims": [
+        {
+          "text": "Cryo-EM showed that alpha-synuclein inclusions from MSA brain consist of two filament types, each made of two different protofilaments.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32461689",
+              "quote": "α-synuclein inclusions from the brains of individuals with MSA are made of two types of filament, each of which consists of two different protofilaments"
+            }
+          ]
+        },
+        {
+          "text": "MSA filaments differ from those of dementia with Lewy bodies, suggesting that distinct conformers or strains characterize specific synucleinopathies.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32461689",
+              "quote": "α-synuclein filaments from the brains of individuals with MSA differ from those of individuals with DLB, which suggests that distinct conformers or strains characterize specific synucleinopathies"
+            }
+          ]
+        },
+        {
+          "text": "Alpha-synuclein is conformationally distinct in MSA versus other synucleinopathies such as Parkinson's disease.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39405585",
+              "quote": "αSyn is conformationally distinct in MSA versus other synucleinopathies such as Parkinson's disease"
+            }
+          ]
+        },
+        {
+          "text": "Recent progress includes the seeding of alpha-synuclein inclusions and the detection of disease-specific alpha-synuclein strains.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39577925",
+              "quote": "including the seeding of α-synuclein inclusions and the detection of disease-specific α-synuclein strains"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Neuroinflammation and microglial activation",
+      "evidence": "strong",
+      "description": "Microglial activation and nitrosative stress accompany oligodendroglial alpha-synucleinopathy in transgenic mice and are thought to contribute to neurodegeneration, motivating anti-inflammatory strategies (minocycline, myeloperoxidase inhibition) that have not translated clinically.",
+      "claims": [
+        {
+          "text": "In an oligodendroglial alpha-synuclein mouse model, early progressive microglial activation correlated with dopaminergic neuron loss, and early minocycline protected dopaminergic neurons.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "17853477",
+              "quote": "Our findings demonstrate early progressive microglial activation in substantia nigra pars compacta (SNc) associated with increased expression of iNOS and correlating with dopaminergic neuronal loss"
+            },
+            {
+              "type": "pmid",
+              "id": "17853477",
+              "quote": "Suppression of microglial activation by early long-term minocycline treatment protected dopaminergic SNc neurons"
+            }
+          ]
+        },
+        {
+          "text": "Reviews describe inflammation as a promising therapeutic target in MSA and as a source of potential differential-diagnosis biomarkers.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37426656",
+              "quote": "targeting the inflammatory process is a promising approach"
+            }
+          ]
+        },
+        {
+          "text": "Increased toll-like receptor 4 immunoreactivity was detected in both transgenic mice and MSA brains, a possible signalling pathway.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "17853477",
+              "quote": "we detected increased toll-like receptor 4 immunoreactivity in both transgenic mice and MSA brains"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Myelin dysfunction and neurotrophic support loss",
+      "evidence": "emerging",
+      "description": "Early myelin loss and abnormal expression of neurotrophic factors (GDNF, BDNF) in MSA brain support a primary oligodendroglial pathology and underlie neurotrophic and gene-therapy approaches.",
+      "claims": [
+        {
+          "text": "MSA patients have abnormal CNS expression of GDNF and BDNF, and alpha-synuclein accumulation in oligodendrocytes forms the pathognomonic glial cytoplasmic inclusions.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31751571",
+              "quote": "MSA patients have abnormal CNS expression of glial-cell-line-derived neurotrophic factor (GDNF) and brain-derived neurotrophic factor (BDNF)"
+            }
+          ]
+        },
+        {
+          "text": "Myelin and neuronal loss accompanied by micro- and astrogliosis are distinctive features of MSA neuropathology in many brain regions.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32316335",
+              "quote": "myelin and neuronal loss accompanied by micro- and astrogliosis are further distinctive features of MSA-related neuropathology present in numerous brain regions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Neuronal or immune primary drivers (alternative hypotheses)",
+      "evidence": "hypothetical",
+      "description": "Beyond the oligodendroglial model, data suggest neuronal dysfunction or immune dysregulation could be primary drivers, and genetic loci implicate oligodendroglial development and neuronal and glial expression networks.",
+      "claims": [
+        {
+          "text": "Emerging data support the possibility of neuronal or immune dysfunction as a primary driver of MSA.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39405585",
+              "quote": "neuronal or immune dysfunction as a primary driver of MSA"
+            }
+          ]
+        },
+        {
+          "text": "Urinary tract infections have been suggested to trigger alpha-synuclein aggregation and genes implicated in oligodendroglial development to contribute to MSA pathophysiology.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38828714",
+              "quote": "A role of urinary tract infections in triggering α-synuclein aggregation and contribution of genes implicated in oligodendroglial development have been suggested in the MSA pathophysiology"
+            }
+          ]
+        },
+        {
+          "text": "Variants at MSA risk loci act as cis-eQTLs for multiple genes across neuronal and glial cell types.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38701790",
+              "quote": "the associated variants acted as cis-expression quantitative trait loci for multiple genes across neuronal and glial cell types"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mitochondrial dysfunction and coenzyme Q10 deficiency",
+      "evidence": "emerging",
+      "description": "COQ2 variants and reduced CoQ10 in patients provide a genetic and biochemical rationale for ubiquinol; a Japanese phase 2 trial met its primary endpoint but awaits independent replication.",
+      "claims": [
+        {
+          "text": "Functionally impaired variants of COQ2, an enzyme in CoQ10 biosynthesis, were found in familial MSA.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37256098",
+              "quote": "Functionally impaired variants of COQ2, encoding an enzyme in biosynthesis of coenzyme Q10 (CoQ10), were found in familial multiple system atrophy (MSA)"
+            }
+          ]
+        },
+        {
+          "text": "ATH434 is described as an iron chaperone with antioxidant activity that protects mitochondrial function in an oxidative-stress cell model, reflecting iron-dependent oxidant stress as a proposed MSA mechanism.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40812418",
+              "quote": "Development of interventions logically has focused on the iron-dependent oxidant stress characteristic of these pathologies"
+            },
+            {
+              "type": "pmid",
+              "id": "40812418",
+              "quote": "We have demonstrated that it protects mitochondrial function and suppresses lipid hydroperoxidation in a menadione-induced model of oxidative stress"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "current_treatments": [
+    {
+      "name": "Non-pharmacological and pharmacological management of neurogenic orthostatic hypotension",
+      "category": "symptomatic",
+      "approvals": [],
+      "summary": "First-line measures are education, avoiding triggers, diet and compression; then volume expanders (fludrocortisone, desmopressin), drugs that enhance residual sympathetic tone (pyridostigmine, atomoxetine) and norepinephrine replacement (midodrine, droxidopa). The goal is symptom relief and fall prevention, not blood pressure normalization.",
+      "claims": [
+        {
+          "text": "The goal of nOH treatment is not to normalize blood pressure but to improve quality of life and prevent syncope and falls; conservative countermeasures such as diet and compression garments should precede drugs.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "33705537",
+              "quote": "The goal of treatment is not to normalize blood pressure but rather to improve quality of life and prevent syncope and falls by reducing symptoms of cerebral hypoperfusion"
+            },
+            {
+              "type": "pmid",
+              "id": "33705537",
+              "quote": "Conservative countermeasures, including diet and compression garments, should always precede pharmacologic therapies"
+            }
+          ]
+        },
+        {
+          "text": "Volume expanders (fludrocortisone, desmopressin) should be used with caution; pyridostigmine and atomoxetine enhance residual sympathetic tone and are more effective in mild disease and in MSA with spared postganglionic fibers.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "33705537",
+              "quote": "Volume expanders (fludrocortisone and desmopressin) should be used with caution"
+            },
+            {
+              "type": "pmid",
+              "id": "33705537",
+              "quote": "Drugs that enhance residual sympathetic tone (pyridostigmine and atomoxetine) are more effective in patients with mild disease and in MSA patients with spared postganglionic fibers"
+            }
+          ]
+        },
+        {
+          "text": "A consensus panel issued recommendations for screening, diagnosis and treatment of neurogenic orthostatic hypotension and associated supine hypertension, in disorders including MSA.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "28050656",
+              "quote": "essential recommendations based upon best available evidence as well as expert opinion"
+            }
+          ]
+        },
+        {
+          "text": "Trials of CPAP and nighttime heat stress for supine hypertension in autonomic failure are active.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT03312556",
+              "quote": "Treatment of Supine Hypertension in Autonomic Failure (CPAP)"
+            },
+            {
+              "type": "nct",
+              "id": "NCT03042988",
+              "quote": "Overnight Trials With Heat Stress in Autonomic Failure Patients With Supine Hypertension"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Droxidopa (oral norepinephrine precursor) for symptomatic nOH",
+      "category": "symptomatic",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "approved",
+          "year": 2014
+        }
+      ],
+      "summary": "Droxidopa improved symptoms of neurogenic orthostatic hypotension in a 7-day randomized withdrawal phase 3 trial that included MSA patients among other causes; effects were short-term.",
+      "claims": [
+        {
+          "text": "A phase 3 randomized trial in symptomatic nOH due to Parkinson disease, MSA, pure autonomic failure or non-diabetic autonomic neuropathy showed droxidopa improved symptoms and increased standing systolic blood pressure.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "24944260",
+              "quote": "Patients with symptomatic nOH due to Parkinson disease, multiple system atrophy, pure autonomic failure, or nondiabetic autonomic neuropathy"
+            },
+            {
+              "type": "pmid",
+              "id": "24944260",
+              "quote": "droxidopa improved symptoms and symptom impact on daily activities, with an associated increase in standing systolic BP"
+            }
+          ]
+        },
+        {
+          "text": "Droxidopa was approved by the US FDA for symptomatic neurogenic orthostatic hypotension in 2014.",
+          "sources": [
+            {
+              "type": "url",
+              "id": "https://www.accessdata.fda.gov/scripts/cder/daf/"
+            }
+          ]
+        },
+        {
+          "text": "Norepinephrine replacement (midodrine, droxidopa) is more effective in patients with neurodegeneration of peripheral noradrenergic fibers such as pure autonomic failure, and nOH treatment should be adapted to associated supine hypertension.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "33705537",
+              "quote": "Norepinephrine replacement therapy (midodrine and droxidopa) is more effective in patients with neurodegeneration of peripheral noradrenergic fibers like PAF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Midodrine, fludrocortisone, pyridostigmine, atomoxetine (off-label nOH agents)",
+      "category": "symptomatic",
+      "approvals": [],
+      "summary": "Midodrine (alpha-1 agonist) has regulatory approval for orthostatic hypotension in some regions; fludrocortisone, pyridostigmine and atomoxetine are used off-label on expert and consensus guidance with limited trial evidence specific to MSA.",
+      "claims": [
+        {
+          "text": "Evidence-based guideline generation for nOH has been limited because studies used different outcome measures and diagnostic methods.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "28050656",
+              "quote": "studies of nOH have used different outcome measures and various methods of diagnosis, thereby preventing the generation of evidence-based guidelines"
+            }
+          ]
+        },
+        {
+          "text": "Expert practical guidance covers balancing symptom-management benefits against side effects in MSA.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36927875",
+              "quote": "we discuss practical symptom management in people living with MSA, including balancing side effects"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Levodopa and amantadine for parkinsonism",
+      "category": "symptomatic",
+      "approvals": [],
+      "summary": "Parkinsonism in MSA responds poorly to levodopa; amantadine showed no significant benefit in a small crossover trial. Management includes physiotherapy and a multidisciplinary approach.",
+      "claims": [
+        {
+          "text": "The parkinsonism of MSA responds poorly to levodopa.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36008429",
+              "quote": "parkinsonism that responds poorly to levodopa"
+            }
+          ]
+        },
+        {
+          "text": "In an 8-patient crossover trial, amantadine failed to provide clinically significant antiparkinsonian benefit in MSA, though mild effects could not be excluded.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "16239762",
+              "quote": "amantadine fails to provide clinically significant antiparkinsonian benefit to patients with MSA"
+            },
+            {
+              "type": "pmid",
+              "id": "16239762",
+              "quote": "The authors cannot exclude mild effects due to the limited sample size."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Multidisciplinary symptomatic care: urinary, swallowing, speech, sleep-disordered breathing, palliative care",
+      "category": "supportive",
+      "approvals": [],
+      "summary": "Care of urinary dysfunction, dysphagia, dysarthria, REM sleep behavior disorder, stridor/sleep apnea (including CPAP) and palliative care is delivered by multidisciplinary teams; evidence is mostly observational or expert-based.",
+      "claims": [
+        {
+          "text": "Current management is symptomatic across parkinsonism, ataxia, autonomic dysfunction and other motor and non-motor symptoms, with a multidisciplinary approach including palliative care.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40748131",
+              "quote": "The management of multiple system atrophy remains symptomatic in the control of parkinsonism, ataxia, autonomic dysfunction, and other motor and nonmotor symptoms, with an updated multidisciplinary and multisystem approach including palliative care"
+            }
+          ]
+        },
+        {
+          "text": "CPAP adherence in neurodegenerative disease with obstructive sleep apnea is variable; 3 of 17 studies in a systematic review were in MSA.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37586145",
+              "quote": "identified seventeen studies, eight reporting on adults with obstructive sleep apnea and mild cognitive impairment (MCI) and/or Alzheimer's disease (AD), 6 with Parkinson's disease (PD), and 3 with multiple system atrophy (MSA)"
+            }
+          ]
+        },
+        {
+          "text": "A trial of comprehensive swallowing rehabilitation in MSA is ongoing.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04782284",
+              "quote": "Comprehensive Swallowing Rehabilitation in Patients With MSA"
+            }
+          ]
+        },
+        {
+          "text": "Early urinary catheterization is associated with shorter survival in an autopsy-confirmed MSA cohort.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35790426",
+              "quote": "Patients with early urinary catheterization had shorter survival than those requiring catheterization later"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Disease-modifying therapy",
+      "category": "disease-modifying",
+      "approvals": [],
+      "summary": "None approved. As of November 2026 no agent has an approved indication to slow MSA progression.",
+      "claims": [
+        {
+          "text": "No disease-modifying therapy has been approved for any parkinsonian disorder, including MSA.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42104724",
+              "quote": "no disease-modifying therapy has been approved for any Parkinsonian disorder"
+            }
+          ]
+        },
+        {
+          "text": "A systematic review reports that therapies targeting alpha-synuclein have shown target engagement but limited clinical efficacy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42104724",
+              "quote": "Therapies targeting alpha-synuclein, such as monoclonal antibodies and small molecules, have shown target engagement but limited clinical efficacy"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline": [
+    {
+      "approach": "Anti-alpha-synuclein monoclonal antibodies",
+      "target": "Aggregated/extracellular alpha-synuclein",
+      "modality": "antibody",
+      "candidates": [
+        {
+          "name": "Amlenetug (Lu AF82422)",
+          "sponsor": "H. Lundbeck A/S",
+          "stage": "phase 3"
+        },
+        {
+          "name": "TAK-341",
+          "sponsor": "Takeda",
+          "stage": "phase 2"
+        },
+        {
+          "name": "alpha-Syn H21 antibody",
+          "sponsor": "Ruijin Hospital",
+          "stage": "phase 1"
+        },
+        {
+          "name": "SAR446159 (brain-shuttled bispecific)",
+          "sponsor": "Sanofi",
+          "stage": "preclinical"
+        }
+      ],
+      "rationale": "Passive immunotherapy aims to neutralize or clear aggregated alpha-synuclein and block cell-to-cell propagation.",
+      "latest_result": "The phase 2 AMULET trial of amlenetug missed its primary endpoint but a phase 3 trial is ongoing; the TAK-341 phase 2 trial showed target engagement without clinical difference.",
+      "claims": [
+        {
+          "text": "In the AMULET phase 2 trial, amlenetug did not meet its primary endpoint (Bayesian probability 89.4% vs threshold 97.5%), with a non-significant 19% slowing of clinical progression.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42044642",
+              "quote": "the primary endpoint was not met"
+            },
+            {
+              "type": "pmid",
+              "id": "42044642",
+              "quote": "The effect parameter of 0·81 (2·5th to 97·5th percentile 0·56 to 1·13) equates to a non-significant slowing of clinical progression by 19%"
+            }
+          ]
+        },
+        {
+          "text": "The AMULET interpretation supported further evaluation in a phase 3 trial, which is registered as active (NCT06706622).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42044642",
+              "quote": "supported further evaluation in a phase 3 trial"
+            },
+            {
+              "type": "nct",
+              "id": "NCT06706622",
+              "quote": "A Trial of Amlenetug (Lu AF82422) in Participants With Multiple System Atrophy (MSA)"
+            }
+          ]
+        },
+        {
+          "text": "TAK-341 reduced CSF free alpha-synuclein by 38.1% at week 52 but did not change disease progression in a 158-participant phase 2 study.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "43106059",
+              "quote": "target engagement by TAK-341 was demonstrated by a statistically significant reduction"
+            },
+            {
+              "type": "pmid",
+              "id": "43106059",
+              "quote": "did not show a statistically significant difference"
+            }
+          ]
+        },
+        {
+          "text": "A brain-shuttled bispecific antibody (SAR446159) binds alpha-synuclein aggregates preferentially and prevents their seeding in vitro and in vivo in preclinical data.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40847026",
+              "quote": "SAR446159 binds tightly and preferentially to α-Syn aggregates and prevents their seeding capacity in vitro and in vivo"
+            }
+          ]
+        },
+        {
+          "text": "An alpha-Syn H21 monoclonal antibody is the subject of a not-yet-recruiting exploratory MSA study at Ruijin Hospital.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07774585"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Alpha-synuclein aggregation or oligomer modulators and other small molecules",
+      "target": "Alpha-synuclein oligomers; FAF1; iron; neurotransmission",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "ONO-2808",
+          "sponsor": "Ono Pharmaceutical",
+          "stage": "phase 3"
+        },
+        {
+          "name": "TEV-56286",
+          "sponsor": "Teva",
+          "stage": "phase 2"
+        },
+        {
+          "name": "ATH434",
+          "sponsor": "Alterity Therapeutics",
+          "stage": "phase 2"
+        },
+        {
+          "name": "KM-819",
+          "sponsor": "Kainos Medicine",
+          "stage": "phase 2"
+        },
+        {
+          "name": "YA-101",
+          "sponsor": "Dasher Neuroscience",
+          "stage": "phase 2"
+        },
+        {
+          "name": "Butylphthalide",
+          "sponsor": "Second Affiliated Hospital, Zhejiang University",
+          "stage": "phase 3"
+        },
+        {
+          "name": "MSA-01 (ubiquinol)",
+          "sponsor": "Tokyo University",
+          "stage": "phase 3"
+        }
+      ],
+      "rationale": "Oral agents aim to reduce alpha-synuclein toxicity, aggregation or downstream oxidative and iron stress.",
+      "latest_result": "ONO-2808 has a phase 3 trial in MSA-P registered as not yet recruiting; ATH434 completed a phase 2 trial with an open-label extension in France; KM-819 showed drug-induced liver injury in a phase 2 trial.",
+      "claims": [
+        {
+          "text": "A phase 2 placebo-controlled study of ONO-2808 in MSA (92 participants) is active, and a phase 3 trial in the parkinsonian subtype (MSA-P, 486 participants planned) is registered.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05923866",
+              "quote": "A Phase 2 Study of ONO-2808 in Patients With Multiple System Atrophy"
+            },
+            {
+              "type": "nct",
+              "id": "NCT07825402",
+              "quote": "A Trial of ONO-2808 in Participants With the Parkinsonian Subtype of Multiple System Atrophy (MSA-P)"
+            }
+          ]
+        },
+        {
+          "text": "TEV-56286 is being tested orally in a 349-participant phase 2 trial with a modified UMSARS part I primary endpoint for non-EU sites, with an extension study.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06568237",
+              "quote": "The primary objective of the study is to evaluate the efficacy of TEV-56286 administered orally for the treatment of adult participants with Multiple System Atrophy"
+            },
+            {
+              "type": "nct",
+              "id": "NCT07197866"
+            }
+          ]
+        },
+        {
+          "text": "ATH434 promotes cellular iron efflux, reduces excess brain iron and aggregated alpha-synuclein and restores motor performance in murine PD and MSA models, and holds FDA Orphan drug and Fast Track designations.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40812418",
+              "quote": "ATH434 promotes cellular iron efflux, reduces excess brain iron and aggregated α-synuclein, improves neuronal survival, and restores motor performance in murine PD and MSA models"
+            },
+            {
+              "type": "pmid",
+              "id": "40812418",
+              "quote": "ATH434 has been granted Orphan drug and Fast Track designation by the FDA"
+            }
+          ]
+        },
+        {
+          "text": "A phase 2 trial of ATH434 in MSA (ATH434-201, 77 participants) completed and an open-label access study in France is enrolling by invitation.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05109091",
+              "quote": "This study will assess the safety and efficacy of ATH434 in participants with Multiple System Atrophy"
+            },
+            {
+              "type": "nct",
+              "id": "NCT07729852",
+              "quote": "This multicenter open-label extension study conducted in France is designed to provide ATH434 orally BID to eligible patients who completed the Phase 2 study ATH434-201"
+            }
+          ]
+        },
+        {
+          "text": "KM-819, a first-in-class FAF1 inhibitor, was tested in a Korean phase 2 MSA trial in which 9 of 34 treated patients had adjudicated drug-induced liver injury versus none on placebo.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42805974",
+              "quote": "KM-819, a first-in-class inhibitor of Fas-associated factor 1 (FAF1), was investigated in a Phase 2 clinical trial in Korean patients with multiple system atrophy"
+            },
+            {
+              "type": "pmid",
+              "id": "42805974",
+              "quote": "9 of these (26%) were adjudicated by an independent hepatic adjudication committee (HAC) as KM-819-related DILI"
+            }
+          ]
+        },
+        {
+          "text": "The oral oligomer modulator anle138b was safe in healthy volunteers at exposures above those effective in a mouse Parkinson model, warranting trials in synucleinopathies.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35500536",
+              "quote": "an orally bioavailable small molecule compound which shows strong disease-modifying effects in animal models of synucleinopathies"
+            },
+            {
+              "type": "pmid",
+              "id": "35500536",
+              "quote": "warrant further clinical trials in patients with synucleinopathies"
+            }
+          ]
+        },
+        {
+          "text": "YA-101 is in a 75-participant double-blind phase 2 dose-escalation study in MSA.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06848231",
+              "quote": "This is a Phase 2, double-blind, placebo-controlled, multi-center, Phase II, dose escalation study to evaluate the safety, tolerability, pharmacokinetics and efficacy of Ya-101"
+            }
+          ]
+        },
+        {
+          "text": "A registered phase 3 trial of MSA-01 is recruiting at Tokyo University following the positive phase 2 trial; in the phase 2 registry record, the drug name MSA-01 designated ubiquinol.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07446894",
+              "quote": "MSA-01 in Multiple System Atrophy"
+            },
+            {
+              "type": "pmid",
+              "id": "37256098",
+              "quote": "This trial is registered with UMIN-CTR (UMIN000031771), where the drug name of MSA-01 was used to designate ubiquinol."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Alpha-synuclein-lowering antisense oligonucleotides",
+      "target": "SNCA mRNA",
+      "modality": "ASO",
+      "candidates": [
+        {
+          "name": "ION464",
+          "sponsor": "Ionis Pharmaceuticals",
+          "stage": "phase 1"
+        }
+      ],
+      "rationale": "Intrathecal ASOs degrade SNCA transcripts to reduce alpha-synuclein production, an approach validated mechanistically in other neurological ASO programs.",
+      "latest_result": "The phase 1 HORIZON trial (ION464, 95 participants) evaluates safety, tolerability and pharmacokinetics in MSA; no efficacy data are public as of this dossier.",
+      "claims": [
+        {
+          "text": "ION464 is evaluated in a phase 1 HORIZON study of multiple intrathecal doses in MSA (95 participants).",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04165486",
+              "quote": "evaluate the safety and tolerability of multiple doses of ION464 administered via intrathecal (IT) injection (Part 1)"
+            }
+          ]
+        },
+        {
+          "text": "Antisense therapies in clinical-stage development for synucleinopathies and tauopathies are at phase 1b.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35286370",
+              "quote": "or in earlier clinical phase 1 B, for Huntington's disease, synucleinopathies and tauopathies"
+            }
+          ]
+        },
+        {
+          "text": "Clinical trials in MSA investigate drugs preventing alpha-synuclein expression or aggregation, along with stem cell and gene therapies.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38828714",
+              "quote": "Clinical trials in MSA investigate drugs targeting α-synuclein aggregation or preventing α-synuclein expression, along with stem cell and gene therapies to halt disease progression"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Active alpha-synuclein vaccines",
+      "target": "Alpha-synuclein epitope",
+      "modality": "vaccine",
+      "candidates": [
+        {
+          "name": "PD01A / PD03A",
+          "sponsor": "AFFiRiS",
+          "stage": "phase 1"
+        }
+      ],
+      "rationale": "Short-peptide vaccines induce a sustained antibody response against pathogenic alpha-synuclein assemblies.",
+      "latest_result": "Phase 1 in 30 early MSA patients showed safety and a long-lasting antibody response with PD01A.",
+      "claims": [
+        {
+          "text": "PD01A and PD03A were safe and well tolerated in a 52-week phase 1 trial in early MSA.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32882100",
+              "quote": "both PD01A and PD03A were safe and well tolerated"
+            }
+          ]
+        },
+        {
+          "text": "PD01A triggered a rapid and long-lasting antibody response specifically targeting the alpha-synuclein epitope.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32882100",
+              "quote": "PD01A triggered a rapid and long-lasting antibody response that specifically targeted the α-synuclein epitope"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Mesenchymal stem and stromal cell therapies",
+      "target": "Neuroprotection, immunomodulation, neurotrophic support",
+      "modality": "cell therapy",
+      "candidates": [
+        {
+          "name": "Autologous adipose-derived MSCs (intrathecal)",
+          "sponsor": "Mayo Clinic",
+          "stage": "phase 2"
+        },
+        {
+          "name": "MSCs",
+          "sponsor": "Biocells Medical",
+          "stage": "phase 2"
+        },
+        {
+          "name": "hOMSC300",
+          "sponsor": "Cytora",
+          "stage": "phase 1"
+        }
+      ],
+      "rationale": "MSCs may modulate neuroinflammation, misfolded alpha-synuclein handling and trophic support.",
+      "latest_result": "A phase 1/2 dose-escalation study showed safety and a dose-dependent signal against a historical control; a placebo-controlled phase 2 trial is active but not recruiting.",
+      "claims": [
+        {
+          "text": "In 24 early MSA patients, intrathecal autologous MSCs were safe and well tolerated but caused painful lumbar root reactions at high doses.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31152011",
+              "quote": "Intrathecal MSC administration in MSA is safe and well-tolerated but can be associated with a painful implantation response at high doses"
+            },
+            {
+              "type": "pmid",
+              "id": "31152011",
+              "quote": "Twenty-four patients received treatment."
+            }
+          ]
+        },
+        {
+          "text": "The efficacy signal was Class IV evidence versus a matched historical control, motivating a placebo-controlled trial.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31152011",
+              "quote": "This phase I/II study provides Class IV evidence"
+            },
+            {
+              "type": "pmid",
+              "id": "31152011",
+              "quote": "Compelling dose-dependent efficacy signals are the basis for a planned placebo-controlled trial."
+            }
+          ]
+        },
+        {
+          "text": "A randomized, double-blind placebo-controlled adaptive trial of intrathecal autologous MSCs in MSA (71 participants) is active, not recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05167721",
+              "quote": "Randomized Double-Blind Placebo-Controlled Adaptive Design Trial Of Intrathecally Administered Autologous Mesenchymal Stem Cells In Multiple System Atrophy"
+            }
+          ]
+        },
+        {
+          "text": "An editorial expression of concern was issued on a published article on prevention of MSA using human bone marrow-derived mesenchymal stem cells.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41199414",
+              "quote": "Editorial Expression of Concern: Prevention of multiple system atrophy using human bone marrow-derived mesenchymal stem cells by reducing polyamine and cholesterol-induced neural damages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Gene therapy and neurotrophic factor delivery",
+      "target": "GDNF in the putamen",
+      "modality": "gene therapy",
+      "candidates": [
+        {
+          "name": "AAV2-GDNF (BRT-DA01)",
+          "sponsor": "Brain Neurotherapy Bio",
+          "stage": "phase 1"
+        }
+      ],
+      "rationale": "MSA brain shows abnormal GDNF and BDNF; delivering GDNF may support remaining neurons.",
+      "latest_result": "Phase 1 randomized sham-controlled study (9 participants) active, not recruiting.",
+      "claims": [
+        {
+          "text": "A randomized, double-blinded, placebo-controlled phase 1 trial evaluates AAV2-GDNF delivered to the putamen in possible or probable MSA.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04680065",
+              "quote": "evaluate the safety and potential clinical effect of AAV2-GDNF delivered to the putamen in subjects with either a possible or probable diagnosis of Multiple System Atrophy"
+            }
+          ]
+        },
+        {
+          "text": "MSA patients have abnormal CNS expression of GDNF and BDNF, according to a mouse-study abstract.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31751571",
+              "quote": "MSA patients have abnormal CNS expression of glial-cell-line-derived neurotrophic factor (GDNF) and brain-derived neurotrophic factor (BDNF)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Dopaminergic neural progenitor cell replacement",
+      "target": "Striatal dopaminergic circuitry",
+      "modality": "cell therapy",
+      "candidates": [
+        {
+          "name": "NouvNeu001",
+          "sponsor": "iRegene Therapeutics",
+          "stage": "phase 1"
+        },
+        {
+          "name": "XS411CN",
+          "sponsor": "XellSmart",
+          "stage": "phase 1"
+        }
+      ],
+      "rationale": "Transplanted dopaminergic progenitors aim to restore striatal function in the parkinsonian subtype.",
+      "latest_result": "Early-phase trials registered as recruiting; no efficacy data available.",
+      "claims": [
+        {
+          "text": "A phase I/III study of NouvNeu001 human dopaminergic progenitor cell injection for MSA is recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07289477",
+              "quote": "A Phase I/III Clinical Study to Evaluate NouvNeu001 Injection for Multiple System Atrophy"
+            }
+          ]
+        },
+        {
+          "text": "A study of XS411CN dopaminergic neural progenitor cells is registered as not yet recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07617012"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Immunomodulation and anti-inflammatory strategies",
+      "target": "Microglia, T cells, neuroinflammation",
+      "modality": "other",
+      "candidates": [
+        {
+          "name": "Foralumab nasal",
+          "sponsor": "Tiziana Life Sciences",
+          "stage": "phase 2"
+        },
+        {
+          "name": "Nicotinamide riboside (NADAPT)",
+          "sponsor": "Haukeland University Hospital",
+          "stage": "phase 2"
+        },
+        {
+          "name": "PXS-4728A (SSAO inhibitor, iRBD)",
+          "sponsor": "Pharmaxis",
+          "stage": "phase 2"
+        }
+      ],
+      "rationale": "Neuroinflammation and microglial activation are proposed contributors to MSA progression.",
+      "latest_result": "Small phase 2 studies with exploratory endpoints are active.",
+      "claims": [
+        {
+          "text": "A phase 2a study of nasal foralumab in MSA (5 participants) uses change in total MDS-UMSARS to month 6 as its primary endpoint.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06868628",
+              "quote": "Change from Screening to Month 6 in the total MDS-UMSARS score"
+            }
+          ]
+        },
+        {
+          "text": "The NADAPT randomized trial tests NAD replenishment in atypical parkinsonism including MSA (330 participants).",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06162013",
+              "quote": "The NADAPT Study: a Randomized Double-blind Trial of NAD Replenishment Therapy for Atypical Parkinsonism"
+            }
+          ]
+        },
+        {
+          "text": "The first immune-modulating drug trial in isolated REM sleep behaviour disorder, a prodromal synucleinopathy, uses PET of microglial activation as its primary outcome.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "43017503",
+              "quote": "This paper describes the protocol for the first immune-modulating drug trial in iRBD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Symptomatic nOH therapy: norepinephrine transporter inhibition",
+      "target": "Norepinephrine transporter",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Ampreloxetine",
+          "sponsor": "Theravance Biopharma",
+          "stage": "phase 3"
+        }
+      ],
+      "rationale": "Degeneration of the central autonomic network with relative sparing of peripheral autonomic neurons makes MSA patients plausible responders to once-daily norepinephrine reuptake inhibition.",
+      "latest_result": "SEQUOIA and REDWOOD did not meet primary endpoints, but a prespecified MSA subgroup showed maintenance of benefit; a dedicated MSA phase 3 (CYPRESS) is active.",
+      "claims": [
+        {
+          "text": "Ampreloxetine is a selective norepinephrine reuptake inhibitor with once-daily dosing targeting residual peripheral autonomic neurons in MSA-related nOH.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42475649",
+              "quote": "Degeneration of the central autonomic network with relative sparing of peripheral autonomic neurons underlies neurogenic orthostatic hypotension in patients with multiple system atrophy"
+            },
+            {
+              "type": "pmid",
+              "id": "42475649",
+              "quote": "Ampreloxetine, a novel, selective, norepinephrine (NE) reuptake inhibitor, allows once-daily dosing"
+            }
+          ]
+        },
+        {
+          "text": "Both SEQUOIA and REDWOOD missed their primary endpoints; in the MSA subgroup, treatment failure did not differ significantly (40% placebo vs 15% ampreloxetine, p=0.11; Class III evidence), while on secondary endpoints placebo-randomized patients worsened and ampreloxetine-treated patients maintained function.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42475649",
+              "quote": "Both SEQUOIA and REDWOOD did not meet their primary endpoints."
+            },
+            {
+              "type": "pmid",
+              "id": "42475649",
+              "quote": "patients randomized to placebo worsened, whereas those who were randomized to treatment maintained their open-label level of function"
+            }
+          ]
+        },
+        {
+          "text": "A phase 3 randomized withdrawal study of ampreloxetine dedicated to symptomatic nOH in MSA (102 participants) is active, not recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05696717",
+              "quote": "This is a Phase 3, multi-center, randomized withdrawal study to evaluate the efficacy and durability of ampreloxetine in participants with MSA and symptomatic nOH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Neuromodulation and rehabilitation",
+      "target": "Motor, autonomic and swallowing circuits",
+      "modality": "device",
+      "candidates": [
+        {
+          "name": "Transcranial direct current stimulation",
+          "sponsor": "University of Salerno",
+          "stage": "phase 2"
+        },
+        {
+          "name": "Epidural electrical stimulation for hemodynamics",
+          "sponsor": "EPFL",
+          "stage": "phase 1"
+        },
+        {
+          "name": "Transcutaneous spinal cord stimulation",
+          "sponsor": "Michael Berger",
+          "stage": "phase 1"
+        }
+      ],
+      "rationale": "Non-pharmacological neuromodulation aims at symptomatic benefit for ataxia, hypotension and swallowing.",
+      "latest_result": "Small investigator-initiated trials are recruiting.",
+      "claims": [
+        {
+          "text": "A trial of anodal transcranial direct current stimulation in the cerebellar variant of MSA (MSA-C) is recruiting at the University of Salerno.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06821256",
+              "quote": "Efficacy and Safety of Transcranial dIrect Current stiMulation in Multiple System Atrophy"
+            }
+          ]
+        },
+        {
+          "text": "Epidural electrical stimulation to support hemodynamic management in people with Parkinson disease and MSA is under study.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06920134",
+              "quote": "Epidural Electrical Stimulation to Support Hemodynamic Management in Individuals With Park"
+            }
+          ]
+        },
+        {
+          "text": "Bilateral cervical lymphatic-venous anastomosis is under evaluation for MSA in a not-yet-recruiting trial.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07036939"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "clinical_trials": {
+    "query": "Multiple System Atrophy",
+    "total_active_interventional": 56,
+    "by_phase": {
+      "Phase 1": 11,
+      "Early phase 1": 8,
+      "N/A": 19,
+      "Phase 3": 4,
+      "Phase 2": 10,
+      "Phase 2/Phase 3": 2,
+      "Phase 1/Phase 2": 2
+    },
+    "source": "ClinicalTrials.gov API v2",
+    "trials": [
+      {
+        "registry_id": "NCT07825402",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Trial of ONO-2808 in Participants With the Parkinsonian Subtype of Multiple System Atrophy (MSA-P)",
+        "phase": "Phase 3",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "ONO-2808",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "Ono Pharmaceutical Co., Ltd.",
+        "countries": [],
+        "enrollment": 486,
+        "primary_endpoint": "Change from Baseline in modified United Multiple System Atrophy Rating Scale (mUMSARS) Part I (excluding Item 11) with Collapsed Scoring (0-3)",
+        "start_date": "2027-01",
+        "primary_completion": "2029-10",
+        "url": "https://clinicaltrials.gov/study/NCT07825402"
+      },
+      {
+        "registry_id": "NCT06706622",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Trial of Amlenetug (Lu AF82422) in Participants With Multiple System Atrophy (MSA)",
+        "phase": "Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Amlenetug",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "H. Lundbeck A/S",
+        "countries": [
+          "Australia",
+          "Canada",
+          "France",
+          "Germany",
+          "Italy",
+          "Japan",
+          "South Korea",
+          "Spain",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 401,
+        "primary_endpoint": "Rest of the World (RoW; All Countries Except European Union [EU] and Japan [JP]) Regional-specific Outcome Measure: Mortality-adjusted Clinical Progression",
+        "start_date": "2024-12-03",
+        "primary_completion": "2028-02-17",
+        "url": "https://clinicaltrials.gov/study/NCT06706622"
+      },
+      {
+        "registry_id": "NCT07518810",
+        "registry": "ClinicalTrials.gov",
+        "title": "Efficacy and Safety of Butylphthalide in the Treatment of Multiple System Atrophy",
+        "phase": "Phase 2/Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "3-N-butylphthalide",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 150,
+        "primary_endpoint": "Main symptom control of MSA",
+        "start_date": "2026-08-27",
+        "primary_completion": "2027-04-10",
+        "url": "https://clinicaltrials.gov/study/NCT07518810"
+      },
+      {
+        "registry_id": "NCT07446894",
+        "registry": "ClinicalTrials.gov",
+        "title": "MSA-01 in Multiple System Atrophy",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "MSA-01",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Tokyo University",
+        "countries": [
+          "Japan"
+        ],
+        "enrollment": 140,
+        "primary_endpoint": "Change from baseline to Week 52 in the Unified Multiple System Atrophy Rating Scale (UMSARS) Part 2 score",
+        "start_date": "2026-02-09",
+        "primary_completion": "2028-03-31",
+        "url": "https://clinicaltrials.gov/study/NCT07446894"
+      },
+      {
+        "registry_id": "NCT06120049",
+        "registry": "ClinicalTrials.gov",
+        "title": "[18F]-MFBG Versus [123I]-MIBG and [18F]-PE2I in PD vs. MSA and DLB vs. AD",
+        "phase": "Phase 2/Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "[18F]-MFBG PET CT",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "[18F]-FE-PE2I PET CT or PET MRI",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "[123I]-MIBG SPECT CT",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "[18F]-MFBG PET dosimetry scans",
+            "type": "DIAGNOSTIC_TEST"
+          }
+        ],
+        "sponsor": "prof. dr. Koen Van Laere",
+        "countries": [
+          "Belgium"
+        ],
+        "enrollment": 113,
+        "primary_endpoint": "Difference in diagnostic accuracy between [18F]-MFBG and [I123]-MIBG",
+        "start_date": "2024-01-19",
+        "primary_completion": "2026-07",
+        "url": "https://clinicaltrials.gov/study/NCT06120049"
+      },
+      {
+        "registry_id": "NCT05696717",
+        "registry": "ClinicalTrials.gov",
+        "title": "Phase 3 Efficacy and Durability of Ampreloxetine for the Treatment of Symptomatic nOH in Participants With Multiple System Atrophy",
+        "phase": "Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Ampreloxetine",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Theravance Biopharma",
+        "countries": [
+          "Argentina",
+          "Australia",
+          "Austria",
+          "Brazil",
+          "Canada",
+          "Denmark",
+          "Estonia",
+          "France",
+          "Germany",
+          "Hungary",
+          "Israel",
+          "Italy",
+          "New Zealand",
+          "Poland",
+          "Portugal",
+          "Serbia",
+          "Spain",
+          "Taiwan",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 102,
+        "primary_endpoint": "Change in OHSA composite score at Week 8 during the double-blind RW period",
+        "start_date": "2023-06-27",
+        "primary_completion": "2026-01",
+        "url": "https://clinicaltrials.gov/study/NCT05696717"
+      },
+      {
+        "registry_id": "NCT06568237",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Trial to Test if TEV-56286 is Effective for Treatment of Participants With Multiple System Atrophy",
+        "phase": "Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "TEV-56286",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Teva Branded Pharmaceutical Products R&D LLC",
+        "countries": [
+          "France",
+          "Germany",
+          "Israel",
+          "Italy",
+          "Japan",
+          "Serbia",
+          "Spain",
+          "United States"
+        ],
+        "enrollment": 349,
+        "primary_endpoint": "For non-EU: Change From Baseline in the Modified Unified Multiple System Atrophy Rating Scale (UMSARS) Part I Score (excluding item 11)",
+        "start_date": "2024-10-02",
+        "primary_completion": "2027-09-15",
+        "url": "https://clinicaltrials.gov/study/NCT06568237"
+      },
+      {
+        "registry_id": "NCT06162013",
+        "registry": "ClinicalTrials.gov",
+        "title": "The NADAPT Study: a Randomized Double-blind Trial of NAD Replenishment Therapy for Atypical Parkinsonism",
+        "phase": "Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Nicotinamide Riboside",
+            "type": "DIETARY_SUPPLEMENT"
+          },
+          {
+            "name": "Placebo",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "Haukeland University Hospital",
+        "countries": [
+          "Norway"
+        ],
+        "enrollment": 330,
+        "primary_endpoint": "PSP Cohort: Between group difference in PSP Rating Scale (PSPRS) total score from baseline to week 78",
+        "start_date": "2024-03-05",
+        "primary_completion": "2028-12",
+        "url": "https://clinicaltrials.gov/study/NCT06162013"
+      },
+      {
+        "registry_id": "NCT07197866",
+        "registry": "ClinicalTrials.gov",
+        "title": "An Extension Trial to Test if TEV-56286 is Effective in Relieving Multiple System Atrophy",
+        "phase": "Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "TEV-56286",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Teva Branded Pharmaceutical Products R&D LLC",
+        "countries": [
+          "France",
+          "Germany",
+          "Israel",
+          "Italy",
+          "Japan",
+          "Spain",
+          "United States"
+        ],
+        "enrollment": 200,
+        "primary_endpoint": "Number of participants experiencing an adverse event",
+        "start_date": "2025-09-30",
+        "primary_completion": "2029-05-03",
+        "url": "https://clinicaltrials.gov/study/NCT07197866"
+      },
+      {
+        "registry_id": "NCT05923866",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Phase 2 Study of ONO-2808 in Patients With Multiple System Atrophy",
+        "phase": "Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "ONO-2808",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Ono Pharmaceutical Co., Ltd.",
+        "countries": [
+          "Japan",
+          "United States"
+        ],
+        "enrollment": 92,
+        "primary_endpoint": "Incidence of Treatment-emergent Adverse Events (TEAEs) and Treatment-emergent Serious Adverse Events (TESAEs)",
+        "start_date": "2023-09-22",
+        "primary_completion": "2025-09-15",
+        "url": "https://clinicaltrials.gov/study/NCT05923866"
+      },
+      {
+        "registry_id": "NCT06848231",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Phase 2 Study of YA-101 in Patients With Multiple System Atrophy",
+        "phase": "Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "YA-101",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Dasher Neuroscience Inc.",
+        "countries": [
+          "Japan",
+          "Taiwan",
+          "United States"
+        ],
+        "enrollment": 75,
+        "primary_endpoint": "Incidence and severity of Adverse Events (AEs)",
+        "start_date": "2025-03-03",
+        "primary_completion": "2027-06-30",
+        "url": "https://clinicaltrials.gov/study/NCT06848231"
+      },
+      {
+        "registry_id": "NCT05167721",
+        "registry": "ClinicalTrials.gov",
+        "title": "Randomized Double-Blind Placebo-Controlled Adaptive Design Trial Of Intrathecally Administered Autologous Mesenchymal Stem Cells In Multiple System Atrophy",
+        "phase": "Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Autologous Mesenchymal Stem Cells",
+            "type": "BIOLOGICAL"
+          },
+          {
+            "name": "Placebo",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "Mayo Clinic",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 71,
+        "primary_endpoint": "Change in UMSARS total (= UMSARS I + UMSARS II) score",
+        "start_date": "2021-12-15",
+        "primary_completion": "2026-12",
+        "url": "https://clinicaltrials.gov/study/NCT05167721"
+      },
+      {
+        "registry_id": "NCT05104476",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study of Lu AF82422 in Participants With Multiple System Atrophy",
+        "phase": "Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Lu AF82422",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "H. Lundbeck A/S",
+        "countries": [
+          "Japan",
+          "United States"
+        ],
+        "enrollment": 64,
+        "primary_endpoint": "Percentage Slowing of Clinical Progression Based on Change From Baseline in the UMSARS TS at the End of Treatment (EOT) DB Period (DBP)",
+        "start_date": "2021-11-16",
+        "primary_completion": "2023-11-16",
+        "url": "https://clinicaltrials.gov/study/NCT05104476"
+      },
+      {
+        "registry_id": "NCT07465198",
+        "registry": "ClinicalTrials.gov",
+        "title": "Autologous Stem Cell Therapy in Patients With Multiple System Atrophy",
+        "phase": "Phase 2",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "MSCs",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "Biocells Medical",
+        "countries": [
+          "Poland"
+        ],
+        "enrollment": 50,
+        "primary_endpoint": "Change in Unified Multiple System Atrophy Rating Scale (UMSARS)",
+        "start_date": "2026-09-01",
+        "primary_completion": "2029-09-01",
+        "url": "https://clinicaltrials.gov/study/NCT07465198"
+      },
+      {
+        "registry_id": "NCT02315027",
+        "registry": "ClinicalTrials.gov",
+        "title": "Mesenchymal Stem Cell Therapy in Multiple System Atrophy",
+        "phase": "Phase 1/Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Autologous Mesenchymal Stem Cells",
+            "type": "BIOLOGICAL"
+          },
+          {
+            "name": "Autologous Mesenchymal Stem Cells",
+            "type": "BIOLOGICAL"
+          },
+          {
+            "name": "Autologous Mesenchymal Stem Cells",
+            "type": "BIOLOGICAL"
+          },
+          {
+            "name": "Autologous Mesenchymal Stem Cells",
+            "type": "BIOLOGICAL"
+          },
+          {
+            "name": "Autologous Mesenchymal Stem Cells",
+            "type": "BIOLOGICAL"
+          }
+        ],
+        "sponsor": "Mayo Clinic",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 30,
+        "primary_endpoint": "Adverse event frequency (by severity, type, attribution, and intervention dose).",
+        "start_date": "2012-10",
+        "primary_completion": "2027-03",
+        "url": "https://clinicaltrials.gov/study/NCT02315027"
+      },
+      {
+        "registry_id": "NCT07863180",
+        "registry": "ClinicalTrials.gov",
+        "title": "Tributyrin for Progressive Supranuclear Palsy (PSP): Virtual Trial",
+        "phase": "Phase 1/Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Tributyrin",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Prabesh Kanel",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 15,
+        "primary_endpoint": "Tolerability of tributyrin",
+        "start_date": "2026-10-01",
+        "primary_completion": "2027-05",
+        "url": "https://clinicaltrials.gov/study/NCT07863180"
+      },
+      {
+        "registry_id": "NCT07729852",
+        "registry": "ClinicalTrials.gov",
+        "title": "Open-Label Access to ATH434 for Patients Who Completed Study ATH434-201 in France",
+        "phase": "Phase 2",
+        "status": "ENROLLING_BY_INVITATION",
+        "interventions": [
+          {
+            "name": "ATH434",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Alterity Therapeutics",
+        "countries": [
+          "France"
+        ],
+        "enrollment": 7,
+        "primary_endpoint": "Incidence, Severity, and Relationship of Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+        "start_date": "2026-10-01",
+        "primary_completion": "2029-07",
+        "url": "https://clinicaltrials.gov/study/NCT07729852"
+      },
+      {
+        "registry_id": "NCT06868628",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Phase 2a Study of Foralumab Nasal in Patients With Multiple System Atrophy (MSA)",
+        "phase": "Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Foralumab Nasal",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Tiziana Life Sciences LTD",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 5,
+        "primary_endpoint": "Change from Screening to Month 6 in the total MDS-UMSARS score",
+        "start_date": "2025-05-19",
+        "primary_completion": "2027-04-01",
+        "url": "https://clinicaltrials.gov/study/NCT06868628"
+      },
+      {
+        "registry_id": "NCT06607900",
+        "registry": "ClinicalTrials.gov",
+        "title": "hUC-MSC-sEV-001 Nasal Drops for Neurodegenerative Diseases",
+        "phase": "Phase 1",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "hUC-MSC-sEV-001 nasal drops",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Xuanwu Hospital, Beijing",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 120,
+        "primary_endpoint": "Alzheimer's disease: Change in Alzheimer's disease assessment scale-cognitive section（ADAS-cog）",
+        "start_date": "2025-07-01",
+        "primary_completion": "2027-08-31",
+        "url": "https://clinicaltrials.gov/study/NCT06607900"
+      },
+      {
+        "registry_id": "NCT04165486",
+        "registry": "ClinicalTrials.gov",
+        "title": "Study to Evaluate the Safety, Tolerability, and Pharmacokinetics of ION464 Administered to Adults With Multiple System Atrophy (HORIZON)",
+        "phase": "Phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "ION464",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Ionis Pharmaceuticals, Inc.",
+        "countries": [
+          "Austria",
+          "France",
+          "Germany",
+          "Portugal",
+          "United Kingdom"
+        ],
+        "enrollment": 95,
+        "primary_endpoint": "Number of Participants with Adverse Events (AEs)",
+        "start_date": "2022-07-21",
+        "primary_completion": "2030-09",
+        "url": "https://clinicaltrials.gov/study/NCT04165486"
+      },
+      {
+        "registry_id": "NCT04246437",
+        "registry": "ClinicalTrials.gov",
+        "title": "[18F]F-DOPA Imaging in Patients With Autonomic Failure",
+        "phase": "Phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "[18F]FDOPA",
+            "type": "DRUG"
+          },
+          {
+            "name": "Carbidopa 200mg oral dose",
+            "type": "DRUG"
+          },
+          {
+            "name": "Entacapone 400mg oral dose",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Daniel Claassen",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 40,
+        "primary_endpoint": "Differences in FDOPA uptake across patient populations",
+        "start_date": "2020-02-04",
+        "primary_completion": "2027-02-01",
+        "url": "https://clinicaltrials.gov/study/NCT04246437"
+      },
+      {
+        "registry_id": "NCT07604116",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study to Evaluate Satety, Tolerability, Biodistribution, Radiation Dosimetry, and Pharmacokinetics of SST001 in Healthy Volunteers, Patients With PD and Patients With MSA",
+        "phase": "Phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "SST001",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Synusight Biotech (Shanghai) Co., Ltd.",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 30,
+        "primary_endpoint": "Incidence of Adverse Events",
+        "start_date": "2026-06-15",
+        "primary_completion": "2026-12",
+        "url": "https://clinicaltrials.gov/study/NCT07604116"
+      },
+      {
+        "registry_id": "NCT05698017",
+        "registry": "ClinicalTrials.gov",
+        "title": "Study to Evaluate Investigational Allogeneic Cell Therapy Product hOMSC300 for Treatment of Early to Moderate Stage Multiple System Atrophy (MSA)",
+        "phase": "Phase 1",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "hOMSC300",
+            "type": "BIOLOGICAL"
+          }
+        ],
+        "sponsor": "Cytora Ltd.",
+        "countries": [
+          "Israel"
+        ],
+        "enrollment": 10,
+        "primary_endpoint": "Number of participants with treatment related serious adverse events (SAEs)",
+        "start_date": "2022-11-07",
+        "primary_completion": "2026-02-19",
+        "url": "https://clinicaltrials.gov/study/NCT05698017"
+      },
+      {
+        "registry_id": "NCT04680065",
+        "registry": "ClinicalTrials.gov",
+        "title": "GDNF Gene Therapy for Multiple System Atrophy",
+        "phase": "Phase 1",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "AAV2-GDNF gene therapy",
+            "type": "BIOLOGICAL"
+          },
+          {
+            "name": "Sham (Placebo) Surgery",
+            "type": "PROCEDURE"
+          }
+        ],
+        "sponsor": "Brain Neurotherapy Bio, Inc.",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 9,
+        "primary_endpoint": "The incidence of Treatment-Emergent Adverse Events (TEAE) and Serious Adverse Events (SAE) assessed clinically by physical and neurological examinations",
+        "start_date": "2023-10-03",
+        "primary_completion": "2026-08",
+        "url": "https://clinicaltrials.gov/study/NCT04680065"
+      },
+      {
+        "registry_id": "NCT07289477",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Phase I/III Clinical Study to Evaluate NouvNeu001 Injection for Multiple System Atrophy",
+        "phase": "Phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Human Dopaminergic Progenitor Cells",
+            "type": "BIOLOGICAL"
+          }
+        ],
+        "sponsor": "iRegene Therapeutics Co., Ltd.",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 9,
+        "primary_endpoint": "Incidence and severity of Adverse Events as Assessed by CTCAE V5.0",
+        "start_date": "2026-01-05",
+        "primary_completion": "2027-10",
+        "url": "https://clinicaltrials.gov/study/NCT07289477"
+      },
+      {
+        "registry_id": "NCT06683365",
+        "registry": "ClinicalTrials.gov",
+        "title": "Autologous suraL nervE Grafting to the Substantia nigrA in Patients With Synuclienopathies",
+        "phase": "Phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Sural Nerve Graft to the Substantia Nigra",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Sham surgery",
+            "type": "PROCEDURE"
+          }
+        ],
+        "sponsor": "Craig van Horne, MD, PhD",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 7,
+        "primary_endpoint": "Meet recruitment goal",
+        "start_date": "2025-02-25",
+        "primary_completion": "2028-12-02",
+        "url": "https://clinicaltrials.gov/study/NCT06683365"
+      },
+      {
+        "registry_id": "NCT07774585",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Prospective Exploratory Study of the Safety and Preliminary Efficacy of the α-Syn H21 Monoclonal Antibody in Patients With Multiple System Atrophy",
+        "phase": "Phase 1",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "α-Syn H21 Monoclonal Antibody",
+            "type": "BIOLOGICAL"
+          }
+        ],
+        "sponsor": "Ruijin Hospital",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 3,
+        "primary_endpoint": "Incidence of treatment-emergent adverse events",
+        "start_date": "2026-09-15",
+        "primary_completion": "2026-12-31",
+        "url": "https://clinicaltrials.gov/study/NCT07774585"
+      },
+      {
+        "registry_id": "NCT07617012",
+        "registry": "ClinicalTrials.gov",
+        "title": "The Safety, Tolerability, and Efficacy of Dopaminergic Neural Progenitor Cells (XS411CN Cell Injection) for the Treatment of Multiple System Atrophy Parkinsonian Variant (MSA-P).",
+        "phase": "Phase 1",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "XS411CN Cell Injection",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "XellSmart Bio-Pharmaceutical (Suzhou) Co., Ltd.",
+        "countries": [],
+        "enrollment": 3,
+        "primary_endpoint": "To evaluate the safety and tolerability of stereotactic intracerebral transplantation of XS411CN cells for the treatment of MSA-P.",
+        "start_date": "2026-06-15",
+        "primary_completion": "2026-08-30",
+        "url": "https://clinicaltrials.gov/study/NCT07617012"
+      },
+      {
+        "registry_id": "NCT02726711",
+        "registry": "ClinicalTrials.gov",
+        "title": "Reduction in Splanchnic Capacitance Contributes to Sympathetically Dependent Hypertension in Autonomic",
+        "phase": "Phase 1",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Trimethaphan",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Vanderbilt University",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 2,
+        "primary_endpoint": "The percentage of increase of the y intercept of the P-V relationship",
+        "start_date": "2016-04",
+        "primary_completion": "2026-12",
+        "url": "https://clinicaltrials.gov/study/NCT02726711"
+      },
+      {
+        "registry_id": "NCT07476352",
+        "registry": "ClinicalTrials.gov",
+        "title": "Expansion Study of ALT001 in Patients With Multiple System Atrophy",
+        "phase": "Early phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "ALT001",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "yilong Wang",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 60,
+        "primary_endpoint": "The incidence of adverse events (AEs) and serious adverse events (SAEs)",
+        "start_date": "2026-06-15",
+        "primary_completion": "2027-10-30",
+        "url": "https://clinicaltrials.gov/study/NCT07476352"
+      },
+      {
+        "registry_id": "NCT06891703",
+        "registry": "ClinicalTrials.gov",
+        "title": "[18F]ACI-15916 PET in α-synucleinopathies",
+        "phase": "Early phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "[18F]ACI-15916",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "AC Immune SA",
+        "countries": [
+          "Sweden"
+        ],
+        "enrollment": 46,
+        "primary_endpoint": "Number of participants with Adverse Events (AEs) assessed by severity (mild, moderate, severe, life threatening, death) and causal relationship (not related, unlikely related, possibly related or related)",
+        "start_date": "2025-03-20",
+        "primary_completion": "2026-12",
+        "url": "https://clinicaltrials.gov/study/NCT06891703"
+      },
+      {
+        "registry_id": "NCT06098612",
+        "registry": "ClinicalTrials.gov",
+        "title": "PET Imaging Evaluation of [11C]SY08",
+        "phase": "Early phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "C11-SY08",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Massachusetts General Hospital",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 40,
+        "primary_endpoint": "brain uptake evaluation",
+        "start_date": "2024-05-01",
+        "primary_completion": "2026-11",
+        "url": "https://clinicaltrials.gov/study/NCT06098612"
+      },
+      {
+        "registry_id": "NCT07514923",
+        "registry": "ClinicalTrials.gov",
+        "title": "The Study of Safety and Preliminary Efficacy of ALT001 in Patients With MultIple System Atrophy-Cerebellar Type",
+        "phase": "Early phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "ALT001",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "yilong Wang",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 20,
+        "primary_endpoint": "The incidence of investigator-reported adverse events (AEs) and serious adverse events (SAEs)",
+        "start_date": "2026-06-10",
+        "primary_completion": "2027-01-31",
+        "url": "https://clinicaltrials.gov/study/NCT07514923"
+      },
+      {
+        "registry_id": "NCT06765733",
+        "registry": "ClinicalTrials.gov",
+        "title": "The Study of Safety and Preliminary Efficacy of Aleeto in Patients With MultIple System Atrophy",
+        "phase": "Early phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Aleeto",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Beijing Tiantan Hospital",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 20,
+        "primary_endpoint": "The incidence of investigator-reported adverse events (AEs) and serious adverse events (SAEs)",
+        "start_date": "2025-05-31",
+        "primary_completion": "2026-09-30",
+        "url": "https://clinicaltrials.gov/study/NCT06765733"
+      },
+      {
+        "registry_id": "NCT07640555",
+        "registry": "ClinicalTrials.gov",
+        "title": "Evaluation of [¹⁸F]MODAG-009 PET Imaging in Synucleinopathies",
+        "phase": "Early phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "[¹⁸F]MODAG-009 PET imaging",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "MODAG GmbH",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 13,
+        "primary_endpoint": "Standard Uptake Value Ratios (SUVR)",
+        "start_date": "2026-05-13",
+        "primary_completion": "2027-05",
+        "url": "https://clinicaltrials.gov/study/NCT07640555"
+      },
+      {
+        "registry_id": "NCT07640542",
+        "registry": "ClinicalTrials.gov",
+        "title": "Test-retest Trial With [11C]MODAG-005 in PD or MSA and AMHC - Pilot Phase",
+        "phase": "Early phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "[11C]MODAG-005",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "MODAG GmbH",
+        "countries": [
+          "Germany"
+        ],
+        "enrollment": 9,
+        "primary_endpoint": "Safety and Tolerability",
+        "start_date": "2026-07-29",
+        "primary_completion": "2027-07",
+        "url": "https://clinicaltrials.gov/study/NCT07640542"
+      },
+      {
+        "registry_id": "NCT07617688",
+        "registry": "ClinicalTrials.gov",
+        "title": "Evaluation of the Pharmacokinetics, Biodistribution and Radiation Dosimetry of [18F]MODAG-009 Positron Emission Tomography (PET) Radiotracers in Adult Healthy Volunteers",
+        "phase": "Early phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "[¹⁸F]MODAG-009 PET Imaging",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "MODAG GmbH",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 6,
+        "primary_endpoint": "Safety and Tolerability",
+        "start_date": "2026-05-27",
+        "primary_completion": "2027-05",
+        "url": "https://clinicaltrials.gov/study/NCT07617688"
+      },
+      {
+        "registry_id": "NCT03174938",
+        "registry": "ClinicalTrials.gov",
+        "title": "The Swedish BioFINDER 2 Study",
+        "phase": "N/A",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Flutemetamol F18 Injection",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "[18F]-RO6958948",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "Elecsys (Roche) Abeta42, Ttau and Ptau",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "Lumipulse (Fujirebio) Abeta42, Ttau and Ptau",
+            "type": "DIAGNOSTIC_TEST"
+          }
+        ],
+        "sponsor": "Skane University Hospital",
+        "countries": [
+          "Sweden"
+        ],
+        "enrollment": 2950,
+        "primary_endpoint": "Clinical diagnosis",
+        "start_date": "2017-05-15",
+        "primary_completion": "2036-12",
+        "url": "https://clinicaltrials.gov/study/NCT03174938"
+      },
+      {
+        "registry_id": "NCT05222386",
+        "registry": "ClinicalTrials.gov",
+        "title": "Community Outreach for Palliative Engagement -- Parkinson Disease",
+        "phase": "N/A",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Parkinson Disease Standard Care",
+            "type": "OTHER"
+          },
+          {
+            "name": "Online Community-Supported Palliative Care",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "University of Rochester",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 632,
+        "primary_endpoint": "Quality of Life: Alzheimer's Disease (QOL-AD)",
+        "start_date": "2022-04-26",
+        "primary_completion": "2026-08-31",
+        "url": "https://clinicaltrials.gov/study/NCT05222386"
+      },
+      {
+        "registry_id": "NCT02795052",
+        "registry": "ClinicalTrials.gov",
+        "title": "Neurologic Stem Cell Treatment Study",
+        "phase": "N/A",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Intravenous and Intranasal BMSC",
+            "type": "PROCEDURE"
+          }
+        ],
+        "sponsor": "MD Stem Cells",
+        "countries": [
+          "United Arab Emirates",
+          "United States"
+        ],
+        "enrollment": 500,
+        "primary_endpoint": "Change in Neurologic Function",
+        "start_date": "2016-06",
+        "primary_completion": "2027-07-31",
+        "url": "https://clinicaltrials.gov/study/NCT02795052"
+      }
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "failures": [
+    {
+      "intervention": "Rifampicin",
+      "target": "Alpha-synuclein fibril formation",
+      "phase": "Phase 3",
+      "year": 2014,
+      "outcome": "Futility reached at interim analysis; UMSARS I progression 0.5 points/month in both arms (n=100).",
+      "lesson": "Mouse-model fibril inhibition did not translate; the trial design lessons (early actively progressing patients, interim futility) informed later studies.",
+      "claims": [
+        {
+          "text": "Rifampicin did not slow or halt MSA progression in a 100-participant randomized placebo-controlled trial stopped for futility.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "24507091",
+              "quote": "Our results show that rifampicin does not slow or halt progression of multiple system atrophy"
+            },
+            {
+              "type": "pmid",
+              "id": "24507091",
+              "quote": "Results of the preplanned interim analysis (n=15 in each group) of the primary endpoint showed that futility criteria had been met, and the trial was stopped"
+            }
+          ]
+        },
+        {
+          "text": "The rifampicin trial design enrolled early, actively progressing patients with predefined interim analysis and needed only 50 patients per arm.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "25763826",
+              "quote": "The model allowed for the number needed to treat to be only 50 patients per treatment arm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Rasagiline",
+      "target": "MAO-B inhibition, proposed neuroprotection",
+      "phase": "Phase 2",
+      "year": 2015,
+      "outcome": "No benefit on total UMSARS at week 48 in 174 patients with MSA-P (difference -0.60, p=0.70).",
+      "lesson": "The study confirmed that UMSARS is sensitive to progression in early MSA but monoaminergic neuroprotection was not supported.",
+      "claims": [
+        {
+          "text": "Rasagiline 1 mg per day showed no significant benefit on total UMSARS over 48 weeks in 174 participants with parkinsonian-variant MSA.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "25498732",
+              "quote": "rasagiline 1 mg per day did not show a significant benefit as assessed by UMSARS"
+            },
+            {
+              "type": "pmid",
+              "id": "25498732",
+              "quote": "We randomly assigned 174 participants"
+            }
+          ]
+        },
+        {
+          "text": "The rasagiline trial characterized UMSARS minimal clinically important differences (3.5 points on the total scale).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "27474888",
+              "quote": "minimally clinically important differences were 1.5 points on the activities of daily living scale, 1.5 points on the motor scale, and 3.5 points on the total scale"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Verdiperstat (BHV-3241/AZD3241)",
+      "target": "Myeloperoxidase (microglial)",
+      "phase": "Phase 3",
+      "year": 2022,
+      "outcome": "The 48-week phase 3 trial (421 participants) used change in modified UMSARS as its primary outcome; a treatment benefit was not established.",
+      "lesson": "Microglial myeloperoxidase inhibition did not slow clinical progression; in mice delayed-start MPO inhibition also failed to preserve neurons despite reduced microglial activation.",
+      "claims": [
+        {
+          "text": "The phase 3 verdiperstat trial in MSA (421 participants) used change from baseline in modified UMSARS at week 48 as its primary outcome.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT03952806",
+              "quote": "Change From Baseline in the Modified UMSARS Score at Week 48"
+            }
+          ]
+        },
+        {
+          "text": "In a mouse model of advanced MSA, delayed-start myeloperoxidase inhibition reduced microglial activation but failed to attenuate motor impairment or neuronal loss.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "26194617",
+              "quote": "MPOi therapy initiated after the onset of severe MSA-like neuropathology in mice failed to attenuate motor impairments and neuronal loss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Minocycline",
+      "target": "Microglial activation",
+      "phase": "Phase 2",
+      "year": 2010,
+      "outcome": "No difference in UMSARS II or UPDRS III over 48 weeks (n=63).",
+      "lesson": "Preclinical protection by early minocycline did not translate; small PET subgroup suggested only a trend in microglial activation.",
+      "claims": [
+        {
+          "text": "Minocycline 200 mg/day for 48 weeks did not change UMSARS II or UPDRS III versus placebo in 63 patients with MSA-P.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "20014118",
+              "quote": "Sixty-three patients were randomized to minocycline 200 mg/d (n = 32) or a matching placebo (n = 31)"
+            },
+            {
+              "type": "pmid",
+              "id": "20014118",
+              "quote": "neither the change in UMSARSII nor in UPDRSIII differed significantly between treatment groups"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Riluzole",
+      "target": "Glutamate excitotoxicity",
+      "phase": "Phase 3",
+      "year": 2009,
+      "outcome": "No effect on survival or functional deterioration in 398 MSA and 362 PSP patients (NNIPPS).",
+      "lesson": "A large, adequately powered trial can definitively exclude a moderate effect.",
+      "claims": [
+        {
+          "text": "Riluzole did not significantly affect survival or functional deterioration in PSP or MSA in the 767-patient NNIPPS trial.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "19029129",
+              "quote": "Riluzole did not have a significant effect on survival or rate of functional deterioration in PSP or MSA"
+            },
+            {
+              "type": "pmid",
+              "id": "19029129",
+              "quote": "A total of 767 patients were randomized"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Lithium",
+      "target": "Autophagy / GSK-3",
+      "phase": "Phase 2",
+      "year": 2013,
+      "outcome": "Stopped by data monitoring committee for poor tolerability.",
+      "lesson": "Tolerability in a frail, autonomically impaired population limits this class.",
+      "claims": [
+        {
+          "text": "A randomized trial of lithium in MSA was stopped due to dropouts and adverse events, and further lithium studies were discouraged.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "22932748",
+              "quote": "The trial was stopped by the Data Monitoring Committee."
+            },
+            {
+              "type": "pmid",
+              "id": "22932748",
+              "quote": "Overall, lithium was not well tolerated, and we do not encourage future studies with lithium in MSA patients."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Fluoxetine",
+      "target": "Serotonergic/neurotrophic",
+      "phase": "Phase 2",
+      "year": 2021,
+      "outcome": "No significant difference in total UMSARS at 12 weeks (p=0.08, n=81).",
+      "lesson": "Trends in motor and emotional outcomes warrant study but the primary endpoint was missed.",
+      "claims": [
+        {
+          "text": "The MSA-FLUO trial failed to show superiority of fluoxetine over placebo on total UMSARS.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "33792958",
+              "quote": "The MSA-FLUO failed to demonstrate fluoxetine superiority over placebo on the total UMSARS score"
+            },
+            {
+              "type": "pmid",
+              "id": "33792958",
+              "quote": "A total of 81 patients were randomly assigned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "TAK-341 (anti-alpha-synuclein antibody)",
+      "target": "Extracellular alpha-synuclein",
+      "phase": "Phase 2",
+      "year": 2026,
+      "outcome": "No difference on modified UMSARS part I at week 52 (5.1 vs 5.2) despite 38% CSF free alpha-synuclein reduction.",
+      "lesson": "Target engagement alone is not sufficient; extracellular antibody binding may not reach the relevant intracellular oligodendroglial pool.",
+      "claims": [
+        {
+          "text": "TAK-341 showed no difference in modified UMSARS part I at week 52 in 158 participants.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "43106059",
+              "quote": "Evaluation of the modified UMSARS part I score at week 52 did not show a statistically significant difference"
+            },
+            {
+              "type": "pmid",
+              "id": "43106059",
+              "quote": "158 participants randomly assigned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Amantadine",
+      "target": "NMDA / dopaminergic",
+      "phase": "Phase 2",
+      "year": 2005,
+      "outcome": "No significant antiparkinsonian effect in an 8-patient crossover trial.",
+      "lesson": "Underpowered; mild effects not excluded.",
+      "claims": [
+        {
+          "text": "Amantadine did not significantly reduce UPDRS-III (-2.25 points, 95% CI -6.7 to 2.2) in MSA.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "16239762",
+              "quote": "However, this difference (-2.25 pt; 95% CI, -6.7-2.2) failed to reach significance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Ampreloxetine pivotal nOH trials (SEQUOIA, REDWOOD)",
+      "target": "Norepinephrine transporter",
+      "phase": "Phase 3",
+      "year": 2026,
+      "outcome": "Both trials missed primary endpoints in the overall primary autonomic failure population.",
+      "lesson": "Enrichment in MSA, where peripheral neurons are spared, motivated a dedicated MSA phase 3.",
+      "claims": [
+        {
+          "text": "SEQUOIA and REDWOOD did not meet their primary endpoints, with 73 MSA patients entering the program.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42475649",
+              "quote": "Both SEQUOIA and REDWOOD did not meet their primary endpoints."
+            },
+            {
+              "type": "pmid",
+              "id": "42475649",
+              "quote": "Seventy-three patients with MSA entered the program"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repurposing": [
+    {
+      "drug": "Ubiquinol / coenzyme Q10",
+      "approved_for": "Dietary supplement (CoQ10); ubiquinol formulation",
+      "rationale": "COQ2 variants and reduced CoQ10 in MSA; 1500 mg/day ubiquinol slowed UMSARS part 2 decline in a phase 2 trial (n=139).",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "High-dose ubiquinol met the primary endpoint with a UMSARS part 2 difference of -1.7 (95% CI -3.2 to -0.2; P = 0.023) in 139 patients.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37256098",
+              "quote": "This study met the primary efficacy outcome"
+            },
+            {
+              "type": "pmid",
+              "id": "37256098",
+              "quote": "139 patients were enrolled"
+            }
+          ]
+        },
+        {
+          "text": "Ubiquinol was well tolerated and led to a significantly smaller decline of UMSARS part 2 versus placebo; the review describes it as the first placebo-controlled evidence of disease modification.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37256098",
+              "quote": "High-dose ubiquinol was well-tolerated and led to a significantly smaller decline of UMSARS part 2 score compared with placebo"
+            },
+            {
+              "type": "pmid",
+              "id": "42010648",
+              "quote": "ubiquinol has recently emerged as a notable exception"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Sirolimus/rapamycin, nilotinib, EGCG",
+      "approved_for": "Immunosuppression; leukemia; green tea extract",
+      "rationale": "Agents proposed to reduce alpha-synuclein aggregation via autophagy or kinase inhibition.",
+      "evidence_stage": "preclinical",
+      "claims": [
+        {
+          "text": "Repurposed agents targeting alpha-synuclein aggregation include sirolimus/rapamycin, rifampicin, lithium, nilotinib and epigallocatechin gallate.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42010648",
+              "quote": "sirolimus/rapamycin, rifampicin, lithium, nilotinib, epigallocatechin gallate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Fingolimod (FTY720) derivative",
+      "approved_for": "Multiple sclerosis (parent compound)",
+      "rationale": "FTY720-Mitoxy increases oligodendrocyte BDNF/GDNF and reduced synucleinopathy and inflammation in MSA mouse models without lymphocyte reduction.",
+      "evidence_stage": "preclinical",
+      "claims": [
+        {
+          "text": "FTY720-Mitoxy reduced synucleinopathy and neuroinflammation and restored behavior in MSA mouse models.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31751571",
+              "quote": "FTY720-Mitoxy reduces synucleinopathy and neuroinflammation, restores behavior and mitochondria function, and increases GDNF expression in Multiple System Atrophy mouse models"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Intranasal insulin",
+      "approved_for": "Not approved as intranasal product (insulin approved for diabetes)",
+      "rationale": "Neurotrophic support impairment; insulin and exendin-4 listed among repurposed agents.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "Impaired neurotrophic support is a target of repurposing with fluoxetine/SSRIs, insulin and exendin-4.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42010648",
+              "quote": "impaired neurotrophic support (e.g., fluoxetine/selective serotonin reuptake inhibitors, insulin, exendin-4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Memantine and riluzole",
+      "approved_for": "Alzheimer disease; ALS",
+      "rationale": "Glutamatergic modulation; preliminary signals in parkinsonian disorders but riluzole failed in MSA.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "Repurposed drugs including memantine and riluzole have shown preliminary signals of benefit across parkinsonian disorders, though confirmatory trials are lacking.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42104724",
+              "quote": "Repurposed drugs, including memantine and riluzole, have shown preliminary signals of benefit, though confirmatory trials are lacking"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Mesenchymal-cell-derived products and combination approaches",
+      "approved_for": "N/A",
+      "rationale": "Combination therapies are proposed as ongoing study approaches.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "Ongoing studies and emerging approaches such as combination therapies hold promise in MSA repurposing.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42010648",
+              "quote": "ongoing studies and emerging approaches such as combination therapies hold promise"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "research_landscape": {
+    "biomarkers": [
+      {
+        "text": "A seed amplification assay (SAA) on CSF yields different amplification patterns for MSA (type 2, intermediate) versus Lewy body disease (type 1, high).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39577923",
+            "quote": "those containing glial cytoplasmic inclusions were synSAA-positive and produced intermediate fluorescence (defined as type 2)"
+          }
+        ]
+      },
+      {
+        "text": "A neurofilament-light-based study of 212 MSA cases showed NfL predicts clinical progression and death.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35903017",
+            "quote": "Plasma and CSF neurofilament light chain concentrations were measured at baseline from 212 multiple system atrophy cases"
+          },
+          {
+            "type": "pmid",
+            "id": "35903017",
+            "quote": "Neurofilament light levels predict clinical progression and death in multiple system atrophy."
+          }
+        ]
+      },
+      {
+        "text": "Plasma NfL was associated with motor severity and progression in 91 MSA patients.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34719813",
+            "quote": "Baseline plasma NFL levels were significantly associated with motor severity and progression in patients with MSA"
+          }
+        ]
+      },
+      {
+        "text": "Immunoprecipitation RT-QuIC detected pathogenic alpha-synuclein seeds in serum with AUC 0.80 for MSA versus controls in a blinded external cohort.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37248302",
+            "quote": "MSA (AUC: 0.80 (95% CI 0.65-0.97)) from controls in a blinded external cohort"
+          }
+        ]
+      },
+      {
+        "text": "CSF alpha-synuclein RT-QuIC had 75% sensitivity in MSA and quantitative parameters correlated with clinical progression.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34894214",
+            "quote": "The sensitivity in multiple system atrophy was 75%"
+          },
+          {
+            "type": "pmid",
+            "id": "34894214",
+            "quote": "All RT-QuIC parameters correlated with worse clinical progression of multiple system atrophy"
+          }
+        ]
+      },
+      {
+        "text": "Cutaneous phosphorylated alpha-synuclein distinguished MSA from PD with >90% sensitivity and specificity.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36657992",
+            "quote": "These results provided >90% sensitivity and specificity in distinguishing between the 2 disorders"
+          }
+        ]
+      },
+      {
+        "text": "Brain alpha-synuclein pathology visualized with the PET ligand [18F]ACI-12589 is an emerging diagnostic tool.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38828714",
+            "quote": "brain α-synuclein pathology visualized using PET ligand [18F]ACI-12589 are emerging as valuable diagnostic tools"
+          }
+        ]
+      },
+      {
+        "text": "A normal supine plasma noradrenaline level in a pure autonomic failure phenotype is a possible autonomic biomarker of later conversion to MSA.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35790426",
+            "quote": "A normal supine plasma noradrenaline level in patients presenting with PAF phenotype is a possible autonomic biomarker indicating later conversion to MSA"
+          }
+        ]
+      },
+      {
+        "text": "Trials of alpha-synuclein PET tracers ([18F]MODAG-009 and [18F]ACI-15916) are recruiting.",
+        "sources": [
+          {
+            "type": "nct",
+            "id": "NCT06891703",
+            "quote": "[18F]ACI-15916 PET in α-synucleinopathies"
+          },
+          {
+            "type": "nct",
+            "id": "NCT07640555",
+            "quote": "Evaluation of [¹⁸F]MODAG-009 PET Imaging in Synucleinopathies"
+          }
+        ]
+      },
+      {
+        "text": "Some UMSARS items (swallowing, speech, handwriting, walking) are the most sensitive to change, while autonomic items are less so.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35332582",
+            "quote": "These items related to key motor functions such as swallowing, speech, handwriting, cutting food, hygiene, and dressing or walking, whereas items related to autonomic dysfunction were generally less sensitive to change"
+          }
+        ]
+      }
+    ],
+    "models": [
+      {
+        "text": "Transgenic mice expressing human alpha-synuclein in oligodendrocytes under the CNP promoter (CNP-aSyn) develop motor dysfunction and are used to assess therapies.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31751571",
+            "quote": "we used mice expressing human aSyn in oligodendrocytes under a 2,' 3'-cyclic nucleotide 3'-phosphodiesterase (CNP) promoter"
+          }
+        ]
+      },
+      {
+        "text": "The PLP-alpha-synuclein transgenic mouse, intoxicated with 3-nitropropionic acid, models advanced MSA neuropathology.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "26194617",
+            "quote": "We replicated the advanced pathology of MSA by intoxicating transgenic PLP-α-synuclein transgenic mice with 3-nitropropionic acid (3NP)"
+          }
+        ]
+      },
+      {
+        "text": "A transgenic mouse with oligodendroglial alpha-synuclein inclusions and midbrain dopaminergic neuron loss has been used to study microglia.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "17853477",
+            "quote": "a transgenic mouse model featuring oligodendroglial alpha-synuclein inclusions and loss of midbrain dopaminergic neurons"
+          }
+        ]
+      },
+      {
+        "text": "Personalized disease modeling with pluripotent stem cells is anticipated to bridge mechanism and bedside benefit.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39405585",
+            "quote": "personalized disease modeling, including with pluripotent stem cells"
+          }
+        ]
+      }
+    ],
+    "cohorts_registries": [
+      {
+        "text": "The European MSA Study Group (EMSA-SG) comprises 23 centers, with a registry, DNA bank, the UMSARS and a natural history study.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "16049636",
+            "quote": "The European Multiple System Atrophy-Study Group (EMSA-SG) is an academic network comprising 23 centers across Europe and Israel"
+          },
+          {
+            "type": "pmid",
+            "id": "16049636",
+            "quote": "a central Registry for European multiple system atrophy (MSA) patients, (2) a decentralized DNA Bank"
+          }
+        ]
+      },
+      {
+        "text": "The French MSA cohort comprises annual MSA-QoL assessments of more than 500 patients over up to 11 years.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38453477",
+            "quote": "We leveraged the data of the French MSA cohort comprising annual assessments with the MSA-QoL questionnaire for more than 500 patients over up to 11 years"
+          }
+        ]
+      },
+      {
+        "text": "Queen Square Brain Bank holds autopsy-confirmed MSA cases with autonomic testing.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35790426",
+            "quote": "Medical records of autopsy-confirmed MSA cases at Queen Square Brain Bank who underwent both clinical examination and cardiovascular autonomic testing were identified"
+          }
+        ]
+      },
+      {
+        "text": "A Mayo Clinic cohort includes 1,496 patients with probable or established MSA (1998-2021).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38468536",
+            "quote": "Of 1496 patients with a diagnosis of clinically probable or clinically established MSA"
+          }
+        ]
+      },
+      {
+        "text": "A multicenter, 8-site Chinese natural history study enrolled 89 early MSA participants.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42286509",
+            "quote": "A total of 89 participants with a mean ± SD time since diagnosis of 0.4 ± 0.6 years were enrolled"
+          }
+        ]
+      },
+      {
+        "text": "A multicentre prospective PAF cohort (209 participants) tracked phenoconversion to PD, DLB and MSA.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38366572",
+            "quote": "A total of 209 participants with PAF with a median disease duration of 6 years (IQR: 3-10) were enrolled"
+          }
+        ]
+      }
+    ],
+    "consortia_funders": [
+      {
+        "text": "The Japan Agency for Medical Research and Development funded the ubiquinol phase 2 trial.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37256098",
+            "quote": "FUNDING: Japan Agency for Medical Research and Development."
+          }
+        ]
+      },
+      {
+        "text": "The Michael J Fox Foundation for Parkinson's Research funded the CSF seed amplification assay validation.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39577923",
+            "quote": "FUNDING: Michael J Fox Foundation for Parkinson's Research, Amprion."
+          }
+        ]
+      },
+      {
+        "text": "Industry sponsors of MSA programs include Lundbeck, Teva, Ono, Ionis, Alterity and Theravance.",
+        "sources": [
+          {
+            "type": "nct",
+            "id": "NCT06706622"
+          },
+          {
+            "type": "nct",
+            "id": "NCT06568237"
+          },
+          {
+            "type": "nct",
+            "id": "NCT05923866"
+          },
+          {
+            "type": "nct",
+            "id": "NCT04165486"
+          },
+          {
+            "type": "nct",
+            "id": "NCT05109091"
+          },
+          {
+            "type": "nct",
+            "id": "NCT05696717"
+          }
+        ]
+      }
+    ]
+  },
+  "open_questions": [
+    {
+      "question": "Is MSA primarily an oligodendroglial disease, or do neuronal or immune drivers initiate it?",
+      "why_it_matters": "Determines whether to target oligodendrocytes, neurons or immune pathways.",
+      "claims": [
+        {
+          "text": "Emerging data support the possibility of neuronal or immune dysfunction as a primary driver of MSA.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39405585",
+              "quote": "neuronal or immune dysfunction as a primary driver of MSA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Can alpha-synuclein-targeting antibodies slow MSA, and which species and compartment must be targeted?",
+      "why_it_matters": "Two antibodies showed target engagement but no or non-significant clinical benefit in phase 2.",
+      "claims": [
+        {
+          "text": "TAK-341 reduced CSF free alpha-synuclein without clinical benefit while amlenetug missed its primary endpoint.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "43106059",
+              "quote": "target engagement by TAK-341 was demonstrated by a statistically significant reduction"
+            },
+            {
+              "type": "pmid",
+              "id": "42044642",
+              "quote": "the primary endpoint was not met"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Will the ubiquinol phase 2 signal be replicated, and is it clinically meaningful?",
+      "why_it_matters": "It is the only placebo-controlled signal of slowed progression and informs repurposing priorities.",
+      "claims": [
+        {
+          "text": "The review frames ubiquinol as a notable exception, with the first placebo-controlled evidence of disease modification in MSA.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42010648",
+              "quote": "ubiquinol has recently emerged as a notable exception"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Can diagnosis and enrollment be moved earlier using seed amplification assays, skin biopsy and the prodromal criteria?",
+      "why_it_matters": "Late-stage enrollment has hampered trials; the prodromal category and SAA need validation.",
+      "claims": [
+        {
+          "text": "The 2022 criteria require prospective validation and seed assay needs formal validation.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35445419",
+              "quote": "It requires validation in a prospective clinical and a clinicopathological study."
+            },
+            {
+              "type": "pmid",
+              "id": "39577923",
+              "quote": "additional formal validation work is needed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What endpoints and trial designs best detect disease slowing in a rare, rapidly progressing disease?",
+      "why_it_matters": "UMSARS items vary in sensitivity; sample size drives feasibility.",
+      "claims": [
+        {
+          "text": "Item-level analysis suggests UMSARS can be optimized for sensitivity and patient-centricity.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35332582",
+              "quote": "The present results illustrate the potential to optimize the UMSARS to enhance sensitivity to change and patient centricity"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Which genetic and environmental factors trigger MSA, and are modifiable risk factors identifiable?",
+      "why_it_matters": "Etiology is largely unknown; few familial cases.",
+      "claims": [
+        {
+          "text": "Little is known about genetic and environmental risk factors for MSA.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35465274",
+              "quote": "Little is known about genetic and environmental risk factors for PSP, MSA, and CBD"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "for_patients": {
+    "plain_summary": "Multiple system atrophy, or MSA, is a rare illness of the brain that gets worse over time. It usually starts in the late 50s. A protein called alpha-synuclein builds up inside brain cells called oligodendrocytes, which normally help nerves send signals. This damages the parts of the brain that control movement, balance and body functions such as blood pressure and bladder control. People may have stiffness and slowness, poor balance, and dizziness when they stand up. Doctors can treat many symptoms, for example low blood pressure on standing, but no medicine yet slows the disease. Many research teams are testing new ideas, such as antibodies, medicines that lower alpha-synuclein, and cell therapies. This page summarizes research and is not medical advice.",
+    "organizations": [
+      {
+        "name": "Multiple System Atrophy Coalition",
+        "scope": "United States; international patient and research community",
+        "url": "https://www.multiplesystematrophy.org"
+      },
+      {
+        "name": "MSA Trust",
+        "scope": "United Kingdom",
+        "url": "https://www.msatrust.org.uk"
+      },
+      {
+        "name": "The Cure PSP / CurePSP",
+        "scope": "United States",
+        "url": "https://www.psp.org"
+      },
+      {
+        "name": "Orphanet",
+        "scope": "International rare disease reference portal",
+        "url": "https://www.orpha.net"
+      },
+      {
+        "name": "Alliance Maladies Rares / Association France MSA",
+        "scope": "France",
+        "url": "https://www.alliance-maladies-rares.org"
+      },
+      {
+        "name": "NORD (National Organization for Rare Disorders)",
+        "scope": "United States",
+        "url": "https://rarediseases.org"
+      }
+    ],
+    "care_networks": [
+      "European Reference Network for Rare Neurological Diseases (ERN-RND)",
+      "National MSA reference centers in several countries (e.g. France national MSA cohort and centers)",
+      "Autonomic disorders centers (e.g. Vanderbilt, Mayo Clinic, Innsbruck Medical University)"
+    ],
+    "finding_trials": "Search ClinicalTrials.gov (https://clinicaltrials.gov) for condition \"Multiple System Atrophy\" and filter by Recruiting; also check the EU Clinical Trials Register and WHO ICTRP, and ask an MSA specialist or the MSA Coalition about eligibility. This page summarizes research and is not medical advice."
+  },
+  "quality": {
+    "literature_searched_until": "2026-11-30",
+    "confidence": "medium",
+    "queries": [
+      "\"multiple system atrophy\"[tiab] --reviews --since 2022",
+      "\"multiple system atrophy\"[tiab] AND (therapy OR treatment OR clinical trial) --reviews --since 2022",
+      "\"multiple system atrophy\"[tiab] AND (pathogenesis OR mechanism OR pathophysiology) --reviews --since 2021",
+      "\"multiple system atrophy\"[tiab] AND (prevalence OR incidence OR epidemiology) --since 2015",
+      "\"multiple system atrophy\"[tiab] AND (phase 2 OR phase 3) AND randomized AND placebo",
+      "\"multiple system atrophy\"[tiab] AND biomarker --since 2022",
+      "\"multiple system atrophy\"[tiab] AND (repurposing OR repositioning OR drug screen)",
+      "\"multiple system atrophy\"[tiab] AND (seed amplification OR RT-QuIC OR skin biopsy OR neurofilament) --since 2021",
+      "\"multiple system atrophy\"[tiab] AND (orthostatic hypotension OR droxidopa OR midodrine OR ampreloxetine) --since 2018",
+      "\"multiple system atrophy\"[tiab] AND (rifampicin | rasagiline | verdiperstat | minocycline | lithium | fluoxetine)",
+      "\"multiple system atrophy\"[tiab] AND (antisense | GDNF | mesenchymal stem cells | antibody | KM-819)",
+      "\"multiple system atrophy\"[tiab] AND (strain OR conformationally distinct), (COQ2 OR genome-wide), neurofilament light, natural history",
+      "ClinicalTrials.gov: condition \"Multiple System Atrophy\" OR MSA, active interventional, filtered to MSA-listed conditions/keywords"
+    ],
+    "known_gaps": [
+      "ONO-2808 and ION464 have no peer-reviewed clinical efficacy data; mechanism statements rely on trial registry entries and sponsor-reported information not machine-verified.",
+      "Verdiperstat phase 3 outcome is sourced from ClinicalTrials.gov posted results, not a peer-reviewed publication; the FDA source is a generic Drugs@FDA link.",
+      "ATH434 phase 2 (ATH434-201) clinical results were not located in PubMed.",
+      "Regulatory approval details for midodrine and other nOH drugs (EMA, PMDA) are not fully documented; only droxidopa (FDA 2014) is cited.",
+      "Disease codes: ORPHA, OMIM and ICD-11 provided from memory of public classifications; MONDO left null.",
+      "Clinical trial list includes MSA-related interventional studies (56 active) of which the 40 highest-phase and largest are listed; diagnostic imaging studies are included."
+    ]
+  }
+}

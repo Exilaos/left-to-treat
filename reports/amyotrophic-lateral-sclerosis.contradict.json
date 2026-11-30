@@ -1,0 +1,2025 @@
+{
+ "id": "amyotrophic-lateral-sclerosis",
+ "verdicts": {
+  "1c607490d6c5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[0]",
+   "claim": "Masitinib is being tested versus placebo in ALS in a phase 3 trial (NCT03127267).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "eb8e3834880f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[1]",
+   "claim": "Ibudilast (MN-166) is in a phase 2b/3 trial with a 12-month placebo-controlled period and open-label extension.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "2c62f57afb42": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[6].claims[2]",
+   "claim": "RAPA-501 autologous T cell therapy is in a phase 2/3 trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "9bb480c7351e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[0]",
+   "claim": "HEALEY is a perpetual multi-centre, multi-regimen trial of investigational products for ALS.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "bb09d971a1c4": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "Record does not state it is UK-based (only sponsor University of Edinburgh); phase 2/3 and 1150 enrollment are supported.",
+   "suggested_fix": "Say 'sponsored by the University of Edinburgh' or drop 'UK'.",
+   "path": "$.pipeline[3].claims[3]",
+   "claim": "MND-SMART is a UK adaptive multi-arm phase 2/3 trial with a planned enrollment of 1150.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "126fe816fa60": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[0]",
+   "claim": "FUSION is a phase 3 trial evaluating ION363 in ALS participants with FUS mutations.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "a67a243403cd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[1]",
+   "claim": "ATLAS (NCT04856982) is a phase 3 trial of tofersen in people with a SOD1 variant who have not yet developed ALS symptoms.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "e2670ecd2847": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[2].claims[1]",
+   "claim": "The ATLAS prevention trial of tofersen is ongoing.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "1d6ca2049b4e": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "'Confirmatory' is not stated in the record; 664 and ALSFRS-R slope primary endpoint are supported (record status UNKNOWN, enrollment figure not marked actual).",
+   "suggested_fix": "Drop 'confirmatory' or cite a source that says so.",
+   "path": "$.current_treatments[3].claims[3]",
+   "claim": "The confirmatory phase 3 PHOENIX trial enrolled 664 participants with ALSFRS-R slope as primary endpoint.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "05b1a6de7ae3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[0].claims[1]",
+   "claim": "PHOENIX was a randomized phase 3 trial of AMX0035 in 664 participants.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "9c5fdd156b8c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[1]",
+   "claim": "Dazucorilant is being tested in a phase 2 trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "aada6af3cdf5": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "Record shows a registered phase 3b trial (not yet recruiting) but nothing says it is a 'second' phase 3 trial.",
+   "suggested_fix": "Remove 'second' or cite the source of the earlier trial.",
+   "path": "$.pipeline[6].claims[1]",
+   "claim": "A second phase 3 trial, ENDURANCE, of NurOwn in early symptomatic ALS is registered.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "10e8e7e2b502": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[2]",
+   "claim": "COYA 302 is in a phase 2/3 trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "26c615a85511": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[3]",
+   "claim": "A long-term safety study of tofersen in Chinese participants is ongoing (phase 4).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "2c8786de9ab2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[1]",
+   "claim": "A phase 3 pridopidine ALS study (NCT07322003) is recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "9d4cf680067f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[2]",
+   "claim": "Regimen I of HEALEY evaluates NUZ-001.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "2f19092a1b1f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[5].claims[0]",
+   "claim": "A phase 2 trial of colchicine versus placebo in ALS is registered.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "1e6553e105a0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[2]",
+   "claim": "A Cochrane review concluded riluzole 100 mg daily is reasonably safe and probably prolongs median survival by about two to three months.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "470a2163c0c6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[4]",
+   "claim": "In European populations the pooled mutation frequencies are C9orf72 33.7% (familial) and 5.1% (sporadic), SOD1 14.8% and 1.2%, TARDBP 4.2% and 0.8%, FUS 2.8% and 0.3%.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "d383b3a461c7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[5]",
+   "claim": "The genetic architecture differs in Asian populations, where SOD1 is the most frequent mutated gene (30.0% of familial cases).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "eed1c6729508": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[0]",
+   "claim": "An earlier phase 3 study of edaravone did not show a significant ALSFRS-R difference versus placebo in the full population.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "439be09636a9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[1]",
+   "claim": "In a follow-up phase 3 trial restricted to early-stage patients, edaravone slowed ALSFRS-R decline by about 2.5 points over 24 weeks.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "126cebb12ec5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[2]",
+   "claim": "There is no indication edaravone is effective in wider patient populations outside those criteria.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "0bea813bdae2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[11].claims[0]",
+   "claim": "In a previous phase 3 study, edaravone did not show a significant ALSFRS-R difference versus placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "559249d8145f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[3]",
+   "claim": "Patients who choose tracheostomy live on average about 2 additional years, but up to 95% of US patients decline it.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "a117e1287c77": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[6].claims[0]",
+   "claim": "Management of respiratory failure includes non-invasive ventilation, mechanical insufflation/exsufflation and attention to aspiration and gastrostomy timing.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "4acaada5cdcb": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "Source says SOD1-G93A mice recapitulate key ALS features; 'widely used for preclinical testing' is not in the abstract.",
+   "suggested_fix": "Drop 'and are widely used for preclinical testing'.",
+   "path": "$.research_landscape.models[0]",
+   "claim": "SOD1 G93A mice recapitulate key ALS features and are widely used for preclinical testing.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "6f3d35e68bc7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[3]",
+   "claim": "A 2020 meta-analysis estimated crude worldwide ALS prevalence at 4.42 per 100,000 population and incidence at 1.59 per 100,000 person-years.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "2ffa68073072": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[4]",
+   "claim": "ALS prevalence and incidence rise with age up to the 70-79 age band.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "03f1d9a1b9ee": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[2]",
+   "claim": "Respiratory failure limits survival to 2-5 years after onset in most patients.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "a98c28fdfe27": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[4]",
+   "claim": "In up to 50% of cases there are extra-motor features, and in 10-15% these meet criteria for frontotemporal dementia.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "6235dea525d3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[0]",
+   "claim": "Tofersen is designed to reduce synthesis of SOD1 protein, targeting SOD1 mRNA for degradation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "e30c9c89bc8e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[10]",
+   "claim": "TDP-43 pathology links familial and sporadic ALS: cytoplasmic aggregates are a hallmark of nearly all cases irrespective of TARDBP mutation status.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "22adb4c57354": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[2]",
+   "claim": "TDP-43 pathology is tightly linked to its mislocalization from nucleus to cytoplasm, and targeting aggregation alone may be too late to give substantial benefit.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "131f7a791dd4": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source says aggregation targeting may be too late and that mislocalization is tightly linked; it does not say loss-of-function is a better target.",
+   "suggested_fix": "Say 'targeting aggregation may be too late; earlier events such as mislocalization merit focus'.",
+   "path": "$.open_questions[3].claims[0]",
+   "claim": "Targeting aggregation may be too late; mislocalization and loss-of-function may be better targets.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "a549658f26d9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[0]",
+   "claim": "In the phase 2 CENTAUR trial (n=137), ALSFRS-R decline was 1.24 versus 1.66 points per month (difference 0.42, P=0.03); secondary outcomes did not differ significantly.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "76a9043466dd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[1]",
+   "claim": "The CENTAUR authors stated that longer and larger trials were necessary.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "7562c0a8402b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[0].claims[0]",
+   "claim": "The phase 2 CENTAUR result was modest (P=0.03) with non-significant secondary outcomes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "314d933c0f14": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[2]",
+   "claim": "ALS genetics also involves loss-of-function mechanisms that must be weighed when lowering gene products.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "460b58c36155": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[2]",
+   "claim": "Cytoplasmic TDP-43 triggers mitochondrial DNA release that activates cGAS/STING and drives type I interferon inflammation in iPSC-derived motor neurons and TDP-43 mutant mice.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "bd2e4f11ba8a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[3]",
+   "claim": "TDP-43 mutant mice and iPSC-derived motor neurons were used to show cGAS/STING-driven inflammation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "f3f06311a75e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[5]",
+   "claim": "Pooled estimates differ by region: prevalence of 6.22 per 100,000 in Europe and 5.20 per 100,000 in North America, with incidence of 2.31 and 2.35 per 100,000 person-years respectively.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "e2b7b2c7c6a5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[6]",
+   "claim": "Across 22 countries in Europe, the Americas and Asia, about 121,000 prevalent and 41,000 incident ALS cases were estimated for 2020.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "e041ec1b6828": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source gives estimates and hedges ('may be found'; about 53% SOD1 and 74% C9orf72 among sALS); claim states it as fact.",
+   "suggested_fix": "Use 'an estimated majority ... may be found among sporadic cases'.",
+   "path": "$.identity.genetics[8]",
+   "claim": "Most SOD1 and C9orf72 carriers have no reported family history, so family-history-based classification misses much genetic ALS.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "301a9a4d0abc": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "Numbers and primary endpoint outcome are supported; 'first phase 3 trial' is not stated in the abstract.",
+   "suggested_fix": "Drop 'first'.",
+   "path": "$.pipeline[6].claims[0]",
+   "claim": "In the first phase 3 trial of MSC-NTF, 33% versus 28% were responders at 28 weeks (P=.45), so the primary endpoint was not met.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "419864f0fa5b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[9].claims[0]",
+   "claim": "The study did not reach statistical significance, though a prespecified subgroup suggests less severe disease retained more function.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "d4fe11bdca5b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[0]",
+   "claim": "Cytoplasmic TDP-43 inclusions are the hallmark pathology of ALS and frontotemporal dementia.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "6952732167e5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[1]",
+   "claim": "TDP-43 pathology drives disease through both loss-of-function and gain-of-function mechanisms.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "c50d462981cd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[5].claims[0]",
+   "claim": "Proteostasis pathways (ubiquitin proteasome system, autophagy-lysosome pathway, heat-shock response, chaperone-mediated autophagy) counter TDP-43 aggregation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "f81fc619a325": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[2]",
+   "claim": "Diagnosis can be challenging because of heterogeneous presentation and overlap with other neurological disorders.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "b0bc62b7a416": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[4].claims[0]",
+   "claim": "In a Japanese phase 3 trial of 130 early-stage patients, ultrahigh-dose methylcobalamin slowed ALSFRS-R decline by 1.97 points over 16 weeks.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "10a85c7e6bf8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[2]",
+   "claim": "ATLAS was designed after biomarker data from the Pre-fALS study showed that rising blood NfL precedes phenoconversion.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "69d88ddfd218": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "population"
+   ],
+   "note": "Source refers to the Pre-fALS study of presymptomatic familial ALS carriers generally; it does not say the NfL finding was in SOD1 carriers specifically.",
+   "suggested_fix": "Say 'in presymptomatic familial ALS mutation carriers (Pre-fALS)'.",
+   "path": "$.research_landscape.biomarkers[6]",
+   "claim": "Elevated blood NfL precedes phenoconversion in presymptomatic SOD1 carriers.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "5130be04dfed": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[3]",
+   "claim": "The Pre-fALS study follows presymptomatic familial ALS carriers.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "a61796c081f8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[3].claims[0]",
+   "claim": "A fixed-dose ciprofloxacin/celecoxib co-formulation was safe in a 15-patient open-label phase 2a study with biomarker changes in exosomal TDP-43 and LC3.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "c54b95c0bc2d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[0]",
+   "claim": "Current management of ALS remains suboptimal from diagnosis to prognosis, and recent advances have largely yet to translate into patient benefit.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "3e402881c78d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[0].claims[0]",
+   "claim": "Most recent advances have yet to translate into patient benefit.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "e8a17a157e01": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Greater CSF SOD1 and plasma NfL reductions vs placebo are stated, but 'confirming target engagement' is an interpretation not in the abstract.",
+   "suggested_fix": "Drop 'confirming target engagement'.",
+   "path": "$.mechanisms[1].claims[1]",
+   "claim": "In the phase 3 VALOR trial, tofersen lowered CSF SOD1 and plasma neurofilament light, confirming target engagement.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "9e15dc83966b": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "n=108 is the whole trial (72+36), but the primary ALSFRS-R analysis (difference 1.2, P=0.97) was in the faster-progression subgroup (60 participants); claim omits this.",
+   "suggested_fix": "Specify 'in the faster-progressing subgroup (primary analysis)'.",
+   "path": "$.current_treatments[2].claims[2]",
+   "claim": "In the phase 3 VALOR trial (n=108) tofersen did not meet its primary ALSFRS-R endpoint at week 28 (difference 1.2 points, P=0.97) despite reducing CSF SOD1 and plasma NfL.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "c8d85a3a192e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[3]",
+   "claim": "At 52 weeks, ALSFRS-R change was -6.0 in the early-start cohort versus -9.5 in the delayed-start cohort (difference 3.5 points).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "bade7b722b69": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[4]",
+   "claim": "Lumbar puncture-related adverse events were common and neurologic serious adverse events occurred in 7% of tofersen recipients.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "bdd8068af2e2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[4]",
+   "claim": "ALS is one of the few neurodegenerative diseases with approved disease-modifying therapies and is considered poised for therapeutic translation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "b578555c47fe": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[5].claims[1]",
+   "claim": "Evidence supports management by a multidisciplinary ALS specialty clinic, with palliative care principles applied throughout.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "e4b626d1b99d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[6].claims[2]",
+   "claim": "Patients with ALS should be supported using the principles of palliative care.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "bb8df8c61155": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[1]",
+   "claim": "Answer ALS generated over 1,000 iPSC lines from ALS and control participants, with motor neurons differentiated from 341 ALS and 92 control participants.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "8b86c544e66f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[2]",
+   "claim": "Despite approved agents, survival and quality of life remain low and new treatments are urgently needed.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "021df49923c9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[6].claims[1]",
+   "claim": "Oxidative stress, proteinopathies, glutamate-related excitotoxicity, microglial activation and neuroinflammation are all proposed contributors.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "0919d552cc46": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[2]",
+   "claim": "By October 2022, FDA-approved ALS agents included riluzole, dextromethorphan/quinidine, edaravone and sodium phenylbutyrate with taurursodiol.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "f8a5dac3e28c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[0]",
+   "claim": "ALS is a rare neurodegenerative disorder affecting upper and lower motor neurons.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "90d7117bb15d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[1]",
+   "claim": "A 2023 systematic review of population-based studies found incidence from 0.26 per 100,000 person-years in Ecuador to 23.46 per 100,000 person-years in Japan.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "dbefc043e916": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[2]",
+   "claim": "The same review reported point prevalence from 1.57 per 100,000 in Iran to 11.80 per 100,000 in the United States, with large gaps in registry coverage worldwide.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "912ad634b519": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "Source says registries are important but not available everywhere; it does not state that several national registries exist.",
+   "suggested_fix": "Drop 'Several national registries exist'.",
+   "path": "$.research_landscape.cohorts_registries[4]",
+   "claim": "Several national registries exist, but registry resources are not available everywhere.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "53ea70ac756c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[0]",
+   "claim": "Tofersen was approved in the USA on 25 April 2023 for adults with ALS with a SOD1 mutation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "00532d7be5d8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[7].claims[0]",
+   "claim": "Skeletal muscle dysfunction might contribute to progressive weakness and to the final demise of neuromuscular junctions and motor neurons.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "47952c9de99a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[8]",
+   "claim": "Evidence of a presymptomatic phase is growing, and presymptomatic disease is not uniformly clinically silent, with mild motor, cognitive or behavioral impairment as a prodromal stage.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "3629261fd119": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[2].claims[0]",
+   "claim": "NfL rises before symptoms and has enabled the first prevention trial in SOD1-ALS.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "e6d100590672": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[3]",
+   "claim": "Inflammation is not only a result of neurodegeneration but also a crucial player in the process.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "70121f304c8a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[7]",
+   "claim": "Disease heterogeneity is large; a multicentre clinic cohort showed an older age of onset and broader diagnostic categories than clinical trial datasets.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "77898a455228": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[3]",
+   "claim": "Only about 40% of people with ALS are eligible for typical clinical trials, limiting generalizability of trial data.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "b77529e1d235": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[0]",
+   "claim": "The ALS Natural History Consortium collected data on 1925 patients across nine clinics, more heterogeneous than the PRO-ACT trial database.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "ed71f0aa1c52": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[0].claims[1]",
+   "claim": "Only about 40% of people with ALS are eligible for typical trials.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "51dabe494641": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[3]",
+   "claim": "In CENTAUR, plasma YKL-40 fell by about 20% and CRP by 30% with active treatment and correlated with ALSFRS-R.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "0b722c64f875": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[5]",
+   "claim": "Fluid biomarkers are under evaluation for diagnosis, prognosis, risk and response.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "49fc350d85dd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[3]",
+   "claim": "A 2024 meta-analysis found slightly slower ALSFRS-R decline with edaravone in RCTs (not statistically significant), and no benefit in observational studies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "daefe22621a5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[0]",
+   "claim": "The 2024 EAN guideline gives recommendations on treatments for common ALS symptoms such as cramps, spasticity, pseudobulbar affect, thick mucus, sialorrhea and pain.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "a0e4a4d6b893": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[1]",
+   "claim": "Evidence was scarce for many research questions in the EAN guideline.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "8aac735a0e03": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[5].claims[2]",
+   "claim": "The EAN guideline covers multidisciplinary care, nutritional and respiratory support, communication aids, psychological support and end-of-life management.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "092a2fbebe43": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[1]",
+   "claim": "The EAN guideline was prepared with ERN EURO-NMD, ENCALS and EUpALS.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "580628417faf": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "73% CSF poly(GP) reduction and the 15-participant randomized phase 2a design are supported; 'clinical efficacy not established' is not stated (trial had biomarker endpoints, abstract is silent on clinical efficacy).",
+   "suggested_fix": "Drop 'with clinical efficacy not established' or say 'biomarker-endpoint trial'.",
+   "path": "$.pipeline[2].claims[1]",
+   "claim": "Apilimod lowered CSF poly(GP) dipeptide repeat protein by 73% in C9orf72 ALS in a 15-participant phase 2a trial, with clinical efficacy not established.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "5ec109470ef9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[4]",
+   "claim": "CSF poly(GP) was reduced 73% by apilimod in C9orf72 ALS, a target-engagement biomarker.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "ac1e0c14d593": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[6].claims[0]",
+   "claim": "The Miami Framework integrates phenotype and biology across ALS, FTD and related disorders, including a presymptomatic stage.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "81e1c4849329": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[6].claims[0]",
+   "claim": "Arimoclomol did not improve efficacy outcomes versus placebo, and a higher dose would likely not have been tolerated.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "bf5227d5568f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[6].claims[1]",
+   "claim": "Adverse events leading to treatment discontinuation occurred in 16% with arimoclomol versus 5% with placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "1cc315bb7207": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[5]",
+   "claim": "ALS and frontotemporal dementia form a clinical continuum with overlapping genetics and pathology.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "de19fc64e962": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[0]",
+   "claim": "ALS is a clinical diagnosis made by exclusion, requiring progressive upper and lower motor neuron signs with spread and an EMG compatible with lower motor neuron loss.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "d16d38422eeb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[3]",
+   "claim": "Cytoplasmic TDP-43 is a hallmark of both ALS and the ALS-FTD continuum.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "271c2cad1a35": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[7]",
+   "claim": "Real-world series report stabilization in subsets of patients; in one multicentre series nine of seventeen patients stabilized or slightly improved, and CSF pleocytosis occurred in 60%, with two cases of motor radiculitis.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "58d6e555a23e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[2]",
+   "claim": "The four most common ALS genes are C9orf72, SOD1, TARDBP and FUS, and some ALS genes are shared with frontotemporal dementia.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "41a7c075370d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[9]",
+   "claim": "Large genetic studies have identified more than 40 genes contributing to ALS susceptibility, with rare variants of variable effect size and common variants of small effect.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "658f90a2783a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[5]",
+   "claim": "Genetic testing access needs to improve because gene-silencing therapies for some subtypes are emerging, but there is no consensus on which genes to test.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "6adf9a9865c5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[5].claims[0]",
+   "claim": "There is no consensus about which genes to test for.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "f342e724b29c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[3]",
+   "claim": "The Gold Coast criteria have similar or greater sensitivity than revised El Escorial and Awaji criteria, particularly for atypical phenotypes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "5c29c8352792": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[8].claims[0]",
+   "claim": "BIIB078 showed no reduction in neurofilament and no benefit on clinical outcomes, and development was discontinued.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "6fda4f4304e2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[5].claims[3]",
+   "claim": "Physical therapy may improve global function in the short term, but confidence is limited by small, flawed studies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "dab0304501e8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[6]",
+   "claim": "More than two-thirds of people with ALS develop dysphagia during the disease, whatever the site of onset.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "54947346b5eb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[2]",
+   "claim": "Sialorrhea and dysphagia require regular assessment and early discussion of high-calorie diets or gastrostomy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "e77aa7db2ba9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[6]",
+   "claim": "Baseline serum neurofilament light chain predicts survival and rate of functional decline, with NfL below 40 pg/mL and above 100 pg/mL corresponding to ALSFRS-R slopes of about 0.5 and 1.5 points per month.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "1add1e2ca2d0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[0]",
+   "claim": "Serum NfL adds prognostic value beyond the ENCALS predictor and should be incorporated into trial analysis plans.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "ef5062d25081": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[1]",
+   "claim": "Adjusting for NfL yields about 25% sample size saving in functional decline models.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "db5eea97cc0a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[1]",
+   "claim": "The multi-centre Phenotype-Genotype-Biomarker study (NCT02327845) defined trial-like patients and validated NfL as a prognostic marker.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "2c2ec789b658": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[4].claims[1]",
+   "claim": "Only blood NfL adds value among prognostic biomarkers tested.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "6ec759f9f331": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[2]",
+   "claim": "Protein misfolding, mitochondrial dysfunction, oxidative stress and axonal transport defects are proposed molecular mechanisms in ALS.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "a0027879baaf": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[0].claims[0]",
+   "claim": "Fasudil, approved for subarachnoid haemorrhage, was well tolerated and safe in a phase 2 trial (ROCK-ALS); efficacy needs larger longer trials.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "8d82f594e604": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[0].claims[1]",
+   "claim": "Preclinical studies showed fasudil attenuates neurodegeneration and modulates neuroinflammation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "2423d60a26d2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[1].claims[0]",
+   "claim": "A genomics-driven repurposing screen identified acamprosate as a potentially repurposable treatment for C9orf72 ALS/FTD and showed neuroprotection in cell models.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "463b9e039813": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[6].claims[1]",
+   "claim": "NIV favors survival over non-NIV management in bulbar-onset ALS, while evidence in other phenotypes is limited.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "2c46abe11173": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[8]",
+   "claim": "A single-centre series of seven patients showed mean serum NfL reductions of 57.9% and apparent stabilization of ALSFRS-R.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "00048751e438": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[1]",
+   "claim": "Tofersen has received FDA and EMA approval for SOD1-related ALS.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "5bf5e0eec5c4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[6]",
+   "claim": "A meta-analysis of two RCTs and observational data found significantly lower ALSFRS-R decline and reduced CSF SOD1 and plasma NfL with tofersen.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "2ef9edb30c40": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[7]",
+   "claim": "GGGGCC repeat expansions in C9orf72 are a common genetic cause of ALS in people of European ancestry and can also cause frontotemporal dementia.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "45635bf0f99f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[0]",
+   "claim": "The C9orf72 repeat is bidirectionally transcribed into repeat RNAs and translated into dipeptide repeat proteins that accumulate in cortex, cerebellum and spinal cord.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "36d27d5756a9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[1]",
+   "claim": "Phosphorylated TDP-43 aggregates are observed in motor cortex and spinal cord of C9orf72 patients at autopsy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "97b7ccd6cded": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[2]",
+   "claim": "The GGGGCC repeat induces a complex interplay of loss-of-function and gain-of-function mechanisms, which may explain why targeting a single mechanism has failed so far.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "30ad4de5c560": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[0]",
+   "claim": "Antisense trials targeting C9orf72 repeat RNA have not been successful.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "794296cb7e98": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[2]",
+   "claim": "Novel strategies aim at the DNA repeat expansion, multiple repeat-derived RNA species or downstream targets of TDP-43 dysfunction.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "d0f9c196de46": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[1].claims[0]",
+   "claim": "ASOs against C9orf72 repeat RNA have not been successful, perhaps because they hit only one gain-of-function mechanism.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "df13fe7213a5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[6].claims[0]",
+   "claim": "Drug repurposing offers an alternative strategy but needs stringent preclinical research and experimental medicine to bridge the translational gap.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "43b08dafd7aa": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[1].claims[0]",
+   "claim": "Verdiperstat was unlikely to alter disease progression in ALS.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "35b7b3e99bb4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[0]",
+   "claim": "Pridopidine did not meet the primary endpoint in the HEALEY ALS Platform Trial (DRR 0.99).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "8cf0630dd326": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[3].claims[0]",
+   "claim": "In a 24-week study, pridopidine did not impact the progression of ALS.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "2754bc62dd16": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[2].claims[0]",
+   "claim": "No benefit of CNM-Au8 on ALS disease progression was observed at 24 weeks.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "28761dfbddc1": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[7].claims[0]",
+   "claim": "The trial failed to demonstrate efficacy of reldesemtiv in slowing functional decline.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "27e87e7d6c21": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[7].claims[1]",
+   "claim": "The data monitoring committee recommended ending the trial because of futility.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "e75b1b1716dd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[0]",
+   "claim": "Single-nucleus RNA sequencing of ALS spinal cord revealed altered glial states converging on RIPK1 and necroptosis pathways.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "e87d051d26a9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[1]",
+   "claim": "Blocking RIPK1 kinase delayed symptom onset and motor impairment in SOD1 G93A mice.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "6eac37fd29dd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[2]",
+   "claim": "iPSC-derived motor neuron, astrocyte and microglia tri-cultures are used to identify RIPK1-related biomarkers.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "0ace8028b648": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[9]",
+   "claim": "Biomarkers underpinned the accelerated approval of therapies for ALS, as surrogate endpoints reasonably likely to predict clinical benefit.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "00db34f753a9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[4].claims[0]",
+   "claim": "Biomarkers underpin accelerated approvals as surrogate endpoints reasonably likely to predict benefit.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "9cd56703ee42": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[3]",
+   "claim": "In the PRECISION-ALS cohort (5842 patients), riluzole-treated patients had a 7-month longer median survival, evident only among fast progressors.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "cd85ecdd6f4a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[2]",
+   "claim": "PRECISION-ALS holds data on more than 5800 patients with riluzole information.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "97200ec67ccf": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "wrong_source",
+    "phase_or_stage"
+   ],
+   "note": "Cited sources (trehalose, DNL343) only support negative results for those two; the other five drugs are not covered by the cited refs, and arimoclomol/reldesemtiv were phase 3, not phase 2/3.",
+   "suggested_fix": "Cite each trial's own source or limit the claim to trehalose and DNL343; fix phase labels.",
+   "path": "$.overview.claims[3]",
+   "claim": "Recent phase 2/3 trials of verdiperstat, CNM-Au8, pridopidine, trehalose, DNL343, arimoclomol and reldesemtiv have all been negative.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "254f8079e745": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[5].claims[1]",
+   "claim": "Trehalose was tested as an autophagy activator and arimoclomol as an HSP70 co-inducer, with neither showing clinical benefit.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "9adf636f4605": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[4].claims[0]",
+   "claim": "Trehalose was well tolerated but there was no evidence of a difference in disease progression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "cd6095a1d420": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[4].claims[1]",
+   "claim": "Premature discontinuations were 12% versus 2% with trehalose versus placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "3e17c70e32da": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[1]",
+   "claim": "HEALEY launched in 2020 at 54 sites; results of the first four regimens were available within about 2 years.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "63aa095a44cf": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "NEALS selecting 54 sites is supported, but the funder list comes from the trehalose regimen paper, not the whole HEALEY platform.",
+   "suggested_fix": "Say the trehalose regimen was funded by these organisations.",
+   "path": "$.research_landscape.consortia_funders[0]",
+   "claim": "The Northeast ALS Consortium (NEALS) selected 54 sites for the HEALEY platform; funders include the ALS Association, Tambourine ALS Collaborative and AMG Charitable Foundation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "a9b2da33657b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[0]",
+   "claim": "TDP-43 and FUS normally regulate RNA metabolism by assembling into transient condensates, but undergo cytoplasmic mislocalization and aggregation in ALS and FTD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "755c4928e3da": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[1]",
+   "claim": "RBP-containing aggregates may propagate through the nervous system in a prion-like manner.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "3f2cd238c559": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[3]",
+   "claim": "A phase 2 proof-of-concept placebo-controlled trial of usnoflast (ZYIL1) in ALS has been published.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "f5a41a0b87de": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[2]",
+   "claim": "Plasma proteomics with machine learning diagnosed ALS with an AUC of 98.3% and detected disease processes years before symptoms.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "cd363534442b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[1]",
+   "claim": "Ongoing early-phase trials target other rare genetic forms of ALS with antisense oligonucleotides.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "75bb5d08b67c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[7].claims[0]",
+   "claim": "ASOs aimed at aberrant splicing in sporadic ALS show promising results in cellular and animal models, focused on alleviating and reversing TDP-43 pathology.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "709bddec89b5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[3].claims[1]",
+   "claim": "TDP-43 splicing ASOs are promising preclinically.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "b880d7c88124": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[1]",
+   "claim": "Tofersen is the first and only approved therapy for adults with SOD1 variants.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "8af0625a2b7b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[6]",
+   "claim": "About 2% of all ALS cases are attributable to a pathogenic SOD1 variant.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "61de23fcee4f": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source supports tofersen being the only approved therapy for SOD1-ALS (about 2% of cases); the conclusion that sporadic and C9orf72 disease have no targeted options is an inference not stated in the cited source.",
+   "suggested_fix": "Cite 40832750 for C9orf72 trial failures or soften to 'only SOD1-ALS has an approved gene-targeted therapy'.",
+   "path": "$.identity.unmet_need[4]",
+   "claim": "Genetic-targeted therapy exists for only a small fraction of patients (SOD1, about 2% of cases), leaving sporadic and C9orf72 disease without targeted options.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "1f74a7f9934d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[5]",
+   "claim": "The final integrated VALOR and open-label extension analysis (up to 3.5 years or more) showed numerically less decline with early start (ALSFRS-R -9.9 vs -13.5 over 148 weeks) and prolonged survival relative to expected natural history.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "62ce3281fbc0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[0]",
+   "claim": "Tofersen is the first and only approved therapy for adults with SOD1-ALS.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "c4891905eeb9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[2].claims[0]",
+   "claim": "In a VHA cohort of 11,003 people with ALS, 18 of 162 drugs were associated with reduced hazard of death, including statins, PDE5 inhibitors and tamsulosin or terazosin.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "9a8f6a042a94": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "Source only states this retrospective EHR study was funded by CDMRP/US DoD; calling it 'pre-competitive funding' is not in the source.",
+   "suggested_fix": "Say 'this EHR repurposing study was funded by CDMRP, US DoD'.",
+   "path": "$.research_landscape.consortia_funders[2]",
+   "claim": "Pre-competitive funding includes the US Department of Defense CDMRP.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "990ce2888712": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[0]",
+   "claim": "In the PARADIGM phase 2b trial, PrimeC was well tolerated and the 6-month ALSFRS-R difference was not significant (2.23 points, P=.12).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "9bc11680c35d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[0]",
+   "claim": "As of 2026, three disease-modifying drugs are FDA-approved for ALS: riluzole, edaravone and tofersen (SOD1 only), with riluzole and edaravone slowing progression by up to 2 to 4 months.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "b9a420faa9f2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[2]",
+   "claim": "Despite approved therapies, ALS is progressive and fatal with mean survival of 3 to 5 years after diagnosis.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "8c680480c240": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[7]",
+   "claim": "In the United States ALS affects approximately 25,000 individuals.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "45b74857c378": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[0]",
+   "claim": "About 85% of people with ALS have sporadic disease and about 15% have familial ALS.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "72786da72411": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[1]",
+   "claim": "More than 60 genes have been associated with ALS, most of them autosomal dominant.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "40d37a243c76": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[3]",
+   "claim": "C9orf72 variants account for about 40% of familial ALS and SOD1 variants for about 20% of familial ALS.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "be199a5291ee": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[0]",
+   "claim": "ALS presents as progressive painless weakness that starts in one body region and spreads; limb onset (about 65%), bulbar onset (20-25%) and axial onset (5-10%) are the main patterns.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "a39780435bff": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[1]",
+   "claim": "Death typically results from respiratory muscle weakness, and patients survive a mean of 3 to 5 years after diagnosis.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "5ea4f84ebf2e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[1]",
+   "claim": "Diagnosis is based on clinical features and may be supported by electromyography.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "8afc1d0f6974": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source says riluzole and edaravone slow progression 'by up to 2 to 4 months'; claim says 'by only about 2 to 4 months', dropping 'up to'.",
+   "suggested_fix": "Use 'by up to 2 to 4 months'.",
+   "path": "$.identity.unmet_need[1]",
+   "claim": "No curative therapy exists; riluzole and edaravone slow progression by only about 2 to 4 months.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "aa0d51090b75": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[5].claims[0]",
+   "claim": "Specialized multidisciplinary teams are associated with improved survival (4-7 months) and quality of life.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "968b25af3452": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[4]",
+   "claim": "An individual-participant meta-analysis of 3007 people found Gold Coast criteria sensitivity of 0.96 versus 0.87 for El Escorial, with specificity imprecise (0.68 versus 0.73).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "9ba8d4fbcfa3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[2]",
+   "claim": "The RIPK1 inhibitor SAR443820 showed no clinical benefit in the HIMALAYA phase 2 trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "18732ebd9984": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[10].claims[0]",
+   "claim": "The ALSFRS-R change was -6.73 with SAR443820 versus -6.32 with placebo, with no significant difference.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "520672f0fc6c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[10].claims[1]",
+   "claim": "Higher incidence of treatment discontinuations occurred with SAR443820 (14% vs 5%).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "3ec42ec167d0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[5].claims[0]",
+   "claim": "200 mg/day DNL343 did not show evidence of slowing disease progression despite proof of mechanism in a prior phase 1B trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "fc0f45b50119": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "Source says glutamate 'may be involved' in pathogenesis and that riluzole is an antiglutamate agent; it does not say riluzole was the first approved drug or that glutamate excitotoxicity motivated it.",
+   "suggested_fix": "Drop 'the first approved drug' or cite a source for it.",
+   "path": "$.mechanisms[6].claims[0]",
+   "claim": "Glutamate excitotoxicity was proposed in the pathogenesis of ALS, motivating the first approved drug, riluzole.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "03a47a25e410": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[0]",
+   "claim": "In the 1994 placebo-controlled trial of 155 outpatients, 1-year survival was 74% with riluzole versus 58% with placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "4adee11c11ab": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[1]",
+   "claim": "The trial concluded riluzole appears to slow ALS progression and may improve survival in bulbar-onset disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:18Z"
+  },
+  "0892403ed8ad": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[3]",
+   "claim": "MND-SMART, sponsored by the University of Edinburgh, is an adaptive multi-arm phase 2/3 trial with a planned enrollment of 1150.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "795b38669ed4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[3]",
+   "claim": "The phase 3 PHOENIX trial (NCT05021536) enrolled 664 participants with ALSFRS-R slope as primary endpoint.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "2a300107d25f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[6].claims[1]",
+   "claim": "A phase 3b trial, ENDURANCE, of NurOwn in early symptomatic ALS is registered.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "e11c304431bc": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[0]",
+   "claim": "SOD1 G93A mice recapitulate key ALS features.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "956ef054745d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[3].claims[0]",
+   "claim": "Targeting aggregation may be too late in disease development to have substantial therapeutic benefit; earlier events such as mislocalization merit focus.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "1617822e56c8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[8]",
+   "claim": "An estimated majority of SOD1 and C9orf72 ALS cases may be found among those with sporadic ALS (no reported family history), so classification of familial ALS based on reported family history does not capture the full picture of ALS of genetic origin.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "c19304567e67": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[6].claims[0]",
+   "claim": "In a phase 3 trial of MSC-NTF, 33% versus 28% were responders at 28 weeks (P=.45), so the primary endpoint was not met.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "218c943923ce": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[6]",
+   "claim": "In presymptomatic familial ALS mutation carriers (Pre-fALS study), elevated blood NfL precedes phenoconversion to clinically manifest disease.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "296ce35b803c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[1]",
+   "claim": "In the phase 3 VALOR trial, tofersen led to greater reductions in CSF SOD1 and plasma neurofilament light chains than placebo.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "73f66c651c68": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[2]",
+   "claim": "In the phase 3 VALOR trial (n=108), tofersen did not meet its primary ALSFRS-R endpoint at week 28 in the faster-progression subgroup (primary analysis; difference 1.2 points, P=0.97) despite reducing CSF SOD1 and plasma NfL.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "a924f0d412fc": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[4]",
+   "claim": "Registries are an important tool to quantify disease burden, but such resources are not available everywhere.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "18aa7a47199d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[1]",
+   "claim": "Apilimod lowered CSF poly(GP) dipeptide repeat protein by 73% in C9orf72 ALS in a 15-participant randomized phase 2a trial with biomarker endpoints.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "bdc436d33781": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[3]",
+   "claim": "Recent HEALEY platform trials of trehalose and DNL343 did not show evidence of slowing ALS disease progression compared with placebo.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "b74db58d263c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[0]",
+   "claim": "The Northeast ALS Consortium (NEALS) selected 54 sites for the HEALEY platform; the trehalose regimen was funded by organisations including the ALS Association, Tambourine ALS Collaborative and AMG Charitable Foundation.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "4d885018064b": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source says tofersen is the first and only approved therapy for adults with a SOD1 variant and that ~2% of cases are SOD1; it does not state that no other genetic form has an approved gene-targeted therapy.",
+   "suggested_fix": "Rewrite: 'Tofersen is described (2026) as the first and only approved therapy for ALS in adults with a SOD1 variant (about 2% of ALS cases).'",
+   "path": "$.identity.unmet_need[4]",
+   "claim": "Only SOD1-ALS (about 2% of cases) has an approved gene-targeted therapy.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "466418b17f8c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[2]",
+   "claim": "A retrospective EHR repurposing study was funded by the Congressionally Directed Medical Research Programs, US Department of Defense.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "0886563f491d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[1]",
+   "claim": "No curative therapy exists; riluzole and edaravone slow progression by up to 2 to 4 months.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "a297ef98b536": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[6].claims[0]",
+   "claim": "Glutamate may be involved in the pathogenesis of ALS, and riluzole is an antiglutamate agent.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  }
+ },
+ "updated_at": "2026-11-30T09:50:28Z"
+}

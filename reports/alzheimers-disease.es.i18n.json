@@ -1,0 +1,23 @@
+{
+ "id": "alzheimers-disease",
+ "lang": "es",
+ "checked_at": "2026-11-30T09:50:38Z",
+ "strings": 452,
+ "translated": 452,
+ "stale": 0,
+ "coverage": 1.0,
+ "issues": {
+  "$.identity.genetics[6].text": [
+   "tokens missing: APOE4-driven"
+  ],
+  "$.pipeline[10].claims[1].text": [
+   "tokens missing: APOE4-driven"
+  ],
+  "$.failures[0].lesson": [
+   "tokens missing: e4-linked"
+  ],
+  "$.research_landscape.models[1].text": [
+   "tokens missing: APOE4-related"
+  ]
+ }
+}

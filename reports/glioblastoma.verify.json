@@ -1,0 +1,1168 @@
+{
+  "id": "glioblastoma",
+  "checked_at": "2026-11-30T09:51:14Z",
+  "passed": true,
+  "summary": {
+    "pmid_ok": 187,
+    "pmid_bad_quote": 0,
+    "pmid_not_found": 0,
+    "nct_ok": 24,
+    "nct_not_found": 0,
+    "nct_bad_quote": 0,
+    "url_unverified": 0,
+    "numbers_missing": 4,
+    "numbers_outside_quote": 39,
+    "trial_inconsistent": 0,
+    "papers_retracted": 0,
+    "papers_concern": 0,
+    "review_supported": 189,
+    "review_partial": 0,
+    "review_unsupported": 0,
+    "review_contradicted": 0,
+    "review_pending": 0,
+    "claims": 189,
+    "verified_claims": 189,
+    "verified_ratio": 1.0,
+    "trials_listed": 40,
+    "pmids": 73,
+    "levels": {
+      "0": 0,
+      "1": 0,
+      "2": 4,
+      "3": 0,
+      "4": 185,
+      "5": 0
+    },
+    "links_ok": 4,
+    "links_dead": 0,
+    "links_unchecked": 1
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "path": "$.current_treatments[6].claims[1]",
+      "msg": "numbers not found in cited sources: 0825"
+    },
+    {
+      "path": "$.failures[0].claims[1]",
+      "msg": "numbers not found in cited sources: 0825"
+    },
+    {
+      "path": "$.research_landscape.biomarkers[0]",
+      "msg": "numbers not found in cited sources: 14"
+    },
+    {
+      "path": "$.research_landscape.consortia_funders[3]",
+      "msg": "numbers not found in cited sources: 0825"
+    }
+  ],
+  "claim_levels": {
+    "$.overview.claims[0]": {
+      "h": "377150b5cddd",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:2021"
+      ]
+    },
+    "$.overview.claims[1]": {
+      "h": "2d866440a881",
+      "level": 4,
+      "flags": []
+    },
+    "$.overview.claims[2]": {
+      "h": "013c6950884c",
+      "level": 4,
+      "flags": []
+    },
+    "$.overview.claims[3]": {
+      "h": "eca049d81f46",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:2025"
+      ]
+    },
+    "$.identity.epidemiology[0]": {
+      "h": "10401241079e",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.epidemiology[1]": {
+      "h": "6b1c122feabc",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.epidemiology[2]": {
+      "h": "1af6e58c2c8e",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:100000,2016"
+      ]
+    },
+    "$.identity.epidemiology[3]": {
+      "h": "e5dffe47914a",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.epidemiology[4]": {
+      "h": "b2b48c32ea39",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[0]": {
+      "h": "b8f84b3e1f51",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[1]": {
+      "h": "befe41c6df99",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[2]": {
+      "h": "b6ea671baed2",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[3]": {
+      "h": "5b01a444c65e",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[4]": {
+      "h": "c4f0cbe1435e",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[5]": {
+      "h": "9d5bce0d8bc8",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.clinical_course[0]": {
+      "h": "a4718f89301d",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.clinical_course[1]": {
+      "h": "1f76722f20ec",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.clinical_course[2]": {
+      "h": "8e5fd6973769",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.clinical_course[3]": {
+      "h": "ec4b80c7e7c0",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.clinical_course[4]": {
+      "h": "4324361595df",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.clinical_course[5]": {
+      "h": "e3a685c9b9a1",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:2005,2016,27534"
+      ]
+    },
+    "$.identity.clinical_course[6]": {
+      "h": "55e571b260bc",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.diagnosis[0]": {
+      "h": "cc6bab7cfa5d",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.diagnosis[1]": {
+      "h": "075fde9af3b3",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:2021"
+      ]
+    },
+    "$.identity.diagnosis[2]": {
+      "h": "54d47a88d6d5",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.diagnosis[3]": {
+      "h": "52af4da5d2b0",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.diagnosis[4]": {
+      "h": "024a9e8e792c",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.diagnosis[5]": {
+      "h": "7245da51afde",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.unmet_need[0]": {
+      "h": "5ecba2281229",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.unmet_need[1]": {
+      "h": "a29284789e68",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:15"
+      ]
+    },
+    "$.identity.unmet_need[2]": {
+      "h": "75fb8853c389",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.unmet_need[3]": {
+      "h": "3e487fa45515",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:14,15,2005,2016"
+      ]
+    },
+    "$.identity.unmet_need[4]": {
+      "h": "4dd6b45a5a5b",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[0].claims[0]": {
+      "h": "11b5db62c857",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[0].claims[1]": {
+      "h": "4776fabc3cee",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[0].claims[2]": {
+      "h": "931d8910bb7b",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[0].claims[3]": {
+      "h": "2a180a5b2b57",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[1].claims[0]": {
+      "h": "88379240fce4",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[1].claims[1]": {
+      "h": "7bd4522d2a29",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[1].claims[2]": {
+      "h": "2406861f182d",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[2].claims[0]": {
+      "h": "19c6fa8fdc1f",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[2].claims[1]": {
+      "h": "b0a14966fad8",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:121,59"
+      ]
+    },
+    "$.mechanisms[2].claims[2]": {
+      "h": "21789c35fc71",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[2].claims[3]": {
+      "h": "702d33a9de70",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[3].claims[0]": {
+      "h": "3847c4f6d59b",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[3].claims[1]": {
+      "h": "827566232257",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[3].claims[2]": {
+      "h": "8ea867132e8b",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[4].claims[0]": {
+      "h": "5ef439e7e7cc",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[4].claims[1]": {
+      "h": "53fe37d565aa",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[4].claims[2]": {
+      "h": "9e1c4658e61f",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[4].claims[3]": {
+      "h": "4448d46bd296",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[4].claims[4]": {
+      "h": "4996fa3604bb",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[5].claims[0]": {
+      "h": "6458f19f9437",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[5].claims[1]": {
+      "h": "e35166fa8213",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[5].claims[2]": {
+      "h": "0b9f9799a00f",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[6].claims[0]": {
+      "h": "3a04c311e9b1",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[6].claims[1]": {
+      "h": "057e38ec1997",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[6].claims[2]": {
+      "h": "2fed4ca76314",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[7].claims[0]": {
+      "h": "e98f797e8b76",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[7].claims[1]": {
+      "h": "b3e2a2840ebf",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[7].claims[2]": {
+      "h": "bdadf5b476ce",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[0].claims[0]": {
+      "h": "b9f3d42b7bcf",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[0].claims[1]": {
+      "h": "39018c4205f8",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:1008,744"
+      ]
+    },
+    "$.current_treatments[0].claims[2]": {
+      "h": "4d54cd63825f",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[1].claims[0]": {
+      "h": "19312f92c42d",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:60"
+      ]
+    },
+    "$.current_treatments[1].claims[1]": {
+      "h": "22b43dffff4f",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[1].claims[2]": {
+      "h": "a1884259e863",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:1.9,5,9.8"
+      ]
+    },
+    "$.current_treatments[1].claims[3]": {
+      "h": "34ed59f27101",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[1].claims[4]": {
+      "h": "1f932d0ab558",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[2].claims[0]": {
+      "h": "3ae96a8231b1",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:695"
+      ]
+    },
+    "$.current_treatments[2].claims[1]": {
+      "h": "3dd28e51029d",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[2].claims[2]": {
+      "h": "918d8141c636",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[2].claims[3]": {
+      "h": "e8558184935d",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[2].claims[4]": {
+      "h": "b34d0ac623db",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:1430"
+      ]
+    },
+    "$.current_treatments[2].claims[5]": {
+      "h": "ced5d041b1d5",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:14,15,2016"
+      ]
+    },
+    "$.current_treatments[2].claims[6]": {
+      "h": "8e4ae48175d7",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[3].claims[0]": {
+      "h": "8251ed79683e",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:60"
+      ]
+    },
+    "$.current_treatments[3].claims[1]": {
+      "h": "9aa830cabbb3",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:6.8,9.7"
+      ]
+    },
+    "$.current_treatments[3].claims[2]": {
+      "h": "9649ffef5cfc",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[4].claims[0]": {
+      "h": "d96a9a68fba6",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[4].claims[1]": {
+      "h": "2fee2067fb51",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[4].claims[2]": {
+      "h": "f6d4f2f78744",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:26101"
+      ]
+    },
+    "$.current_treatments[4].claims[3]": {
+      "h": "200873305dcf",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[5].claims[0]": {
+      "h": "c21aa96d5738",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[5].claims[1]": {
+      "h": "5734d553c077",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[5].claims[2]": {
+      "h": "27f42b051a63",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[6].claims[0]": {
+      "h": "5a11a95a0fc4",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[6].claims[1]": {
+      "h": "f455ba16f3a0",
+      "level": 2,
+      "flags": [
+        "numbers_missing:0825"
+      ]
+    },
+    "$.current_treatments[6].claims[2]": {
+      "h": "9c401e21e44c",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[0].claims[0]": {
+      "h": "71bfc0de4305",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[0].claims[1]": {
+      "h": "232ab7f3c89f",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[1].claims[0]": {
+      "h": "4db04ff49925",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[1].claims[1]": {
+      "h": "5faa0077e58f",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:2250"
+      ]
+    },
+    "$.pipeline[1].claims[2]": {
+      "h": "71e29d31b7cb",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[2].claims[0]": {
+      "h": "a201d0c4cfca",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[2].claims[1]": {
+      "h": "1875f4d893cf",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[2].claims[2]": {
+      "h": "2e9355cb92d2",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[2].claims[3]": {
+      "h": "20e225879dd1",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[2].claims[4]": {
+      "h": "7bda41fe4b27",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[3].claims[0]": {
+      "h": "965c3443b5c2",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[3].claims[1]": {
+      "h": "562e8451bf3c",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:65"
+      ]
+    },
+    "$.pipeline[3].claims[2]": {
+      "h": "980182a425e4",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:13"
+      ]
+    },
+    "$.pipeline[3].claims[3]": {
+      "h": "95e9cfa48331",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[3].claims[4]": {
+      "h": "3567fd4f812f",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[4].claims[0]": {
+      "h": "61a1ce826792",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:19"
+      ]
+    },
+    "$.pipeline[4].claims[1]": {
+      "h": "b61d0d47e4b3",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[4].claims[2]": {
+      "h": "860455a54e2c",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:10.4,49"
+      ]
+    },
+    "$.pipeline[4].claims[3]": {
+      "h": "6182b9f0b0c7",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[5].claims[0]": {
+      "h": "f01e9adcc939",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:35"
+      ]
+    },
+    "$.pipeline[5].claims[1]": {
+      "h": "ac9a00064a1f",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:19.5"
+      ]
+    },
+    "$.pipeline[5].claims[2]": {
+      "h": "a6e1d63fc588",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[6].claims[0]": {
+      "h": "54814d2d85a4",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[6].claims[1]": {
+      "h": "ad8bb88ecd46",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[6].claims[2]": {
+      "h": "0179644c9b45",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[6].claims[3]": {
+      "h": "f814ac66bcf7",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[7].claims[0]": {
+      "h": "c10dafb1514a",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[7].claims[1]": {
+      "h": "195ef176adaf",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[7].claims[2]": {
+      "h": "e2e7c022bdf0",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[7].claims[3]": {
+      "h": "7c9fe5d12e40",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[7].claims[4]": {
+      "h": "d5ef047e3113",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[8].claims[0]": {
+      "h": "1d4a64e2a7ec",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[8].claims[1]": {
+      "h": "7d847f71de66",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[8].claims[2]": {
+      "h": "52dcbf995cfb",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[8].claims[3]": {
+      "h": "107b6c19b9f8",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[9].claims[0]": {
+      "h": "f7082c5cd173",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[9].claims[1]": {
+      "h": "a803f44b0c22",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[9].claims[2]": {
+      "h": "68b9f55db0cb",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[0].claims[0]": {
+      "h": "ba63d897f537",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[0].claims[1]": {
+      "h": "933730deeb5c",
+      "level": 2,
+      "flags": [
+        "numbers_missing:0825"
+      ]
+    },
+    "$.failures[1].claims[0]": {
+      "h": "d69ff57c2ad5",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:0.65,0.95"
+      ]
+    },
+    "$.failures[1].claims[1]": {
+      "h": "aff6f4d31d12",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[2].claims[0]": {
+      "h": "b651ab1e202d",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[2].claims[1]": {
+      "h": "afc75f72e168",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[2].claims[2]": {
+      "h": "514ada289f3b",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:716"
+      ]
+    },
+    "$.failures[3].claims[0]": {
+      "h": "501278bc21a4",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:745"
+      ]
+    },
+    "$.failures[3].claims[1]": {
+      "h": "86853102507d",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[3].claims[2]": {
+      "h": "4bf26af49560",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:73"
+      ]
+    },
+    "$.failures[4].claims[0]": {
+      "h": "8a05043fc337",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:639"
+      ]
+    },
+    "$.failures[4].claims[1]": {
+      "h": "06737a8f2433",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[5].claims[0]": {
+      "h": "07e429ee2577",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:749"
+      ]
+    },
+    "$.failures[6].claims[0]": {
+      "h": "23d6b6f05969",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:447"
+      ]
+    },
+    "$.failures[6].claims[1]": {
+      "h": "55a76c029175",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:24,48"
+      ]
+    },
+    "$.failures[7].claims[0]": {
+      "h": "4a63c0e7d2fb",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:256"
+      ]
+    },
+    "$.failures[7].claims[1]": {
+      "h": "1bdb9e4e89f6",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[8].claims[0]": {
+      "h": "40e26e60061f",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:119"
+      ]
+    },
+    "$.failures[8].claims[1]": {
+      "h": "32d61a269837",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[8].claims[2]": {
+      "h": "3beec53d3dfd",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[9].claims[0]": {
+      "h": "4f7142e69e51",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:204"
+      ]
+    },
+    "$.failures[10].claims[0]": {
+      "h": "379ffd8be34b",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[11].claims[0]": {
+      "h": "1da4f5ccd543",
+      "level": 4,
+      "flags": []
+    },
+    "$.repurposing[0].claims[0]": {
+      "h": "40e976bd81cc",
+      "level": 4,
+      "flags": []
+    },
+    "$.repurposing[0].claims[1]": {
+      "h": "23f4eda17f65",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:85"
+      ]
+    },
+    "$.repurposing[0].claims[2]": {
+      "h": "d17d3412e3c0",
+      "level": 4,
+      "flags": []
+    },
+    "$.repurposing[1].claims[0]": {
+      "h": "9a84443b2c1c",
+      "level": 4,
+      "flags": []
+    },
+    "$.repurposing[1].claims[1]": {
+      "h": "1ccbde4e65f4",
+      "level": 4,
+      "flags": []
+    },
+    "$.repurposing[2].claims[0]": {
+      "h": "60e93187f425",
+      "level": 4,
+      "flags": []
+    },
+    "$.repurposing[2].claims[1]": {
+      "h": "2a7d9e922aee",
+      "level": 4,
+      "flags": []
+    },
+    "$.repurposing[3].claims[0]": {
+      "h": "051b43fef8ca",
+      "level": 4,
+      "flags": []
+    },
+    "$.repurposing[3].claims[1]": {
+      "h": "700e35328b66",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.biomarkers[0]": {
+      "h": "f1f888fa1b63",
+      "level": 2,
+      "flags": [
+        "numbers_missing:14"
+      ]
+    },
+    "$.research_landscape.biomarkers[1]": {
+      "h": "a89192574ea7",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.biomarkers[2]": {
+      "h": "a339c760fc37",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.biomarkers[3]": {
+      "h": "d3f5f3db9ce8",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.biomarkers[4]": {
+      "h": "a47548f38e03",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.biomarkers[5]": {
+      "h": "afb7f394bc68",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.models[0]": {
+      "h": "29425e9ad707",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.models[1]": {
+      "h": "6f5c7de56ba6",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.models[2]": {
+      "h": "97fcb3781152",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.models[3]": {
+      "h": "55b1004a70b6",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.cohorts_registries[0]": {
+      "h": "242f28215dfd",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.cohorts_registries[1]": {
+      "h": "edbea8848f1c",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.cohorts_registries[2]": {
+      "h": "3d676664f670",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:7"
+      ]
+    },
+    "$.research_landscape.cohorts_registries[3]": {
+      "h": "bf290c0ac12b",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:2250"
+      ]
+    },
+    "$.research_landscape.cohorts_registries[4]": {
+      "h": "d032ee601ed4",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.consortia_funders[0]": {
+      "h": "4700afbc4fe3",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.consortia_funders[1]": {
+      "h": "2ef6e34be1b4",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.consortia_funders[2]": {
+      "h": "adeb3b234b4f",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.consortia_funders[3]": {
+      "h": "4d353a28e0d9",
+      "level": 2,
+      "flags": [
+        "numbers_missing:0825"
+      ]
+    },
+    "$.open_questions[0].claims[0]": {
+      "h": "3ecd85249984",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[0].claims[1]": {
+      "h": "89b019ce3246",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[1].claims[0]": {
+      "h": "5d75525c563c",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[2].claims[0]": {
+      "h": "e0abd6e03534",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[3].claims[0]": {
+      "h": "6ca1e0e92c6e",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[3].claims[1]": {
+      "h": "3e3b768e4412",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[4].claims[0]": {
+      "h": "0afa3842fc3f",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[5].claims[0]": {
+      "h": "f4ef615c65b0",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:75"
+      ]
+    },
+    "$.open_questions[6].claims[0]": {
+      "h": "6b1fff336c8a",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[6].claims[1]": {
+      "h": "7ca133c97c61",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[7].claims[0]": {
+      "h": "042f999a1e38",
+      "level": 4,
+      "flags": []
+    }
+  },
+  "codes": {
+    "orpha": {
+      "value": "360",
+      "status": "verified",
+      "note": "Orphanet: Glioblastoma"
+    },
+    "mondo": {
+      "value": "MONDO:0018177",
+      "status": "verified",
+      "note": "MONDO: glioblastoma"
+    },
+    "icd11": {
+      "value": "2A00.00",
+      "status": "verified",
+      "note": "listed by Orphanet"
+    }
+  },
+  "approvals": [
+    {
+      "path": "$.current_treatments[1]",
+      "treatment": "Radiotherapy with concomitant and adjuvant temozolomide (Stupp protocol)",
+      "year": 2005,
+      "status": "verified",
+      "note": "Drugs@FDA has an approval in 2005 (temozolomide first approved 1999)"
+    },
+    {
+      "path": "$.current_treatments[2]",
+      "treatment": "Tumor Treating Fields (TTFields, Optune)",
+      "year": 2015,
+      "status": "unchecked",
+      "note": "not in Drugs@FDA (device, CBER biologic, or class name)"
+    },
+    {
+      "path": "$.current_treatments[5]",
+      "treatment": "Bevacizumab (recurrent disease)",
+      "year": 2009,
+      "status": "verified",
+      "note": "Drugs@FDA has an approval in 2009 (Bevacizumab first approved 2004)"
+    }
+  ],
+  "links": {
+    "https://braintumor.org": "ok",
+    "https://theibta.org": "ok",
+    "https://www.abta.org": "ok",
+    "https://www.hirntumorhilfe.de": "ok",
+    "https://www.thebraintumourcharity.org": "unreachable"
+  },
+  "flagged_papers": {
+    "35849035": [
+      "erratum"
+    ],
+    "40011944": [
+      "erratum"
+    ],
+    "34932099": [
+      "erratum"
+    ],
+    "29260225": [
+      "erratum"
+    ],
+    "38454126": [
+      "erratum"
+    ],
+    "35864254": [
+      "erratum"
+    ],
+    "37188783": [
+      "erratum"
+    ],
+    "39480453": [
+      "erratum"
+    ],
+    "41980234": [
+      "erratum"
+    ]
+  }
+}

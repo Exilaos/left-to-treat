@@ -1,0 +1,2053 @@
+{
+ "id": "parkinsons-disease",
+ "verdicts": {
+  "4a9b0f154e70": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[9].claims[3]",
+   "claim": "A phase 3 trial of ND0612 versus oral levodopa/carbidopa in patients with motor fluctuations is registered.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "a92af7d9f078": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "The record does not name the study 'LUMA'; other facts (phase 2b, 650, early-stage PD, COMPLETED) match.",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[2]",
+   "claim": "The phase 2 LUMA study of BIIB122 (650 participants, early-stage PD) is registered as completed.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "4e55dce32ea6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[2]",
+   "claim": "A UK phase 3 trial of ambroxol to slow progression of Parkinson disease (330 participants) is recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "d55e6872dff0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[1].claims[1]",
+   "claim": "A phase 3 trial of licensed ambroxol to slow PD progression is recruiting in the UK.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "f15968d718f0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[3]",
+   "claim": "A Dutch phase 2/3 trial of ambroxol in early PD is registered (80 participants).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "98faddaa1e1e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[9].claims[2]",
+   "claim": "A phase 3 trial of CVN424 in PD with motor complications is active, not recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "3850fa5bb998": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[3]",
+   "claim": "A sham-surgery-controlled, double-blind phase 3 trial of bemdaneprocel (about 102 adults) is recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "83c587d95778": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[7].claims[1]",
+   "claim": "A 550-participant phase 2/3 trial of BHV-8000 in early Parkinson's disease is recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "9b25c3e03b7e": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "The record does not name the trial 'PARAISO'; phase 3, recruiting, 900 participants match.",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[2]",
+   "claim": "The phase 3 PARAISO trial of prasinezumab is recruiting (about 900 participants).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "c43f8da0f567": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[0]",
+   "claim": "The Edmond J. Safra ACT-PD multi-arm multi-stage phase 3 platform trial (about 1200 participants) is recruiting, with telmisartan and terazosin arms.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "4dc0f95fca64": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[2].claims[0]",
+   "claim": "Telmisartan and terazosin are arms of the recruiting phase 3 ACT-PD platform trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "5e96bc78c2da": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[3]",
+   "claim": "The Edmond J. Safra ACT-PD platform trial is run from University College London.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "e0577ff99347": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[10].claims[0]",
+   "claim": "A 36-month open-label long-term safety study of buntanetap in PD is recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "2d60aad8a1f0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[3].claims[0]",
+   "claim": "A phase 4 trial of metformin in PD (safety and efficacy) is registered as not yet recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "267ac714edb4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[1]",
+   "claim": "Braak staging describes pathology beginning in the dorsal motor nucleus of the vagus and olfactory nucleus and ascending through the brainstem to cortex.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "004e0abe25b3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[1]",
+   "claim": "MDS clinical criteria retain motor parkinsonism, defined as bradykinesia plus rest tremor or rigidity, as the core feature.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "3a93c7f484a8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[2]",
+   "claim": "The MDS criteria define two certainty levels, clinically established PD (maximizing specificity) and probable PD, using exclusion criteria, red flags and supportive criteria.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "c873618d5a3b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[2]",
+   "claim": "T cells from PD patients recognize alpha-synuclein peptides.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "2f7e3df13f7a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[0]",
+   "claim": "Global Burden of Disease estimates showed that the number of people with Parkinson's disease more than doubled between 1990 and 2016, due to ageing and possibly other factors.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "d493990a39bc": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[1]",
+   "claim": "Between 1990 and 2016, age-standardised prevalence of Parkinson's disease also rose, so the increase was not solely due to population ageing.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "efa631b0fa29": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[2]",
+   "claim": "The MDS research criteria for prodromal PD provide an evidence-based framework, including a web-based risk calculator, to estimate the probability of prodromal disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "acad1a57feb6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[2]",
+   "claim": "A brain-first versus body-first (PNS-first) hypothesis divides PD into subtypes, the latter tightly associated with prodromal REM sleep behavior disorder.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "7ddabc283bd0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[5].claims[1]",
+   "claim": "Hypothesis: initial pathological alpha-synuclein aggregates originate in the enteric or peripheral nervous system and invade the CNS via retrograde vagal transport, but not all patients fit this model.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "7ef42f485938": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[4]",
+   "claim": "Mutations in more than 20 genes have been associated with Parkinson's disease, most of them highly penetrant and often causing early-onset or atypical symptoms.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "82c058cd5ac5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[3]",
+   "claim": "Genetic risk variants lie near known PD genes and lysosomal-related genes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "4644cb853033": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[2]",
+   "claim": "A European-ancestry GWAS meta-analysis identified 90 independent genome-wide significant risk signals.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "26606d7bd6ac": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[1]",
+   "claim": "GWAS meta-analyses were funded by the US National Institute on Aging, The Michael J Fox Foundation and The Parkinson's Foundation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "be7287b2d9ee": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[0]",
+   "claim": "Open-label ambroxol reached the CSF, increased CSF GCase protein and was well tolerated in patients with and without GBA1 mutations.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "73752e9b8e68": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[5].claims[0]",
+   "claim": "Long-term treatment with immediate-release isradipine did not slow clinical progression of early PD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "4db3936fa09e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[5].claims[1]",
+   "claim": "The isradipine dose may have been insufficient to engage the target calcium channels.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "9d14d99965c1": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[0]",
+   "claim": "As of 2021 reviews, no therapy can slow down or arrest the progression of Parkinson's disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "66798d4a7a87": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[7]",
+   "claim": "Having a relative with Parkinson's disease or tremor, constipation, and being a non-smoker each at least double the risk of Parkinson's disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "ebe8022b2300": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[0]",
+   "claim": "In most populations, 3-5% of Parkinson's disease is explained by known Parkinson's disease genes (monogenic disease).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "451ee3b2133b": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Abstract says '90 genetic risk variants'; the word 'common' is not in the source.",
+   "suggested_fix": "Drop 'common'.",
+   "path": "$.identity.genetics[1]",
+   "claim": "About 90 common risk variants collectively explain 16-36% of the heritable risk of non-monogenic Parkinson's disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "86f9ab3faaf3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[0]",
+   "claim": "Clinically manifest Parkinson's disease is preceded by a potentially long prodromal period.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "57bce8cf7b01": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[1]",
+   "claim": "The clinical presentation is multifaceted and includes many non-motor symptoms in addition to the motor syndrome.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "63c7b9b95e95": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source only says prognostic counselling is guided by awareness of disease subtypes; it does not state that phenotype and progression differ between patients.",
+   "suggested_fix": "Say only that prognostic counselling is guided by awareness of disease subtypes.",
+   "path": "$.identity.clinical_course[7]",
+   "claim": "Phenotype and progression differ between patients; prognostic counselling is guided by awareness of disease subtypes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "c331e7e27455": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[0]",
+   "claim": "The diagnosis of Parkinson's disease is clinically based; ancillary testing is reserved for atypical presentations.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "359b0774a013": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[0]",
+   "claim": "No therapy can currently slow down or arrest the progression of Parkinson's disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "51486a66fb43": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[0]",
+   "claim": "Levodopa is the most common medication used as first-line therapy for Parkinson's disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "06fd0c4ac5fd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[2]",
+   "claim": "There is no reason to postpone symptomatic treatment in people developing disability due to PD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "2e75c5e00726": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[7].claims[2]",
+   "claim": "Optimal management starts at diagnosis and requires a multidisciplinary team with a growing repertoire of non-pharmacological interventions.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "72933b3f8c8c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[4].claims[0]",
+   "claim": "Presently, establishment of prodromal symptoms has no clinical implications other than symptom suppression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "34c39d1f0e35": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[5]",
+   "claim": "Parkinson's disease is the second most common neurodegenerative disorder, affecting more than 1% of people aged 65 years and older.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "26745820273e": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Abstract does not call cognitive impairment a 'major unmet need'; it says ChEI is the only high-level evidence-based treatment and that identifying disease-modifying therapies is a challenge.",
+   "suggested_fix": "Remove 'major unmet need' framing.",
+   "path": "$.identity.unmet_need[5]",
+   "claim": "Cognitive impairment is a major unmet need: cholinesterase inhibition is the only high-level evidence-based treatment, and disease-modifying therapies are lacking.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "82b845c3ae9b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[6].claims[3]",
+   "claim": "Cholinesterase inhibition is the only high-level evidence-based treatment for PD-associated cognitive impairment.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "fbec9fe3fdd0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[0].claims[0]",
+   "claim": "Diabetes mellitus and insulin resistance increase the possibility of developing PD and may influence progression, opening a door to repurposing antidiabetic medications.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "0e3c06ee36a6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[6].claims[1]",
+   "claim": "Cholinergic system changes correlate with motor and non-motor features that are refractory to dopaminergic therapy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "e210456242f7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[1]",
+   "claim": "Oral nicotinamide riboside raised cerebral NAD levels in a phase 1 trial and nominated NAD replenishment as a potential neuroprotective therapy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "00c2cf46a9a7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[2]",
+   "claim": "Nicotinamide riboside raised brain NAD levels and reduced inflammatory cytokines in a 30-person phase 1 trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "eb892c1a4aee": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[7].claims[0]",
+   "claim": "NR increased cerebral NAD levels and was nominated as a potential neuroprotective therapy needing larger trials.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "d28220a758ef": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[1]",
+   "claim": "Neurohistological and neuroimaging studies support ongoing neuroinflammation in PD, with altered immune markers in blood and CSF.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "f6789148d552": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[5]",
+   "claim": "LRRK2 mutations are the most common genetic risk factors for Parkinson's disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "b037d3b7fc92": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[0]",
+   "claim": "Increased LRRK2 kinase activity is thought to impair lysosomal function and may contribute to PD pathogenesis.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "33372db7a59a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[1]",
+   "claim": "DNL201 inhibited LRRK2 and engaged lysosomal biomarkers with CSF penetration in phase 1 and 1b studies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "9362a690f198": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[0]",
+   "claim": "DBS is an established safe neurosurgical symptomatic therapy for eligible patients with advanced disease in whom medical treatment fails or who have severe dyskinesias.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "b7c664f6e91c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[1]",
+   "claim": "STN DBS can treat tremor, akinesia, rigidity and dyskinesias and allows reduction of medication doses, making it the preferred target.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "0d57eac34b84": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[2]",
+   "claim": "With disease progression, non-dopaminergic axial features become less responsive to DBS, and dysarthria is the most common side effect.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "c09426964642": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[0].claims[0]",
+   "claim": "SPARK enrolled 357 participants and was stopped for lack of efficacy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "7a8b46e90cbc": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[0].claims[1]",
+   "claim": "Effects on clinical and DaT-SPECT measures of progression did not differ from placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "f39d83abadfd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[6]",
+   "claim": "Dopamine transporter imaging, used as a secondary endpoint in antibody trials, showed no difference with active treatment.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "edade09d4d7e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[1].claims[0]",
+   "claim": "PASADENA found no meaningful effect on global or imaging measures of progression and infusion reactions occurred.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "89fc19c702e4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[7]",
+   "claim": "The GPNMB risk locus links to alpha-synuclein biology: GPNMB interacts with alpha-synuclein, and loss of GPNMB prevented neuronal uptake of alpha-synuclein fibrils in cell models.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "1efe69a65e95": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[4]",
+   "claim": "GPNMB is elevated in PD plasma and associates with disease severity.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "33018901b6e0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[1]",
+   "claim": "Levodopa is the most effective symptomatic therapy, but patients with advanced disease develop motor fluctuations with chronic oral therapy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "5061b1f3c2bd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[0]",
+   "claim": "In a phase 3 trial, subcutaneous foslevodopa-foscarbidopa increased on time without troublesome dyskinesia by about 1.75 hours and reduced off time by about 1.79 hours versus oral levodopa-carbidopa.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "3f3f6c962f86": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[1]",
+   "claim": "Infusion site events were common and 22% of foslevodopa-foscarbidopa participants discontinued for adverse events in the phase 3 trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "3fefcc5eb5ef": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[0]",
+   "claim": "Iron content is increased in the substantia nigra of people with PD and may contribute to pathophysiology.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "d28696640151": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[6].claims[0]",
+   "claim": "Deferiprone was associated with worse scores in measures of parkinsonism than placebo over 36 weeks.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "65f84f530981": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[6].claims[1]",
+   "claim": "Serious adverse events with deferiprone included agranulocytosis and neutropenia.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "ec486a222560": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[7].claims[0]",
+   "claim": "A Cochrane network meta-analysis found beneficial effects on motor signs and quality of life for most types of physical exercise in PD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "523bf5afab66": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[7].claims[1]",
+   "claim": "The review found little evidence of differences between exercise types.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "a2212b81b916": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[0]",
+   "claim": "BIIB122 achieved substantial peripheral LRRK2 kinase inhibition and modulation of lysosomal pathways with evidence of CNS target inhibition at well-tolerated doses.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "fe60dd3816a3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[5]",
+   "claim": "In the PPMI cohort, the CSF alpha-synuclein seed amplification assay classified people with PD with high sensitivity and specificity and detected prodromal individuals.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "88b8d7604dc5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[6]",
+   "claim": "Seed amplification positivity is lower in LRRK2 Parkinson's disease and in sporadic disease without olfactory deficit.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "b11f43dd7b73": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "number"
+   ],
+   "note": "Source: 8% of non-manifesting carriers were SAA-positive, whereas 86% of prodromal (RBD/hyposmia) participants were positive; the claim wording lumps prodromal and carriers at 8%.",
+   "suggested_fix": "State 8% for non-manifesting carriers and 86% for prodromal participants.",
+   "path": "$.research_landscape.biomarkers[0]",
+   "claim": "Alpha-synuclein seed amplification assay in CSF: 87.7% sensitivity and 96.3% specificity in PPMI, with lower positivity in LRRK2 PD and prodromal and non-manifesting carriers positive in 8%.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "7f6059ed8194": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[0]",
+   "claim": "The Parkinson's Progression Markers Initiative (PPMI) is a multicentre international observational cohort (33 sites) with healthy controls, prodromal and genetic carriers.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "2301644d30e0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[0]",
+   "claim": "PPMI is funded by the Michael J Fox Foundation for Parkinson's Research and numerous industry partners.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "6ced2ebb9e27": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[1].claims[1]",
+   "claim": "SAA positivity is lower in LRRK2 Parkinson's disease and in sporadic PD without olfactory deficit.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "5748a428e9aa": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[5].claims[0]",
+   "claim": "PD-like gut dysbiosis, including depletion of butyrate-producing bacteria, is already present in REM sleep behavior disorder and in first-degree relatives.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "7af8c4bff0f4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[3]",
+   "claim": "Levodopa dose equivalency formulae were updated by consensus in 2023 to compare regimens across studies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "17bc727845f5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[0]",
+   "claim": "Rescue of mitochondrial function is considered a promising neuroprotective strategy for PD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "3dd3e3dd1c3b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[1]",
+   "claim": "High-dose UDCA was safe and improved midbrain ATP hydrolysis markers in a 30-person phase 2 study, but MDS-UPDRS III showed no difference.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "be3a4dcdcbf0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[6].claims[0]",
+   "claim": "UDCA has shown considerable promise as a mitochondrial rescue agent across preclinical models of PD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "ce500bbdc42f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[0].claims[1]",
+   "claim": "Incretin receptor targeting is considered one of the most promising strategies for repurposing agents in AD/PD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "7690ac5740c9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[3].claims[1]",
+   "claim": "Reviews link antidiabetic agents to PD treatment repurposing.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "8ac1b79848f4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[5]",
+   "claim": "In rodents, needle trauma killed most grafted dopamine neurons and co-transplanted Treg cells improved graft survival.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "18f8ee45f07e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[6]",
+   "claim": "GBA1 variants are among the most common genetic risk factors for Parkinson's disease and are associated with faster disease progression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "88dd3de56bbe": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[2].claims[0]",
+   "claim": "Venglustat had a satisfactory safety profile but no beneficial treatment effect versus placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "c2413e049af7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[2].claims[1]",
+   "claim": "The authors concluded that glucosylceramide synthase inhibition might not be a viable approach in GBA1-PD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "86bd9aabc1e5": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Abstract says the CSF-to-synaptic-cleft gradient of target engagement is a key driver of efficacy, but for aggregated aSyn it predicts high synaptic-cleft engagement (80-99%); only monomeric aSyn engagement is low (1-2%). The 'explains failure' framing for anti-synuclein antibodies is stronger than the source.",
+   "suggested_fix": "Specify low engagement of monomeric aSyn and that the model is a simulation.",
+   "path": "$.pipeline[0].claims[5]",
+   "claim": "A quantitative systems pharmacology model suggests low synaptic cleft target engagement may help explain clinical failure of anti-synuclein antibodies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "7012526664a6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[3]",
+   "claim": "LRRK2 inhibitors and the antisense oligonucleotide BIIB094 were safe in single and multiple ascending dose studies, with approval, if positive, expected to introduce personalized medicine.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "81a0a047734f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[4].claims[0]",
+   "claim": "NLY01 at 2.5 and 5.0 mg did not differ from placebo on MDS-UPDRS parts II and III.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "a96d767da0e8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[6].claims[2]",
+   "claim": "In a pimavanserin discontinuation trial subgroup, risk of psychosis relapse was lower with pimavanserin than placebo in PD dementia.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "b3aee348ddeb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[3]",
+   "claim": "A multi-ancestry GWAS meta-analysis (49,049 cases) identified 12 potentially novel loci, extending discovery beyond European ancestry.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "f17056553f06": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[4]",
+   "claim": "Prevalence has risen internationally beyond what demographic change alone explains, and the disease is more common in older people and men.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "8013a393b0fd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[4].claims[1]",
+   "claim": "Multipronged prevention strategies, including primary, secondary and tertiary prevention, are required.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "c3b9ff816320": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[1]",
+   "claim": "As of 2024, there were no disease-modifying treatments for Parkinson's disease, although the biological basis for rational neuroprotective therapies is considered solid.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "6a9b4e4685c1": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[0]",
+   "claim": "Abnormal aggregation of alpha-synuclein and spreading of pathology between gut, brainstem and higher brain regions probably underlie development and progression of PD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "5d7ac201649f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[2]",
+   "claim": "Abnormal mitochondrial, lysosomal and endosomal function occur in both monogenic and sporadic PD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "a92c587df733": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[2]",
+   "claim": "Mitochondrial dysfunction is observed in monogenic and sporadic PD, suggesting multiple potential treatment approaches.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "82a5e6a14863": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[0]",
+   "claim": "Maladaptive immune and inflammatory responses, possibly triggered in the gut, may accelerate the pathogenesis of PD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "0914bd2d08e8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[2]",
+   "claim": "Dopamine replacement therapy remains a core component of treatment, with motor fluctuations and dyskinesias often requiring medical and surgical approaches.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "e091d98b0ee7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[5]",
+   "claim": "Gait and balance difficulties, cognitive impairment and dementia, and speech and swallowing impairments are the most disabling refractory symptoms.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "3f9751260551": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "This source only says disease-modifying therapies are urgently needed to prevent refractory symptoms; it does not state that no treatment slows progression or call current symptomatic therapy effective.",
+   "suggested_fix": "Cite a source stating no therapy slows progression, or drop the first clause.",
+   "path": "$.identity.unmet_need[0]",
+   "claim": "Despite effective symptomatic therapy, no treatment slows progression; disease-modifying therapies are urgently needed to prevent refractory gait, cognitive and speech problems.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "399861a3f080": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[6].claims[4]",
+   "claim": "Non-motor symptoms can have a major impact on quality of life and require careful multidisciplinary management.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "785a743da601": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[4]",
+   "claim": "Neuronal alpha-synuclein disease has been proposed as a biological redefinition of Parkinson's disease and dementia with Lewy bodies, for research use.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "d8dc6d7ff4f5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[4]",
+   "claim": "The neuronal alpha-synuclein disease integrated staging system (NSD-ISS) stages disease by biological anchors and functional impairment and is intended for research use only.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "adffa9ec0593": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[3]",
+   "claim": "Seed amplification assays detect misfolded alpha-synuclein in CSF, supporting a biological definition of the disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "c8c74445dfb9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[1].claims[0]",
+   "claim": "A biological definition and staging system is proposed as essential to enable interventional trials at early disease stages.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "bdf3e07f825d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[3]",
+   "claim": "A biological SynNeurGe classification combines alpha-synuclein pathology (S), neurodegeneration (N), genetic variants (G) and clinical features (C), proposed for research only.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "031bacb34ba1": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement",
+    "other"
+   ],
+   "note": "Source says clozapine 'may' substantially reduce psychotic symptoms (hedge dropped), and says pimavanserin, not quetiapine, could be an alternative (i.e. to clozapine); claim says pimavanserin is an alternative to quetiapine.",
+   "suggested_fix": "Write 'clozapine may substantially reduce psychotic symptoms with minimal abnormal movement; pimavanserin, not quetiapine, could be an alternative'.",
+   "path": "$.current_treatments[6].claims[1]",
+   "claim": "A network meta-analysis found clozapine substantially reduced PD psychosis with minimal worsening of movement, with pimavanserin as an alternative to quetiapine.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "d96f570496e0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[3]",
+   "claim": "Lu AF82422 was safe in a randomized phase 1 trial and showed central target engagement in PD at the highest dose.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "a5dbbe65ef82": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[6].claims[0]",
+   "claim": "Pimavanserin is approved for delusions and hallucinations associated with Parkinson disease psychosis.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "bde5b0c246a1": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[0]",
+   "claim": "In the LIXIPARK phase 2 trial, lixisenatide produced less progression of motor disability than placebo at 12 months but with gastrointestinal side effects.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "9bdf8f63971d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[0].claims[2]",
+   "claim": "A phase 2 lixisenatide trial reported less motor disability progression than placebo at 12 months.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "07a5f80b7d8e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[4]",
+   "claim": "The LIXIPARK trial was funded by the French Ministry of Health and others.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "e1d7ba7d6706": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[0].claims[1]",
+   "claim": "Longer and larger trials are needed to determine lixisenatide's effects and safety.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "33868eb629db": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[1]",
+   "claim": "A 2024 review frames GLP-1 receptor agonists as a new treatment avenue in PD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "4907bb922990": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "Source says prasinezumab-treated individuals showed slower progression on MDS-UPDRS III in PASADENA; it does not label that finding as arising from exploratory analyses (the exploratory analysis concerns subgroups).",
+   "suggested_fix": "Drop 'in exploratory analyses' or attribute it to secondary/post hoc analysis.",
+   "path": "$.pipeline[0].claims[0]",
+   "claim": "Prasinezumab binds aggregated alpha-synuclein; PASADENA phase 2 missed its primary endpoint, with slower progression on MDS-UPDRS part III in exploratory analyses.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "6d006c3ec914": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[1].claims[1]",
+   "claim": "In exploratory analyses the effect on motor progression was greater in rapidly progressing subgroups; post hoc results need validation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "09c3ec47f01b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[2].claims[0]",
+   "claim": "In exploratory analyses prasinezumab's benefit was greater in rapidly progressing subgroups, which needs validation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "46a8287b396e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[4]",
+   "claim": "Intranasal ANGE-S003 neural stem cells were feasible and generally safe in an open-label phase 1 study, with the authors calling for a randomized phase 2.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "9842589c360c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[5].claims[1]",
+   "claim": "A larger randomised controlled phase 2 trial is warranted for intranasal neural stem cells.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "542d7bea5745": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[1]",
+   "claim": "Mendelian randomization in UK Biobank supports a causal effect of higher iron deposition in specific subcortical regions on PD risk.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "02121ef153b3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[6]",
+   "claim": "Reviewed risk factors include pesticide exposure, traumatic brain injury and air pollution; potential protective factors include physical activity and tobacco use, some of which may reflect reverse causation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "708b50e4eaee": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[2]",
+   "claim": "A blood plasma proteomic panel of eight proteins classified 79% of pre-motor RBD individuals up to 7 years before motor onset.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "83dbf79e6a81": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[0]",
+   "claim": "UB-312 induced anti-alpha-synuclein antibodies in serum and CSF in a randomized phase 1 trial, with a reduction of seeds in CSF in a subset of treated patients (exploratory).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "cdb9b1c92db9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[5]",
+   "claim": "New imaging approaches and fluid biomarkers (seed amplification, extracellular vesicles) are being considered within biological staging systems.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "c71f4fbfed99": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[3].claims[1]",
+   "claim": "Biomarkers are needed for accurate diagnosis, patient stratification and monitoring progression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "39e41cab1cfb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[1]",
+   "claim": "Common PD models include neurotoxin (MPTP, 6-OHDA, rotenone, paraquat), pharmacological and genetic (alpha-synuclein, LRRK2, DJ-1, PINK1, Parkin) models.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "4924e7683dee": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[2]",
+   "claim": "Only a limited number of disease-modifying treatments transition to phase 3; of 136 active phase 1-3 drug trials in January 2024, 44% were disease-modifying.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "1f89db2b658a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[0].claims[0]",
+   "claim": "Only a limited number of disease-modifying treatments transition to phase 3.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "94bcfac60ee2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[3]",
+   "claim": "A meta-analysis of 32 studies estimated a pooled dementia incidence of about 4.45 per 100 person-years in Parkinson's disease, a 3.25-fold relative risk versus controls.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "a82a591466d0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[4]",
+   "claim": "Exidavnemab, a high-affinity anti-aggregated alpha-synuclein antibody, was generally well tolerated in phase 1 single-ascending-dose studies in healthy volunteers.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "d7a9c2476101": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[4]",
+   "claim": "Two prospective cohorts suggested dementia in PD occurs less often or later than the older estimate of up to 80%, with 10-year probabilities between about 9% and 27% depending on the cohort.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "c5edb86eb253": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[1]",
+   "claim": "PPMI and a long-standing University of Pennsylvania cohort have been used to estimate dementia risk in PD over time.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "e56d4e79b6df": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[3]",
+   "claim": "PPMI data served as an external comparator arm for the PASADENA open-label extension.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "59b9b9996ef3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[3]",
+   "claim": "Parkinson's disease is described as the fastest growing neurological disorder globally.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "53a253868c58": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[6]",
+   "claim": "Levodopa-resistant symptoms and treatment-related complications emerge with progression, posing substantial management challenges.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "9a9db4aff838": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[3]",
+   "claim": "The path to disease modification is impeded by multifaceted pathophysiology and diverse underlying mechanisms.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "b192ba86eca2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[4]",
+   "claim": "Sensitive biomarkers and robust end points are needed to evaluate disease-modifying treatments.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "04b7ee503d8d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[3].claims[0]",
+   "claim": "Disease-modification efforts rely on robust end points, technology and reliable biomarkers for early diagnosis and monitoring progression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "1788d17daf18": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[1]",
+   "claim": "In patient-derived GBA1 midbrain organoids, retention of mutant glucocerebrosidase and increased glucosylceramide were determinants of alpha-synuclein aggregation into Lewy body-like inclusions.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "5c608f9c0baf": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[2]",
+   "claim": "Patient-derived GBA1 iPSC midbrain organoids reproduce dopamine neuron loss and Lewy-like pathology.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "640909a6991c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[1]",
+   "claim": "Reviewed vaccines and antibodies against alpha-synuclein face variable efficacy and trial discontinuations.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "6c15b9a85168": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[2]",
+   "claim": "In a 24-week randomized trial, opicapone as adjunct to levodopa improved motor severity in patients without motor complications versus placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "316188fdce47": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[2]",
+   "claim": "The 2025 UK exenatide phase 3 trial found no evidence to support exenatide as disease-modifying treatment.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "f3fb77023b28": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[3].claims[0]",
+   "claim": "At 96 weeks MDS-UPDRS III off-medication scores worsened by 5.7 points with exenatide and 4.5 points with placebo (p=0.47).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "9aa344709991": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[2]",
+   "claim": "The UK exenatide phase 3 trial was funded by NIHR and Cure Parkinson's.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "f638aa0b453a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[6].claims[0]",
+   "claim": "Studies of agents with better target engagement or in specific subgroups are needed to establish any support for GLP-1 receptor agonists.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "2a05f12b4cb5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[6].claims[2]",
+   "claim": "The SKY and EMBARK phase 2 studies also did not show benefit overall, with worsening in treatment-naive EMBARK participants.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "67e858097344": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[3]",
+   "claim": "UK Biobank plasma proteomics identified 38 PD-related proteins and showed lipid metabolism dysfunction 15 years before PD onset.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "887fb2a37e7f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[2]",
+   "claim": "UK Biobank (51,804 participants with plasma proteomics) enables incident PD biomarker and genetic studies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "fb43090d450a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[2]",
+   "claim": "A Global Burden of Disease 2021 modelling study projected about 25.2 million people living with Parkinson's disease worldwide in 2050.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "bace46bba36e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[3]",
+   "claim": "In that projection, population ageing was the main driver of the growth in cases from 2021 to 2050.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "774daf24fdbc": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[0]",
+   "claim": "The 2025 MDS evidence-based review of motor fluctuations rated levodopa extended release, pramipexole, ropinirole, rotigotine, opicapone, safinamide and bilateral STN DBS as efficacious.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "5639afd02759": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[1]",
+   "claim": "The same review rated entacapone, rasagiline, istradefylline, amantadine extended release and others as likely efficacious for motor fluctuations.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "83902334e98e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[3]",
+   "claim": "The 2025 review included 102 randomized studies of treatments for motor fluctuations.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "98c9025c32cf": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[3]",
+   "claim": "Continuous intestinal levodopa infusion, continuous subcutaneous levodopa and continuous subcutaneous apomorphine were rated likely efficacious for motor fluctuations.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "aebafefdc034": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[1]",
+   "claim": "Many trials targeting alpha-synuclein have given disappointing results despite positive preclinical findings.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "b88fa79e4e31": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[1]",
+   "claim": "An overview of PD disease-modifying trials as of 2025 reported disappointing results so far for alpha-synuclein-targeting approaches.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "8a5b59864959": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source reports disappointing alpha-synuclein trial results despite positive preclinical findings; it does not say this raises questions about how well models predict efficacy.",
+   "suggested_fix": "Remove 'raising questions about how well models predict efficacy'.",
+   "path": "$.research_landscape.models[3]",
+   "claim": "Alpha-synuclein-targeting trials have given disappointing clinical results despite positive preclinical findings, raising questions about how well models predict efficacy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "8842dd2362ea": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[2].claims[1]",
+   "claim": "Results from precision trials targeting GBA and LRRK2 are expected in the next few years.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "cdce9bd2c074": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[2]",
+   "claim": "Foslevodopa/foscarbidopa is approved for motor fluctuations in advanced PD (Produodopa in the EU; Vyalev in the USA, Canada and Japan).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "ccb12b6030e8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[6].claims[0]",
+   "claim": "PD is caused by the loss of dopamine neurons, causing motor symptoms.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "403da733fb49": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[0]",
+   "claim": "In a Kyoto phase I/II trial, seven patients received allogeneic iPS cell-derived dopaminergic progenitors; grafts survived, produced dopamine and did not form tumours.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "3b7e52bf1627": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[1]",
+   "claim": "In the bemdaneprocel phase I trial (12 patients), the product met safety objectives and putaminal 18F-DOPA uptake increased at 18 months, with no graft-induced dyskinesias.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "b21bbb04b3b4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[5].claims[0]",
+   "claim": "The bemdaneprocel phase I data support future definitive clinical studies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "a84034c303fc": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[5].claims[0]",
+   "claim": "Epalrestat showed potent antiparkinsonian activity in PD cell and mouse models via KEAP1/Nrf2 activation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "125c14fc6668": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[6].claims[0]",
+   "claim": "A phase 1b trial of higher-dose intraputaminal AAV2-GDNF in 11 participants showed good tolerability and numerical stability or improvement at 18 months (open-label, single arm).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "193baafadcad": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source says SAA kinetic measures 'might aid' diagnostic differentiation of PD from PSP with Lewy body co-pathology; the claim states they 'differentiated' without that hedge (cognitive-decline prediction is supported).",
+   "suggested_fix": "Say 'might aid differentiation of PD from PSP with Lewy co-pathology'.",
+   "path": "$.research_landscape.biomarkers[1]",
+   "claim": "SAA kinetic measures predicted cognitive decline and differentiated PD from PSP with Lewy co-pathology in cohort analyses.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "8cd235b06726": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[1]",
+   "claim": "In a phase 2 trial in PD dementia, ambroxol was safe and engaged its target but cognitive effects were not confirmed.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "c4768fac82dd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[7].claims[0]",
+   "claim": "There was no evidence of differences between groups on primary or secondary outcomes, despite increased GCase levels.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "1dc7e4672215": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[1].claims[0]",
+   "claim": "Ambroxol is a chaperone for beta-glucocerebrosidase, and raising beta-glucocerebrosidase levels lowers alpha-synuclein in cell and animal studies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "df7a9fb97d5e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[7]",
+   "claim": "Existing alpha-synuclein biomarker assays remain restricted to research settings because of variable sensitivity and specificity and limited validation data.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "2b7d6682acae": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[5].claims[0]",
+   "claim": "Several randomised trials have shown safety and symptomatic efficacy of focused ultrasound ablation, particularly for essential tremor or Parkinson's disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "d783e72cec6b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[5].claims[1]",
+   "claim": "Low-intensity focused ultrasound, with transient blood-brain barrier opening and neuromodulation, is being explored for neurodegenerative diseases.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "278e7bb924f4": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Abstract reports reduced systemic inflammatory markers and reduced neuroinflammation 'including IL-1 beta' in 10 PD subjects (open-label, 28 days); it does not explicitly say the IL-1 beta reduction was measured in CSF.",
+   "suggested_fix": "Say 'reduced systemic inflammatory markers and IL-1 beta (neuroinflammation marker)'.",
+   "path": "$.pipeline[7].claims[0]",
+   "claim": "NT-0796, a CNS-penetrant NLRP3 inhibitor, reduced systemic inflammatory markers and CSF IL-1 beta over 28 days in a small phase 1b study in PD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "3f711ccb0d1d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[0]",
+   "claim": "Alpha-synuclein preformed fibril injections in mice recapitulate pathological processes observed in human PD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "e13a7d616587": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[4].claims[0]",
+   "claim": "Sitagliptin alleviated alpha-synuclein deposition in gut and brain in a mouse model.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "33c29c2a6f91": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[2]",
+   "claim": "A phase 1/2a trial of hESC-derived A9 dopamine progenitors in 12 patients found no graft-related adverse events and improved off-medication motor scores.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "840c34c8cdde": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[8]",
+   "claim": "As of 2026, no validated biomarker-based diagnostic framework for Parkinson disease exists.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "fdcc26261b9a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[9].claims[1]",
+   "claim": "In TEMPO-3, tavapadon adjunctive to levodopa increased good on time by 1.10 hours versus placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "b90431bfdc04": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[1]",
+   "claim": "In PADOVA (phase 2b, n=586), the primary endpoint was not met, but exploratory evidence suggested clinical activity supporting the ongoing phase 3 PARAISO trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "4c2da2e836c8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[1].claims[2]",
+   "claim": "PADOVA missed its primary endpoint (HR 0.84, p=0.066).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "74fc868f3298": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[6].claims[1]",
+   "claim": "A phase 1 trial of dual-target TH/AADC gene therapy (BBM-P002) in 10 participants achieved its primary safety outcome.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "f1f16bb541c8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[3].claims[1]",
+   "claim": "The Lancet published an Expression of Concern for the exenatide phase 3 paper in 2026 (content of the concern not available in the PubMed record).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "99ed8744512b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[9].claims[0]",
+   "claim": "In the TEMPO-2 phase 3 trial, tavapadon significantly improved MDS-UPDRS parts II+III versus placebo in early PD, with more discontinuations for adverse events.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:58Z"
+  },
+  "64cca69ee6c7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[2]",
+   "claim": "The phase 2b study NCT05348785 of BIIB122 (650 participants, early-stage PD) is registered as completed.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "7b3af7e4d3d9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[2]",
+   "claim": "A phase 3 study (NCT07174310) of intravenous prasinezumab in early-stage Parkinson's disease is recruiting (about 900 participants).",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "e8c16519f5ec": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[1]",
+   "claim": "About 90 genetic risk variants collectively explain 16-36% of the heritable risk of non-monogenic Parkinson's disease.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "fe65df99945a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[7]",
+   "claim": "Prognostic counselling is guided by awareness of disease subtypes.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "70cde4e66b50": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[5]",
+   "claim": "In Parkinson's disease cognitive impairment, cholinesterase inhibition is the only high-level evidence-based treatment available, and identifying disease-modifying therapies is a challenge.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "5d2543ba287a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[0]",
+   "claim": "Alpha-synuclein seed amplification assay in CSF: 87.7% sensitivity and 96.3% specificity in PPMI, with lower positivity in LRRK2 PD; 86% of prodromal participants and 8% of non-manifesting carriers were positive.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "7d3794684a35": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[5]",
+   "claim": "A quantitative systems pharmacology simulation suggests that monomeric alpha-synuclein engagement in the synaptic cleft is low (1-2%), whereas engagement of aggregated alpha-synuclein is predicted to be high.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "b4153cadb136": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[0]",
+   "claim": "Disease-modifying therapies are urgently needed to prevent the development of the most disabling refractory symptoms (gait, cognitive and speech problems).",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "abafc85f6810": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[6].claims[1]",
+   "claim": "A network meta-analysis suggested clozapine may substantially reduce psychotic symptoms with minimal abnormal movement; pimavanserin, not quetiapine, could be an alternative.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "fbe930b98b0f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[0]",
+   "claim": "Prasinezumab binds aggregated alpha-synuclein; in the PASADENA phase 2 study the primary endpoint was not met, and prasinezumab-treated individuals showed slower progression on MDS-UPDRS part III.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "d609eefa3e60": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[3]",
+   "claim": "Alpha-synuclein-targeting trials have given disappointing clinical results so far, despite positive preclinical findings.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "5de90832e495": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[1]",
+   "claim": "SAA kinetic measures predicted cognitive decline in Parkinson's disease and might aid differentiation of PD from PSP with Lewy body co-pathology.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "31e52d62954b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[7].claims[0]",
+   "claim": "NT-0796, a CNS-penetrant NLRP3 inhibitor, reduced systemic inflammatory markers and neuroinflammation including IL-1 beta over 28 days in a small open-label phase 1b study in PD.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  }
+ },
+ "updated_at": "2026-11-30T09:50:39Z"
+}

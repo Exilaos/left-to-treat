@@ -1,0 +1,4062 @@
+{
+  "schema_version": "0.1",
+  "id": "glioblastoma",
+  "name": "Glioblastoma, IDH-wildtype",
+  "synonyms": [
+    "Glioblastoma",
+    "Glioblastoma multiforme",
+    "GBM",
+    "Grade 4 astrocytoma (IDH-wildtype; historical)"
+  ],
+  "category": "rare",
+  "therapeutic_area": "Oncology",
+  "last_updated": "2026-11-30",
+  "contributors": [
+    {
+      "agent": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "date": "2026-11-30"
+    }
+  ],
+  "overview": {
+    "summary": "Glioblastoma, IDH-wildtype, is the most common malignant primary brain tumor in adults (about half of malignant primary brain tumors), with a median survival of roughly 15 months despite maximal safe resection, radiotherapy with temozolomide and, in some countries, Tumor Treating Fields. Its biology is dominated by intratumoral heterogeneity and plasticity, an immunosuppressive myeloid-rich microenvironment, MGMT-mediated alkylator resistance and the blood-brain barrier. Randomized phase 3 trials of anti-angiogenic, immune, targeted and cytotoxic add-ons have been uniformly negative since 2005, and population survival has barely changed. Active avenues include CAR-T cells, oncolytic viruses, vaccines, radiotherapy innovation, barrier-opening devices and adaptive platform trials.",
+    "status_line": "As of 2026-11-30: no curative therapy; disease-modifying options are radiotherapy plus temozolomide and TTFields (plus lomustine and bevacizumab at recurrence); 541 active interventional trials are listed on ClinicalTrials.gov and the most advanced avenues are phase 3 trials of device-based, radiotherapy, vaccine and DNA-damage-response strategies.",
+    "claims": [
+      {
+        "text": "Since the 2021 WHO classification, the diagnosis of glioblastoma is restricted to IDH wild-type tumors; IDH-mutant tumors formerly called glioblastoma are now classified as astrocytoma, IDH-mutant, grade 4.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36006639",
+            "quote": "the restriction of the diagnosis of glioblastoma to tumors that are IDH wild type"
+          },
+          {
+            "type": "pmid",
+            "id": "36006639",
+            "quote": "the reclassification of tumors previously diagnosed as IDH-mutated glioblastomas as astrocytomas IDH mutated, grade 4"
+          }
+        ]
+      },
+      {
+        "text": "First-line therapy for glioblastoma is surgery followed by radiation and the alkylating agent temozolomide, and treatment with curative intent is not available.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36809318",
+            "quote": "First-line therapy for glioblastoma is surgery followed by radiation and the alkylating chemotherapeutic agent temozolomide."
+          },
+          {
+            "type": "pmid",
+            "id": "37738997",
+            "quote": "Although treatment with curative intent is not available"
+          }
+        ]
+      },
+      {
+        "text": "Scope note: a phase 3 trial of vorasidenib was run in patients with residual or recurrent grade 2 IDH-mutant glioma, a different population from IDH-wild-type glioblastoma.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37272516",
+            "quote": "Vorasidenib in IDH1- or IDH2-Mutant Low-Grade Glioma."
+          },
+          {
+            "type": "pmid",
+            "id": "37272516",
+            "quote": "patients with residual or recurrent grade 2 IDH-mutant glioma"
+          }
+        ]
+      },
+      {
+        "text": "Scope note: dordaviprone received US accelerated approval in 2025 for diffuse midline glioma with an H3 K27M mutation, a different entity from IDH-wild-type glioblastoma.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41138047",
+            "quote": "accelerated approval in the USA for the treatment of adult and paediatric patients 1 year of age and older with diffuse midline glioma harbouring an H3 K27M mutation"
+          }
+        ]
+      }
+    ]
+  },
+  "identity": {
+    "codes": {
+      "orpha": "360",
+      "omim": null,
+      "icd11": "2A00.00",
+      "mondo": "MONDO:0018177"
+    },
+    "epidemiology": [
+      {
+        "text": "Glioblastoma makes up about half of malignant primary brain tumors in adults.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36809318",
+            "quote": "Approximately 49% of malignant brain tumors are glioblastomas"
+          },
+          {
+            "type": "pmid",
+            "id": "37793125",
+            "quote": "glioblastoma (14.2% of all tumors and 50.9% of all malignant tumors)"
+          }
+        ]
+      },
+      {
+        "text": "The annual incidence of primary malignant brain tumors is approximately 7 per 100,000 people and increases with age; glioblastoma accounts for roughly half of them.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36809318",
+            "quote": "The annual incidence of primary malignant brain tumors is approximately 7 per 100 000 individuals and increases with age."
+          }
+        ]
+      },
+      {
+        "text": "In the United States 2016-2020 CBTRUS data, the age-adjusted incidence of malignant brain and other CNS tumors was 6.94 per 100,000, and glioblastoma was more common in males.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37793125",
+            "quote": "malignant AAAIR=6.94"
+          },
+          {
+            "type": "pmid",
+            "id": "37793125",
+            "quote": "Glioblastomas were more common in males"
+          }
+        ]
+      },
+      {
+        "text": "Malignant primary brain tumors cause more than 15,000 deaths per year in the United States.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36809318",
+            "quote": "Malignant primary brain tumors cause more than 15 000 deaths per year in the United States."
+          }
+        ]
+      },
+      {
+        "text": "The five-year relative survival following diagnosis of a malignant brain and other CNS tumor in US registry data was 35.7%.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37793125",
+            "quote": "The five-year relative survival rate following diagnosis of a malignant brain and other CNS tumor was 35.7%"
+          }
+        ]
+      }
+    ],
+    "genetics": [
+      {
+        "text": "Recurrent alterations in IDH-wild-type glioblastoma include EGFR, PTEN, TP53, TERT and CDKN2A/B.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41465586",
+            "quote": "Mutations and abnormalities in genes such as IDH-wt, EGFR, PTEN, TP53, TERT, and CDKN2A/B are crucial in the pathogenesis of GBM."
+          }
+        ]
+      },
+      {
+        "text": "EGFR amplification, combined gain of chromosome 7 with loss of chromosome 10, and TERT promoter mutation are frequent in adult IDH-wild-type glioblastoma.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "30187121",
+            "quote": "are alterations frequently observed in adult IDH-wild-type (IDHwt) glioblastoma (GBM)"
+          }
+        ]
+      },
+      {
+        "text": "About half of newly diagnosed glioblastomas carry EGFR gene amplification.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35849035",
+            "quote": "Approximately 50% of newly diagnosed glioblastomas (GBMs) harbor epidermal growth factor receptor gene amplification (EGFR-amp)."
+          }
+        ]
+      },
+      {
+        "text": "MGMT promoter methylation, found in 45% of assessable tumors in the EORTC-NCIC trial, is an independent favorable prognostic factor.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "15758010",
+            "quote": "The MGMT promoter was methylated in 45 percent of 206 assessable cases."
+          },
+          {
+            "type": "pmid",
+            "id": "15758010",
+            "quote": "MGMT promoter methylation was an independent favorable prognostic factor"
+          }
+        ]
+      },
+      {
+        "text": "In a meta-analysis, MGMT methylation and IDH1 mutation were associated with better overall survival, whereas EGFR amplification or overexpression showed no significant prognostic association.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36012105",
+            "quote": "MGMT promoter methylation and IDH1 mutation are significantly associated with better OS in GBM patients. No significant associations were found between EGFR amplification or overexpression with OS."
+          }
+        ]
+      },
+      {
+        "text": "Dysregulated signaling in glioblastoma involves PI3K/AKT/mTOR, Wnt, NF-kB and TGF-beta pathways.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40011944",
+            "quote": "including PI3K/AKT/mTOR, Wnt, NF-κB, and TGF-β"
+          }
+        ]
+      }
+    ],
+    "clinical_course": [
+      {
+        "text": "Common presenting features of malignant brain tumors are headache (50%), seizures (20-50%), neurocognitive impairment (30-40%) and focal neurologic deficits (10-40%).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36809318",
+            "quote": "Symptoms of malignant brain tumors include headache (50%), seizures (20%-50%), neurocognitive impairment (30%-40%), and focal neurologic deficits (10%-40%)."
+          }
+        ]
+      },
+      {
+        "text": "In the landmark EORTC-NCIC trial, median survival was 14.6 months with radiotherapy plus temozolomide and 12.1 months with radiotherapy alone.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "15758009",
+            "quote": "the median survival was 14.6 months with radiotherapy plus temozolomide and 12.1 months with radiotherapy alone"
+          }
+        ]
+      },
+      {
+        "text": "Five-year survival with radiotherapy plus temozolomide was 9.8% versus 1.9% with radiotherapy alone, so long-term survival is uncommon even with the standard regimen.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36809318",
+            "quote": "5-year survival, 9.8% vs 1.9%"
+          }
+        ]
+      },
+      {
+        "text": "Recent reviews give a median overall survival of approximately 15 months, and recurrence is almost inevitable after multimodal therapy.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40011944",
+            "quote": "the median overall survival remains approximately 15 months"
+          },
+          {
+            "type": "pmid",
+            "id": "41465586",
+            "quote": "recurrence is almost inevitable"
+          }
+        ]
+      },
+      {
+        "text": "Most patients with glioblastoma die from progressive disease.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36809318",
+            "quote": "Most patients die from progressive disease."
+          }
+        ]
+      },
+      {
+        "text": "Population-based SEER data on 27,534 patients show a median overall survival of 15 months for those diagnosed in 2016-2020, only one month longer than in the 2005-2015 period.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40455099",
+            "quote": "GBM diagnosis in the post-TTFs period was associated with a median OS of 15 months"
+          },
+          {
+            "type": "pmid",
+            "id": "40455099",
+            "quote": "This population-based cohort demonstrated minimal change in survival"
+          }
+        ]
+      },
+      {
+        "text": "Pseudoprogression and radionecrosis can mimic true tumor progression on MRI after treatment, complicating response assessment.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40720688",
+            "quote": "pseudoprogression and radionecrosis can mimic true tumor progression"
+          }
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "text": "Contrast-enhanced MRI is the preferred imaging modality, but diagnosis requires tumor biopsy with histopathological and molecular assessment.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36809318",
+            "quote": "Magnetic resonance imaging before and after a gadolinium-based contrast agent is the preferred imaging modality for evaluating brain tumors."
+          },
+          {
+            "type": "pmid",
+            "id": "36809318",
+            "quote": "Diagnosis requires tumor biopsy with consideration of histopathological and molecular characteristics."
+          }
+        ]
+      },
+      {
+        "text": "The 2021 WHO classification groups adult-type diffuse gliomas into astrocytoma IDH-mutant, oligodendroglioma IDH-mutant and 1p/19q-codeleted, and glioblastoma IDH-wild-type.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36006639",
+            "quote": "consolidated into 3 types: astrocytoma, isocitrate dehydrogenase (IDH) mutant; oligodendroglioma, IDH mutant and 1p/19q codeleted; and glioblastoma, IDH wild type"
+          }
+        ]
+      },
+      {
+        "text": "In IDH-wild-type diffuse astrocytic tumors lacking necrosis or microvascular proliferation, EGFR amplification is a very strong surrogate marker for a glioblastoma diagnosis.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "30187121",
+            "quote": "the detection of EGFRamp is a very strong surrogate marker for the diagnosis of GBM in IDHwt diffuse astrocytic tumors"
+          }
+        ]
+      },
+      {
+        "text": "DNA methylation profiling and next-generation sequencing now allow in-depth genomic and epigenetic characterization of glioblastoma.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41465586",
+            "quote": "Contemporary molecular techniques, including DNA methylation profiling and NGS, enable in-depth genomic and epigenetic analysis"
+          }
+        ]
+      },
+      {
+        "text": "Blood and CSF liquid biopsy is investigational: clinical utility is limited by the absence of standardized collection and analysis methods and small cohorts.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39063215",
+            "quote": "the clinical utility of liquid biopsy-based circulating biomarkers is somewhat constrained by limitations such as the absence of standardized methodologies"
+          }
+        ]
+      },
+      {
+        "text": "A Cochrane-based meta-analysis found methylation-specific PCR and pyrosequencing more prognostic than immunohistochemistry for MGMT, without consensus on the best CpG sites or threshold.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34467991",
+            "quote": "Methylation-specific PCR (MSP) and pyrosequencing (PSQ) techniques were more prognostic than immunohistochemistry for MGMT protein"
+          },
+          {
+            "type": "pmid",
+            "id": "34467991",
+            "quote": "our meta-analysis does not provide strong evidence about the best CpG sites or threshold"
+          }
+        ]
+      }
+    ],
+    "unmet_need": [
+      {
+        "text": "Treatment with curative intent is not available for glioblastoma, and immunotherapy trials of checkpoint inhibitors and vaccines have not improved patient outcomes.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37738997",
+            "quote": "Although treatment with curative intent is not available"
+          },
+          {
+            "type": "pmid",
+            "id": "37738997",
+            "quote": "trials with checkpoint inhibitors and vaccination studies have not shown improvement in patient outcomes in glioblastoma"
+          }
+        ]
+      },
+      {
+        "text": "The tumor is highly resistant to existing treatments, which have left median survival at about 15 months.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40011944",
+            "quote": "characterized by a poor prognosis and significant resistance to existing treatments"
+          }
+        ]
+      },
+      {
+        "text": "Therapeutic development is hindered by drug resistance, intratumoral diversity and restricted drug delivery across the blood-brain barrier.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41372729",
+            "quote": "Therapeutic development has increasingly centered on overcoming drug resistance, intratumoral diversity, and restricted delivery across the blood-brain barrier."
+          }
+        ]
+      },
+      {
+        "text": "In a SEER population-based cohort, survival showed minimal change before and after TTFields approval (about 14 months in 2005-2015 versus 15 months in 2016-2020).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40455099",
+            "quote": "This population-based cohort demonstrated minimal change in survival"
+          }
+        ]
+      },
+      {
+        "text": "Targeted treatments based on molecular alterations still play only a minor role in adult-type diffuse glioma and are mainly limited to BRAF V600E-mutant tumors.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37738997",
+            "quote": "Targeted treatments based on molecular alterations still only play a minor role in the treatment landscape of adult-type diffuse glioma"
+          }
+        ]
+      }
+    ]
+  },
+  "mechanisms": [
+    {
+      "name": "Oncogenic driver alterations and signaling pathways",
+      "evidence": "established",
+      "description": "IDH-wild-type glioblastoma is driven by recurrent genetic events including EGFR amplification, TERT promoter mutation, PTEN loss, TP53 and CDKN2A/B alterations, with chromosome 7 gain and 10 loss. These converge on PI3K/AKT/mTOR, RTK and cell-cycle pathways. Despite their frequency, targeting single drivers has produced little clinical benefit so far.",
+      "claims": [
+        {
+          "text": "Genes such as EGFR, PTEN, TP53, TERT and CDKN2A/B are crucial in glioblastoma pathogenesis.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41465586",
+              "quote": "Mutations and abnormalities in genes such as IDH-wt, EGFR, PTEN, TP53, TERT, and CDKN2A/B are crucial in the pathogenesis of GBM."
+            }
+          ]
+        },
+        {
+          "text": "Key oncogenic drivers include EGFR, PDGFR and the PI3K/AKT/mTOR pathway.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40628732",
+              "quote": "key oncogenic drivers, such as epidermal growth factor receptor (EGFR), platelet-derived growth factor receptor (PDGFR), and the PI3K/AKT/mTOR pathway"
+            }
+          ]
+        },
+        {
+          "text": "EGFR amplification and TERT promoter mutation deregulate proliferation and increase aggressiveness, while loss of PTEN or CDKN2A/B promotes uncontrolled growth.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41465586",
+              "quote": "Frequent EGFR amplifications and TERT gene promoter mutations lead to the deregulation of tumor cell proliferation and increased aggressiveness."
+            }
+          ]
+        },
+        {
+          "text": "Inconsistent clinical benefit has been seen with PARP, JAK/STAT and PI3K/AKT/mTOR pathway inhibitors.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41372729",
+              "quote": "although clinical benefit has been inconsistent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MGMT-mediated DNA repair and alkylator resistance",
+      "evidence": "established",
+      "description": "The DNA repair enzyme MGMT removes alkylation damage produced by temozolomide and lomustine. Epigenetic silencing of the MGMT promoter by methylation, present in roughly 45% of tumors, predicts better survival and benefit from temozolomide. Unmethylated tumors derive little benefit and are a major unmet need.",
+      "claims": [
+        {
+          "text": "MGMT causes resistance of tumor cells to alkylating agents and is a predictive biomarker in high-grade glioma treated with temozolomide.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34467991",
+              "quote": "The DNA repair protein O6-methylguanine-DNA methyltransferase (MGMT) causes resistance of tumor cells to alkylating agents."
+            }
+          ]
+        },
+        {
+          "text": "Patients whose tumor had a methylated MGMT promoter and received temozolomide plus radiotherapy had median survival of 21.7 months versus 15.3 months with radiotherapy alone.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "15758010",
+              "quote": "their median survival was 21.7 months (95 percent confidence interval, 17.4 to 30.4), as compared with 15.3 months"
+            }
+          ]
+        },
+        {
+          "text": "Without MGMT methylation, the survival difference between temozolomide and radiotherapy alone was smaller and not statistically significant.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "15758010",
+              "quote": "In the absence of methylation of the MGMT promoter, there was a smaller and statistically insignificant difference in survival between the treatment groups."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Intratumoral heterogeneity and cellular plasticity",
+      "evidence": "strong",
+      "description": "Single-cell sequencing shows glioblastoma cells occupy a continuum of transcriptional states (progenitor-like, mesenchymal-like, neuronal-like and others) that vary within a tumor and can switch reversibly. Recurrent tumors show limited genetic change, suggesting resistance is largely phenotypic. This undermines therapies aimed at a single cell state or antigen.",
+      "claims": [
+        {
+          "text": "Single-cell RNA-seq of primary glioblastomas revealed variable expression of programs for oncogenic signaling, proliferation, immune response and hypoxia, and a continuum of stemness states.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "24925914",
+              "quote": "which we found to be inherently variable in their expression of diverse transcriptional programs related to oncogenic signaling, proliferation, complement/immune response, and hypoxia"
+            }
+          ]
+        },
+        {
+          "text": "Analysis of 121 primary and recurrent IDH-wild-type glioblastomas from 59 patients described an expanded set of malignant cell states and three stereotypic tumor ecosystems.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40346361",
+              "quote": "thereby defining three stereotypic GBM ecosystems"
+            }
+          ]
+        },
+        {
+          "text": "Glioblastoma cells show intrinsic plasticity and reversibly adapt to the microenvironment.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34932099",
+              "quote": "glioblastoma (GBM) cells display prominent intrinsic plasticity and reversibly adapt to dynamic microenvironmental conditions"
+            }
+          ]
+        },
+        {
+          "text": "Limited genetic evolution at recurrence suggests that resistance mechanisms largely operate at the phenotypic level.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34932099",
+              "quote": "Limited genetic evolution at recurrence further suggests that resistance mechanisms also largely operate at the phenotypic level."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Glioblastoma stem-like cells",
+      "evidence": "strong",
+      "description": "A subpopulation of glioblastoma stem-like cells has self-renewal capacity and relative resistance to radiation and chemotherapy, and is thought to regenerate the tumor after treatment. The hierarchical stem cell model is now refined by evidence of plasticity between states.",
+      "claims": [
+        {
+          "text": "Glioblastoma stem cells are characterized by self-renewal, tumorigenicity, poor differentiation and resistance to therapy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38530545",
+              "quote": "GSCs are characterized by self-renewal, tumorigenicity, poor differentiation, and resistance to therapy."
+            }
+          ]
+        },
+        {
+          "text": "Treatment resistance is attributed to stem cell subpopulations, dynamic clonal evolution and adaptation to unfavorable microenvironments.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41465586",
+              "quote": "which results from the presence of stem cell subpopulations, dynamic clonal evolution, and the ability to adapt to unfavorable microenvironmental conditions"
+            }
+          ]
+        },
+        {
+          "text": "The classic hierarchical stem cell concept has shifted toward a non-hierarchical view that incorporates plasticity.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34932099",
+              "quote": "A historical perspective from the hierarchical to the nonhierarchical concept of CSCs towards the recent appreciation of GBM plasticity is provided."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Immunosuppressive tumor microenvironment",
+      "evidence": "strong",
+      "description": "Glioblastoma is immunologically cold: few lymphocytes infiltrate, while tumor-associated macrophages, microglia, myeloid-derived suppressor cells and regulatory T cells dominate. Glioma stem-like cells attract suppressive myeloid cells that in turn support tumor growth. This helps explain failures of checkpoint inhibitors and vaccines.",
+      "claims": [
+        {
+          "text": "The glioblastoma microenvironment has low lymphocyte infiltration and a high abundance of myeloid subsets, creating a protumorigenic immunosuppressive niche.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38811170",
+              "quote": "low lymphocyte infiltration, and high abundance of myeloid subsets that together create a highly protumorigenic immunosuppressive microenvironment"
+            }
+          ]
+        },
+        {
+          "text": "Tumor-associated macrophages and microglia are a dominant immune population in the glioblastoma microenvironment.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36594466",
+              "quote": "Tumor-associated macrophages and microglia (TAMs) are a dominant population of immune cells in the GBM TME"
+            }
+          ]
+        },
+        {
+          "text": "Two distinct myeloid-derived suppressor cell populations were identified in IDH-wild-type glioblastoma, with early progenitor MDSCs colocalizing with metabolic stem-like tumor cells.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39818911",
+              "quote": "identifying two distinct myeloid-derived suppressor cell (MDSC) populations in isocitrate dehydrogenase-wild-type (IDT-WT) glioblastoma"
+            }
+          ]
+        },
+        {
+          "text": "The benefit of immune-based treatments in glioblastoma is limited by unique brain immune profiles, tumor heterogeneity and the immunosuppressive microenvironment.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39406966",
+              "quote": "the benefit of immune-based treatments in GBM is limited because of the unique brain immune profiles, GBM cell heterogeneity, and immunosuppressive tumor microenvironment"
+            }
+          ]
+        },
+        {
+          "text": "Myeloid-derived suppressor cells, glioma-associated macrophages/microglia and regulatory T cells orchestrate immunosuppression in glioblastoma.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38720342",
+              "quote": "One pivotal mechanism orchestrating immunosuppression in GBM involves the aggregation of myeloid-derived suppressor cells (MDSCs), glioma-associated macrophage/microglia (GAM), and regulatory T cells (Tregs)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Neuron-glioma interactions and brain connectivity",
+      "evidence": "emerging",
+      "description": "Cancer neuroscience shows glioblastoma cells infiltrate and integrate with neural networks, forming electrochemical and metabolic couplings with neurons and astrocytes. Connectivity within the brain connectome appears to influence tumor location, spread, recurrence and survival. This opens non-cytotoxic therapeutic ideas but remains largely preclinical.",
+      "claims": [
+        {
+          "text": "Infiltrating glioblastoma cells remodel the neural microenvironment to form electrochemical coupling with neurons and metabolic coupling with astrocytes that drive growth.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38811170",
+              "quote": "remodeling the neural microenvironment to foster tumor electrochemical coupling with neurons and metabolic coupling with nonneoplastic astrocytes, thereby driving growth"
+            }
+          ]
+        },
+        {
+          "text": "Structural and functional brain connections contribute to the location, spread and recurrence of glioblastoma and to patient survival.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38876751",
+              "quote": "These connections contribute to the location, spread, and recurrence of a glioblastoma, and a patient's overall survival"
+            }
+          ]
+        },
+        {
+          "text": "Tumor microtube network connections between cells are being studied as a factor in treatment resistance.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37738997",
+              "quote": "the role of tumour microtube network connections between cells in the tumour microenvironment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Blood-brain barrier and diffuse infiltration",
+      "evidence": "established",
+      "description": "The blood-brain barrier restricts access of many drugs to the tumor, and infiltrating cells beyond the contrast-enhancing core cannot be fully removed surgically. Together these features limit the efficacy of systemic agents and local treatments.",
+      "claims": [
+        {
+          "text": "The blood-brain barrier can prevent both small and complex drugs from reaching the brain to exert a pharmacological effect.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39862873",
+              "quote": "The blood-brain barrier is a physiological barrier that can prevent both small and complex drugs from reaching the brain to exert a pharmacological effect."
+            }
+          ]
+        },
+        {
+          "text": "The blood-brain barrier makes potentially druggable amplified or mutated oncoproteins relatively inaccessible in glioblastoma.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34731610",
+              "quote": "the blood-brain barrier renders potentially druggable amplified or mutated oncoproteins relatively inaccessible"
+            }
+          ]
+        },
+        {
+          "text": "Heterogeneous glioblastoma cells infiltrate adjacent brain tissue.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38811170",
+              "quote": "heterogeneous GBM cells infiltrate adjacent brain tissue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Angiogenesis and hypoxia",
+      "evidence": "strong",
+      "description": "Glioblastoma is highly vascularized and expresses VEGF, motivating anti-angiogenic therapy. Anti-VEGF agents reduce edema and prolong progression-free survival but have not extended overall survival in randomized trials.",
+      "claims": [
+        {
+          "text": "Glioblastoma is a highly vascularised tumour, providing the rationale for anti-angiogenic multikinase inhibitors such as regorafenib.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "30522967",
+              "quote": "Glioblastoma is a highly vascularised tumour and there are few treatment options after disease recurrence."
+            }
+          ]
+        },
+        {
+          "text": "Bevacizumab is a humanized monoclonal antibody against vascular endothelial growth factor A.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "24552317",
+              "quote": "Bevacizumab, a humanized monoclonal antibody against vascular endothelial growth factor A"
+            }
+          ]
+        },
+        {
+          "text": "Hypoxia-driven adaptation and altered lipid metabolism fuel glioblastoma progression and influence therapeutic response.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40628732",
+              "quote": "particularly hypoxia-driven adaptations and altered lipid metabolism, in fueling GBM progression and influencing the therapeutic response"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "current_treatments": [
+    {
+      "name": "Maximal safe surgical resection",
+      "category": "disease-modifying",
+      "approvals": [],
+      "summary": "Surgery to the extent safely possible establishes the diagnosis, relieves mass effect and is the first step of care. Retrospective data link smaller residual tumor to longer survival; supramaximal resection is under study.",
+      "claims": [
+        {
+          "text": "Resection as extensive as safely possible is the cornerstone of treatment in most gliomas.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37738997",
+              "quote": "Resection as extensive as is safely possible is the cornerstone of treatment in most gliomas"
+            }
+          ]
+        },
+        {
+          "text": "In 744 patients with IDH-wild-type glioblastoma treated with radiochemotherapy (from a collected cohort of 1,008), lower absolute residual tumor volumes were favorably associated with outcome.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35961053",
+              "quote": "lower absolute residual tumor volumes (in cm3) were favorably associated with outcome"
+            }
+          ]
+        },
+        {
+          "text": "Removal of non-contrast-enhancing tumor beyond the enhancing border may add survival benefit, a retrospective finding defining 'supramaximal' resection.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35961053",
+              "quote": "Removal of non-CE tumor beyond the CE tumor borders may translate into additional survival benefit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Radiotherapy with concomitant and adjuvant temozolomide (Stupp protocol)",
+      "category": "disease-modifying",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "approved",
+          "year": 2005
+        }
+      ],
+      "summary": "Focal radiotherapy (60 Gy in 30 fractions) with daily temozolomide, followed by six cycles of adjuvant temozolomide, remains the standard backbone. It improved median survival by about 2.5 months and 2-year survival from 10% to 27% in the pivotal trial.",
+      "claims": [
+        {
+          "text": "The pivotal trial randomized 573 patients to radiotherapy alone (60 Gy) or radiotherapy plus daily temozolomide followed by six adjuvant cycles.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "15758009",
+              "quote": "A total of 573 patients from 85 centers underwent randomization."
+            }
+          ]
+        },
+        {
+          "text": "Radiotherapy plus temozolomide reduced the risk of death (hazard ratio 0.63) and raised 2-year survival to 26.5% versus 10.4%.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "15758009",
+              "quote": "The unadjusted hazard ratio for death in the radiotherapy-plus-temozolomide group was 0.63"
+            },
+            {
+              "type": "pmid",
+              "id": "15758009",
+              "quote": "The two-year survival rate was 26.5 percent with radiotherapy plus temozolomide and 10.4 percent with radiotherapy alone."
+            }
+          ]
+        },
+        {
+          "text": "The survival benefit persisted at 5 years of follow-up (9.8% versus 1.9% survival), across prognostic subgroups including patients aged 60-70.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "19269895",
+              "quote": "A benefit of combined therapy was recorded in all clinical prognostic subgroups, including patients aged 60-70 years."
+            }
+          ]
+        },
+        {
+          "text": "MGMT methylation was the strongest predictor of benefit from temozolomide.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "19269895",
+              "quote": "Methylation of the MGMT promoter was the strongest predictor for outcome and benefit from temozolomide chemotherapy."
+            }
+          ]
+        },
+        {
+          "text": "A post hoc CATNON analysis in molecularly defined IDH-wild-type glioblastoma found no added benefit of temozolomide beyond radiotherapy, regardless of MGMT status; this requires prospective confirmation.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35275197",
+              "quote": "temozolomide treatment did not add benefit beyond that observed from radiotherapy, regardless of MGMT promoter status"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tumor Treating Fields (TTFields, Optune)",
+      "category": "disease-modifying",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "approved",
+          "year": 2015
+        }
+      ],
+      "summary": "A wearable device delivering 200 kHz alternating electric fields through scalp arrays, used with maintenance temozolomide. In the EF-14 open-label trial it improved median overall survival from 16.0 to 20.9 months; adoption is uneven and population-level survival gains are debated.",
+      "claims": [
+        {
+          "text": "In EF-14, 695 patients who completed chemoradiotherapy were randomized 2:1 to TTFields plus maintenance temozolomide or temozolomide alone.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "29260225",
+              "quote": "Patients were randomized 2:1 to TTFields plus maintenance temozolomide chemotherapy (n = 466) or temozolomide alone (n = 229)."
+            }
+          ]
+        },
+        {
+          "text": "Median overall survival was 20.9 months with TTFields plus temozolomide versus 16.0 months with temozolomide alone (HR 0.63).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "29260225",
+              "quote": "Median overall survival was 20.9 months in the TTFields-temozolomide group vs 16.0 months in the temozolomide-alone group (HR, 0.63; 95% CI, 0.53-0.76; P < .001)."
+            }
+          ]
+        },
+        {
+          "text": "Skin toxicity under the transducer arrays occurred in 52% of TTFields-treated patients; the trial was open-label without a sham device.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "29260225",
+              "quote": "Mild to moderate skin toxicity underneath the transducer arrays occurred in 52% of patients who received TTFields-temozolomide vs no patients who received temozolomide alone."
+            },
+            {
+              "type": "pmid",
+              "id": "29260225",
+              "quote": "In this randomized, open-label trial"
+            }
+          ]
+        },
+        {
+          "text": "TTFields received US FDA approval for newly diagnosed glioblastoma in 2015 based on EF-14.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37493865",
+              "quote": "became FDA-approved for patients with newly diagnosed glioblastoma (GBM) in 2015 based on the randomized controlled EF-14 study"
+            }
+          ]
+        },
+        {
+          "text": "A meta-analysis of seven comparative studies (1,430 patients) reported improved overall survival with TTFields plus standard care (HR 0.63), and higher device usage (75% or more) was associated with longer survival.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37493865",
+              "quote": "Meta-analysis of comparative studies indicated a significant improvement in OS for patients receiving TTFields and SOC versus SOC alone (HR: 0.63; 95% CI 0.53-0.75; p < 0.001)."
+            },
+            {
+              "type": "pmid",
+              "id": "37493865",
+              "quote": "an average usage rate of ≥ 75% was consistently associated with prolonged survival"
+            }
+          ]
+        },
+        {
+          "text": "In US SEER data, median survival in the post-TTFields era (2016-2020) was 15 months versus 14 months before, a minimal population-level change.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40455099",
+              "quote": "This population-based cohort demonstrated minimal change in survival"
+            }
+          ]
+        },
+        {
+          "text": "TTFields are proposed to act by disrupting mitosis, inhibiting DNA replication and damage response, interfering with cell motility and enhancing antitumor immunity.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39401002",
+              "quote": "disruption of cancer cell mitosis, inhibition of DNA replication and damage response, interference with cell motility, and enhancement of systemic antitumor immunity"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hypofractionated radiotherapy and/or temozolomide in older patients",
+      "category": "disease-modifying",
+      "approvals": [],
+      "summary": "For patients older than 60-65 or with poor performance status, shorter radiotherapy courses or temozolomide alone are accepted options, with MGMT status guiding temozolomide use. Median survival in this group is under one year in the Nordic trial.",
+      "claims": [
+        {
+          "text": "In the Nordic trial of patients aged 60 or older, median survival was 8.3 months with temozolomide, 7.5 months with hypofractionated radiotherapy and 6.0 months with standard radiotherapy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "22877848",
+              "quote": "median overall survival was significantly longer with temozolomide (8·3 months [95% CI 7·1-9·5; n=93] vs 6·0 months [95% CI 5·1-6·8; n=100], hazard ratio [HR] 0·70; 95% CI 0·52-0·93, p=0·01), but not with hypofractionated radiotherapy (7·5 months [6·5-8·6; n=98]"
+            }
+          ]
+        },
+        {
+          "text": "In the Nordic trial, temozolomide-treated patients with MGMT promoter methylation survived longer than those without (9.7 vs 6.8 months), with no MGMT difference in the radiotherapy arm; MGMT methylation may be a predictive marker.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "22877848",
+              "quote": "Patients treated with temozolomide who had tumour MGMT promoter methylation had significantly longer survival than those without MGMT promoter methylation"
+            }
+          ]
+        },
+        {
+          "text": "The authors concluded that both temozolomide and hypofractionated radiotherapy should be considered standard options in elderly patients.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "22877848",
+              "quote": "Both temozolomide and hypofractionated radiotherapy should be considered as standard treatment options in elderly patients with glioblastoma."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lomustine (CCNU) at recurrence",
+      "category": "disease-modifying",
+      "approvals": [],
+      "summary": "There is no agreed standard at recurrence; nitrosourea-based therapy, mainly lomustine, serves as the usual systemic option and as the control arm in trials. Benefit is modest and largely limited to MGMT-methylated tumors, with thrombocytopenia as a frequent toxicity.",
+      "claims": [
+        {
+          "text": "Standards of care at recurrence are much less well defined than first-line care, and lomustine has become a de facto standard through its use as the trial control arm.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32408220",
+              "quote": "In clinical trials, lomustine alone has been increasingly used as a control arm, assigning this drug a standard-of-care position in the setting of recurrent glioblastoma."
+            }
+          ]
+        },
+        {
+          "text": "Lomustine activity is largely restricted to MGMT-methylated tumors, and hematological toxicity, notably thrombocytopenia, often limits exposure.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32408220",
+              "quote": "activity is largely restricted to patients with tumors with O6-methylguanine DNA methyltransferase (MGMT) promoter methylation. Hematological toxicity, notably thrombocytopenia often limits adequate exposure."
+            }
+          ]
+        },
+        {
+          "text": "In EORTC 26101, median overall survival with lomustine alone at first progression was 8.6 months.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "29141164",
+              "quote": "9.1 months (95% confidence interval [CI], 8.1 to 10.1) in the combination group and 8.6 months (95% CI, 7.6 to 10.4) in the monotherapy group"
+            }
+          ]
+        },
+        {
+          "text": "In the CeTeG/NOA-09 phase 3 trial in MGMT-methylated newly diagnosed disease, lomustine-temozolomide improved median survival to 48.1 versus 31.4 months, but the trial was small and results should be interpreted with caution.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "30782343",
+              "quote": "Median overall survival was improved from 31·4 months (95% CI 27·7-47·1) with temozolomide to 48·1 months (32·6 months-not assessable) with lomustine-temozolomide"
+            },
+            {
+              "type": "pmid",
+              "id": "30782343",
+              "quote": "The findings should be interpreted with caution, owing to the small size of the trial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bevacizumab (recurrent disease)",
+      "category": "disease-modifying",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "approved",
+          "year": 2009
+        }
+      ],
+      "summary": "Anti-VEGF antibody approved in the US for progressive glioblastoma on the basis of uncontrolled data. In randomized trials it prolongs progression-free survival, lowers steroid needs and maintains function longer, but has not extended overall survival; it is not approved for glioblastoma by the EMA.",
+      "claims": [
+        {
+          "text": "Bevacizumab is approved for progressive glioblastoma on the basis of uncontrolled data.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "29141164",
+              "quote": "Bevacizumab is approved for the treatment of patients with progressive glioblastoma on the basis of uncontrolled data."
+            }
+          ]
+        },
+        {
+          "text": "Added to first-line chemoradiotherapy (AVAglio), bevacizumab extended progression-free survival (10.6 vs 6.2 months) but not overall survival (HR 0.88, P=0.10).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "24552318",
+              "quote": "The median progression-free survival was longer in the bevacizumab group than in the placebo group (10.6 months vs. 6.2 months"
+            },
+            {
+              "type": "pmid",
+              "id": "24552318",
+              "quote": "Overall survival did not differ significantly between groups (stratified hazard ratio for death, 0.88; 95% CI, 0.76 to 1.02; P=0.10)."
+            }
+          ]
+        },
+        {
+          "text": "In AVAglio the glucocorticoid requirement was lower and baseline quality of life and performance status were maintained longer with bevacizumab, with more grade 3 or higher adverse events (66.8% vs 51.3%).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "24552318",
+              "quote": "Baseline health-related quality of life and performance status were maintained longer in the bevacizumab group, and the glucocorticoid requirement was lower."
+            },
+            {
+              "type": "pmid",
+              "id": "24552318",
+              "quote": "More patients in the bevacizumab group than in the placebo group had grade 3 or higher adverse events (66.8% vs. 51.3%)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Supportive and symptomatic care (corticosteroids, antiseizure drugs, rehabilitation)",
+      "category": "supportive",
+      "approvals": [],
+      "summary": "Management of edema, seizures, thromboembolism, cognitive and functional decline is integral to care and quality of life. These measures do not alter the tumor course.",
+      "claims": [
+        {
+          "text": "Symptoms of malignant brain tumors include seizures (20-50%), neurocognitive impairment (30-40%) and focal neurologic deficits (10-40%).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36809318",
+              "quote": "Symptoms of malignant brain tumors include headache (50%), seizures (20%-50%), neurocognitive impairment (30%-40%), and focal neurologic deficits (10%-40%)."
+            }
+          ]
+        },
+        {
+          "text": "In RTOG 0825, an increased symptom burden, a worse quality of life and a decline in neurocognitive function were more frequent over time in the bevacizumab group.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "24552317",
+              "quote": "Over time, an increased symptom burden, a worse quality of life, and a decline in neurocognitive function were more frequent in the bevacizumab group."
+            }
+          ]
+        },
+        {
+          "text": "The SNO/EANO updated consensus review discusses the current management of patients with glioblastoma and future directions.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40827022",
+              "quote": "In this updated consensus review from the Society for Neuro-Oncology (SNO) and the European Association of Neuro-Oncology (EANO), the current management of patients with glioblastoma is discussed."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline": [
+    {
+      "approach": "Electric-field and device-based therapy combinations",
+      "target": "Mitosis and DNA damage response; immune priming",
+      "modality": "device",
+      "candidates": [
+        {
+          "name": "Optune plus temozolomide plus pembrolizumab (EF-41/KEYNOTE D58)",
+          "sponsor": "NovoCure",
+          "stage": "phase 3"
+        }
+      ],
+      "rationale": "TTFields are approved for glioblastoma; combining them with checkpoint inhibitors or radiotherapy aims to add immune activation and radiosensitization.",
+      "latest_result": "As of 2026, EF-41/KEYNOTE D58 (741 patients) is active, not recruiting; no results published.",
+      "claims": [
+        {
+          "text": "EF-41/KEYNOTE D58 is a phase 3 trial of Optune with temozolomide plus pembrolizumab or placebo in newly diagnosed glioblastoma.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06556563"
+            }
+          ]
+        },
+        {
+          "text": "Pilot studies of TTFields with immunotherapy or radiotherapy in newly diagnosed glioblastoma have shown promise and new pivotal studies are planned.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39401002",
+              "quote": "pilot/early phase clinical studies evaluating TTFields therapy in ndGBM concomitant with immunotherapy as well as radiotherapy have shown promise, and new pivotal studies will explore TTFields therapy in these settings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Adaptive platform and precision-screening trials",
+      "target": "Multiple, biomarker-defined",
+      "modality": "other",
+      "candidates": [
+        {
+          "name": "GBM AGILE (multi-arm Bayesian platform)",
+          "sponsor": "Global Coalition for Adaptive Research",
+          "stage": "phase 3"
+        },
+        {
+          "name": "INSIGhT (individualized screening trial)",
+          "sponsor": "David Reardon, MD",
+          "stage": "phase 2"
+        }
+      ],
+      "rationale": "Platform trials share a common control and test several agents and biomarker subgroups in parallel to shorten the path to registration.",
+      "latest_result": "GBM AGILE's first arm, regorafenib, was stopped for limited efficacy (published 2026); other arms continue.",
+      "claims": [
+        {
+          "text": "GBM AGILE is a novel, multi-arm, adaptive platform trial in glioblastoma designed with a two-stage seamless structure (adaptive screening then confirmatory stage).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "28814435",
+              "quote": "The GBM Adaptive Global Innovative Learning Environment (GBM AGILE) is a novel, multi-arm, platform trial designed to address these challenges."
+            }
+          ]
+        },
+        {
+          "text": "The GBM AGILE trial (NCT03970447) is registered as phase 2/3 with a planned enrollment of 2,250 and is recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT03970447"
+            }
+          ]
+        },
+        {
+          "text": "INSIGhT is an individualized phase 2 screening trial of innovative glioblastoma therapy that is recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT02977780"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Dendritic-cell, peptide and neoantigen vaccines and adoptive T cells",
+      "target": "Tumor lysate and neoantigens; EGFRvIII",
+      "modality": "vaccine",
+      "candidates": [
+        {
+          "name": "DCVax-L (autologous tumor lysate-loaded dendritic cells)",
+          "sponsor": "Northwest Biotherapeutics",
+          "stage": "phase 3"
+        },
+        {
+          "name": "AV-GBM-1",
+          "sponsor": "Aivita Biomedical",
+          "stage": "phase 3"
+        },
+        {
+          "name": "Neoantigen-specific adoptive T cells",
+          "sponsor": "TVAX Biomedical",
+          "stage": "phase 2"
+        },
+        {
+          "name": "Dendritic-cell immunotherapy",
+          "sponsor": "University of Sao Paulo General Hospital",
+          "stage": "phase 3"
+        }
+      ],
+      "rationale": "Active immunization aims to prime T-cell responses against tumor antigens in an immunologically cold tumor.",
+      "latest_result": "DCVax-L reported a survival extension versus external controls in a non-randomized-to-control design (2023), which remains contested; randomized vaccine phase 3 trials such as rindopepimut have failed.",
+      "claims": [
+        {
+          "text": "DCVax-L plus standard care showed median overall survival of 19.3 months in newly diagnosed patients versus 16.5 months in matched external controls (HR 0.80).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36394838",
+              "quote": "Median OS (mOS) for the 232 patients with nGBM receiving DCVax-L was 19.3 (95% CI, 17.5-21.3) months from randomization (22.4 months from surgery) vs 16.5 (95% CI, 16.0-17.5) months from randomization in control patients (HR = 0.80; 98% CI, 0.00-0.94; P = .002)."
+            }
+          ]
+        },
+        {
+          "text": "In the DCVax-L trial the comparison was against contemporaneous external control patients, not the trial's own placebo arm.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36394838",
+              "quote": "This phase 3, prospective, externally controlled nonrandomized trial compared overall survival (OS)"
+            }
+          ]
+        },
+        {
+          "text": "AV-GBM-1 is being tested versus control after surgery and chemoradiotherapy in a phase 3 trial (NCT05100641).",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05100641"
+            }
+          ]
+        },
+        {
+          "text": "A phase 2/3 trial of neoantigen-specific adoptive T-cell therapy is active in newly diagnosed MGMT-unmethylated glioblastoma.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05685004"
+            }
+          ]
+        },
+        {
+          "text": "A phase 3 trial of dendritic-cell-based immunotherapy is planned in Brazil.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06749925"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "CAR-T cell therapy",
+      "target": "EGFRvIII/EGFR, IL13Rα2, CD44/CD133, others",
+      "modality": "cell therapy",
+      "candidates": [
+        {
+          "name": "CARv3-TEAM-E (intraventricular)",
+          "sponsor": "Massachusetts General Hospital",
+          "stage": "phase 1"
+        },
+        {
+          "name": "IL13Rα2-targeted CAR-T (locoregional)",
+          "sponsor": "City of Hope",
+          "stage": "phase 1"
+        },
+        {
+          "name": "Tris-CAR-T targeting CD44 and CD133",
+          "sponsor": "Beijing Tiantan Hospital",
+          "stage": "phase 2"
+        }
+      ],
+      "rationale": "Engineered T cells can recognize tumor antigens independent of MHC; local delivery into the ventricles or tumor bypasses the blood-brain barrier.",
+      "latest_result": "Early phase 1 data show safety and dramatic but often transient responses; no randomized efficacy data exist as of 2026.",
+      "claims": [
+        {
+          "text": "Three patients treated with intraventricular CARv3-TEAM-E T cells showed rapid radiographic tumor regression within days, but responses were transient in two of three.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38477966",
+              "quote": "Radiographic tumor regression was dramatic and rapid, occurring within days after receipt of a single intraventricular infusion, but the responses were transient in two of the three participants."
+            }
+          ]
+        },
+        {
+          "text": "In a phase 1 trial of locoregional IL13Rα2 CAR-T in 65 patients with recurrent high-grade glioma, median overall survival in recurrent glioblastoma was 7.7 months overall and 10.2 months in the optimized arm 5.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38454126",
+              "quote": "For rGBM, median overall survival for all patients was 7.7 months and for arm 5 was 10.2 months."
+            }
+          ]
+        },
+        {
+          "text": "A systematic review of 13 phase 1 CAR-T trials (128 patients) found a signal of efficacy with 56 patients showing some response and central delivery appearing safe, but heterogeneous outcome reporting.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40626039",
+              "quote": "There appears to be a signal of efficacy, with 56 of 128 reported patients demonstrating at least some measure of response."
+            }
+          ]
+        },
+        {
+          "text": "Antigen scarcity, inconsistent expression, immunoediting-driven antigen loss and immunosuppression may explain the lack of clinical benefit in glioblastoma so far.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39000281",
+              "quote": "The paucity of particular antigens in GBM, their inconsistent expression patterns, and the possible immunoediting-induced loss of these antigens after antigen-targeted therapy are some possible causes for this discrepancy."
+            }
+          ]
+        },
+        {
+          "text": "A phase 2/3 trial of Tris-CAR-T targeting CD44 and CD133 in newly diagnosed glioblastoma is registered and not yet recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07873996"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Oncolytic viruses",
+      "target": "Tumor cell lysis and in situ immune activation",
+      "modality": "gene therapy",
+      "candidates": [
+        {
+          "name": "Teserpaturev (G47Δ), oncolytic HSV-1",
+          "sponsor": "Daiichi Sankyo",
+          "stage": "approved"
+        },
+        {
+          "name": "DNX-2401 plus pembrolizumab",
+          "sponsor": "DNAtrix",
+          "stage": "phase 2"
+        },
+        {
+          "name": "rQNestin34.5v.2 oncolytic HSV",
+          "sponsor": "Academic (first-in-human trial)",
+          "stage": "phase 1"
+        }
+      ],
+      "rationale": "Engineered viruses replicate selectively in tumor cells and may convert a cold tumor into an inflamed one.",
+      "latest_result": "G47Δ is conditionally approved in Japan on the basis of a single-arm phase 2 trial; no randomized survival benefit has been shown anywhere.",
+      "claims": [
+        {
+          "text": "In a single-arm phase 2 trial of 19 patients, intratumoral G47Δ for residual or recurrent glioblastoma gave a 1-year survival of 84.2% and median overall survival of 20.2 months from initiation.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35864254",
+              "quote": "The primary endpoint of 1-yr survival rate after G47∆ initiation was 84.2%"
+            },
+            {
+              "type": "pmid",
+              "id": "35864254",
+              "quote": "the median overall survival was 20.2 (16.8-23.6) months after G47∆ initiation"
+            }
+          ]
+        },
+        {
+          "text": "Teserpaturev/G47Δ is approved for malignant glioma in Japan.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36098872",
+              "quote": "Teserpaturev/G47Δ has been approved for the treatment of malignant glioma in Japan"
+            }
+          ]
+        },
+        {
+          "text": "In a phase 1/2 trial of 49 patients, DNX-2401 followed by pembrolizumab met its safety endpoint but not its objective response endpoint (10.4%); median overall survival was 12.5 months.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37188783",
+              "quote": "The primary safety endpoint was met, whereas the primary efficacy endpoint was not met."
+            },
+            {
+              "type": "pmid",
+              "id": "37188783",
+              "quote": "Median overall survival was 12.5 months (10.7-13.5 months)."
+            }
+          ]
+        },
+        {
+          "text": "Single treatment with oncolytic virus rQNestin34.5v.2 expanded pre-existing T-cell clones and triggered persistent T-cell cytotoxicity in glioblastoma tissue.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41679299",
+              "quote": "single oncolytic virus treatment can expand pre-existing T cell clones and trigger persistent T cell-mediated immunity against GBM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Immune checkpoint blockade (including neoadjuvant)",
+      "target": "PD-1/PD-L1, CTLA-4",
+      "modality": "antibody",
+      "candidates": [
+        {
+          "name": "Neoadjuvant pembrolizumab",
+          "sponsor": "Ivy Foundation Early Phase Clinical Trials Consortium",
+          "stage": "phase 2"
+        },
+        {
+          "name": "Nivolumab (CheckMate 143, 498, 548)",
+          "sponsor": "Bristol-Myers Squibb",
+          "stage": "discontinued"
+        }
+      ],
+      "rationale": "PD-1 blockade works in many cancers; giving it before surgery may enhance intratumoral immune responses.",
+      "latest_result": "Three randomized phase 3 nivolumab trials were negative; the neoadjuvant pembrolizumab survival signal was not confirmed in an expansion cohort.",
+      "claims": [
+        {
+          "text": "A randomized trial of 35 patients with recurrent glioblastoma found neoadjuvant pembrolizumab extended overall survival versus adjuvant-only PD-1 blockade.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "30742122",
+              "quote": "Patients who were randomized to receive neoadjuvant pembrolizumab, with continued adjuvant therapy following surgery, had significantly extended overall survival"
+            }
+          ]
+        },
+        {
+          "text": "The expansion cohort showed a pharmacodynamic effect but did not confirm a survival benefit, with PFS-6 of 19.5%.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39737895",
+              "quote": "we did not confirm a survival benefit to neoadjuvant pembrolizumab in recurrent glioblastoma"
+            }
+          ]
+        },
+        {
+          "text": "Glioblastoma is immunologically cold and resistant to single-agent checkpoint inhibitors.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39737895",
+              "quote": "Glioblastoma is immunologically \"cold\" and resistant to single-agent immune-checkpoint inhibitors (ICI)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "DNA-damage-response and alkylator intensification",
+      "target": "PARP, MGMT-dependent repair, DNA alkylation",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Niraparib versus temozolomide",
+          "sponsor": "Ivy Brain Tumor Center",
+          "stage": "phase 3"
+        },
+        {
+          "name": "Lomustine added to standard care (MGMT-methylated)",
+          "sponsor": "NRG Oncology",
+          "stage": "phase 3"
+        },
+        {
+          "name": "Lomustine added to standard care in MGMT-methylated glioblastoma",
+          "sponsor": "Vastra Gotaland Region",
+          "stage": "phase 3"
+        },
+        {
+          "name": "Temozolomide treatment intensification",
+          "sponsor": "Centre Oscar Lambret",
+          "stage": "phase 3"
+        }
+      ],
+      "rationale": "Brain-penetrant PARP inhibitors and nitrosoureas aim to deepen DNA damage, especially in MGMT-methylated or unmethylated subgroups.",
+      "latest_result": "Veliparib plus temozolomide missed its overall survival endpoint (2024); CeTeG suggested a benefit for lomustine-temozolomide in MGMT-methylated disease and is being retested.",
+      "claims": [
+        {
+          "text": "A phase 3 study compares niraparib with temozolomide in newly diagnosed MGMT-unmethylated glioblastoma.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06388733"
+            }
+          ]
+        },
+        {
+          "text": "NRG Oncology is testing the addition of lomustine to standard treatment in a phase 3 trial.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05095376"
+            }
+          ]
+        },
+        {
+          "text": "A phase 3 trial adds lomustine to standard of care in MGMT-methylated glioblastoma.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06419946"
+            }
+          ]
+        },
+        {
+          "text": "Phase 3 treatment intensification with temozolomide is being tested in adults with glioblastoma.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT03663725"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Novel radiotherapy and local therapies",
+      "target": "Tumor cavity and residual disease",
+      "modality": "device",
+      "candidates": [
+        {
+          "name": "GammaTile brachytherapy at resection",
+          "sponsor": "GT Medical Technologies",
+          "stage": "phase 3"
+        },
+        {
+          "name": "Temporally modulated pulsed radiotherapy",
+          "sponsor": "NRG Oncology",
+          "stage": "phase 3"
+        },
+        {
+          "name": "Dose-escalated photon or proton radiotherapy",
+          "sponsor": "NRG Oncology",
+          "stage": "phase 2"
+        },
+        {
+          "name": "MR-guided laser interstitial thermal therapy (EMITT)",
+          "sponsor": "Radboud University Medical Center",
+          "stage": "phase 3"
+        },
+        {
+          "name": "131I-IPA radionuclide therapy (TLX101-Tx)",
+          "sponsor": "Telix Pharmaceuticals",
+          "stage": "phase 3"
+        }
+      ],
+      "rationale": "Most glioblastomas recur at the original site, so intensified local control is a logical strategy.",
+      "latest_result": "As of 2026, several phase 3 trials are enrolling; none has reported.",
+      "claims": [
+        {
+          "text": "A phase 3 trial tests immediate GammaTile brachytherapy at glioblastoma excision versus standard of care.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07195591"
+            }
+          ]
+        },
+        {
+          "text": "NRG Oncology is running a phase 3 trial of temporally modulated pulsed radiotherapy versus standard radiotherapy.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07452458"
+            }
+          ]
+        },
+        {
+          "text": "A phase 3 trial (EMITT) assesses MR-guided laser interstitial thermal therapy in unresectable glioblastoma.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05318612"
+            }
+          ]
+        },
+        {
+          "text": "A phase 3 study of the radiotherapeutic TLX101-Tx plus standard care versus standard care alone is recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07100730"
+            }
+          ]
+        },
+        {
+          "text": "A phase 3 trial of intraoperative radiotherapy in newly diagnosed glioblastoma is active.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT02685605"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Blood-brain barrier opening and locoregional delivery",
+      "target": "Drug delivery across the blood-brain barrier",
+      "modality": "device",
+      "candidates": [
+        {
+          "name": "SonoCloud-9 ultrasound implant plus carboplatin",
+          "sponsor": "CarThera",
+          "stage": "phase 3"
+        },
+        {
+          "name": "NaviFUS focused ultrasound",
+          "sponsor": "NaviFUS Corporation",
+          "stage": "phase 3"
+        },
+        {
+          "name": "Superselective intra-arterial bevacizumab",
+          "sponsor": "Northwell Health",
+          "stage": "phase 3"
+        }
+      ],
+      "rationale": "Transient barrier opening or intra-arterial delivery could increase intratumoral concentrations of otherwise ineffective agents.",
+      "latest_result": "Ultrasound-based disruption has shown some efficacy in clinical trials, but phase 3 results are pending.",
+      "claims": [
+        {
+          "text": "Ultrasound-based blood-brain barrier disruption has shown some efficacy in clinical trials but can require invasive procedures.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39862873",
+              "quote": "Ultrasound-based disruption has shown some efficacy in clinical trials, but it can require invasive procedures."
+            }
+          ]
+        },
+        {
+          "text": "A phase 3 trial tests SonoCloud-9 with carboplatin versus standard chemotherapy in recurrent glioblastoma.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05902169"
+            }
+          ]
+        },
+        {
+          "text": "A phase 3 study evaluates NaviFUS focused ultrasound therapy with bevacizumab.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06496971"
+            }
+          ]
+        },
+        {
+          "text": "A phase 3 trial tests repeated superselective intra-arterial cerebral infusion of bevacizumab with temozolomide.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05271240"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Metabolic and repurposed small molecules, membrane-lipid therapy",
+      "target": "Oxidative phosphorylation, lipid metabolism, immune pathways",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Metformin plus radiotherapy (OPTIMAL)",
+          "sponsor": "Hopital Foch",
+          "stage": "phase 2"
+        },
+        {
+          "name": "LAM561 with radiotherapy and temozolomide",
+          "sponsor": "Laminar Pharmaceuticals",
+          "stage": "phase 2"
+        },
+        {
+          "name": "Mycophenolate mofetil added to standard treatment",
+          "sponsor": "Alliance for Clinical Trials in Oncology",
+          "stage": "phase 2"
+        }
+      ],
+      "rationale": "Targeting tumor metabolism and using drugs with known CNS safety may reduce development time.",
+      "latest_result": "A randomized phase 2 of metformin plus low-dose temozolomide in recurrent disease was negative (2023).",
+      "claims": [
+        {
+          "text": "A phase 2 trial of metformin plus radiotherapy targets oxidative phosphorylation in malignant glioma.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04945148"
+            }
+          ]
+        },
+        {
+          "text": "LAM561 with radiotherapy and temozolomide is in a phase 2/3 trial in adults with glioblastoma.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04250922"
+            }
+          ]
+        },
+        {
+          "text": "Alliance is testing mycophenolate mofetil added to the usual treatment in a phase 2/3 trial.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07605364"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "clinical_trials": {
+    "query": "Glioblastoma",
+    "total_active_interventional": 541,
+    "by_phase": {
+      "N/A": 107,
+      "Phase 2": 135,
+      "Phase 1/Phase 2": 87,
+      "Phase 3": 23,
+      "Phase 1": 139,
+      "Phase 2/Phase 3": 9,
+      "Phase 4": 3,
+      "Early phase 1": 38
+    },
+    "source": "ClinicalTrials.gov API v2",
+    "trials": [
+      {
+        "registry_id": "NCT07546669",
+        "registry": "ClinicalTrials.gov",
+        "title": "Efficacy of Zoster Vaccination in Glioblastoma Patients",
+        "phase": "Phase 4",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Additional vaccination against shingles (herpes zoster)",
+            "type": "BIOLOGICAL"
+          },
+          {
+            "name": "Standard of care treatment without additional vaccination",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "University Hospital, Essen",
+        "countries": [],
+        "enrollment": 230,
+        "primary_endpoint": "Overall Survival",
+        "start_date": "2027-01-02",
+        "primary_completion": "2029-12-31",
+        "url": "https://clinicaltrials.gov/study/NCT07546669"
+      },
+      {
+        "registry_id": "NCT03975829",
+        "registry": "ClinicalTrials.gov",
+        "title": "Pediatric Long-Term Follow-up and Rollover Study",
+        "phase": "Phase 4",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "dabrafenib",
+            "type": "DRUG"
+          },
+          {
+            "name": "trametinib",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Novartis Pharmaceuticals",
+        "countries": [
+          "Argentina",
+          "Australia",
+          "Belgium",
+          "Brazil",
+          "Canada",
+          "Czechia",
+          "Denmark",
+          "Finland",
+          "France",
+          "Germany",
+          "Israel",
+          "Italy",
+          "Japan",
+          "Netherlands",
+          "Russia",
+          "Spain",
+          "Sweden",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 163,
+        "primary_endpoint": "Number of participants with Adverse Events and Serious Adverse Events (SAEs)",
+        "start_date": "2019-11-04",
+        "primary_completion": "2026-11-24",
+        "url": "https://clinicaltrials.gov/study/NCT03975829"
+      },
+      {
+        "registry_id": "NCT05342883",
+        "registry": "ClinicalTrials.gov",
+        "title": "GammaTile and Stupp in Newly Diagnosed GBM",
+        "phase": "Phase 4",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Surgical tumor resection, GammaTile radiation therapy implantation, Stupp protocol (EBRT and Temozolamide)",
+            "type": "DEVICE"
+          }
+        ],
+        "sponsor": "GT Medical Technologies, Inc.",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 61,
+        "primary_endpoint": "Percentage of patients in the Intent to Treat (ITT) population who were able to start the Concomitant Phase (start is defined as first day of EBRT) between 21 and 35 days postoperatively.",
+        "start_date": "2022-08-17",
+        "primary_completion": "2027-12-01",
+        "url": "https://clinicaltrials.gov/study/NCT05342883"
+      },
+      {
+        "registry_id": "NCT03970447",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Trial to Evaluate Multiple Regimens in Newly Diagnosed and Recurrent Glioblastoma",
+        "phase": "Phase 2/Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Temozolomide",
+            "type": "DRUG"
+          },
+          {
+            "name": "Lomustine",
+            "type": "DRUG"
+          },
+          {
+            "name": "Regorafenib",
+            "type": "DRUG"
+          },
+          {
+            "name": "Radiation",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Paxalisib",
+            "type": "DRUG"
+          },
+          {
+            "name": "VAL-083",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Global Coalition for Adaptive Research",
+        "countries": [
+          "Australia",
+          "Canada",
+          "France",
+          "Germany",
+          "Switzerland",
+          "United States"
+        ],
+        "enrollment": 2250,
+        "primary_endpoint": "Overall Survival (OS)",
+        "start_date": "2019-07-30",
+        "primary_completion": "2028-06",
+        "url": "https://clinicaltrials.gov/study/NCT03970447"
+      },
+      {
+        "registry_id": "NCT07195591",
+        "registry": "ClinicalTrials.gov",
+        "title": "Beginning Radiation Immediately With GammaTile at GBM Excision Versus Standard of Care",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "GammaTile®",
+            "type": "DEVICE"
+          },
+          {
+            "name": "External Beam Radiation Therapy",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Temozolomide",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "GT Medical Technologies, Inc.",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 766,
+        "primary_endpoint": "Overall Survival",
+        "start_date": "2025-12-10",
+        "primary_completion": "2031-12",
+        "url": "https://clinicaltrials.gov/study/NCT07195591"
+      },
+      {
+        "registry_id": "NCT06556563",
+        "registry": "ClinicalTrials.gov",
+        "title": "EF-41/KEYNOTE D58: Phase 3 Study of Optune Concomitant With Temozolomide Plus Pembrolizumab in Newly Diagnosed Glioblastoma",
+        "phase": "Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Optune® device",
+            "type": "DEVICE"
+          },
+          {
+            "name": "Temozolomide",
+            "type": "DRUG"
+          },
+          {
+            "name": "Pembrolizumab",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "NovoCure GmbH",
+        "countries": [
+          "Canada",
+          "Czechia",
+          "France",
+          "Germany",
+          "Israel",
+          "Italy",
+          "Japan",
+          "Poland",
+          "Spain",
+          "Switzerland",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 741,
+        "primary_endpoint": "Overall survival",
+        "start_date": "2025-02-03",
+        "primary_completion": "2029-04",
+        "url": "https://clinicaltrials.gov/study/NCT06556563"
+      },
+      {
+        "registry_id": "NCT05100641",
+        "registry": "ClinicalTrials.gov",
+        "title": "AV-GBM-1 vs Control as Adjunctive Therapy Following Surgery and RT/TMZ in Newly Diagnosed GBM",
+        "phase": "Phase 3",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "AV-GBM-1",
+            "type": "BIOLOGICAL"
+          },
+          {
+            "name": "Autologous monocytes",
+            "type": "BIOLOGICAL"
+          }
+        ],
+        "sponsor": "Aivita Biomedical, Inc.",
+        "countries": [],
+        "enrollment": 672,
+        "primary_endpoint": "Overall survival from date of randomization",
+        "start_date": "2024-01",
+        "primary_completion": "2028-03",
+        "url": "https://clinicaltrials.gov/study/NCT05100641"
+      },
+      {
+        "registry_id": "NCT05902169",
+        "registry": "ClinicalTrials.gov",
+        "title": "Sonocloud-9 in Association With Carboplatin Versus Standard-of-Care Chemotherapies (CCNU or TMZ) in Recurrent GBM",
+        "phase": "Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "SonoCloud-9 (SC9)",
+            "type": "DEVICE"
+          },
+          {
+            "name": "Carboplatin",
+            "type": "DRUG"
+          },
+          {
+            "name": "Lomustine",
+            "type": "DRUG"
+          },
+          {
+            "name": "Temozolomide",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "CarThera",
+        "countries": [
+          "Austria",
+          "Belgium",
+          "Denmark",
+          "France",
+          "Germany",
+          "Italy",
+          "Netherlands",
+          "Spain",
+          "Sweden",
+          "Switzerland",
+          "United States"
+        ],
+        "enrollment": 560,
+        "primary_endpoint": "Overall survival (OS)",
+        "start_date": "2024-01-29",
+        "primary_completion": "2028-01-28",
+        "url": "https://clinicaltrials.gov/study/NCT05902169"
+      },
+      {
+        "registry_id": "NCT06477939",
+        "registry": "ClinicalTrials.gov",
+        "title": "Study of Adding or Not Liposomal Transcrocetin (L-TC) With Concomitant HypoFractionated Radiation ThErapy and TEmozolomide in Newly Diagnosed GLioblastoma (GBM) Patients",
+        "phase": "Phase 3",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Administration of L-TC",
+            "type": "DRUG"
+          },
+          {
+            "name": "Radiotherapy plus Temozolomide",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "Institut de cancérologie Strasbourg Europe",
+        "countries": [
+          "France"
+        ],
+        "enrollment": 554,
+        "primary_endpoint": "Overall Survival",
+        "start_date": "2025-01-01",
+        "primary_completion": "2032-12-31",
+        "url": "https://clinicaltrials.gov/study/NCT06477939"
+      },
+      {
+        "registry_id": "NCT03663725",
+        "registry": "ClinicalTrials.gov",
+        "title": "Treatment Intensification With Temozolomide in Adults With a Glioblastoma",
+        "phase": "Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Intensified protocol",
+            "type": "DRUG"
+          },
+          {
+            "name": "Stupp protocol",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Centre Oscar Lambret",
+        "countries": [
+          "France"
+        ],
+        "enrollment": 486,
+        "primary_endpoint": "Overall Survival (OS)",
+        "start_date": "2019-03-13",
+        "primary_completion": "2027-06",
+        "url": "https://clinicaltrials.gov/study/NCT03663725"
+      },
+      {
+        "registry_id": "NCT06388733",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study Comparing Niraparib With Temozolomide in Adult Participants With Newly-diagnosed, MGMT Unmethylated Glioblastoma",
+        "phase": "Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Niraparib",
+            "type": "DRUG"
+          },
+          {
+            "name": "Temozolomide",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Ivy Brain Tumor Center",
+        "countries": [
+          "Australia",
+          "Canada",
+          "France",
+          "Germany",
+          "Italy",
+          "Netherlands",
+          "Norway",
+          "Spain",
+          "Switzerland",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 450,
+        "primary_endpoint": "Overall survival",
+        "start_date": "2024-06-19",
+        "primary_completion": "2027-12",
+        "url": "https://clinicaltrials.gov/study/NCT06388733"
+      },
+      {
+        "registry_id": "NCT02152982",
+        "registry": "ClinicalTrials.gov",
+        "title": "Temozolomide With or Without Veliparib in Treating Patients With Newly Diagnosed Glioblastoma Multiforme",
+        "phase": "Phase 2/Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Laboratory Biomarker Analysis",
+            "type": "OTHER"
+          },
+          {
+            "name": "Placebo Administration",
+            "type": "OTHER"
+          },
+          {
+            "name": "Quality-of-Life Assessment",
+            "type": "OTHER"
+          },
+          {
+            "name": "Temozolomide",
+            "type": "DRUG"
+          },
+          {
+            "name": "Veliparib",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "National Cancer Institute (NCI)",
+        "countries": [
+          "Puerto Rico",
+          "United States"
+        ],
+        "enrollment": 447,
+        "primary_endpoint": "Overall Survival (OS)",
+        "start_date": "2014-12-15",
+        "primary_completion": "2021-12-01",
+        "url": "https://clinicaltrials.gov/study/NCT02152982"
+      },
+      {
+        "registry_id": "NCT05271240",
+        "registry": "ClinicalTrials.gov",
+        "title": "Repeated Superselective Intraarterial Cerebral Infusion (SIACI) of Bevacizumab With Temozolomide and Radiation Compared to Temozolomide and Radiation Alone in Newly Diagnosed GBM",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Repeated Superselective Intraarterial Cerebral infusion (SIACI) of Bevacizumab (Avastin) with Temozolomide and Radiation",
+            "type": "DRUG"
+          },
+          {
+            "name": "Temozolomide and Radiation Alone",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Northwell Health",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 432,
+        "primary_endpoint": "Overall survival (OS)",
+        "start_date": "2022-04-27",
+        "primary_completion": "2027-04-01",
+        "url": "https://clinicaltrials.gov/study/NCT05271240"
+      },
+      {
+        "registry_id": "NCT07605364",
+        "registry": "ClinicalTrials.gov",
+        "title": "Testing the Addition of an Anti-Cancer Drug, Mycophenolate Mofetil, to the Usual Treatment (Radiation Therapy and Temozolomide) for Advanced Brain Cancer",
+        "phase": "Phase 2/Phase 3",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Intensity-Modulated Radiation Therapy",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Hypofractionated Radiation Therapy",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Temozolomide (TMZ)",
+            "type": "DRUG"
+          },
+          {
+            "name": "Magnetic Resonance Imaging",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Biospecimen Collection",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Mycophenolate Mofetil",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Alliance for Clinical Trials in Oncology",
+        "countries": [],
+        "enrollment": 422,
+        "primary_endpoint": "Progression free survival (PFS) (phase II)",
+        "start_date": "2026-06-10",
+        "primary_completion": "2029-09-30",
+        "url": "https://clinicaltrials.gov/study/NCT07605364"
+      },
+      {
+        "registry_id": "NCT05904119",
+        "registry": "ClinicalTrials.gov",
+        "title": "Lomustine With and Without Reirradiation for First Progression of Glioblastoma: a Randomized Phase III Study",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Lomustine",
+            "type": "DRUG"
+          },
+          {
+            "name": "Reirradiation",
+            "type": "RADIATION"
+          }
+        ],
+        "sponsor": "European Organisation for Research and Treatment of Cancer - EORTC",
+        "countries": [
+          "Austria",
+          "Belgium",
+          "Czechia",
+          "Denmark",
+          "France",
+          "Germany",
+          "Italy",
+          "Netherlands",
+          "Norway",
+          "Spain",
+          "Switzerland"
+        ],
+        "enrollment": 411,
+        "primary_endpoint": "Overall Survival (OS)",
+        "start_date": "2024-03-15",
+        "primary_completion": "2027-09",
+        "url": "https://clinicaltrials.gov/study/NCT05904119"
+      },
+      {
+        "registry_id": "NCT07452458",
+        "registry": "ClinicalTrials.gov",
+        "title": "Temporally-Modulated Pulsed Radiation Therapy Versus Standard Radiation Therapy for the Treatment of Newly Diagnosed, IDH Wildtype, MGMT-Unmethylated Glioblastoma",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Biospecimen Collection",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Computed Tomography",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Magnetic Resonance Imaging",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Questionnaire Administration",
+            "type": "OTHER"
+          },
+          {
+            "name": "Radiation Therapy",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Temozolomide",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "NRG Oncology",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 398,
+        "primary_endpoint": "Neurocognitive function (NCF)",
+        "start_date": "2026-07-16",
+        "primary_completion": "2030-01-15",
+        "url": "https://clinicaltrials.gov/study/NCT07452458"
+      },
+      {
+        "registry_id": "NCT05303519",
+        "registry": "ClinicalTrials.gov",
+        "title": "SIGMA (Safusidenib in IDH1 Mutant Glioma Maintenance)",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "safusidenib",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Nuvation Bio Inc.",
+        "countries": [
+          "Australia",
+          "China",
+          "France",
+          "Germany",
+          "Italy",
+          "Spain",
+          "Sweden",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 365,
+        "primary_endpoint": "Part 1: Incidence of adverse events (AEs) and serious adverse events (SAEs)",
+        "start_date": "2023-06-05",
+        "primary_completion": "2028-12-01",
+        "url": "https://clinicaltrials.gov/study/NCT05303519"
+      },
+      {
+        "registry_id": "NCT02685605",
+        "registry": "ClinicalTrials.gov",
+        "title": "Intraoperative Radiotherapy in Newly Diagnosed Glioblastoma Multiforme",
+        "phase": "Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Standard surgery",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Intraoperative radiotherapy",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Radiochemotherapy",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Temozolomide",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Universitätsmedizin Mannheim",
+        "countries": [
+          "Brazil",
+          "Canada",
+          "China",
+          "Germany",
+          "South Korea",
+          "Spain",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 314,
+        "primary_endpoint": "Median Progression-Free Survival",
+        "start_date": "2016-12-09",
+        "primary_completion": "2025-11",
+        "url": "https://clinicaltrials.gov/study/NCT02685605"
+      },
+      {
+        "registry_id": "NCT05669820",
+        "registry": "ClinicalTrials.gov",
+        "title": "Antisecretory Factor Glioblastoma Phase 2",
+        "phase": "Phase 2/Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Salovum",
+            "type": "DIETARY_SUPPLEMENT"
+          },
+          {
+            "name": "Placebo egg yolk powder",
+            "type": "DIETARY_SUPPLEMENT"
+          }
+        ],
+        "sponsor": "Peter Siesjö",
+        "countries": [
+          "Sweden"
+        ],
+        "enrollment": 300,
+        "primary_endpoint": "Overall survival",
+        "start_date": "2024-01-15",
+        "primary_completion": "2026-12-01",
+        "url": "https://clinicaltrials.gov/study/NCT05669820"
+      },
+      {
+        "registry_id": "NCT07935889",
+        "registry": "ClinicalTrials.gov",
+        "title": "Advanced Imaging-Guided Standard Versus Dose-Intensified Radiation Therapy for the Treatment of Newly Diagnosed Glioblastoma, SAGA 2.0 Trial",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Biospecimen Collection",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Computed Tomography",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "F-18 Fluoroethyltyrosine",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Fluorodopa F 18",
+            "type": "DRUG"
+          },
+          {
+            "name": "Magnetic Resonance Imaging",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Dose-intensified Photon Beam Radiation Therapy",
+            "type": "RADIATION"
+          }
+        ],
+        "sponsor": "Mayo Clinic",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 292,
+        "primary_endpoint": "Overall survival (Cohort 1)",
+        "start_date": "2026-11-13",
+        "primary_completion": "2035-11-30",
+        "url": "https://clinicaltrials.gov/study/NCT07935889"
+      },
+      {
+        "registry_id": "NCT05095376",
+        "registry": "ClinicalTrials.gov",
+        "title": "Testing the Addition of the Chemotherapy Drug Lomustine (Gleostine) to the Usual Treatment (Temozolomide and Radiation Therapy) for Newly Diagnosed MGMT Methylated Glioblastoma",
+        "phase": "Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Lomustine",
+            "type": "DRUG"
+          },
+          {
+            "name": "Magnetic Resonance Imaging",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Photon Beam Radiation Therapy",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Questionnaire Administration",
+            "type": "OTHER"
+          },
+          {
+            "name": "Temozolomide",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "NRG Oncology",
+        "countries": [
+          "Canada",
+          "United States"
+        ],
+        "enrollment": 265,
+        "primary_endpoint": "Overall survival",
+        "start_date": "2022-03-28",
+        "primary_completion": "2026-02-12",
+        "url": "https://clinicaltrials.gov/study/NCT05095376"
+      },
+      {
+        "registry_id": "NCT05318612",
+        "registry": "ClinicalTrials.gov",
+        "title": "Effectiveness of MR-guided LITT Therapy in Irresectable Glioblastoma (EMITT)",
+        "phase": "Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Laser Interstitial Thermal Therapy (LITT)",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Biopsy",
+            "type": "PROCEDURE"
+          }
+        ],
+        "sponsor": "Radboud University Medical Center",
+        "countries": [
+          "Netherlands"
+        ],
+        "enrollment": 238,
+        "primary_endpoint": "Overall survival",
+        "start_date": "2022-04-08",
+        "primary_completion": "2025-10-31",
+        "url": "https://clinicaltrials.gov/study/NCT05318612"
+      },
+      {
+        "registry_id": "NCT06419946",
+        "registry": "ClinicalTrials.gov",
+        "title": "Lomustine in Addition to Standard of Care in Patients With MGMT Methylated Glioblastoma",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Temozolomide",
+            "type": "DRUG"
+          },
+          {
+            "name": "Lomustine",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Vastra Gotaland Region",
+        "countries": [
+          "Austria",
+          "Denmark",
+          "Norway",
+          "Sweden"
+        ],
+        "enrollment": 200,
+        "primary_endpoint": "overall survival",
+        "start_date": "2025-02-01",
+        "primary_completion": "2031-12-15",
+        "url": "https://clinicaltrials.gov/study/NCT06419946"
+      },
+      {
+        "registry_id": "NCT06749925",
+        "registry": "ClinicalTrials.gov",
+        "title": "Clinical Trial Assessing the Efficacy and Safety of Dendritic Cell-Based Immunotherapy for Glioblastoma",
+        "phase": "Phase 3",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Dendritic Cell Vaccine",
+            "type": "BIOLOGICAL"
+          },
+          {
+            "name": "Pembrolizumab",
+            "type": "COMBINATION_PRODUCT"
+          },
+          {
+            "name": "Placebo",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "University of Sao Paulo General Hospital",
+        "countries": [],
+        "enrollment": 186,
+        "primary_endpoint": "Overall Survival",
+        "start_date": "2026-01",
+        "primary_completion": "2028-01",
+        "url": "https://clinicaltrials.gov/study/NCT06749925"
+      },
+      {
+        "registry_id": "NCT05439278",
+        "registry": "ClinicalTrials.gov",
+        "title": "Conventional Versus Hypofractionated Radiotherapy With Temozolomide in Elderly Glioblastoma",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Hypofractionated radiotherapy",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Conventional radiotherapy",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Temozolomide",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Severance Hospital",
+        "countries": [
+          "South Korea"
+        ],
+        "enrollment": 178,
+        "primary_endpoint": "Overall survival",
+        "start_date": "2025-02-01",
+        "primary_completion": "2028-12-31",
+        "url": "https://clinicaltrials.gov/study/NCT05439278"
+      },
+      {
+        "registry_id": "NCT07021339",
+        "registry": "ClinicalTrials.gov",
+        "title": "Anterior Temporal Lobectomy in Temporal Glioblastoma",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Anterior temporal lobectomy (ATL)",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Gross Total Resection (GTR)",
+            "type": "PROCEDURE"
+          }
+        ],
+        "sponsor": "University Hospital, Bonn",
+        "countries": [
+          "Germany"
+        ],
+        "enrollment": 178,
+        "primary_endpoint": "Overall survival",
+        "start_date": "2024-11-28",
+        "primary_completion": "2028-02-28",
+        "url": "https://clinicaltrials.gov/study/NCT07021339"
+      },
+      {
+        "registry_id": "NCT07349693",
+        "registry": "ClinicalTrials.gov",
+        "title": "Comparison of Cerebraca Wafer Plus Temozolomide Versus Temozolomide Alone in Recurrent Glioblastoma",
+        "phase": "Phase 2/Phase 3",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Cerebraca wafer",
+            "type": "DRUG"
+          },
+          {
+            "name": "Temozolomide (for relapsed malignant glioma)",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Everfront Biotech Co., Ltd.",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 175,
+        "primary_endpoint": "Median overall survival (OS)",
+        "start_date": "2027-04-01",
+        "primary_completion": "2029-03-30",
+        "url": "https://clinicaltrials.gov/study/NCT07349693"
+      },
+      {
+        "registry_id": "NCT04250922",
+        "registry": "ClinicalTrials.gov",
+        "title": "LAM561 With RT and TMZ for Adults With Glioblastoma",
+        "phase": "Phase 2/Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "LAM561",
+            "type": "DRUG"
+          },
+          {
+            "name": "TMZ",
+            "type": "DRUG"
+          },
+          {
+            "name": "RT",
+            "type": "RADIATION"
+          }
+        ],
+        "sponsor": "Laminar Pharmaceuticals",
+        "countries": [
+          "France",
+          "Israel",
+          "Italy",
+          "Spain",
+          "United Kingdom"
+        ],
+        "enrollment": 144,
+        "primary_endpoint": "To evaluate the efficacy of LAM561 in combination with the standard of care (SoC) treatment of radiotherapy (RT) and TMZ.",
+        "start_date": "2019-12-01",
+        "primary_completion": "2026-01-15",
+        "url": "https://clinicaltrials.gov/study/NCT04250922"
+      },
+      {
+        "registry_id": "NCT05685004",
+        "registry": "ClinicalTrials.gov",
+        "title": "Study of Neoantigen-specific Adoptive T Cell Therapy for Newly Diagnosed MGMT Negative Glioblastoma Multiforme (GBM)",
+        "phase": "Phase 2/Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "TVI-Brain-1",
+            "type": "BIOLOGICAL"
+          },
+          {
+            "name": "Standard of Care",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Radiotherapy",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Temozolomide",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "TVAX Biomedical",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 120,
+        "primary_endpoint": "Survival",
+        "start_date": "2023-12-27",
+        "primary_completion": "2030-11",
+        "url": "https://clinicaltrials.gov/study/NCT05685004"
+      },
+      {
+        "registry_id": "NCT07376304",
+        "registry": "ClinicalTrials.gov",
+        "title": "Intraoperative Ultrasound for Brain Tumor Surgery Enhanced by AI",
+        "phase": "Phase 3",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "BrainUS-AI real-time intraoperative ultrasound segmentation system",
+            "type": "DEVICE"
+          }
+        ],
+        "sponsor": "Hospital del Rio Hortega",
+        "countries": [],
+        "enrollment": 100,
+        "primary_endpoint": "Diagnostic performance of BrainUS-AI for residual tumor detection at end of resection",
+        "start_date": "2026-12",
+        "primary_completion": "2027-12",
+        "url": "https://clinicaltrials.gov/study/NCT07376304"
+      },
+      {
+        "registry_id": "NCT06105619",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study of PLB1001 Enteric Capsules in the Treatment of sGBM/IDH Mutant Glioblastoma Patients With the ZM Fusion Gene (FUGEN).",
+        "phase": "Phase 2/Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "PLB1001",
+            "type": "DRUG"
+          },
+          {
+            "name": "Temozolomide",
+            "type": "DRUG"
+          },
+          {
+            "name": "Cisplatin combined with Etoposide",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Beijing Pearl Biotechnology Limited Liability Company",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 84,
+        "primary_endpoint": "Overall survival(OS)",
+        "start_date": "2018-10-08",
+        "primary_completion": "2023-04-01",
+        "url": "https://clinicaltrials.gov/study/NCT06105619"
+      },
+      {
+        "registry_id": "NCT07873996",
+        "registry": "ClinicalTrials.gov",
+        "title": "Tris-CAR-T Cell Therapy Targeting CD44 and CD133 in Newly Diagnosed Glioblastoma",
+        "phase": "Phase 2/Phase 3",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Tris-CAR-T cell injection",
+            "type": "BIOLOGICAL"
+          },
+          {
+            "name": "Ommaya reservoir implantation",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Temozolomide (TMZ)",
+            "type": "DRUG"
+          },
+          {
+            "name": "radiotherapy",
+            "type": "RADIATION"
+          }
+        ],
+        "sponsor": "Beijing Tiantan Hospital",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 60,
+        "primary_endpoint": "Progression-Free Survival (PFS)",
+        "start_date": "2026-10-15",
+        "primary_completion": "2030-10-15",
+        "url": "https://clinicaltrials.gov/study/NCT07873996"
+      },
+      {
+        "registry_id": "NCT07100730",
+        "registry": "ClinicalTrials.gov",
+        "title": "Study of TLX101-Tx Plus Standard of Care (SoC) Versus SoC Alone for the Treatment of Patients With Recurrent Glioblastoma",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "TLX-101-Tx + Lomustine",
+            "type": "COMBINATION_PRODUCT"
+          },
+          {
+            "name": "TLX101-Tx",
+            "type": "RADIATION"
+          }
+        ],
+        "sponsor": "Telix Pharmaceuticals (Innovations) Pty Limited",
+        "countries": [
+          "Australia",
+          "Austria",
+          "Belgium",
+          "Netherlands"
+        ],
+        "enrollment": 51,
+        "primary_endpoint": "Safety and Tolerability",
+        "start_date": "2025-11-02",
+        "primary_completion": "2028-07",
+        "url": "https://clinicaltrials.gov/study/NCT07100730"
+      },
+      {
+        "registry_id": "NCT06496971",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Prospective Pivotal Study to Evaluate the Efficacy and Safety of Avastin® Bevacizumab (BEV) With or Without Microbubble-mediated Focused Ultrasound (FUS-MB) Using NaviFUS System in Recurrent Glioblastoma Multiforme Patients",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Bevacizumab",
+            "type": "DRUG"
+          },
+          {
+            "name": "Microbubble",
+            "type": "DRUG"
+          },
+          {
+            "name": "Low-Intensity Focused Ultrasound",
+            "type": "DEVICE"
+          }
+        ],
+        "sponsor": "NaviFUS Corporation",
+        "countries": [
+          "Taiwan"
+        ],
+        "enrollment": 32,
+        "primary_endpoint": "6-month progression-free survival (PFS-6) of Bevacizumab (BEV) with or without microbubble-mediated focused ultrasound (FUS-MB) using NaviFUS System",
+        "start_date": "2024-11-08",
+        "primary_completion": "2026-12-31",
+        "url": "https://clinicaltrials.gov/study/NCT06496971"
+      },
+      {
+        "registry_id": "NCT07461948",
+        "registry": "ClinicalTrials.gov",
+        "title": "Advanced Imaging Techniques for Evaluating the Tumor Immune Microenvironment in Glioblastoma Patients",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Biospecimen Collection",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Chemical Exchange Saturation Transfer Magnetic Resonance Imaging",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Diffusion-Relaxation Correlation Spectrum Imaging",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Electronic Health Record Review",
+            "type": "OTHER"
+          },
+          {
+            "name": "Ferumoxytol",
+            "type": "DRUG"
+          },
+          {
+            "name": "Magnetic Resonance Imaging",
+            "type": "RADIATION"
+          }
+        ],
+        "sponsor": "Jonsson Comprehensive Cancer Center",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 15,
+        "primary_endpoint": "Mean diffusion-relaxation correlation spectrum imaging (DR-CSI) value",
+        "start_date": "2025-10-27",
+        "primary_completion": "2028-10-27",
+        "url": "https://clinicaltrials.gov/study/NCT07461948"
+      },
+      {
+        "registry_id": "NCT04945148",
+        "registry": "ClinicalTrials.gov",
+        "title": "Oxidative Phosphorylation Targeting In Malignant Glioma Using Metformin Plus Radiotherapy Temozolomide",
+        "phase": "Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Metformin",
+            "type": "DRUG"
+          },
+          {
+            "name": "Radiation IMRT",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Temozolomide",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Hopital Foch",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "enrollment": 640,
+        "primary_endpoint": "Assessement of Progression Free Survival (PFS) of patients with newly-diagnosed IDH wild-type OXPHOS + GBM (either with or without FGFR3-TACC3 gene fusion) treated with RT plus TMZ combined with metformin",
+        "start_date": "2024-05-10",
+        "primary_completion": "2028-05",
+        "url": "https://clinicaltrials.gov/study/NCT04945148"
+      },
+      {
+        "registry_id": "NCT03175224",
+        "registry": "ClinicalTrials.gov",
+        "title": "APL-101 Study of Subjects With NSCLC With c-Met EXON 14 Skip Mutations and c-Met Dysregulation Advanced Solid Tumors",
+        "phase": "Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "APL-101 Oral Capsules",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Apollomics Inc.",
+        "countries": [
+          "Australia",
+          "Canada",
+          "France",
+          "Hungary",
+          "Italy",
+          "Russia",
+          "Singapore",
+          "Spain",
+          "Taiwan",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 497,
+        "primary_endpoint": "Objective response rate (ORR = CR + PR) per IRC committee (BIRC) based on RECIST v1.1 (or relevant criteria per tumor type)",
+        "start_date": "2017-09-27",
+        "primary_completion": "2026-03-30",
+        "url": "https://clinicaltrials.gov/study/NCT03175224"
+      },
+      {
+        "registry_id": "NCT02977780",
+        "registry": "ClinicalTrials.gov",
+        "title": "INdividualized Screening Trial of Innovative Glioblastoma Therapy (INSIGhT)",
+        "phase": "Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Temozolomide",
+            "type": "DRUG"
+          },
+          {
+            "name": "Neratinib",
+            "type": "DRUG"
+          },
+          {
+            "name": "QBS10072S",
+            "type": "DRUG"
+          },
+          {
+            "name": "Abemaciclib",
+            "type": "DRUG"
+          },
+          {
+            "name": "CC-115",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "David Reardon, MD",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 460,
+        "primary_endpoint": "Overall Survival in Experimental Arms Compared with Standard Therapy",
+        "start_date": "2017-02-09",
+        "primary_completion": "2028-02-01",
+        "url": "https://clinicaltrials.gov/study/NCT02977780"
+      },
+      {
+        "registry_id": "NCT06914128",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study of PRMT5 Inhibitor BAY 3713372 in Participants With MTAP-deleted Solid Tumors",
+        "phase": "Phase 1/Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "BAY 3713372",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Bayer",
+        "countries": [
+          "Australia",
+          "Belgium",
+          "China",
+          "Czechia",
+          "Denmark",
+          "Italy",
+          "Japan",
+          "Netherlands",
+          "Singapore",
+          "Spain",
+          "Sweden",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 450,
+        "primary_endpoint": "Dose Escalation (Master and Intervention Cohort 1): Number of participants with treatment-emergent adverse events (TEAEs)",
+        "start_date": "2025-03-21",
+        "primary_completion": "2029-06-18",
+        "url": "https://clinicaltrials.gov/study/NCT06914128"
+      },
+      {
+        "registry_id": "NCT02179086",
+        "registry": "ClinicalTrials.gov",
+        "title": "Dose-Escalated Photon IMRT or Proton Beam Radiation Therapy Versus Standard-Dose Radiation Therapy and Temozolomide in Treating Patients With Newly Diagnosed Glioblastoma",
+        "phase": "Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "3-Dimensional Conformal Radiation Therapy",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Intensity-Modulated Radiation Therapy",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Intensity-Modulated Radiation Therapy",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Laboratory Biomarker Analysis",
+            "type": "OTHER"
+          },
+          {
+            "name": "Photon Beam Radiation Therapy",
+            "type": "RADIATION"
+          },
+          {
+            "name": "Proton Beam Radiation Therapy",
+            "type": "RADIATION"
+          }
+        ],
+        "sponsor": "NRG Oncology",
+        "countries": [
+          "Canada",
+          "United States"
+        ],
+        "enrollment": 429,
+        "primary_endpoint": "Median Survival Time (Within Center Group)",
+        "start_date": "2014-12-04",
+        "primary_completion": "2025-07-07",
+        "url": "https://clinicaltrials.gov/study/NCT02179086"
+      }
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "failures": [
+    {
+      "intervention": "Bevacizumab added to first-line chemoradiotherapy",
+      "target": "VEGF-A",
+      "phase": "Phase 3 (AVAglio, RTOG 0825)",
+      "year": "2014",
+      "outcome": "Progression-free survival improved but overall survival did not in either trial.",
+      "lesson": "Anti-angiogenic therapy delays progression and may help symptoms but does not change survival; imaging response and PFS can be misleading surrogates.",
+      "claims": [
+        {
+          "text": "In AVAglio, adding bevacizumab did not improve survival despite longer progression-free survival.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "24552318",
+              "quote": "The addition of bevacizumab to radiotherapy-temozolomide did not improve survival in patients with glioblastoma."
+            }
+          ]
+        },
+        {
+          "text": "In RTOG 0825, median overall survival was 15.7 months with bevacizumab versus 16.1 months with placebo, with worse quality of life and neurocognition.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "24552317",
+              "quote": "There was no significant difference in the duration of overall survival between the bevacizumab group and the placebo group (median, 15.7 and 16.1 months, respectively; hazard ratio for death in the bevacizumab group, 1.13)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Lomustine plus bevacizumab versus lomustine",
+      "target": "VEGF-A plus DNA alkylation",
+      "phase": "Phase 3 (EORTC 26101)",
+      "year": "2017",
+      "outcome": "No overall survival advantage (9.1 vs 8.6 months, HR 0.95), though PFS improved.",
+      "lesson": "Phase 2 signals of benefit for bevacizumab combinations (BELOB) were not confirmed in phase 3.",
+      "claims": [
+        {
+          "text": "The combination gave median overall survival of 9.1 versus 8.6 months with lomustine alone (HR 0.95, P=0.65).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "29141164",
+              "quote": "the combination therapy did not provide a survival advantage; the median overall survival was 9.1 months (95% confidence interval [CI], 8.1 to 10.1) in the combination group and 8.6 months (95% CI, 7.6 to 10.4) in the monotherapy group"
+            }
+          ]
+        },
+        {
+          "text": "The earlier phase 2 BELOB trial had suggested the combination merited phase 3 testing.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "25035291",
+              "quote": "The combination of bevacizumab and lomustine met prespecified criteria for assessment of this treatment in further phase 3 studies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Nivolumab (PD-1 blockade)",
+      "target": "PD-1",
+      "phase": "Phase 3 (CheckMate 143, 498, 548)",
+      "year": "2020-2023",
+      "outcome": "No survival benefit in recurrent disease versus bevacizumab, or in newly diagnosed disease versus or added to temozolomide chemoradiotherapy.",
+      "lesson": "Single-agent checkpoint blockade does not overcome the immunosuppressive glioblastoma microenvironment; stratification by MGMT status did not rescue efficacy.",
+      "claims": [
+        {
+          "text": "In recurrent glioblastoma, median overall survival was 9.8 months with nivolumab and 10.0 months with bevacizumab (HR 1.04).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32437507",
+              "quote": "nivolumab, 9.8 months (95% CI, 8.2-11.8); bevacizumab, 10.0 months (95% CI, 9.0-11.8); HR, 1.04"
+            }
+          ]
+        },
+        {
+          "text": "In newly diagnosed MGMT-unmethylated disease, radiotherapy plus nivolumab gave shorter median survival than radiotherapy plus temozolomide (13.4 vs 14.9 months).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35419607",
+              "quote": "Median OS (mOS) was 13.4 months (95% CI, 12.6 to 14.3) with NIVO + RT and 14.9 months (95% CI, 13.3 to 16.1) with TMZ + RT"
+            }
+          ]
+        },
+        {
+          "text": "In 716 patients with MGMT-methylated disease, adding nivolumab to chemoradiotherapy did not improve survival in newly diagnosed glioblastoma with methylated or indeterminate MGMT promoter, and grade 3/4 treatment-related adverse events were 52.4% vs 33.6%.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35511454",
+              "quote": "NIVO added to RT + TMZ did not improve survival in patients with newly diagnosed glioblastoma with methylated or indeterminate MGMT promoter."
+            },
+            {
+              "type": "pmid",
+              "id": "35511454",
+              "quote": "Grade 3/4 treatment-related adverse event rates were 52.4% vs 33.6%, respectively."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Rindopepimut (EGFRvIII peptide vaccine)",
+      "target": "EGFRvIII",
+      "phase": "Phase 3 (ACT IV)",
+      "year": "2017",
+      "outcome": "Terminated for futility; overall survival 20.1 vs 20.0 months (HR 1.01).",
+      "lesson": "A promising randomized phase 2 signal (ReACT) did not predict phase 3 success; antigen loss and heterogeneity may limit single-antigen vaccines.",
+      "claims": [
+        {
+          "text": "ACT IV in 745 patients was terminated for futility after a preplanned interim analysis.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "28844499",
+              "quote": "The study was terminated for futility after a preplanned interim analysis."
+            }
+          ]
+        },
+        {
+          "text": "Median overall survival in patients with minimal residual disease was 20.1 months with rindopepimut and 20.0 months with control.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "28844499",
+              "quote": "median overall survival was 20·1 months (95% CI 18·5-22·1) in the rindopepimut group versus 20·0 months (18·1-21·9) in the control group"
+            }
+          ]
+        },
+        {
+          "text": "The small randomized phase 2 ReACT trial in 73 relapsed patients suggested a survival advantage, but required validation due to small size.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32034072",
+              "quote": "the therapeutic benefit requires validation due to the small sample size"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Depatuxizumab mafodotin (anti-EGFR antibody-drug conjugate)",
+      "target": "Activated EGFR (EGFR-amplified tumors)",
+      "phase": "Phase 3 (INTELLANCE-1)",
+      "year": "2023",
+      "outcome": "No overall survival improvement (18.9 vs 18.7 months, HR 1.02); corneal epitheliopathy in 94%.",
+      "lesson": "Targeting the most common amplified driver did not improve survival; PFS gains without OS and on-target ocular toxicity limit utility.",
+      "claims": [
+        {
+          "text": "In 639 patients with EGFR-amplified disease, median overall survival was 18.9 vs 18.7 months (HR 1.02) for depatux-m versus placebo.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35849035",
+              "quote": "Prespecified interim analysis found no improvement in OS for depatux-m over placebo (median 18.9 vs. 18.7 months, HR 1.02, 95% CI 0.82-1.26, 1-sided p = 0.63)."
+            }
+          ]
+        },
+        {
+          "text": "Corneal epitheliopathy occurred in 94% of depatux-m-treated patients (61% grade 3-4), causing 12% to discontinue.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35849035",
+              "quote": "Corneal epitheliopathy occurred in 94% of depatux-m-treated patients (61% grade 3-4), causing 12% to discontinue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Marizomib (brain-penetrant proteasome inhibitor)",
+      "target": "Proteasome",
+      "phase": "Phase 3 (EORTC 1709/CCTG CE.8)",
+      "year": "2024",
+      "outcome": "No improvement in overall survival (17 vs 16.5 months, HR 1.04) with more grade 3/4 toxicity.",
+      "lesson": "Blood-brain barrier penetration alone did not translate into efficacy; the proteasome is not a validated target in this setting.",
+      "claims": [
+        {
+          "text": "Adding marizomib to standard chemoradiotherapy in 749 patients did not improve overall survival or progression-free survival.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38502052",
+              "quote": "Adding marizomib to standard temozolomide-based radiochemotherapy resulted in more toxicity, but did not improve OS or PFS in patients with newly diagnosed glioblastoma."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Veliparib added to adjuvant temozolomide",
+      "target": "PARP1/2",
+      "phase": "Phase 2/3 (Alliance A071102)",
+      "year": "2024",
+      "outcome": "Median overall survival 28.1 vs 24.8 months (P=0.17), not meeting the prespecified endpoint.",
+      "lesson": "Preclinical chemosensitization did not translate; the late survival-curve separation was hypothesis-generating only.",
+      "claims": [
+        {
+          "text": "In 447 patients with MGMT-hypermethylated glioblastoma, adding veliparib did not significantly extend overall survival.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39480453",
+              "quote": "This trial found that adding veliparib to adjuvant temozolomide did not significantly extend OS in patients with newly diagnosed, MGMT-hypermethylated glioblastoma."
+            }
+          ]
+        },
+        {
+          "text": "The trial separated survival curves in favor of veliparib at 24 to 48 months, but the difference did not meet the prespecified efficacy endpoint.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39480453",
+              "quote": "The difference in survival did not meet the prespecified efficacy end point."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Ofranergene obadenovec (VB-111) plus bevacizumab",
+      "target": "Anti-angiogenic gene therapy",
+      "phase": "Phase 3 (GLOBE)",
+      "year": "2020",
+      "outcome": "Median overall survival 6.8 vs 7.9 months (HR 1.20); primary and secondary goals not met.",
+      "lesson": "Changing the dosing regimen from the phase 2 design (no monotherapy priming) may have contributed to failure; viral therapy needs rigorous schedule validation.",
+      "claims": [
+        {
+          "text": "GLOBE (256 patients) did not meet its primary or secondary goals.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31844890",
+              "quote": "The study did not meet its primary or secondary goals."
+            }
+          ]
+        },
+        {
+          "text": "The authors suggested that the change of regimen, without VB-111 monotherapy priming, may explain differences from favorable phase 2 results.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31844890",
+              "quote": "Change of treatment regimen, with the lack of VB-111 monotherapy priming, may explain the differences from the favorable phase II results."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Regorafenib (multikinase inhibitor)",
+      "target": "VEGFR, TIE2, FGFR, PDGFR, RAF",
+      "phase": "Phase 2 (REGOMA) then Phase 2/3 (GBM AGILE)",
+      "year": "2019-2026",
+      "outcome": "REGOMA reported better survival than lomustine (HR 0.50), but GBM AGILE found no benefit in recurrent or newly diagnosed unmethylated disease and more toxicity.",
+      "lesson": "Small open-label phase 2 results can be misleading; platform trials with common controls can adjudicate promising signals efficiently.",
+      "claims": [
+        {
+          "text": "REGOMA, a randomized open-label phase 2 trial in 119 patients, reported median overall survival of 7.4 vs 5.6 months for regorafenib versus lomustine (HR 0.50).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "30522967",
+              "quote": "with a median overall survival of 7·4 months (95% CI 5·8-12·0) in the regorafenib group and 5·6 months (4·7-7·3) in the lomustine group (hazard ratio 0·50, 95% CI 0·33-0·75; log-rank p=0·0009)"
+            }
+          ]
+        },
+        {
+          "text": "GBM AGILE did not show superiority of regorafenib over control in recurrent or newly diagnosed MGMT-unmethylated glioblastoma, with increased toxicity.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41980234",
+              "quote": "GBM AGILE did not show superiority of regorafenib over control in RD (lomustine) or NDU (temozolomide + radiotherapy) glioblastoma, yet caused increased toxicities."
+            }
+          ]
+        },
+        {
+          "text": "Regorafenib has been removed from NCCN guidelines as an option for recurrent disease.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41980234",
+              "quote": "Regorafenib has been removed from National Comprehensive Cancer Network guidelines as a treatment option for RD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Dasatinib added to chemoradiotherapy",
+      "target": "Src family kinases",
+      "phase": "Phase 2 (NCCTG N0877)",
+      "year": "2025",
+      "outcome": "Median overall survival 15.6 months with dasatinib versus 19.3 with placebo (HR 1.21).",
+      "lesson": "Kinase inhibition supported by preclinical data failed to benefit patients and produced more toxicity.",
+      "claims": [
+        {
+          "text": "Adding dasatinib to standard chemoradiation did not improve outcomes in glioblastoma (204 randomized in phase 2).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40579995",
+              "quote": "The addition of dasatinib to standard chemoradiation did not improve outcomes for patients with glioblastoma."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Metformin plus low-dose temozolomide",
+      "target": "Tumor metabolism (AMPK/mTOR)",
+      "phase": "Phase 2 (KNOG-1501)",
+      "year": "2023",
+      "outcome": "No PFS or OS benefit in recurrent disease (81 patients).",
+      "lesson": "Repurposed metabolic agents showing preclinical or retrospective signals need adequately powered randomized testing.",
+      "claims": [
+        {
+          "text": "Metformin plus temozolomide was well tolerated but did not confer a clinical benefit in recurrent or refractory glioblastoma.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37278858",
+              "quote": "Although the metformin plus temozolomide regimen was well tolerated, it did not confer a clinical benefit in patients with recurrent or refractory GBM."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "NovoTTF-100A versus physician's choice chemotherapy",
+      "target": "Alternating electric fields",
+      "phase": "Phase 3 (EF-11)",
+      "year": "2012",
+      "outcome": "No overall survival improvement in recurrent disease (6.6 vs 6.0 months, HR 0.86) but comparable efficacy with less toxicity.",
+      "lesson": "TTFields were not superior to chemotherapy at recurrence; the later survival benefit was shown only in newly diagnosed disease combined with temozolomide.",
+      "claims": [
+        {
+          "text": "In recurrent glioblastoma, median survival was 6.6 months with TTF alone versus 6.0 months with active chemotherapy (HR 0.86, p=0.27).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "22608262",
+              "quote": "Median survival was 6.6 versus 6.0 months (hazard ratio 0.86 [95% CI 0.66-1.12]; p=0.27)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repurposing": [
+    {
+      "drug": "Metformin",
+      "approved_for": "Type 2 diabetes",
+      "evidence_stage": "clinical trial",
+      "rationale": "Metformin has anti-tumor effects on glioma cells in preclinical studies and may act on tumor metabolism; a randomized phase 2 with low-dose temozolomide was negative while combination with simvastatin showed preclinical and retrospective signals.",
+      "claims": [
+        {
+          "text": "A randomized phase 2 trial found no clinical benefit of metformin plus low-dose temozolomide in recurrent glioblastoma.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37278858",
+              "quote": "it did not confer a clinical benefit in patients with recurrent or refractory GBM"
+            }
+          ]
+        },
+        {
+          "text": "Metformin and simvastatin showed additive antitumor effects in glioblastoma cells and a mouse model, with longer overall survival in a retrospective patient cohort of 85.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36907105",
+              "quote": "metformin and simvastatin reduce aggressiveness features in glioblastomas, being this effect significantly more effective (in vitro/in vivo) when both drugs are combined"
+            }
+          ]
+        },
+        {
+          "text": "A phase 2 trial of metformin with radiotherapy in malignant glioma is recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04945148"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Fluoxetine",
+      "approved_for": "Major depressive disorder",
+      "evidence_stage": "observational",
+      "rationale": "Fluoxetine is brain-penetrant and inhibits the enzyme SMPD1, impairing EGFR signaling and inducing lysosomal stress in glioblastoma models.",
+      "claims": [
+        {
+          "text": "Fluoxetine inhibits SMPD1 activity and, combined with temozolomide, caused complete tumor regression in mice.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34731610",
+              "quote": "Combining fluoxetine with temozolomide, a standard of care for GBM, causes massive increases in GBM cell death and complete tumor regression in mice."
+            }
+          ]
+        },
+        {
+          "text": "Electronic medical records showed increased survival in glioblastoma patients treated with fluoxetine but not with other SSRIs, nominating prospective trials.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34731610",
+              "quote": "significantly increased survival in GBM patients treated with fluoxetine, which was not seen in patients treated with other selective serotonin reuptake inhibitor (SSRI) antidepressants"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Vortioxetine and other neuroactive drugs",
+      "approved_for": "Depression and other neuropsychiatric indications",
+      "evidence_stage": "preclinical",
+      "rationale": "Ex vivo screening of 132 neuroactive drugs on tumor material from 27 patients identified compounds converging on AP-1/BTG-driven suppression; vortioxetine synergized with standard chemotherapy in vivo.",
+      "claims": [
+        {
+          "text": "Profiling of more than 2,500 ex vivo drug responses across 27 patients identified class-diverse neuroactive drugs with potent anti-glioblastoma efficacy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39304781",
+              "quote": "Profiling more than 2,500 ex vivo drug responses across 27 patients and 132 drugs identified class-diverse neuroactive drugs with potent anti-glioblastoma efficacy that were validated across model systems."
+            }
+          ]
+        },
+        {
+          "text": "The antidepressant vortioxetine synergized with standard-of-care chemotherapies in vivo.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39304781",
+              "quote": "epitomized by the anti-depressant vortioxetine synergizing with current standard-of-care chemotherapies in vivo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Antiretroviral drugs (reverse transcriptase and protease inhibitors)",
+      "approved_for": "HIV infection",
+      "evidence_stage": "in silico",
+      "rationale": "A screen of 16 antiretrovirals in 40 glioma cell lines found several with anti-glioma activity and reversal of the glioblastoma expression signature; reverse transcriptase inhibitors reduced stem cell markers in neurospheres.",
+      "claims": [
+        {
+          "text": "An in silico screen found that several antiretrovirals, including reverse transcriptase and protease inhibitors, show anti-glioma activity and reverse the glioblastoma disease signature.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38730705",
+              "quote": "Our in silico screen revealed that several ART drugs including reverse transcriptase inhibitors (RTIs) and protease inhibitors (PIs) demonstrated marked anti-glioma activity with the capability of reversing the GBM disease signature."
+            }
+          ]
+        },
+        {
+          "text": "Reverse transcriptase inhibitors decreased cell viability, glioblastoma stem cell markers and proliferation in patient-derived neurospheres and glioma cell lines.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38730705",
+              "quote": "RTIs effectively decreased cell viability, GBM stem cell markers, and proliferation."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "research_landscape": {
+    "biomarkers": [
+      {
+        "text": "In a pooled analysis of 14 studies with 1,231 glioblastoma patients, MGMT promoter methylation was significantly associated with better overall survival (pooled HR 1.66).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36012105",
+            "quote": "Fourteen studies with 1231 GBM patients showed a significant association of MGMT methylation with better OS with the pooled HR of 1.66 (95% CI 1.32−2.09, p < 0.0001, random effect)."
+          }
+        ]
+      },
+      {
+        "text": "In a pooled analysis of 5 studies with 541 glioblastoma patients, IDH1 mutation was associated with significantly better overall survival (pooled HR 2.37).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36012105",
+            "quote": "Five studies including 541 GBM patients analysed for the prognostic significance of IDH1 mutation showed significantly better OS in patients with IDH1 mutation with a pooled HR of 2.37"
+          }
+        ]
+      },
+      {
+        "text": "A combination of any two of EGFR amplification, the chr7/10 signature and TERT promoter mutation is highly specific for IDH-wild-type glioblastoma.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "30187121",
+            "quote": "A combination of any two of EGFRamp, the 7/10 signature and pTERTmut, is highly specific for IDHwt GBM"
+          }
+        ]
+      },
+      {
+        "text": "Circulating biomarkers (ctDNA, miRNA, extracellular vesicles, circulating tumor cells) can cross the blood-brain barrier and are investigated for diagnosis and monitoring but lack standardization.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39063215",
+            "quote": "Tumors release various components into the bloodstream or other biofluids, including cell-free nucleic acids such as microRNAs (miRNAs), circulating tumor DNA (ctDNA), circulating tumor cells (CTCs), proteins, extracellular vesicles (EVs) or exosomes, metabolites, and other factors."
+          }
+        ]
+      },
+      {
+        "text": "A neoadjuvant pembrolizumab gene signature of T-cell/interferon upregulation and cell-cycle suppression was an independent positive survival factor.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39737895",
+            "quote": "This signature was unique to patients treated with neoadjuvant pembrolizumab and was an independent positive risk factor for survival."
+          }
+        ]
+      },
+      {
+        "text": "A prognostic classification of extent of resection (RANO categories) is based on residual contrast-enhancing and non-enhancing tumor volume and is proposed for trial stratification.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35961053",
+            "quote": "The proposed \"RANO categories for extent of resection in glioblastoma\" are highly prognostic and may serve for stratification within clinical trials."
+          }
+        ]
+      }
+    ],
+    "models": [
+      {
+        "text": "Patient-derived neurospheres and glioma cell lines are used to assess viability, proliferation and stemness of candidate drugs.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38730705",
+            "quote": "We utilized patient-derived neurospheres and glioma cell lines to assess neurosphere viability, proliferation, and stemness."
+          }
+        ]
+      },
+      {
+        "text": "Ex vivo drug testing on freshly resected patient tumor material with single-cell resolution has been used for drug repurposing.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39304781",
+            "quote": "we systematically screened repurposable neuroactive drugs in glioblastoma patient surgery material using a clinically concordant and single-cell resolved platform"
+          }
+        ]
+      },
+      {
+        "text": "Preclinical xenograft glioblastoma mouse models are used to test therapies such as metformin plus simvastatin.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36907105",
+            "quote": "a preclinical xenograft glioblastoma mouse model were used to measure key functional parameters"
+          }
+        ]
+      },
+      {
+        "text": "Precision oncology platforms with patient-derived organoids and functional drug testing are refining therapy selection.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41372729",
+            "quote": "precision oncology platforms incorporating multi-omic profiling, patient-derived organoids, and functional drug testing are refining therapy selection"
+          }
+        ]
+      }
+    ],
+    "cohorts_registries": [
+      {
+        "text": "CBTRUS is the largest US population-based registry focused on primary brain and CNS tumors.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37793125",
+            "quote": "The Central Brain Tumor Registry of the United States (CBTRUS), in collaboration with the Centers for Disease Control and Prevention and the National Cancer Institute, is the largest population-based registry focused exclusively on primary brain and other central nervous system (CNS) tumors in the United States"
+          }
+        ]
+      },
+      {
+        "text": "SEER data covering 27,534 glioblastoma patients treated with surgery and radiotherapy have been analyzed across three diagnostic eras.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40455099",
+            "quote": "A total of 27,534 patients from the Surveillance, Epidemiology and End Results (SEER) database with GBM who underwent surgery and post-operative radiotherapy were grouped into three diagnosis periods"
+          }
+        ]
+      },
+      {
+        "text": "The RANO resect group compiled data on 1,008 patients with IDH-wild-type glioblastoma from 7 centers in the USA and Europe.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35961053",
+            "quote": "We collected 1,008 patients with newly diagnosed IDHwt glioblastoma."
+          }
+        ]
+      },
+      {
+        "text": "GBM AGILE is a standing trial infrastructure enrolling newly diagnosed and recurrent patients, with a planned 2,250 participants.",
+        "sources": [
+          {
+            "type": "nct",
+            "id": "NCT03970447"
+          }
+        ]
+      },
+      {
+        "text": "Single-nucleus RNA sequencing and bulk DNA sequencing of 121 primary and recurrent samples from 59 patients provide a detailed view of transcriptional heterogeneity in glioblastoma ecosystems.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40346361",
+            "quote": "Here we analyzed 121 primary and recurrent GBM samples from 59 patients using single-nucleus RNA sequencing and bulk tumor DNA sequencing"
+          }
+        ]
+      }
+    ],
+    "consortia_funders": [
+      {
+        "text": "GBM AGILE resulted from the collective work of over 130 oncologists, statisticians, pathologists, neurosurgeons and scientists worldwide.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "28814435",
+            "quote": "It is the result of the collective work of over 130 oncologists, statisticians, pathologists, neurosurgeons, imagers, and translational and basic scientists from around the world."
+          }
+        ]
+      },
+      {
+        "text": "The Ivy Foundation Early Phase Clinical Trials Consortium conducted a randomized, multi-institution trial of neoadjuvant and/or adjuvant pembrolizumab in recurrent glioblastoma.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "30742122",
+            "quote": "The Ivy Foundation Early Phase Clinical Trials Consortium conducted a randomized, multi-institution clinical trial to evaluate immune responses and survival following neoadjuvant and/or adjuvant therapy with pembrolizumab"
+          }
+        ]
+      },
+      {
+        "text": "The Society for Neuro-Oncology and the European Association of Neuro-Oncology jointly publish consensus guidance on glioblastoma management.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40827022",
+            "quote": "In this updated consensus review from the Society for Neuro-Oncology (SNO) and the European Association of Neuro-Oncology (EANO)"
+          }
+        ]
+      },
+      {
+        "text": "Pivotal trials have been funded by the US National Cancer Institute (RTOG 0825), the EORTC Cancer Research Fund and industry sponsors.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "24552317",
+            "quote": "Funded by the National Cancer Institute"
+          },
+          {
+            "type": "pmid",
+            "id": "29141164",
+            "quote": "Funded by an unrestricted educational grant from F. Hoffmann-La Roche and by the EORTC Cancer Research Fund"
+          }
+        ]
+      }
+    ]
+  },
+  "open_questions": [
+    {
+      "question": "How can the immunosuppressive, myeloid-dominated microenvironment be reprogrammed so that immunotherapy works?",
+      "why_it_matters": "Checkpoint inhibitors and vaccines have failed in randomized trials; solving this could unlock cell and viral therapies.",
+      "claims": [
+        {
+          "text": "Immunotherapy for CNS tumors is still in its infancy, and trials with checkpoint inhibitors and vaccines have shown no improvement in outcomes in glioblastoma.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37738997",
+              "quote": "Immunotherapy for CNS tumours is still in its infancy"
+            }
+          ]
+        },
+        {
+          "text": "Current research aims to understand the immunosuppressive tumor environment, molecular heterogeneity and tumor microtube networks.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37738997",
+              "quote": "Current research is focused on improving our understanding of the immunosuppressive tumour environment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "How can therapies overcome cellular plasticity and intratumoral heterogeneity?",
+      "why_it_matters": "Single-target and single-antigen strategies (EGFR, EGFRvIII CAR-T) lose to antigen escape and state switching.",
+      "claims": [
+        {
+          "text": "Innovative efforts are needed to target regulators of plasticity and state transitions toward treatment-resistant states.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34932099",
+              "quote": "Innovative efforts targeting regulators of plasticity and mechanisms of state transitions towards treatment-resistant states are needed to restrict the adaptive capacities of GBM."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Can drug delivery across the blood-brain barrier be made effective and routine?",
+      "why_it_matters": "Brain-penetrant drugs such as marizomib failed, but many candidates never reach effective intratumoral levels.",
+      "claims": [
+        {
+          "text": "Advances in blood-brain barrier drug delivery will require appropriately designed and powered clinical studies with relevant endpoints.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39862873",
+              "quote": "Advancements in drug delivery across the blood-brain barrier will require appropriately designed and powered clinical studies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Does temozolomide benefit all IDH-wild-type glioblastoma, and what should be done for MGMT-unmethylated tumors?",
+      "why_it_matters": "Roughly half of tumors are unmethylated and gain little from temozolomide, yet no alternative is established.",
+      "claims": [
+        {
+          "text": "A post hoc analysis suggested temozolomide added no benefit to radiotherapy in molecularly defined glioblastoma and called for a new prospective study.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35275197",
+              "quote": "These findings require a new well-powered prospective clinical study to explore the efficacy of temozolomide treatment in this patient population."
+            }
+          ]
+        },
+        {
+          "text": "Temozolomide plus radiotherapy gave longer median overall survival than nivolumab plus radiotherapy in MGMT-unmethylated disease, consistent with TMZ + RT as the standard of care.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35419607",
+              "quote": "The difference between the study treatment arms is consistent with the use of TMZ + RT as the standard of care for GBM."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What is the optimal extent of resection, including supramaximal resection beyond the contrast-enhancing border?",
+      "why_it_matters": "Surgery is the only treatment applied to every patient, yet evidence is retrospective.",
+      "claims": [
+        {
+          "text": "Evidence linking non-enhancing tumor resection to survival is retrospective, and terminology for extent of resection has been inconsistent across trials.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35961053",
+              "quote": "Terminology to describe extent of resection in glioblastoma is inconsistent across clinical trials."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What is the real-world survival benefit of TTFields, and who benefits most?",
+      "why_it_matters": "Trial and meta-analysis data show benefit, while population-level survival has barely changed.",
+      "claims": [
+        {
+          "text": "SEER data showed minimal change in survival after TTFields approval, whereas a meta-analysis of comparative studies suggested survival may be improved with the addition of TTFields to standard of care, with usage of at least 75% associated with prolonged survival.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40455099",
+              "quote": "This population-based cohort demonstrated minimal change in survival"
+            },
+            {
+              "type": "pmid",
+              "id": "37493865",
+              "quote": "Meta-analysis of comparative TTFields studies suggests survival may be improved with the addition of TTFields to SOC for patients with newly diagnosed GBM."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Which biomarkers and assays should stratify patients, and can liquid biopsy replace tissue?",
+      "why_it_matters": "Without standardized MGMT testing and validated blood biomarkers, trial enrichment and response monitoring remain imprecise.",
+      "claims": [
+        {
+          "text": "There is no consensus on MGMT test method, methylation sites or cutoff values.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34467991",
+              "quote": "however, there is no consensus on which test method, methylation sites, and cutoff values to use"
+            }
+          ]
+        },
+        {
+          "text": "Liquid biopsy should complement rather than replace tissue diagnosis and requires standardized collection and analysis.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39063215",
+              "quote": "the objective of a liquid biopsy should be to complement and enhance the diagnostic accuracy and monitoring of GBM patients"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Can disrupting neuron-glioma interactions become a therapeutic strategy?",
+      "why_it_matters": "Cancer neuroscience suggests non-cytotoxic approaches, such as modulating network activity, which are entirely untested in patients.",
+      "claims": [
+        {
+          "text": "A connectivity approach suggests non-invasive brain stimulation could disrupt pathological neuron-glioma interactions within specific networks.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38876751",
+              "quote": "a connectivity approach suggests that non-invasive brain stimulation could disrupt pathological neuron-glioma interactions within specific networks"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "for_patients": {
+    "plain_summary": "Glioblastoma is the most common aggressive cancer that starts in the brain in adults. It grows quickly and sends tiny fingers of cells into healthy brain, so surgeons cannot remove all of it. Today, care usually means surgery, then radiotherapy with a chemotherapy pill called temozolomide, sometimes with a wearable device that delivers weak electric fields to the head. These treatments can slow the tumor and help some people live longer, but the tumor almost always comes back, and as of 2026 there is no cure. Many ideas tested in large trials, including immune treatments, have not helped people live longer. Researchers are now testing ways to train immune cells to attack the tumor, viruses that infect tumor cells, new forms of radiation, and ways to get drugs across the brain's protective barrier. Researchers also study how the tumor connects with nerve cells and how its cells change shape to escape drugs. Some people take part in clinical trials to try these new approaches. This page summarizes research and is not medical advice.",
+    "organizations": [
+      {
+        "name": "International Brain Tumour Alliance (IBTA)",
+        "scope": "International network of brain tumour patient organizations",
+        "url": "https://theibta.org"
+      },
+      {
+        "name": "National Brain Tumor Society",
+        "scope": "US patient advocacy and research funding",
+        "url": "https://braintumor.org"
+      },
+      {
+        "name": "American Brain Tumor Association",
+        "scope": "US patient support, information and research",
+        "url": "https://www.abta.org"
+      },
+      {
+        "name": "The Brain Tumour Charity",
+        "scope": "UK support, information and research funding",
+        "url": "https://www.thebraintumourcharity.org"
+      },
+      {
+        "name": "Deutsche Hirntumorhilfe",
+        "scope": "German patient information and support",
+        "url": "https://www.hirntumorhilfe.de"
+      }
+    ],
+    "care_networks": [
+      "EURACAN, the European Reference Network for rare adult solid cancers (includes adult brain tumors)",
+      "Society for Neuro-Oncology (SNO) and European Association of Neuro-Oncology (EANO) centers and guidelines",
+      "Comprehensive cancer centers with a neuro-oncology multidisciplinary team"
+    ],
+    "finding_trials": "Search ClinicalTrials.gov (https://clinicaltrials.gov) for the condition 'Glioblastoma' and filter by recruiting status and country; the EU Clinical Trials Register / CTIS (https://euclinicaltrials.eu) lists European trials. Ask a neuro-oncology team about eligibility, as many trials depend on tumor MGMT status and prior treatment. This page summarizes research and is not medical advice."
+  },
+  "quality": {
+    "literature_searched_until": "2026-11-30",
+    "queries": [
+      "glioblastoma (reviews, since 2022)",
+      "glioblastoma AND (therapy OR treatment OR clinical trial) (reviews, since 2022)",
+      "glioblastoma AND (pathogenesis OR mechanism OR pathophysiology) (reviews, since 2022)",
+      "glioblastoma AND (prevalence OR incidence OR epidemiology) (since 2018)",
+      "glioblastoma AND (phase 2 OR phase 3) AND (randomized) AND (placebo)",
+      "glioblastoma AND biomarker (reviews, since 2022)",
+      "glioblastoma AND (repurposing OR repositioning OR drug screen) (since 2020)",
+      "temozolomide radiotherapy glioblastoma randomized Stupp",
+      "tumor treating fields glioblastoma randomized",
+      "bevacizumab glioblastoma randomized phase 3",
+      "MGMT promoter methylation glioblastoma temozolomide",
+      "nivolumab glioblastoma checkmate randomized",
+      "chimeric antigen receptor T cells glioblastoma intraventricular",
+      "oncolytic virus glioblastoma",
+      "lomustine glioblastoma recurrent randomized",
+      "glioblastoma stem cells heterogeneity",
+      "glioblastoma blood-brain barrier drug delivery",
+      "glioblastoma tumor microenvironment immunosuppression",
+      "glioblastoma cohort registry survival population",
+      "glioblastoma extent of resection supramaximal",
+      "glioblastoma single cell transcriptional states",
+      "rindopepimut EGFR glioblastoma",
+      "dendritic cell vaccine glioblastoma",
+      "glioblastoma older patients hypofractionated radiotherapy temozolomide",
+      "regorafenib glioblastoma",
+      "glioblastoma adaptive platform trial GBM AGILE",
+      "vorasidenib IDH glioma",
+      "glioblastoma ONC201 H3 K27M dordaviprone",
+      "glioblastoma enzastaurin OR cilengitide OR depatuxizumab OR marizomib phase 3",
+      "glioblastoma PVSRIPO OR DNX-2401 OR teserpaturev",
+      "WHO classification central nervous system tumors 2021 glioblastoma IDH-wildtype",
+      "ClinicalTrials.gov condition 'Glioblastoma' (active interventional)"
+    ],
+    "known_gaps": [
+      "Supportive care evidence (antiseizure drugs, steroids, thromboprophylaxis, rehabilitation, palliative care) is only lightly sourced.",
+      "Chemoradiation and TTFields are cited from primary trials; guideline documents (NCCN, EANO) and regulator pages were not cited as URLs.",
+      "Pediatric and H3-mutant high-grade gliomas, and IDH-mutant glioma, are out of scope; vorasidenib and dordaviprone are mentioned only to clarify scope.",
+      "Approval years (FDA temozolomide 2005, TTFields 2011 recurrent / 2015 newly diagnosed, bevacizumab 2009) and the identifiers ORPHA 360, ICD-11 2A00.00 and MONDO:0018177 were not verified with the project tools; ClinicalTrials.gov lists 541 active trials but only the 40 highest-phase are stored.",
+      "Several late-2025/2026 results (regorafenib in GBM AGILE, DCVax-L controversy) are recent and may be revised; recent CAR-T and vaccine data are limited to early-phase publications.",
+      "Epidemiology outside the US (Europe, Asia, Africa) and trends by age and sex are not covered beyond CBTRUS and SEER."
+    ],
+    "confidence": "medium"
+  }
+}

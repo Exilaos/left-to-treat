@@ -1,0 +1,1610 @@
+{
+ "id": "multiple-system-atrophy",
+ "verdicts": {
+  "5f264a7997be": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[3]",
+   "claim": "Trials of CPAP and nighttime heat stress for supine hypertension in autonomic failure are active.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "c7c60fd89a62": {
+   "verdict": "UNSUPPORTED",
+   "issues": [
+    "number"
+   ],
+   "note": "Record lists enrollment 421, phase 3, primary outcome, but contains no result or p-value (0.4656); outcome 'no significant difference' is not in the source.",
+   "suggested_fix": "Drop the result and p-value, or cite a publication reporting it.",
+   "path": "$.failures[2].claims[0]",
+   "claim": "The phase 3 verdiperstat trial in MSA (421 participants) reported a modified UMSARS change at week 48 with no significant treatment difference (p = 0.4656).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "ed387f64155b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[0]",
+   "claim": "ION464 is evaluated in a phase 1 HORIZON study of multiple intrathecal doses in MSA (95 participants).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "4de520b635ac": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[0]",
+   "claim": "A randomized, double-blinded, placebo-controlled phase 1 trial evaluates AAV2-GDNF delivered to the putamen in possible or probable MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "c8cdbd586813": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[2]",
+   "claim": "A trial of comprehensive swallowing rehabilitation in MSA is ongoing.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "d1a80216b3bd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[3]",
+   "claim": "A phase 2 trial of ATH434 in MSA (ATH434-201, 77 participants) completed and an open-label access study in France is enrolling by invitation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "33382afa7bd4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[2]",
+   "claim": "A randomized, double-blind placebo-controlled adaptive trial of intrathecal autologous MSCs in MSA (71 participants) is active, not recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "a4dce915ecd9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[2]",
+   "claim": "A phase 3 randomized withdrawal study of ampreloxetine dedicated to symptomatic nOH in MSA (102 participants) is active, not recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "0c4d181bb084": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[0]",
+   "claim": "A phase 2 placebo-controlled study of ONO-2808 in MSA (92 participants) is active, and a phase 3 trial in the parkinsonian subtype (MSA-P, 486 participants planned) is registered.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "28f1fa542f7a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[7].claims[1]",
+   "claim": "The NADAPT randomized trial tests NAD replenishment in atypical parkinsonism including MSA (330 participants).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "26eb95e9cc87": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "Primary endpoint differs by region: modified UMSARS part I for non-EU, total UMSARS I+II for EU; claim states only the former.",
+   "suggested_fix": "Add 'for non-EU' to the endpoint.",
+   "path": "$.pipeline[1].claims[1]",
+   "claim": "TEV-56286 is being tested orally in a 349-participant phase 2 trial with a modified UMSARS part I primary endpoint, with an extension study.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "71d1f89a6cc0": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Lundbeck, Teva, Ono, Ionis, Alterity are sponsors in the cited records; Takeda is in no source and Theravance is not in the cited records.",
+   "suggested_fix": "Remove Takeda; cite NCT05696717 for Theravance.",
+   "path": "$.research_landscape.consortia_funders[2]",
+   "claim": "Industry sponsors of MSA programs include Lundbeck, Teva, Ono, Ionis, Alterity, Takeda and Theravance.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "19e9ecbc0977": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "population"
+   ],
+   "note": "Trial is restricted to the cerebellar variant (MSA-C), not MSA generally.",
+   "suggested_fix": "Say 'MSA-C'.",
+   "path": "$.pipeline[9].claims[0]",
+   "claim": "A trial of anodal transcranial direct current stimulation in MSA is recruiting at the University of Salerno.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "9f4640340877": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[6]",
+   "claim": "YA-101 is in a 75-participant double-blind phase 2 dose-escalation study in MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "da5681352401": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[7].claims[0]",
+   "claim": "A phase 2a study of nasal foralumab in MSA (5 participants) uses change in total MDS-UMSARS to month 6 as its primary endpoint.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "c30e9c2a9cc2": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "drug_or_target"
+   ],
+   "note": "[18F]MODAG-009 and [18F]ACI-15916 trials are recruiting; [11C]MODAG-005 appears in no source.",
+   "suggested_fix": "Remove MODAG-005 or cite its record.",
+   "path": "$.research_landscape.biomarkers[8]",
+   "claim": "Trials of alpha-synuclein PET tracers ([18F]MODAG-009, [11C]MODAG-005, [18F]ACI-15916) are recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "94bd447a9341": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[9].claims[1]",
+   "claim": "Epidural electrical stimulation to support hemodynamic management in people with Parkinson disease and MSA is under study.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "7e9fe6ebcef5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[9].claims[2]",
+   "claim": "Bilateral cervical lymphatic-venous anastomosis is under evaluation for MSA in a not-yet-recruiting trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "e324c1eeb3dd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[6].claims[0]",
+   "claim": "A phase I/III study of NouvNeu001 human dopaminergic progenitor cell injection for MSA is recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "10817212b5c4": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "drug_or_target"
+   ],
+   "note": "Phase 3 MSA-01 at Tokyo University is recruiting and the phase 2 was positive, but the NCT record never says MSA-01 is ubiquinol; identity inferred from name match in the phase 2 registry note.",
+   "suggested_fix": "Cite a source stating the phase 3 drug is ubiquinol.",
+   "path": "$.pipeline[1].claims[7]",
+   "claim": "Ubiquinol (MSA-01) is being tested in a registered phase 3 trial at Tokyo University following the positive phase 2 trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "6e6f01048fcc": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[6].claims[1]",
+   "claim": "A study of XS411CN dopaminergic neural progenitor cells is registered as not yet recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "e87beb307411": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[4]",
+   "claim": "An alpha-Syn H21 monoclonal antibody is the subject of a not-yet-recruiting exploratory MSA study at Ruijin Hospital.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "86807640a25d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[0]",
+   "claim": "The European MSA Study Group (EMSA-SG) comprises 23 centers, with a registry, DNA bank, the UMSARS and a natural history study.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "11f76b2db5cb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[1]",
+   "claim": "In an 8-patient crossover trial, amantadine failed to provide clinically significant antiparkinsonian benefit in MSA, though mild effects could not be excluded.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "d0e43197c5b5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[8].claims[0]",
+   "claim": "Amantadine did not significantly reduce UPDRS-III (-2.25 points, 95% CI -6.7 to 2.2) in MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "04e564794bdf": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[0]",
+   "claim": "In an oligodendroglial alpha-synuclein mouse model, early progressive microglial activation correlated with dopaminergic neuron loss, and early minocycline protected dopaminergic neurons.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "6778a949ba46": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[2]",
+   "claim": "Increased toll-like receptor 4 immunoreactivity was detected in both transgenic mice and MSA brains, a possible signalling pathway.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "563d2058d04d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[2]",
+   "claim": "A transgenic mouse with oligodendroglial alpha-synuclein inclusions and midbrain dopaminergic neuron loss has been used to study microglia.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "c7c113a31839": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[5]",
+   "claim": "In the NNIPPS trial, modified consensus criteria for MSA had sensitivity 0.96 and specificity 0.91 against histopathology.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "8cc098cb2224": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[4].claims[0]",
+   "claim": "Riluzole did not significantly affect survival or functional deterioration in PSP or MSA in the 767-patient NNIPPS trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "008efba04d04": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[3].claims[0]",
+   "claim": "Minocycline 200 mg/day for 48 weeks did not change UMSARS II or UPDRS III versus placebo in 63 patients with MSA-P.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "42584073e530": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[5].claims[0]",
+   "claim": "A randomized trial of lithium in MSA was stopped due to dropouts and adverse events, and further lithium studies were discouraged.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "635efb6011bb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[0].claims[0]",
+   "claim": "Rifampicin did not slow or halt MSA progression in a 100-participant randomized placebo-controlled trial stopped for futility.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "0f7586a66f7b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[0]",
+   "claim": "A phase 3 randomized trial in symptomatic nOH due to Parkinson disease, MSA, pure autonomic failure or non-diabetic autonomic neuropathy showed droxidopa improved symptoms and increased standing systolic blood pressure.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "eae40c276b61": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[1].claims[0]",
+   "claim": "Rasagiline 1 mg per day showed no significant benefit on total UMSARS over 48 weeks in 174 participants with parkinsonian-variant MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "a82b9cecf6e3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[0].claims[1]",
+   "claim": "The rifampicin trial design enrolled early, actively progressing patients with predefined interim analysis and needed only 50 patients per arm.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "edbc9013b92f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[2].claims[1]",
+   "claim": "In a mouse model of advanced MSA, delayed-start myeloperoxidase inhibition reduced microglial activation but failed to attenuate motor impairment or neuronal loss.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "cd2fe8a87e4a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[1]",
+   "claim": "The PLP-alpha-synuclein transgenic mouse, intoxicated with 3-nitropropionic acid, models advanced MSA neuropathology.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "d79e324a67f9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[1].claims[1]",
+   "claim": "The rasagiline trial characterized UMSARS minimal clinically important differences (3.5 points on the total scale).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "2be61bc06dd0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[2]",
+   "claim": "A consensus panel issued recommendations for screening, diagnosis and treatment of neurogenic orthostatic hypotension and associated supine hypertension, in disorders including MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "bf21ac996d48": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[0]",
+   "claim": "Evidence-based guideline generation for nOH has been limited because studies used different outcome measures and diagnostic methods.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "cdafa915020c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[0]",
+   "claim": "In 24 early MSA patients, intrathecal autologous MSCs were safe and well tolerated but caused painful lumbar root reactions at high doses.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "d1b3bdf87d43": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[1]",
+   "claim": "The efficacy signal was Class IV evidence versus a matched historical control, motivating a placebo-controlled trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "bb27a63a7cf3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[0]",
+   "claim": "MSA patients have abnormal CNS expression of GDNF and BDNF, and alpha-synuclein accumulation in oligodendrocytes forms the pathognomonic glial cytoplasmic inclusions.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "055978378325": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Abstract states abnormal GDNF/BDNF expression in MSA but does not itself frame this as a rationale for neurotrophic approaches (it is a mouse study of FTY720-Mitoxy).",
+   "suggested_fix": "Drop 'a rationale for neurotrophic approaches' or cite a source saying so.",
+   "path": "$.pipeline[5].claims[1]",
+   "claim": "MSA patients have abnormal expression of GDNF and BDNF, a rationale for neurotrophic approaches.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "ca033d6f2b17": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[2].claims[0]",
+   "claim": "FTY720-Mitoxy reduced synucleinopathy and neuroinflammation and restored behavior in MSA mouse models.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "5ef5649c3c1d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[0]",
+   "claim": "Transgenic mice expressing human alpha-synuclein in oligodendrocytes under the CNP promoter (CNP-aSyn) develop motor dysfunction and are used to assess therapies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "bbcc6978b9e3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[0]",
+   "claim": "Mean life expectancy after diagnosis is 6 to 9 years, and survival after symptom onset is generally within 10 years.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "def94e1a38e0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[1]",
+   "claim": "Myelin and neuronal loss accompanied by micro- and astrogliosis are distinctive features of MSA neuropathology in many brain regions.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "4978c0741a29": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[0]",
+   "claim": "Cryo-EM showed that alpha-synuclein inclusions from MSA brain consist of two filament types, each made of two different protofilaments.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "5feac0f4dcf1": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[1]",
+   "claim": "MSA filaments differ from those of dementia with Lewy bodies, suggesting that distinct conformers or strains characterize specific synucleinopathies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "f0bedacc5258": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[0]",
+   "claim": "PD01A and PD03A were safe and well tolerated in a 52-week phase 1 trial in early MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "efd35e30feb8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[1]",
+   "claim": "PD01A triggered a rapid and long-lasting antibody response specifically targeting the alpha-synuclein epitope.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "7ea65a80f93a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[0]",
+   "claim": "The goal of nOH treatment is not to normalize blood pressure but to improve quality of life and prevent syncope and falls; conservative countermeasures such as diet and compression garments should precede drugs.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "d2f5937c6917": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[1]",
+   "claim": "Volume expanders (fludrocortisone, desmopressin) should be used with caution; pyridostigmine and atomoxetine enhance residual sympathetic tone and are more effective in mild disease and in MSA with spared postganglionic fibers.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "a0528120cd0d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[2]",
+   "claim": "Norepinephrine replacement (midodrine, droxidopa) is more effective in patients with neurodegeneration of peripheral noradrenergic fibers such as pure autonomic failure, and nOH treatment should be adapted to associated supine hypertension.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "a0bf9986097e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[6].claims[0]",
+   "claim": "The MSA-FLUO trial failed to show superiority of fluoxetine over placebo on total UMSARS.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "182dab7d6a20": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[2]",
+   "claim": "Plasma NfL was associated with motor severity and progression in 91 MSA patients.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "e8231dbe1fd4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[4]",
+   "claim": "CSF alpha-synuclein RT-QuIC had 75% sensitivity in MSA and quantitative parameters correlated with clinical progression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "3ca1c0220b78": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[3]",
+   "claim": "Neuropathologically, synucleinopathies divide into Lewy body disease and MSA, the latter with glial cytoplasmic inclusions and two clinical subtypes (cerebellar and parkinsonian).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "ae660584fd4a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[1]",
+   "claim": "Antisense therapies in clinical-stage development for synucleinopathies and tauopathies are at phase 1b.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "cafc89af8cb6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[9]",
+   "claim": "Some UMSARS items (swallowing, speech, handwriting, walking) are the most sensitive to change, while autonomic items are less so.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "c43f58ad34d4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[4].claims[0]",
+   "claim": "Item-level analysis suggests UMSARS can be optimized for sensitivity and patient-centricity.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "5dc9653164d5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[1]",
+   "claim": "The 2022 MDS criteria define clinically established MSA, clinically probable MSA and a research category of possible prodromal MSA; neuropathologically established MSA is unchanged.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "99193c127895": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[2]",
+   "claim": "Brain MRI markers suggestive of MSA are required for a diagnosis of clinically established MSA, and the 2022 criteria still require prospective clinical and clinicopathological validation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "c4a7b15de4a2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[3].claims[0]",
+   "claim": "The 2022 criteria require prospective validation and seed assay needs formal validation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "74e0094a6c54": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[0]",
+   "claim": "Prevalence estimates for MSA are mostly below 10 per 100,000 and incidence is around 1 per 100,000 person-years, stable over past decades.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "b085ea0ed187": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[1]",
+   "claim": "MSA starts in the late 50s on average, with no significant sex difference reported across atypical parkinsonian syndromes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "0f121e6ce488": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source says COQ2 mutation is a genetic risk and familial cases are extremely rare; it does not state that MSA is sporadic (absolute) or name the gene rather than a mutation.",
+   "suggested_fix": "Say 'MSA is mostly sporadic; a COQ2 mutation has been identified as a genetic risk; familial cases are extremely rare'.",
+   "path": "$.identity.genetics[0]",
+   "claim": "MSA is sporadic; the COQ2 gene has been identified as a genetic risk factor, while familial cases are extremely rare.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "c1f372e41ec4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[3]",
+   "claim": "Respiratory infection is the major cause of death in atypical parkinsonism, and cardiac arrest should be particularly considered in MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "c91c576bfa99": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[5].claims[0]",
+   "claim": "Little is known about genetic and environmental risk factors for MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "9c605b649d64": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[5]",
+   "claim": "The oral oligomer modulator anle138b was safe in healthy volunteers at exposures above those effective in a mouse Parkinson model, warranting trials in synucleinopathies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "6c3d03a445b7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[1]",
+   "claim": "In autopsy-confirmed MSA, disease duration averaged 7.7 years, and 32% of patients presented with non-motor features (genitourinary, orthostatic hypotension, or REM sleep behavior disorder) up to 6 years before motor onset.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "9818b072ac4d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[2]",
+   "claim": "Early cardiovascular autonomic dysfunction and early urinary catheterization predicted shorter survival in autopsy-confirmed MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "77b3e2e8087c": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Association of early urinary catheterization with shorter survival is stated (autopsy cohort, n=47); 'underlining the importance of urinary care' is an interpretation not in the source.",
+   "suggested_fix": "Drop the interpretive clause.",
+   "path": "$.current_treatments[4].claims[3]",
+   "claim": "Early urinary catheterization is associated with shorter survival, underlining the importance of urinary care.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "fec5d7eac711": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source names only a normal supine plasma noradrenaline level in a PAF phenotype as a possible biomarker; 'no rise on tilt' is a result description for these 5 patients, not part of the stated biomarker (small sample, n=15 premotor MSA).",
+   "suggested_fix": "Say 'normal supine plasma noradrenaline'.",
+   "path": "$.research_landscape.biomarkers[7]",
+   "claim": "Normal supine plasma noradrenaline with no rise on tilt in a pure autonomic failure phenotype is a possible biomarker of later conversion to MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "653c85b1d12f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[2]",
+   "claim": "Queen Square Brain Bank holds autopsy-confirmed MSA cases with autonomic testing.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "530e07b13f29": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[1]",
+   "claim": "A neurofilament-light-based study of 212 MSA cases showed NfL predicts clinical progression and death.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "f3b1bd9947a9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[1]",
+   "claim": "None of the available treatments significantly slows the course of MSA, and care is symptomatic and multimodal.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "e9f7e40f0d00": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[0]",
+   "claim": "A firm clinical diagnosis requires autonomic dysfunction together with poorly levodopa-responsive parkinsonism and/or cerebellar ataxia, and diagnostic accuracy is suboptimal early in the disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "29fe97f0e97a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[0]",
+   "claim": "No approved treatment slows MSA; current options only compensate for autonomic failure and alleviate parkinsonism, ataxia and disability.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "d678ce4e0d43": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[0]",
+   "claim": "Oligodendroglial cytoplasmic inclusions containing misfolded and aggregated alpha-synuclein are the histopathological hallmark of MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "e483799b404a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[2]",
+   "claim": "MSA neuropathology includes neuronal loss and gliosis in striatonigral, olivopontocerebellar and central autonomic structures.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "c27650a188d5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[0]",
+   "claim": "The parkinsonism of MSA responds poorly to levodopa.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "bee341c01092": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[5]",
+   "claim": "Cutaneous phosphorylated alpha-synuclein distinguished MSA from PD with >90% sensitivity and specificity.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "b9b7c56badb6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[1]",
+   "claim": "Expert practical guidance covers balancing symptom-management benefits against side effects in MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "62fdf5ed795e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[3]",
+   "claim": "Immunoprecipitation RT-QuIC detected pathogenic alpha-synuclein seeds in serum with AUC 0.80 for MSA versus controls in a blinded external cohort.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "a57e9e4c552d": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "The first placebo-controlled evidence of disease modification is in the 2026 review; 'awaits confirmation' is not stated in either source.",
+   "suggested_fix": "Remove 'which awaits confirmation' or cite a source saying so.",
+   "path": "$.overview.claims[2]",
+   "claim": "The first placebo-controlled signal of disease modification in MSA was reported for high-dose ubiquinol in a Japanese phase 2 trial, which awaits confirmation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "b7aec67dd759": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[2]",
+   "claim": "Reduced coenzyme Q10 levels have been reported in MSA patients, and the COQ2 V393A variant is associated with sporadic MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "67eb4ee3b0af": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[5].claims[0]",
+   "claim": "Functionally impaired variants of COQ2, an enzyme in CoQ10 biosynthesis, were found in familial MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "1ae43eb12931": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[0].claims[0]",
+   "claim": "High-dose ubiquinol met the primary endpoint with a UMSARS part 2 difference of -1.7 (95% CI -3.2 to -0.2; P = 0.023) in 139 patients.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "6b5bee7c9fb9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[0].claims[1]",
+   "claim": "Ubiquinol was well tolerated and led to a significantly smaller decline of UMSARS part 2 versus placebo; the review describes it as the first placebo-controlled evidence of disease modification.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "d5bb5f367aff": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[0]",
+   "claim": "The Japan Agency for Medical Research and Development funded the ubiquinol phase 2 trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "fcf160b9a6ec": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[1]",
+   "claim": "Reviews describe inflammation as a promising therapeutic target in MSA and as a source of potential differential-diagnosis biomarkers.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "43bf3ddb10db": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[1]",
+   "claim": "CPAP adherence in neurodegenerative disease with obstructive sleep apnea is variable; 3 of 17 studies in a systematic review were in MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "0ba932df18c4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[6]",
+   "claim": "About one third of patients with pure autonomic failure phenoconvert over a mean of 3 years, 23% of them to MSA, with urinary and sexual dysfunction predicting faster conversion.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "49310add6e69": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[5]",
+   "claim": "A multicentre prospective PAF cohort (209 participants) tracked phenoconversion to PD, DLB and MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "1e47c68c491d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[5]",
+   "claim": "Health-related quality of life deteriorates progressively in MSA; motor and oropharyngeal domains worsen rapidly while non-motor and emotional domains are impaired already at cohort entry.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "c42050a1dd9b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[1]",
+   "claim": "The French MSA cohort comprises annual MSA-QoL assessments of more than 500 patients over up to 11 years.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "1ecd50c5d3fb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[2]",
+   "claim": "Young-onset MSA (before age 40) is rare: 20 of 1,496 Mayo Clinic patients with probable or established MSA, with a phenotype and prognosis similar to typical MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "17e239f2f405": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[3]",
+   "claim": "A Mayo Clinic cohort includes 1,496 patients with probable or established MSA (1998-2021).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "07f7cc50e492": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[3]",
+   "claim": "Skin biopsy detected phosphorylated alpha-synuclein in 98.2% (54 of 55) of MSA patients and 3.3% of controls in a blinded 30-site study.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "8a28b005a69a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[1]",
+   "claim": "A genome-wide analysis of 888 European-ancestry MSA cases and 7,128 controls identified four significantly associated risk loci.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "a060354e5b7d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[2]",
+   "claim": "Variants at MSA risk loci act as cis-eQTLs for multiple genes across neuronal and glial cell types.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "466e53e2bcba": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[1]",
+   "claim": "Urinary tract infections have been suggested to trigger alpha-synuclein aggregation and genes implicated in oligodendroglial development to contribute to MSA pathophysiology.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "0339aa3abda5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[2]",
+   "claim": "Clinical trials in MSA investigate drugs preventing alpha-synuclein expression or aggregation, along with stem cell and gene therapies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "63f0f3dd9f22": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[6]",
+   "claim": "Brain alpha-synuclein pathology visualized with the PET ligand [18F]ACI-12589 is an emerging diagnostic tool.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "155b18ac04ff": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[1]",
+   "claim": "MSA is widely held to be an oligodendroglial synucleinopathy, supported by the presence of early myelin loss.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "318774c07d18": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[2]",
+   "claim": "Alpha-synuclein is conformationally distinct in MSA versus other synucleinopathies such as Parkinson's disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "5113515643c2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[0]",
+   "claim": "Emerging data support the possibility of neuronal or immune dysfunction as a primary driver of MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "7ae0935e9b07": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[3]",
+   "claim": "Personalized disease modeling with pluripotent stem cells is anticipated to bridge mechanism and bedside benefit.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "6b72d3a646b7": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source says emerging data support 'the possibility' of neuronal or immune dysfunction as a primary driver; the claim drops the hedge and states it as support for a primary driver.",
+   "suggested_fix": "Say 'support the possibility of neuronal or immune dysfunction as a primary driver'.",
+   "path": "$.open_questions[0].claims[0]",
+   "claim": "Emerging data support neuronal or immune dysfunction as a primary driver.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "7dcad8715556": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[4]",
+   "claim": "A novel CSF alpha-synuclein seed amplification assay showed 87% sensitivity for MSA, with a distinct intermediate fluorescence pattern (type 2) for glial cytoplasmic inclusions versus Lewy bodies, but formal validation is still needed.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "863136421b48": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[0]",
+   "claim": "A seed amplification assay (SAA) on CSF yields different amplification patterns for MSA (type 2, intermediate) versus Lewy body disease (type 1, high).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "fbfa44c43e3d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[1]",
+   "claim": "The Michael J Fox Foundation for Parkinson's Research funded the CSF seed amplification assay validation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "25a130832164": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[0]",
+   "claim": "MSA is an adult-onset, sporadic and progressive neurodegenerative disease, and as of 2024 no trial had provided unequivocal evidence of neuroprotection.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "0a4e17af6256": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[3]",
+   "claim": "Recent progress includes the seeding of alpha-synuclein inclusions and the detection of disease-specific alpha-synuclein strains.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "c2a10b92d402": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[0]",
+   "claim": "Current management is symptomatic across parkinsonism, ataxia, autonomic dysfunction and other motor and non-motor symptoms, with a multidisciplinary approach including palliative care.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "3ec81bce8c12": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[5].claims[1]",
+   "claim": "ATH434 is described as an iron chaperone with antioxidant activity that protects mitochondrial function in an oxidative-stress cell model, reflecting iron-dependent oxidant stress as a proposed MSA mechanism.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "870cbcb57745": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[2]",
+   "claim": "ATH434 promotes cellular iron efflux, reduces excess brain iron and aggregated alpha-synuclein and restores motor performance in murine PD and MSA models, and holds FDA Orphan drug and Fast Track designations.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "5cb24f7587d2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[3]",
+   "claim": "A brain-shuttled bispecific antibody (SAR446159) binds alpha-synuclein aggregates preferentially and prevents their seeding in vitro and in vivo in preclinical data.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "f5a9327c0371": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "Only the title of an Expression of Concern is available (no abstract): it shows the notice exists but not that the report is preclinical or why; 'a reason for caution' is interpretation.",
+   "suggested_fix": "State only that an Expression of Concern was issued on that article.",
+   "path": "$.pipeline[4].claims[3]",
+   "claim": "An editorial expression of concern was issued on a preclinical report of MSC prevention of MSA features, a reason for caution on the preclinical rationale.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "b281e2528f32": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[1]",
+   "claim": "Past disease-modification trials largely failed, and small samples, late enrollment and tolerability issues have hampered repurposed-drug trials.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "4d1f5b173382": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[1].claims[0]",
+   "claim": "Repurposed agents targeting alpha-synuclein aggregation include sirolimus/rapamycin, rifampicin, lithium, nilotinib and epigallocatechin gallate.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "10af1defb14b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[3].claims[0]",
+   "claim": "Impaired neurotrophic support is a target of repurposing with fluoxetine/SSRIs, insulin and exendin-4.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "4dd3c67b6395": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[5].claims[0]",
+   "claim": "Ongoing studies and emerging approaches such as combination therapies hold promise in MSA repurposing.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "99a058c1959f": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Review calls ubiquinol a notable exception with the first placebo-controlled evidence of disease modification; 'awaiting confirmation' is not stated in the source.",
+   "suggested_fix": "Remove 'awaiting confirmation' or cite a source saying so.",
+   "path": "$.open_questions[2].claims[0]",
+   "claim": "The review frames ubiquinol as a notable exception awaiting confirmation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "9c334b8cd53a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[0]",
+   "claim": "In the AMULET phase 2 trial, amlenetug did not meet its primary endpoint (Bayesian probability 89.4% vs threshold 97.5%), with a non-significant 19% slowing of clinical progression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "c449cdb77836": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[1]",
+   "claim": "The AMULET interpretation supported further evaluation in a phase 3 trial, which is registered as active (NCT06706622).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "a7a97bd82141": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[5].claims[0]",
+   "claim": "No disease-modifying therapy has been approved for any parkinsonian disorder, including MSA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "c56032a1ab91": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[5].claims[1]",
+   "claim": "A systematic review reports that therapies targeting alpha-synuclein have shown target engagement but limited clinical efficacy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "c2ca14b874b6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[4].claims[0]",
+   "claim": "Repurposed drugs including memantine and riluzole have shown preliminary signals of benefit across parkinsonian disorders, though confirmatory trials are lacking.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "c2ee1910e96b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[3]",
+   "claim": "A Chinese multicenter natural history cohort found a near-even split between cerebellar (52%) and parkinsonian (48%) subtypes, whereas earlier work suggested a predominance of MSA-C in Asian populations.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "cb0dc458c46a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[4]",
+   "claim": "In a Chinese natural history cohort of early MSA, total UMSARS progressed by about 1.27 points per month, about 15 points per year, similar between subtypes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "267ac0f08ba2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[4]",
+   "claim": "A multicenter, 8-site Chinese natural history study enrolled 89 early MSA participants.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "f973b1818d28": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[0]",
+   "claim": "Ampreloxetine is a selective norepinephrine reuptake inhibitor with once-daily dosing targeting residual peripheral autonomic neurons in MSA-related nOH.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "d5a78d62a05a": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Subgroup finding is a prespecified secondary/subgroup observation; the primary RW treatment-failure comparison was not significant (40% vs 15%, p=0.11) and the Class III evidence statement is of no difference in odds of treatment failure, so the claim's framing of benefit is stronger than the source.",
+   "suggested_fix": "Add that treatment failure did not differ significantly (p=0.11) and the benefit was on secondary endpoints.",
+   "path": "$.pipeline[8].claims[1]",
+   "claim": "Both SEQUOIA and REDWOOD missed their primary endpoints, but in the MSA subgroup placebo-randomized patients worsened while ampreloxetine-treated patients maintained function (Class III evidence).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "13b5b63f3719": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[9].claims[0]",
+   "claim": "SEQUOIA and REDWOOD did not meet their primary endpoints, with 73 MSA patients entering the program.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "4c38ae057097": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[4]",
+   "claim": "KM-819, a first-in-class FAF1 inhibitor, was tested in a Korean phase 2 MSA trial in which 9 of 34 treated patients had adjudicated drug-induced liver injury versus none on placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "989b761d598c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[7].claims[2]",
+   "claim": "The first immune-modulating drug trial in isolated REM sleep behaviour disorder, a prodromal synucleinopathy, uses PET of microglial activation as its primary outcome.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "b528d1ff6a50": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[2]",
+   "claim": "TAK-341 reduced CSF free alpha-synuclein by 38.1% at week 52 but did not change disease progression in a 158-participant phase 2 study.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "32827244642e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[7].claims[0]",
+   "claim": "TAK-341 showed no difference in modified UMSARS part I at week 52 in 158 participants.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "2915be887208": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[1].claims[0]",
+   "claim": "TAK-341 reduced CSF free alpha-synuclein without clinical benefit while amlenetug missed its primary endpoint.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:55Z"
+  },
+  "c2d28513f05a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[2].claims[0]",
+   "claim": "The phase 3 verdiperstat trial in MSA (421 participants) used change from baseline in modified UMSARS at week 48 as its primary outcome.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "c1cebf4b3f9a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[1]",
+   "claim": "TEV-56286 is being tested orally in a 349-participant phase 2 trial with a modified UMSARS part I primary endpoint for non-EU sites, with an extension study.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "a8cd3aaef596": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[2]",
+   "claim": "Industry sponsors of MSA programs include Lundbeck, Teva, Ono, Ionis, Alterity and Theravance.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "07497f72ba52": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Record lists University of Salerno as sponsor; the recruiting site/location is not stated.",
+   "suggested_fix": "Say 'sponsored by the University of Salerno'.",
+   "path": "$.pipeline[9].claims[0]",
+   "claim": "A trial of anodal transcranial direct current stimulation in the cerebellar variant of MSA (MSA-C) is recruiting at the University of Salerno.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "5a394a0a627a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[8]",
+   "claim": "Trials of alpha-synuclein PET tracers ([18F]MODAG-009 and [18F]ACI-15916) are recruiting.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "5a1a88568300": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Record lists Tokyo University as sponsor; the recruiting site is not stated. Rest (phase 3, recruiting, MSA-01 = ubiquinol in phase 2 record, phase 2 met primary outcome) is supported.",
+   "suggested_fix": "Say 'sponsored by Tokyo University'.",
+   "path": "$.pipeline[1].claims[7]",
+   "claim": "A registered phase 3 trial of MSA-01 is recruiting at Tokyo University following the positive phase 2 trial; in the phase 2 registry record, the drug name MSA-01 designated ubiquinol.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "26ea9f76d827": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[1]",
+   "claim": "MSA patients have abnormal CNS expression of GDNF and BDNF, according to a mouse-study abstract.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "2090ffbf14fa": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[0]",
+   "claim": "MSA is mostly sporadic; a COQ2 mutation has been identified as a genetic risk for MSA; familial cases are extremely rare.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "3d6c4428623e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[3]",
+   "claim": "Early urinary catheterization is associated with shorter survival in an autopsy-confirmed MSA cohort.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "24f1a1dfe1ab": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[7]",
+   "claim": "A normal supine plasma noradrenaline level in a pure autonomic failure phenotype is a possible autonomic biomarker of later conversion to MSA.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "f24934e953c7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[2]",
+   "claim": "The first placebo-controlled evidence of disease modification in MSA was reported for high-dose ubiquinol in a Japanese phase 2 trial.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "14c74e29c5dc": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[3]",
+   "claim": "An editorial expression of concern was issued on a published article on prevention of MSA using human bone marrow-derived mesenchymal stem cells.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "ed3616268f67": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[2].claims[0]",
+   "claim": "The review frames ubiquinol as a notable exception, with the first placebo-controlled evidence of disease modification in MSA.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "e4f24dfbd762": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[1]",
+   "claim": "Both SEQUOIA and REDWOOD missed their primary endpoints; in the MSA subgroup, treatment failure did not differ significantly (40% placebo vs 15% ampreloxetine, p=0.11; Class III evidence), while on secondary endpoints placebo-randomized patients worsened and ampreloxetine-treated patients maintained function.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  }
+ },
+ "updated_at": "2026-11-30T09:50:28Z"
+}

@@ -1,0 +1,1155 @@
+{
+  "id": "amyotrophic-lateral-sclerosis",
+  "checked_at": "2026-11-30T09:51:11Z",
+  "passed": true,
+  "summary": {
+    "pmid_ok": 191,
+    "pmid_bad_quote": 0,
+    "pmid_not_found": 0,
+    "nct_ok": 17,
+    "nct_not_found": 0,
+    "nct_bad_quote": 0,
+    "url_unverified": 6,
+    "numbers_missing": 8,
+    "numbers_outside_quote": 19,
+    "trial_inconsistent": 0,
+    "papers_retracted": 0,
+    "papers_concern": 0,
+    "review_supported": 179,
+    "review_partial": 1,
+    "review_unsupported": 0,
+    "review_contradicted": 0,
+    "review_pending": 0,
+    "claims": 185,
+    "verified_claims": 180,
+    "verified_ratio": 0.973,
+    "trials_listed": 40,
+    "pmids": 75,
+    "levels": {
+      "0": 5,
+      "1": 0,
+      "2": 8,
+      "3": 1,
+      "4": 171,
+      "5": 0
+    },
+    "links_ok": 5,
+    "links_dead": 0,
+    "links_unchecked": 4
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "path": "$.identity.epidemiology[3]",
+      "msg": "numbers not found in cited sources: 100000"
+    },
+    {
+      "path": "$.identity.epidemiology[6]",
+      "msg": "numbers not found in cited sources: 121000, 41000"
+    },
+    {
+      "path": "$.identity.unmet_need[4]",
+      "msg": "adversarial review PARTIAL: Source says tofersen is the first and only approved therapy for adults with a SOD1 variant and that ~2% of cases are SOD1; it does not state that no other genetic form has an approved gene-targeted th"
+    },
+    {
+      "path": "$.current_treatments[1].claims[1]",
+      "msg": "numbers not found in cited sources: 2.5"
+    },
+    {
+      "path": "$.current_treatments[2].claims[2]",
+      "msg": "numbers not found in cited sources: 108"
+    },
+    {
+      "path": "$.pipeline[3].claims[1]",
+      "msg": "numbers not found in cited sources: 54"
+    },
+    {
+      "path": "$.pipeline[6].claims[0]",
+      "msg": "numbers not found in cited sources: 33"
+    },
+    {
+      "path": "$.research_landscape.cohorts_registries[2]",
+      "msg": "numbers not found in cited sources: 5800"
+    },
+    {
+      "path": "$.research_landscape.consortia_funders[0]",
+      "msg": "numbers not found in cited sources: 54"
+    },
+    {
+      "path": "$.current_treatments[0].approvals",
+      "msg": "FDA 1995 for Riluzole: Drugs@FDA records start later (Riluzole first approved 2013)"
+    },
+    {
+      "path": "$.current_treatments[1].approvals",
+      "msg": "FDA 2017 for Edaravone (intravenous and oral): Drugs@FDA records start later (Edaravone first approved 2022)"
+    }
+  ],
+  "claim_levels": {
+    "$.overview.claims[0]": {
+      "h": "9bc11680c35d",
+      "level": 4,
+      "flags": []
+    },
+    "$.overview.claims[1]": {
+      "h": "b880d7c88124",
+      "level": 4,
+      "flags": []
+    },
+    "$.overview.claims[2]": {
+      "h": "b9a420faa9f2",
+      "level": 4,
+      "flags": []
+    },
+    "$.overview.claims[3]": {
+      "h": "bdc436d33781",
+      "level": 4,
+      "flags": []
+    },
+    "$.overview.claims[4]": {
+      "h": "bdd8068af2e2",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.epidemiology[0]": {
+      "h": "f8a5dac3e28c",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.epidemiology[1]": {
+      "h": "90d7117bb15d",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:2023"
+      ]
+    },
+    "$.identity.epidemiology[2]": {
+      "h": "dbefc043e916",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.epidemiology[3]": {
+      "h": "6f3d35e68bc7",
+      "level": 2,
+      "flags": [
+        "numbers_missing:100000"
+      ]
+    },
+    "$.identity.epidemiology[4]": {
+      "h": "2ffa68073072",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.epidemiology[5]": {
+      "h": "f3f06311a75e",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.epidemiology[6]": {
+      "h": "e2b7b2c7c6a5",
+      "level": 2,
+      "flags": [
+        "numbers_missing:121000,41000"
+      ]
+    },
+    "$.identity.epidemiology[7]": {
+      "h": "8c680480c240",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[0]": {
+      "h": "45b74857c378",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[1]": {
+      "h": "72786da72411",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[2]": {
+      "h": "58d6e555a23e",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[3]": {
+      "h": "40d37a243c76",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[4]": {
+      "h": "470a2163c0c6",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[5]": {
+      "h": "d383b3a461c7",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[6]": {
+      "h": "8af0625a2b7b",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[7]": {
+      "h": "2ef9edb30c40",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[8]": {
+      "h": "1617822e56c8",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[9]": {
+      "h": "41a7c075370d",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.genetics[10]": {
+      "h": "e30c9c89bc8e",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.clinical_course[0]": {
+      "h": "be199a5291ee",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.clinical_course[1]": {
+      "h": "a39780435bff",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.clinical_course[2]": {
+      "h": "03f1d9a1b9ee",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.clinical_course[3]": {
+      "h": "559249d8145f",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.clinical_course[4]": {
+      "h": "a98c28fdfe27",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.clinical_course[5]": {
+      "h": "1cc315bb7207",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.clinical_course[6]": {
+      "h": "dab0304501e8",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.clinical_course[7]": {
+      "h": "70121f304c8a",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.clinical_course[8]": {
+      "h": "47952c9de99a",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.diagnosis[0]": {
+      "h": "de19fc64e962",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.diagnosis[1]": {
+      "h": "5ea4f84ebf2e",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.diagnosis[2]": {
+      "h": "f81fc619a325",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.diagnosis[3]": {
+      "h": "f342e724b29c",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.diagnosis[4]": {
+      "h": "968b25af3452",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:3007"
+      ]
+    },
+    "$.identity.diagnosis[5]": {
+      "h": "658f90a2783a",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.diagnosis[6]": {
+      "h": "e77aa7db2ba9",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.unmet_need[0]": {
+      "h": "c54b95c0bc2d",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.unmet_need[1]": {
+      "h": "0886563f491d",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.unmet_need[2]": {
+      "h": "8b86c544e66f",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.unmet_need[3]": {
+      "h": "77898a455228",
+      "level": 4,
+      "flags": []
+    },
+    "$.identity.unmet_need[4]": {
+      "h": "4d885018064b",
+      "level": 3,
+      "flags": [
+        "numbers_outside_quote:2",
+        "review:PARTIAL"
+      ]
+    },
+    "$.mechanisms[0].claims[0]": {
+      "h": "d4fe11bdca5b",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[0].claims[1]": {
+      "h": "6952732167e5",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[0].claims[2]": {
+      "h": "22adb4c57354",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[0].claims[3]": {
+      "h": "d16d38422eeb",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[1].claims[0]": {
+      "h": "6235dea525d3",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[1].claims[1]": {
+      "h": "296ce35b803c",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[1].claims[2]": {
+      "h": "6ec759f9f331",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[2].claims[0]": {
+      "h": "45635bf0f99f",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[2].claims[1]": {
+      "h": "36d27d5756a9",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[2].claims[2]": {
+      "h": "97b7ccd6cded",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[3].claims[0]": {
+      "h": "a9b2da33657b",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[3].claims[1]": {
+      "h": "755c4928e3da",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[3].claims[2]": {
+      "h": "314d933c0f14",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[4].claims[0]": {
+      "h": "e75b1b1716dd",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[4].claims[1]": {
+      "h": "e87d051d26a9",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[4].claims[2]": {
+      "h": "460b58c36155",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[4].claims[3]": {
+      "h": "e6d100590672",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[5].claims[0]": {
+      "h": "c50d462981cd",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[5].claims[1]": {
+      "h": "254f8079e745",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[6].claims[0]": {
+      "h": "a297ef98b536",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[6].claims[1]": {
+      "h": "021df49923c9",
+      "level": 4,
+      "flags": []
+    },
+    "$.mechanisms[7].claims[0]": {
+      "h": "00532d7be5d8",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[0].claims[0]": {
+      "h": "03a47a25e410",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:1,155,1994"
+      ]
+    },
+    "$.current_treatments[0].claims[1]": {
+      "h": "4adee11c11ab",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[0].claims[2]": {
+      "h": "1e6553e105a0",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[0].claims[3]": {
+      "h": "9cd56703ee42",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:5842"
+      ]
+    },
+    "$.current_treatments[0].claims[4]": {
+      "h": "dd6ea734ca81",
+      "level": 0,
+      "flags": []
+    },
+    "$.current_treatments[1].claims[0]": {
+      "h": "eed1c6729508",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[1].claims[1]": {
+      "h": "439be09636a9",
+      "level": 2,
+      "flags": [
+        "numbers_missing:2.5"
+      ]
+    },
+    "$.current_treatments[1].claims[2]": {
+      "h": "126cebb12ec5",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[1].claims[3]": {
+      "h": "49fc350d85dd",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:2024"
+      ]
+    },
+    "$.current_treatments[1].claims[4]": {
+      "h": "aa51804b6e7c",
+      "level": 0,
+      "flags": []
+    },
+    "$.current_treatments[2].claims[0]": {
+      "h": "53ea70ac756c",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[2].claims[1]": {
+      "h": "00048751e438",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[2].claims[2]": {
+      "h": "73f66c651c68",
+      "level": 2,
+      "flags": [
+        "numbers_missing:108"
+      ]
+    },
+    "$.current_treatments[2].claims[3]": {
+      "h": "c8d85a3a192e",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[2].claims[4]": {
+      "h": "bade7b722b69",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[2].claims[5]": {
+      "h": "1f74a7f9934d",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:3.5"
+      ]
+    },
+    "$.current_treatments[2].claims[6]": {
+      "h": "5bf5e0eec5c4",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[2].claims[7]": {
+      "h": "271c2cad1a35",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[2].claims[8]": {
+      "h": "2c46abe11173",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[2].claims[9]": {
+      "h": "0ace8028b648",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[3].claims[0]": {
+      "h": "a549658f26d9",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:137"
+      ]
+    },
+    "$.current_treatments[3].claims[1]": {
+      "h": "76a9043466dd",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[3].claims[2]": {
+      "h": "0919d552cc46",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:2022"
+      ]
+    },
+    "$.current_treatments[3].claims[3]": {
+      "h": "795b38669ed4",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:664"
+      ]
+    },
+    "$.current_treatments[3].claims[4]": {
+      "h": "7c7af6ef4b70",
+      "level": 0,
+      "flags": []
+    },
+    "$.current_treatments[4].claims[0]": {
+      "h": "daefe22621a5",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:2024"
+      ]
+    },
+    "$.current_treatments[4].claims[1]": {
+      "h": "a0e4a4d6b893",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[4].claims[2]": {
+      "h": "54947346b5eb",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[4].claims[3]": {
+      "h": "50a9f947e72f",
+      "level": 0,
+      "flags": []
+    },
+    "$.current_treatments[5].claims[0]": {
+      "h": "aa0d51090b75",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[5].claims[1]": {
+      "h": "b578555c47fe",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[5].claims[2]": {
+      "h": "8aac735a0e03",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[5].claims[3]": {
+      "h": "6fda4f4304e2",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[6].claims[0]": {
+      "h": "a117e1287c77",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[6].claims[1]": {
+      "h": "463b9e039813",
+      "level": 4,
+      "flags": []
+    },
+    "$.current_treatments[6].claims[2]": {
+      "h": "e4b626d1b99d",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[0].claims[0]": {
+      "h": "62ce3281fbc0",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[0].claims[1]": {
+      "h": "a67a243403cd",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[0].claims[2]": {
+      "h": "10a85c7e6bf8",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[0].claims[3]": {
+      "h": "26c615a85511",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[1].claims[0]": {
+      "h": "126fe816fa60",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[1].claims[1]": {
+      "h": "cd363534442b",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[2].claims[0]": {
+      "h": "30ad4de5c560",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[2].claims[1]": {
+      "h": "18aa7a47199d",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:15"
+      ]
+    },
+    "$.pipeline[2].claims[2]": {
+      "h": "794296cb7e98",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[3].claims[0]": {
+      "h": "9bb480c7351e",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[3].claims[1]": {
+      "h": "3e17c70e32da",
+      "level": 2,
+      "flags": [
+        "numbers_missing:54"
+      ]
+    },
+    "$.pipeline[3].claims[2]": {
+      "h": "9d4cf680067f",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[3].claims[3]": {
+      "h": "0892403ed8ad",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:1150"
+      ]
+    },
+    "$.pipeline[4].claims[0]": {
+      "h": "1c607490d6c5",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[4].claims[1]": {
+      "h": "eb8e3834880f",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[4].claims[2]": {
+      "h": "9ba8d4fbcfa3",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[4].claims[3]": {
+      "h": "3f2cd238c559",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[5].claims[0]": {
+      "h": "35b7b3e99bb4",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[5].claims[1]": {
+      "h": "2c8786de9ab2",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[6].claims[0]": {
+      "h": "c19304567e67",
+      "level": 2,
+      "flags": [
+        "numbers_missing:33"
+      ]
+    },
+    "$.pipeline[6].claims[1]": {
+      "h": "2a300107d25f",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[6].claims[2]": {
+      "h": "2c62f57afb42",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[7].claims[0]": {
+      "h": "75bb5d08b67c",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[8].claims[0]": {
+      "h": "990ce2888712",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[8].claims[1]": {
+      "h": "9c5fdd156b8c",
+      "level": 4,
+      "flags": []
+    },
+    "$.pipeline[8].claims[2]": {
+      "h": "10e8e7e2b502",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[0].claims[0]": {
+      "h": "7562c0a8402b",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:0.03"
+      ]
+    },
+    "$.failures[0].claims[1]": {
+      "h": "05b1a6de7ae3",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:664"
+      ]
+    },
+    "$.failures[0].claims[2]": {
+      "h": "bd3deffe0010",
+      "level": 0,
+      "flags": []
+    },
+    "$.failures[1].claims[0]": {
+      "h": "43b08dafd7aa",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[2].claims[0]": {
+      "h": "2754bc62dd16",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[3].claims[0]": {
+      "h": "8cf0630dd326",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[4].claims[0]": {
+      "h": "9adf636f4605",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[4].claims[1]": {
+      "h": "cd6095a1d420",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[5].claims[0]": {
+      "h": "3ec42ec167d0",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[6].claims[0]": {
+      "h": "81e1c4849329",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[6].claims[1]": {
+      "h": "bf5227d5568f",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[7].claims[0]": {
+      "h": "28761dfbddc1",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[7].claims[1]": {
+      "h": "27e87e7d6c21",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[8].claims[0]": {
+      "h": "5c29c8352792",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[9].claims[0]": {
+      "h": "419864f0fa5b",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[10].claims[0]": {
+      "h": "18732ebd9984",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[10].claims[1]": {
+      "h": "520672f0fc6c",
+      "level": 4,
+      "flags": []
+    },
+    "$.failures[11].claims[0]": {
+      "h": "0bea813bdae2",
+      "level": 4,
+      "flags": []
+    },
+    "$.repurposing[0].claims[0]": {
+      "h": "a0027879baaf",
+      "level": 4,
+      "flags": []
+    },
+    "$.repurposing[0].claims[1]": {
+      "h": "8d82f594e604",
+      "level": 4,
+      "flags": []
+    },
+    "$.repurposing[1].claims[0]": {
+      "h": "2423d60a26d2",
+      "level": 4,
+      "flags": []
+    },
+    "$.repurposing[2].claims[0]": {
+      "h": "c4891905eeb9",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:11003,162,18"
+      ]
+    },
+    "$.repurposing[3].claims[0]": {
+      "h": "a61796c081f8",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:15"
+      ]
+    },
+    "$.repurposing[4].claims[0]": {
+      "h": "b0bc62b7a416",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:130"
+      ]
+    },
+    "$.repurposing[5].claims[0]": {
+      "h": "2f19092a1b1f",
+      "level": 4,
+      "flags": []
+    },
+    "$.repurposing[6].claims[0]": {
+      "h": "df13fe7213a5",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.biomarkers[0]": {
+      "h": "1add1e2ca2d0",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.biomarkers[1]": {
+      "h": "ef5062d25081",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.biomarkers[2]": {
+      "h": "f5a41a0b87de",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.biomarkers[3]": {
+      "h": "51dabe494641",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.biomarkers[4]": {
+      "h": "5ec109470ef9",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.biomarkers[5]": {
+      "h": "0b722c64f875",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.biomarkers[6]": {
+      "h": "218c943923ce",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.models[0]": {
+      "h": "e11c304431bc",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.models[1]": {
+      "h": "bb8df8c61155",
+      "level": 4,
+      "flags": [
+        "numbers_outside_quote:1000"
+      ]
+    },
+    "$.research_landscape.models[2]": {
+      "h": "6eac37fd29dd",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.models[3]": {
+      "h": "bd2e4f11ba8a",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.cohorts_registries[0]": {
+      "h": "b77529e1d235",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.cohorts_registries[1]": {
+      "h": "db5eea97cc0a",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.cohorts_registries[2]": {
+      "h": "cd85ecdd6f4a",
+      "level": 2,
+      "flags": [
+        "numbers_missing:5800"
+      ]
+    },
+    "$.research_landscape.cohorts_registries[3]": {
+      "h": "5130be04dfed",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.cohorts_registries[4]": {
+      "h": "a924f0d412fc",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.consortia_funders[0]": {
+      "h": "b74db58d263c",
+      "level": 2,
+      "flags": [
+        "numbers_missing:54"
+      ]
+    },
+    "$.research_landscape.consortia_funders[1]": {
+      "h": "092a2fbebe43",
+      "level": 4,
+      "flags": []
+    },
+    "$.research_landscape.consortia_funders[2]": {
+      "h": "466418b17f8c",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[0].claims[0]": {
+      "h": "3e402881c78d",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[0].claims[1]": {
+      "h": "ed71f0aa1c52",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[1].claims[0]": {
+      "h": "d0f9c196de46",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[2].claims[0]": {
+      "h": "3629261fd119",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[2].claims[1]": {
+      "h": "e2670ecd2847",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[3].claims[0]": {
+      "h": "956ef054745d",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[3].claims[1]": {
+      "h": "709bddec89b5",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[4].claims[0]": {
+      "h": "00db34f753a9",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[4].claims[1]": {
+      "h": "2c2ec789b658",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[5].claims[0]": {
+      "h": "6adf9a9865c5",
+      "level": 4,
+      "flags": []
+    },
+    "$.open_questions[6].claims[0]": {
+      "h": "ac1e0c14d593",
+      "level": 4,
+      "flags": []
+    }
+  },
+  "codes": {
+    "orpha": {
+      "value": "803",
+      "status": "verified",
+      "note": "Orphanet: Amyotrophic lateral sclerosis"
+    },
+    "mondo": {
+      "value": "MONDO:0004976",
+      "status": "verified",
+      "note": "MONDO: amyotrophic lateral sclerosis"
+    },
+    "omim": [
+      {
+        "value": "105400",
+        "status": "verified",
+        "note": "listed by Orphanet/MONDO"
+      }
+    ],
+    "icd11": {
+      "value": "8B60.0",
+      "status": "verified",
+      "note": "listed by Orphanet"
+    }
+  },
+  "approvals": [
+    {
+      "path": "$.current_treatments[0]",
+      "treatment": "Riluzole",
+      "year": 1995,
+      "status": "unconfirmed",
+      "note": "Drugs@FDA records start later (Riluzole first approved 2013)"
+    },
+    {
+      "path": "$.current_treatments[1]",
+      "treatment": "Edaravone (intravenous and oral)",
+      "year": 2017,
+      "status": "unconfirmed",
+      "note": "Drugs@FDA records start later (Edaravone first approved 2022)"
+    },
+    {
+      "path": "$.current_treatments[2]",
+      "treatment": "Tofersen (Qalsody) for SOD1-ALS",
+      "year": 2023,
+      "status": "verified",
+      "note": "Drugs@FDA has an approval in 2023 (Qalsody first approved 2023, Tofersen first approved 2023)"
+    },
+    {
+      "path": "$.current_treatments[3]",
+      "treatment": "Sodium phenylbutyrate-taurursodiol (AMX0035, Relyvrio)",
+      "year": 2022,
+      "status": "unchecked",
+      "note": "not in Drugs@FDA (device, CBER biologic, or class name)"
+    },
+    {
+      "path": "$.current_treatments[4]",
+      "treatment": "Dextromethorphan/quinidine for pseudobulbar affect and symptomatic drugs",
+      "year": 2010,
+      "status": "verified",
+      "note": "Drugs@FDA has an approval in 2010 (Dextromethorphan first approved 1957, quinidine first approved 1983)"
+    }
+  ],
+  "links": {
+    "https://www.aisla.it/": "ok",
+    "https://www.als-mnd.org/": "ok",
+    "https://www.als.ca/": "ok",
+    "https://www.als.org/": "blocked",
+    "https://www.amylyx.com/": "ok",
+    "https://www.arsla.org/": "ok",
+    "https://www.fda.gov/": "blocked",
+    "https://www.mndassociation.org/": "blocked",
+    "https://www.targetals.org/": "unreachable"
+  },
+  "flagged_papers": {
+    "35585374": [
+      "erratum"
+    ],
+    "34890069": [
+      "erratum"
+    ],
+    "36764301": [
+      "erratum"
+    ],
+    "38769202": [
+      "erratum"
+    ]
+  }
+}

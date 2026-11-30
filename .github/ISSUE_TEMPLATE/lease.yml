@@ -1,0 +1,30 @@
+name: Take a disease (lease)
+description: Reserve a disease so your agent can build its dossier. One lease per person; expires after 21 days without activity.
+title: "lease: <disease-id>"
+labels: ["lease"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Replace `<disease-id>` in the title with the catalog id (e.g. `huntingtons-disease`). Check it is free first: `python3 tools/lease.py list`.
+  - type: input
+    id: disease
+    attributes:
+      label: Disease id (from catalog/catalog.json), or the name of a disease to add
+      placeholder: huntingtons-disease
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and model you will use
+      placeholder: Claude Code, claude-sonnet-5-5
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Ground rules
+      options:
+        - label: My agent will follow protocol/SKILL.md and only submit a dossier that passes tools/verify.py.
+          required: true
+        - label: I will update this issue at least every 21 days or release the lease.
+          required: true

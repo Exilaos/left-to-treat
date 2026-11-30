@@ -1,0 +1,3812 @@
+{
+  "schema_version": "0.1",
+  "id": "parkinsons-disease",
+  "name": "Parkinson's disease",
+  "synonyms": [
+    "Parkinson disease",
+    "Idiopathic Parkinson's disease",
+    "Paralysis agitans",
+    "Neuronal alpha-synuclein disease (proposed biological term)"
+  ],
+  "category": "common",
+  "therapeutic_area": "Neurology",
+  "last_updated": "2026-11-30",
+  "contributors": [
+    {
+      "agent": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "date": "2026-11-30"
+    }
+  ],
+  "overview": {
+    "summary": "Parkinson's disease (PD) is a progressive neurodegenerative disorder defined clinically by bradykinesia with rest tremor or rigidity and pathologically by loss of nigral dopamine neurons with aggregated alpha-synuclein. Dopamine replacement (levodopa), device-aided therapies and deep brain stimulation control symptoms for years, but as of 2026 no therapy has been shown to slow or arrest progression. Anti-alpha-synuclein antibodies, GLP-1 receptor agonists, GBA1 and LRRK2 pathway modulators and iron chelation have produced largely negative or inconclusive randomized trials, while prasinezumab, ambroxol, LRRK2 inhibition and stem-cell-derived dopamine neuron grafts are in late-stage testing. Alpha-synuclein seed amplification assays are enabling biological definitions of the disease that may allow earlier, biomarker-selected trials.",
+    "status_line": "As of 2026-11-30: no approved disease-modifying therapy; about 786 active interventional trials registered on ClinicalTrials.gov (query excluding PD-1 oncology false matches); most advanced disease-modification avenues are phase 3 prasinezumab (anti-alpha-synuclein), ambroxol (GBA1 pathway), and bemdaneprocel (stem-cell-derived dopamine neurons).",
+    "claims": [
+      {
+        "text": "As of 2021 reviews, no therapy can slow down or arrest the progression of Parkinson's disease.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "33848468",
+            "quote": "At present, no therapy can slow down or arrest the progression of Parkinson's disease"
+          }
+        ]
+      },
+      {
+        "text": "As of 2024, there were no disease-modifying treatments for Parkinson's disease, although the biological basis for rational neuroprotective therapies is considered solid.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38245249",
+            "quote": "there are currently no disease-modifying treatments for Parkinson's disease"
+          }
+        ]
+      },
+      {
+        "text": "Dopamine replacement therapy remains a core component of treatment, with motor fluctuations and dyskinesias often requiring medical and surgical approaches.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38245250",
+            "quote": "dopamine replacement therapy remains a core component of Parkinson's disease treatment"
+          }
+        ]
+      },
+      {
+        "text": "Parkinson's disease is described as the fastest growing neurological disorder globally.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39496848",
+            "quote": "Parkinson disease (PD) is the fastest growing neurological disorder globally"
+          }
+        ]
+      },
+      {
+        "text": "Neuronal alpha-synuclein disease has been proposed as a biological redefinition of Parkinson's disease and dementia with Lewy bodies, for research use.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38267190",
+            "quote": "it is time to redefine Parkinson's disease and dementia with Lewy bodies as neuronal α-synuclein disease rather than as clinical syndromes"
+          }
+        ]
+      }
+    ]
+  },
+  "identity": {
+    "codes": {
+      "orpha": null,
+      "omim": [
+        "168600"
+      ],
+      "icd11": "8A00.0",
+      "mondo": "MONDO:0005180"
+    },
+    "epidemiology": [
+      {
+        "text": "Global Burden of Disease estimates showed that the number of people with Parkinson's disease more than doubled between 1990 and 2016, due to ageing and possibly other factors.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "30287051",
+            "quote": "the global burden of Parkinson's disease has more than doubled as a result of increasing numbers of older people"
+          }
+        ]
+      },
+      {
+        "text": "Between 1990 and 2016, age-standardised prevalence of Parkinson's disease also rose, so the increase was not solely due to population ageing.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "30287051",
+            "quote": "This increase was not solely due to increasing numbers of older people"
+          }
+        ]
+      },
+      {
+        "text": "A Global Burden of Disease 2021 modelling study projected about 25.2 million people living with Parkinson's disease worldwide in 2050.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40044233",
+            "quote": "25.2 (95% uncertainty interval 21.7 to 30.1) million people were projected to be living with Parkinson's disease worldwide in 2050"
+          }
+        ]
+      },
+      {
+        "text": "In that projection, population ageing was the main driver of the growth in cases from 2021 to 2050.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40044233",
+            "quote": "Population ageing (89%) was predicted to be the primary contributor to the growth in cases from 2021 to 2050"
+          }
+        ]
+      },
+      {
+        "text": "Prevalence has risen internationally beyond what demographic change alone explains, and the disease is more common in older people and men.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38245248",
+            "quote": "Internationally, prevalence has increased over and above demographic changes"
+          },
+          {
+            "type": "pmid",
+            "id": "38245248",
+            "quote": "Parkinson's disease is more common in older people and men"
+          }
+        ]
+      },
+      {
+        "text": "Parkinson's disease is the second most common neurodegenerative disorder, affecting more than 1% of people aged 65 years and older.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34210995",
+            "quote": "Parkinson disease (PD) is the second most common neurodegenerative disorder, affecting >1% of the population ≥65 years of age"
+          }
+        ]
+      },
+      {
+        "text": "Reviewed risk factors include pesticide exposure, traumatic brain injury and air pollution; potential protective factors include physical activity and tobacco use, some of which may reflect reverse causation.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38879999",
+            "quote": "Potential risk factors include traumatic brain injury, pesticide exposure, organic solvent exposure, lead exposure, air pollution"
+          },
+          {
+            "type": "pmid",
+            "id": "38879999",
+            "quote": "Some potential protective factors could be products of reverse causation"
+          }
+        ]
+      },
+      {
+        "text": "Having a relative with Parkinson's disease or tremor, constipation, and being a non-smoker each at least double the risk of Parkinson's disease.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "33848468",
+            "quote": "each at least doubling the risk of Parkinson's disease"
+          }
+        ]
+      }
+    ],
+    "genetics": [
+      {
+        "text": "In most populations, 3-5% of Parkinson's disease is explained by known Parkinson's disease genes (monogenic disease).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "33848468",
+            "quote": "3-5% of Parkinson's disease is explained by genetic causes linked to known Parkinson's disease genes"
+          }
+        ]
+      },
+      {
+        "text": "About 90 genetic risk variants collectively explain 16-36% of the heritable risk of non-monogenic Parkinson's disease.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "33848468",
+            "quote": "90 genetic risk variants collectively explain 16-36% of the heritable risk of non-monogenic Parkinson's disease"
+          }
+        ]
+      },
+      {
+        "text": "A European-ancestry GWAS meta-analysis identified 90 independent genome-wide significant risk signals.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31701892",
+            "quote": "We identified 90 independent genome-wide significant risk signals across 78 genomic regions"
+          }
+        ]
+      },
+      {
+        "text": "A multi-ancestry GWAS meta-analysis (49,049 cases) identified 12 potentially novel loci, extending discovery beyond European ancestry.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38155330",
+            "quote": "with 49,049 cases, 18,785 proxy cases and 2,458,063 controls including individuals of European, East Asian, Latin American and African ancestry"
+          },
+          {
+            "type": "pmid",
+            "id": "38155330",
+            "quote": "including 12 potentially novel loci"
+          }
+        ]
+      },
+      {
+        "text": "Mutations in more than 20 genes have been associated with Parkinson's disease, most of them highly penetrant and often causing early-onset or atypical symptoms.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31521533",
+            "quote": "Mutations in more than 20 genes have been associated with the disease, most of which are highly penetrant and often cause early onset or atypical symptoms"
+          }
+        ]
+      },
+      {
+        "text": "LRRK2 mutations are the most common genetic risk factors for Parkinson's disease.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35675433",
+            "quote": "Mutations in leucine-rich repeat kinase 2 (LRRK2) are the most common genetic risk factors for Parkinson's disease"
+          }
+        ]
+      },
+      {
+        "text": "GBA1 variants are among the most common genetic risk factors for Parkinson's disease and are associated with faster disease progression.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37479372",
+            "quote": "Variants in the GBA1 gene, which encodes lysosomal acid glucocerebrosidase, are among the most common genetic risk factors for Parkinson's disease and are associated with faster disease progression"
+          }
+        ]
+      },
+      {
+        "text": "The GPNMB risk locus links to alpha-synuclein biology: GPNMB interacts with alpha-synuclein, and loss of GPNMB prevented neuronal uptake of alpha-synuclein fibrils in cell models.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35981040",
+            "quote": "GPNMB represents a PD risk gene with potential for biomarker development and therapeutic targeting"
+          },
+          {
+            "type": "pmid",
+            "id": "35981040",
+            "quote": "loss of GPNMB resulted in loss of ability to internalize aSyn fibrils and develop aSyn pathology"
+          }
+        ]
+      }
+    ],
+    "clinical_course": [
+      {
+        "text": "Clinically manifest Parkinson's disease is preceded by a potentially long prodromal period.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "33848468",
+            "quote": "Clinically manifest Parkinson's disease is preceded by a potentially long prodromal period"
+          }
+        ]
+      },
+      {
+        "text": "The clinical presentation is multifaceted and includes many non-motor symptoms in addition to the motor syndrome.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "33848468",
+            "quote": "the clinical presentation is multifaceted and includes many non-motor symptoms"
+          }
+        ]
+      },
+      {
+        "text": "The MDS research criteria for prodromal PD provide an evidence-based framework, including a web-based risk calculator, to estimate the probability of prodromal disease.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31412427",
+            "quote": "A web-based prodromal PD risk calculator allows the calculation of probabilities of prodromal PD for individuals"
+          }
+        ]
+      },
+      {
+        "text": "A meta-analysis of 32 studies estimated a pooled dementia incidence of about 4.45 per 100 person-years in Parkinson's disease, a 3.25-fold relative risk versus controls.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39036849",
+            "quote": "equating to a 4.5% annual risk of dementia in a PD prevalent population"
+          },
+          {
+            "type": "pmid",
+            "id": "39036849",
+            "quote": "The relative risk of PDD was estimated to be 3.25 (95% CI, 2.62-4.03) times greater than HC"
+          }
+        ]
+      },
+      {
+        "text": "Two prospective cohorts suggested dementia in PD occurs less often or later than the older estimate of up to 80%, with 10-year probabilities between about 9% and 27% depending on the cohort.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39110916",
+            "quote": "It is widely cited that dementia occurs in up to 80% of patients with Parkinson disease"
+          },
+          {
+            "type": "pmid",
+            "id": "39110916",
+            "quote": "dementia in PD occurs less frequently, or later in the disease course, than previous research studies have reported"
+          }
+        ]
+      },
+      {
+        "text": "Gait and balance difficulties, cognitive impairment and dementia, and speech and swallowing impairments are the most disabling refractory symptoms.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38245250",
+            "quote": "gait and balance difficulties, cognitive impairment and dementia, and speech and swallowing impairments"
+          }
+        ]
+      },
+      {
+        "text": "Levodopa-resistant symptoms and treatment-related complications emerge with progression, posing substantial management challenges.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39496848",
+            "quote": "emergence of levodopa-resistant symptoms, and treatment-related complications"
+          }
+        ]
+      },
+      {
+        "text": "Prognostic counselling is guided by awareness of disease subtypes.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "33848468",
+            "quote": "Prognostic counselling is guided by awareness of disease subtypes"
+          }
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "text": "The diagnosis of Parkinson's disease is clinically based; ancillary testing is reserved for atypical presentations.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "33848468",
+            "quote": "The diagnosis is clinically based; ancillary testing is reserved for people with an atypical presentation"
+          }
+        ]
+      },
+      {
+        "text": "MDS clinical criteria retain motor parkinsonism, defined as bradykinesia plus rest tremor or rigidity, as the core feature.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "26474316",
+            "quote": "retain motor parkinsonism as the core feature of the disease, defined as bradykinesia plus rest tremor or rigidity"
+          }
+        ]
+      },
+      {
+        "text": "The MDS criteria define two certainty levels, clinically established PD (maximizing specificity) and probable PD, using exclusion criteria, red flags and supportive criteria.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "26474316",
+            "quote": "Two levels of certainty are delineated: clinically established PD (maximizing specificity at the expense of reduced sensitivity) and probable PD"
+          }
+        ]
+      },
+      {
+        "text": "A biological SynNeurGe classification combines alpha-synuclein pathology (S), neurodegeneration (N), genetic variants (G) and clinical features (C), proposed for research only.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38267191",
+            "quote": "presence or absence of pathological α-synuclein (S) in tissues or CSF; evidence of underlying neurodegeneration (N) defined by neuroimaging procedures; and documentation of pathogenic gene variants (G)"
+          },
+          {
+            "type": "pmid",
+            "id": "38267191",
+            "quote": "We emphasise the initial application of these criteria exclusively for research"
+          }
+        ]
+      },
+      {
+        "text": "The neuronal alpha-synuclein disease integrated staging system (NSD-ISS) stages disease by biological anchors and functional impairment and is intended for research use only.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38267190",
+            "quote": "Presently, the NSD-ISS is intended for research use only; its application in the clinical setting is premature and inappropriate"
+          }
+        ]
+      },
+      {
+        "text": "In the PPMI cohort, the CSF alpha-synuclein seed amplification assay classified people with PD with high sensitivity and specificity and detected prodromal individuals.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37059509",
+            "quote": "the assay classifies people with Parkinson's disease with high sensitivity and specificity, provides information about molecular heterogeneity, and detects prodromal individuals before diagnosis"
+          }
+        ]
+      },
+      {
+        "text": "Seed amplification positivity is lower in LRRK2 Parkinson's disease and in sporadic disease without olfactory deficit.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37059509",
+            "quote": "The proportion of positive α-synuclein SAA was lower than this figure in subgroups including LRRK2 Parkinson's disease"
+          }
+        ]
+      },
+      {
+        "text": "Existing alpha-synuclein biomarker assays remain restricted to research settings because of variable sensitivity and specificity and limited validation data.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40683277",
+            "quote": "use of existing α-synuclein biomarkers is restricted to research settings due to variable sensitivity and specificity"
+          }
+        ]
+      },
+      {
+        "text": "As of 2026, no validated biomarker-based diagnostic framework for Parkinson disease exists.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41688680",
+            "quote": "no validated biomarker-based diagnostic framework currently exists"
+          }
+        ]
+      }
+    ],
+    "unmet_need": [
+      {
+        "text": "Disease-modifying therapies are urgently needed to prevent the development of the most disabling refractory symptoms (gait, cognitive and speech problems).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38245250",
+            "quote": "Disease-modifying therapies are urgently needed to prevent the development of the most disabling refractory symptoms"
+          }
+        ]
+      },
+      {
+        "text": "Many trials targeting alpha-synuclein have given disappointing results despite positive preclinical findings.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40185524",
+            "quote": "Overall, several trials have been run to target alpha-synuclein in different ways, with disappointing results so far, despite preclinical positive findings"
+          }
+        ]
+      },
+      {
+        "text": "Only a limited number of disease-modifying treatments transition to phase 3; of 136 active phase 1-3 drug trials in January 2024, 44% were disease-modifying.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39031388",
+            "quote": "only a limited number of DMTs are transitioning to Phase 3"
+          },
+          {
+            "type": "pmid",
+            "id": "39031388",
+            "quote": "60 (44%) were designated DMT"
+          }
+        ]
+      },
+      {
+        "text": "The path to disease modification is impeded by multifaceted pathophysiology and diverse underlying mechanisms.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39496848",
+            "quote": "The path towards disease modification is impeded by the multifaceted pathophysiology and diverse mechanisms underlying PD"
+          }
+        ]
+      },
+      {
+        "text": "Sensitive biomarkers and robust end points are needed to evaluate disease-modifying treatments.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39496848",
+            "quote": "The success of these efforts relies on establishing robust end points, incorporating technology, and identifying reliable biomarkers"
+          }
+        ]
+      },
+      {
+        "text": "In Parkinson's disease cognitive impairment, cholinesterase inhibition is the only high-level evidence-based treatment available, and identifying disease-modifying therapies is a challenge.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34210995",
+            "quote": "Cholinesterase inhibition is the only high-level evidence-based treatment available"
+          }
+        ]
+      }
+    ]
+  },
+  "mechanisms": [
+    {
+      "name": "Alpha-synuclein aggregation and spread",
+      "description": "Abnormal aggregation of alpha-synuclein into Lewy pathology and its propagation between interconnected regions (including gut, brainstem and cortex) is thought to underlie disease onset and progression. Braak staging describes a stereotyped ascending pattern, and a brain-first versus body-first hypothesis proposes at least two subtypes. This is the main target of antibody, vaccine and aggregation-inhibitor programs.",
+      "evidence": "strong",
+      "claims": [
+        {
+          "text": "Abnormal aggregation of alpha-synuclein and spreading of pathology between gut, brainstem and higher brain regions probably underlie development and progression of PD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38245249",
+              "quote": "abnormal aggregation of α-synuclein and spreading of pathology between the gut, brainstem, and higher brain regions probably underlie the development and progression of Parkinson's disease"
+            }
+          ]
+        },
+        {
+          "text": "Braak staging describes pathology beginning in the dorsal motor nucleus of the vagus and olfactory nucleus and ascending through the brainstem to cortex.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "12498954",
+              "quote": "lesions initially occur in the dorsal motor nucleus of the glossopharyngeal and vagal nerves and anterior olfactory nucleus"
+            }
+          ]
+        },
+        {
+          "text": "A brain-first versus body-first (PNS-first) hypothesis divides PD into subtypes, the latter tightly associated with prodromal REM sleep behavior disorder.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31498132",
+              "quote": "PD can be divided into a PNS-first and a CNS-first subtype"
+            }
+          ]
+        },
+        {
+          "text": "Seed amplification assays detect misfolded alpha-synuclein in CSF, supporting a biological definition of the disease.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38267190",
+              "quote": "accurate detection of pathological α-synuclein (ie, misfolded and aggregated) in CSF using the seed amplification assay"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lysosomal dysfunction (GBA1, LRRK2)",
+      "description": "Reduced glucocerebrosidase activity from GBA1 variants and increased LRRK2 kinase activity are both linked to impaired lysosomal function, which promotes alpha-synuclein accumulation. GBA1 and LRRK2 variants are among the most common genetic risk factors. These genetic subgroups underpin precision-medicine trials.",
+      "evidence": "strong",
+      "claims": [
+        {
+          "text": "Increased LRRK2 kinase activity is thought to impair lysosomal function and may contribute to PD pathogenesis.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35675433",
+              "quote": "Increased LRRK2 kinase activity is thought to impair lysosomal function and may contribute to the pathogenesis of PD"
+            }
+          ]
+        },
+        {
+          "text": "In patient-derived GBA1 midbrain organoids, retention of mutant glucocerebrosidase and increased glucosylceramide were determinants of alpha-synuclein aggregation into Lewy body-like inclusions.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39570889",
+              "quote": "the retention of mutant glucocerebrosidase in the endoplasmic reticulum and increased levels of its substrate, glucosylceramide, are determinants of α-synuclein aggregation into Lewy body-like inclusions"
+            }
+          ]
+        },
+        {
+          "text": "Abnormal mitochondrial, lysosomal and endosomal function occur in both monogenic and sporadic PD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38245249",
+              "quote": "abnormal mitochondrial, lysosomal, and endosomal function can be identified in both monogenic and sporadic Parkinson's disease"
+            }
+          ]
+        },
+        {
+          "text": "Genetic risk variants lie near known PD genes and lysosomal-related genes.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31521533",
+              "quote": "Parkinson's disease risk variants appear to be in close proximity to known Parkinson's disease genes and lysosomal-related genes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mitochondrial dysfunction and oxidative stress",
+      "description": "Impaired mitochondrial function and oxidative stress are consistently reported in monogenic and sporadic forms and in toxin models. They motivate mitochondrial rescue and NAD replenishment strategies, which have so far reached only small early-phase trials.",
+      "evidence": "strong",
+      "claims": [
+        {
+          "text": "Rescue of mitochondrial function is considered a promising neuroprotective strategy for PD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37246815",
+              "quote": "Rescue of mitochondrial function is a promising neuroprotective strategy for Parkinson's disease"
+            }
+          ]
+        },
+        {
+          "text": "Oral nicotinamide riboside raised cerebral NAD levels in a phase 1 trial and nominated NAD replenishment as a potential neuroprotective therapy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35235774",
+              "quote": "NR treatment was well tolerated and led to a significant, but variable, increase in cerebral NAD levels"
+            }
+          ]
+        },
+        {
+          "text": "Mitochondrial dysfunction is observed in monogenic and sporadic PD, suggesting multiple potential treatment approaches.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38245249",
+              "quote": "suggesting multiple potential treatment approaches"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Neuroinflammation and immune dysregulation",
+      "description": "Microglial activation, peripheral immune changes and T-cell responses to alpha-synuclein peptides point to an immune component that may accelerate pathogenesis, possibly triggered in the gut. Anti-inflammatory approaches (GLP-1 agonists, NLRP3 inhibitors) are being tested with mixed results.",
+      "evidence": "strong",
+      "claims": [
+        {
+          "text": "Maladaptive immune and inflammatory responses, possibly triggered in the gut, may accelerate the pathogenesis of PD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38245249",
+              "quote": "maladaptive immune and inflammatory responses, possibly triggered in the gut, that accelerate the pathogenesis of Parkinson's disease"
+            }
+          ]
+        },
+        {
+          "text": "Neurohistological and neuroimaging studies support ongoing neuroinflammation in PD, with altered immune markers in blood and CSF.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35246670",
+              "quote": "Neurohistological and neuroimaging studies support the presence of ongoing and end-stage neuroinflammatory processes in PD"
+            }
+          ]
+        },
+        {
+          "text": "T cells from PD patients recognize alpha-synuclein peptides.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "28636593",
+              "quote": "T cells from patients with Parkinson's disease recognize α-synuclein peptides"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Iron accumulation and ferroptosis",
+      "description": "Nigral iron content is increased in PD and genetic analyses support a causal role of higher regional brain iron, but the first randomized iron-chelation trial in early PD worsened outcomes, showing that the pathway is more complex than simple iron removal.",
+      "evidence": "emerging",
+      "claims": [
+        {
+          "text": "Iron content is increased in the substantia nigra of people with PD and may contribute to pathophysiology.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36449420",
+              "quote": "Iron content is increased in the substantia nigra of persons with Parkinson's disease and may contribute to the pathophysiology of the disorder"
+            }
+          ]
+        },
+        {
+          "text": "Mendelian randomization in UK Biobank supports a causal effect of higher iron deposition in specific subcortical regions on PD risk.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38789058",
+              "quote": "Our genetic analysis supports a causal effect of higher iron deposition in specific subcortical brain regions for Parkinson's disease"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gut-brain axis and microbiome",
+      "description": "Alpha-synuclein pathology may begin in the enteric nervous system and travel to the brain via the vagus nerve in a subset of patients. Altered gut microbiota are found in early PD and even in prodromal REM sleep behavior disorder and relatives, though causality is unproven.",
+      "evidence": "emerging",
+      "claims": [
+        {
+          "text": "PD-like gut dysbiosis, including depletion of butyrate-producing bacteria, is already present in REM sleep behavior disorder and in first-degree relatives.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37130861",
+              "quote": "PD-like gut dysbiosis occurs at the prodromal stages of PD when RBD develops"
+            }
+          ]
+        },
+        {
+          "text": "Hypothesis: initial pathological alpha-synuclein aggregates originate in the enteric or peripheral nervous system and invade the CNS via retrograde vagal transport, but not all patients fit this model.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31498132",
+              "quote": "not all PD patients can be reconciled with this hypothesis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Loss of nigrostriatal dopamine neurons",
+      "description": "The motor syndrome results from degeneration of midbrain dopaminergic neurons and their striatal projections, which explains the response to dopamine replacement and motivates cell replacement and gene therapies. Non-dopaminergic systems (cholinergic and others) underlie many levodopa-resistant features.",
+      "evidence": "established",
+      "claims": [
+        {
+          "text": "PD is caused by the loss of dopamine neurons, causing motor symptoms.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40240591",
+              "quote": "Parkinson's disease is caused by the loss of dopamine neurons, causing motor symptoms"
+            }
+          ]
+        },
+        {
+          "text": "Cholinergic system changes correlate with motor and non-motor features that are refractory to dopaminergic therapy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35131038",
+              "quote": "These changes correlate with a range of clinical features, both motor and non-motor, that are refractory to dopaminergic therapy"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "current_treatments": [
+    {
+      "name": "No approved disease-modifying therapy",
+      "category": "disease-modifying",
+      "approvals": [],
+      "summary": "No intervention has been shown to slow or halt PD progression in a confirmed randomized trial; all approved drugs and devices treat symptoms.",
+      "claims": [
+        {
+          "text": "No therapy can currently slow down or arrest the progression of Parkinson's disease.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "33848468",
+              "quote": "At present, no therapy can slow down or arrest the progression of Parkinson's disease"
+            }
+          ]
+        },
+        {
+          "text": "An overview of PD disease-modifying trials as of 2025 reported disappointing results so far for alpha-synuclein-targeting approaches.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40185524",
+              "quote": "with disappointing results so far"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Levodopa (with a decarboxylase inhibitor)",
+      "category": "symptomatic",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "approved",
+          "year": 1970
+        }
+      ],
+      "summary": "Levodopa is the most effective symptomatic therapy and the most common first-line medication. With disease progression, motor fluctuations and dyskinesias emerge in many patients, prompting adjunct drugs, extended-release or infusion formulations, or surgery.",
+      "claims": [
+        {
+          "text": "Levodopa is the most common medication used as first-line therapy for Parkinson's disease.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "33848468",
+              "quote": "Levodopa is the most common medication used as first-line therapy"
+            }
+          ]
+        },
+        {
+          "text": "Levodopa is the most effective symptomatic therapy, but patients with advanced disease develop motor fluctuations with chronic oral therapy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36402160",
+              "quote": "Levodopa is the most effective symptomatic therapy for Parkinson's disease, but patients with advanced Parkinson's disease develop motor fluctuations with chronic oral levodopa therapy"
+            }
+          ]
+        },
+        {
+          "text": "There is no reason to postpone symptomatic treatment in people developing disability due to PD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "33848468",
+              "quote": "There is no reason to postpone symptomatic treatment in people developing disability due to Parkinson's disease"
+            }
+          ]
+        },
+        {
+          "text": "Levodopa dose equivalency formulae were updated by consensus in 2023 to compare regimens across studies.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37147135",
+              "quote": "we present proposals for LED conversion formulae for a wide range of drugs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Adjunct oral drugs: dopamine agonists, MAO-B and COMT inhibitors, adenosine A2A antagonists, extended-release levodopa",
+      "category": "symptomatic",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "approved",
+          "year": 2020
+        },
+        {
+          "agency": "EMA",
+          "status": "approved",
+          "year": 2016
+        }
+      ],
+      "summary": "For motor fluctuations on levodopa, an MDS evidence-based review rates several oral options as efficacious (pramipexole, ropinirole, rotigotine, opicapone, safinamide, extended-release levodopa) or likely efficacious (entacapone, rasagiline, istradefylline, amantadine extended release). Approval years shown are for opicapone (EMA 2016, FDA 2020); individual agents differ by region.",
+      "claims": [
+        {
+          "text": "The 2025 MDS evidence-based review of motor fluctuations rated levodopa extended release, pramipexole, ropinirole, rotigotine, opicapone, safinamide and bilateral STN DBS as efficacious.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40055961",
+              "quote": "Levodopa extended release, pramipexole immediate release and extended release, ropinirole immediate release, rotigotine, opicapone, safinamide, and bilateral subthalamic nucleus deep brain stimulation (DBS) were assessed as efficacious"
+            }
+          ]
+        },
+        {
+          "text": "The same review rated entacapone, rasagiline, istradefylline, amantadine extended release and others as likely efficacious for motor fluctuations.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40055961",
+              "quote": "entacapone, rasagiline, istradefylline, amantadine extended release, zonisamide"
+            }
+          ]
+        },
+        {
+          "text": "In a 24-week randomized trial, opicapone as adjunct to levodopa improved motor severity in patients without motor complications versus placebo.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39790009",
+              "quote": "Treatment with once-daily adjunct opicapone was well tolerated, improved motor severity, and did not induce the development of motor complications"
+            }
+          ]
+        },
+        {
+          "text": "The 2025 review included 102 randomized studies of treatments for motor fluctuations.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40055961",
+              "quote": "A total of 102 studies were included"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Device-aided infusion therapies (subcutaneous foslevodopa-foscarbidopa, intestinal levodopa, subcutaneous apomorphine)",
+      "category": "symptomatic",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "approved",
+          "year": 2024
+        },
+        {
+          "agency": "EMA",
+          "status": "approved",
+          "year": 2024
+        }
+      ],
+      "summary": "Continuous delivery of dopaminergic drugs reduces off time in advanced disease. Foslevodopa-foscarbidopa subcutaneous infusion improved on time without troublesome dyskinesia and reduced off time versus oral levodopa in a 12-week phase 3 trial, with frequent infusion-site events.",
+      "claims": [
+        {
+          "text": "In a phase 3 trial, subcutaneous foslevodopa-foscarbidopa increased on time without troublesome dyskinesia by about 1.75 hours and reduced off time by about 1.79 hours versus oral levodopa-carbidopa.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36402160",
+              "quote": "Foslevodopa-foscarbidopa improved motor fluctuations, with benefits in both on time without troublesome dyskinesia and off time"
+            }
+          ]
+        },
+        {
+          "text": "Infusion site events were common and 22% of foslevodopa-foscarbidopa participants discontinued for adverse events in the phase 3 trial.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36402160",
+              "quote": "The most frequent adverse events in the foslevodopa-foscarbidopa group were infusion site adverse events"
+            }
+          ]
+        },
+        {
+          "text": "Foslevodopa/foscarbidopa is approved for motor fluctuations in advanced PD (Produodopa in the EU; Vyalev in the USA, Canada and Japan).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40198538",
+              "quote": "It is approved for the treatment of motor fluctuations in patients with advanced Parkinson's disease"
+            }
+          ]
+        },
+        {
+          "text": "Continuous intestinal levodopa infusion, continuous subcutaneous levodopa and continuous subcutaneous apomorphine were rated likely efficacious for motor fluctuations.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40055961",
+              "quote": "continuous intestinal levodopa infusion, continuous subcutaneous levodopa, continuous subcutaneous apomorphine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Deep brain stimulation (subthalamic nucleus, globus pallidus, thalamus)",
+      "category": "symptomatic",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "approved",
+          "year": 2002
+        }
+      ],
+      "summary": "DBS is an established symptomatic neurosurgical therapy for selected patients with advanced disease inadequately controlled by medication or with severe dyskinesias. STN stimulation treats tremor, akinesia, rigidity and dyskinesia and allows medication reduction; axial and non-dopaminergic features respond less as disease progresses.",
+      "claims": [
+        {
+          "text": "DBS is an established safe neurosurgical symptomatic therapy for eligible patients with advanced disease in whom medical treatment fails or who have severe dyskinesias.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35798568",
+              "quote": "Deep brain stimulation (DBS) is an established safe neurosurgical symptomatic therapy for eligible patients with advanced disease"
+            }
+          ]
+        },
+        {
+          "text": "STN DBS can treat tremor, akinesia, rigidity and dyskinesias and allows reduction of medication doses, making it the preferred target.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35798568",
+              "quote": "allows for decrease in doses of medications even in patients with advanced stages of the disease, which makes it the preferred target for DBS"
+            }
+          ]
+        },
+        {
+          "text": "With disease progression, non-dopaminergic axial features become less responsive to DBS, and dysarthria is the most common side effect.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35798568",
+              "quote": "with progression of disease, nondopaminergic axial features become less responsive to DBS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MR-guided focused ultrasound ablation",
+      "category": "symptomatic",
+      "approvals": [],
+      "summary": "Incisionless thermoablation has shown safety and symptomatic efficacy in randomized trials for essential tremor and Parkinson's disease and is expanding worldwide. Regulatory status differs by country and indication.",
+      "claims": [
+        {
+          "text": "Several randomised trials have shown safety and symptomatic efficacy of focused ultrasound ablation, particularly for essential tremor or Parkinson's disease.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40683278",
+              "quote": "Several randomised controlled trials have shown safety and symptomatic efficacy of focused ultrasound ablation, particularly to treat patients with essential tremor or Parkinson's disease"
+            }
+          ]
+        },
+        {
+          "text": "Low-intensity focused ultrasound, with transient blood-brain barrier opening and neuromodulation, is being explored for neurodegenerative diseases.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40683278",
+              "quote": "primarily transient blood-brain barrier opening and neuromodulation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Treatments for non-motor symptoms (pimavanserin, clozapine, cholinesterase inhibitors, others)",
+      "category": "symptomatic",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "approved",
+          "year": 2016
+        }
+      ],
+      "summary": "Pimavanserin is approved for hallucinations and delusions in PD psychosis; clozapine has the strongest efficacy in network meta-analysis. Cholinesterase inhibitors are the only high-evidence option for PD cognitive impairment. Other non-motor problems (sleep, autonomic, pain, depression) rely on tailored symptomatic care.",
+      "claims": [
+        {
+          "text": "Pimavanserin is approved for delusions and hallucinations associated with Parkinson disease psychosis.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38558015",
+              "quote": "pimavanserin is approved for treatment of delusions and hallucinations associated with psychosis of Parkinson disease"
+            }
+          ]
+        },
+        {
+          "text": "A network meta-analysis suggested clozapine may substantially reduce psychotic symptoms with minimal abnormal movement; pimavanserin, not quetiapine, could be an alternative.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38412585",
+              "quote": "clozapine may substantially reduce psychotic symptoms with minimal abnormal movement"
+            }
+          ]
+        },
+        {
+          "text": "In a pimavanserin discontinuation trial subgroup, risk of psychosis relapse was lower with pimavanserin than placebo in PD dementia.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38113700",
+              "quote": "Risk of psychosis relapse was lower with pimavanserin 34 mg compared with placebo in the double-blind phase"
+            }
+          ]
+        },
+        {
+          "text": "Cholinesterase inhibition is the only high-level evidence-based treatment for PD-associated cognitive impairment.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34210995",
+              "quote": "Cholinesterase inhibition is the only high-level evidence-based treatment available"
+            }
+          ]
+        },
+        {
+          "text": "Non-motor symptoms can have a major impact on quality of life and require careful multidisciplinary management.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38245250",
+              "quote": "The more challenging, wide range of non-motor symptoms can also have a major impact on the quality of life of a patient with Parkinson's disease"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Exercise and multidisciplinary rehabilitation",
+      "category": "supportive",
+      "approvals": [],
+      "summary": "Cochrane network meta-analysis of 156 randomized trials found beneficial effects on motor severity and quality of life for most exercise types versus passive control, with little evidence of differences between types. Effects are symptomatic and measured over short follow-up.",
+      "claims": [
+        {
+          "text": "A Cochrane network meta-analysis found beneficial effects on motor signs and quality of life for most types of physical exercise in PD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36602886",
+              "quote": "We found evidence of beneficial effects on the severity of motor signs and QoL for most types of physical exercise for people with PD included in this review"
+            }
+          ]
+        },
+        {
+          "text": "The review found little evidence of differences between exercise types.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36602886",
+              "quote": "but little evidence of differences between these interventions"
+            }
+          ]
+        },
+        {
+          "text": "Optimal management starts at diagnosis and requires a multidisciplinary team with a growing repertoire of non-pharmacological interventions.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "33848468",
+              "quote": "Optimal management should start at diagnosis and requires a multidisciplinary team approach, including a growing repertoire of non-pharmacological interventions"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "clinical_trials": {
+    "query": "Parkinson disease AND NOT PD-1",
+    "total_active_interventional": 786,
+    "by_phase": {
+      "N/A": 566,
+      "Phase 1/Phase 2": 30,
+      "Phase 2": 70,
+      "Phase 4": 20,
+      "Early phase 1": 19,
+      "Phase 3": 17,
+      "Phase 1": 57,
+      "Phase 2/Phase 3": 7
+    },
+    "source": "ClinicalTrials.gov API v2",
+    "trials": [
+      {
+        "registry_id": "NCT02670161",
+        "registry": "ClinicalTrials.gov",
+        "title": "Quality Improvement and Practice Based Research in Neurology Using the EMR",
+        "phase": "Phase 4",
+        "status": "ENROLLING_BY_INVITATION",
+        "interventions": [
+          {
+            "name": "Listed for each disorder below, up to three drugs per disorder (too many characters to list in this field; see Intervention Description)",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Endeavor Health",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 3300,
+        "primary_endpoint": "survival free of discontinuation or alternative prevention drug (migraine trial)",
+        "start_date": "2016-05",
+        "primary_completion": "2026-12",
+        "url": "https://clinicaltrials.gov/study/NCT02670161"
+      },
+      {
+        "registry_id": "NCT04373317",
+        "registry": "ClinicalTrials.gov",
+        "title": "Pimavanserin vs. Quetiapine for Treatment of Parkinson's Psychosis",
+        "phase": "Phase 4",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Pimavanserin",
+            "type": "DRUG"
+          },
+          {
+            "name": "Quetiapine",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "VA Office of Research and Development",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 358,
+        "primary_endpoint": "CGI-I Psychosis",
+        "start_date": "2022-10-24",
+        "primary_completion": "2027-10-24",
+        "url": "https://clinicaltrials.gov/study/NCT04373317"
+      },
+      {
+        "registry_id": "NCT06765668",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study of CREXONT (Carbidopa and Levodopa) Extended-Release Capsules in Participants With Parkinson's Disease",
+        "phase": "Phase 4",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "CREXONT ER",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Impax Laboratories, LLC",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 220,
+        "primary_endpoint": "Change From Baseline in \"GOOD ON\" time per the Parkinson's Disease Diary to Day 42",
+        "start_date": "2025-02-12",
+        "primary_completion": "2025-11",
+        "url": "https://clinicaltrials.gov/study/NCT06765668"
+      },
+      {
+        "registry_id": "NCT07963436",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study of CREXONT Extended-Release Capsules in Previously Untreated Participants With Parkinson's Disease",
+        "phase": "Phase 4",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "CREXONT® (CD-LD) extended-release (ER) capsule",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Impax Laboratories, LLC",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 220,
+        "primary_endpoint": "Percentage of participants with MDS-UPDRS Part III (OFF state) score within 10 points of Baseline at End of Study.",
+        "start_date": "2026-11",
+        "primary_completion": "2028-10",
+        "url": "https://clinicaltrials.gov/study/NCT07963436"
+      },
+      {
+        "registry_id": "NCT07483398",
+        "registry": "ClinicalTrials.gov",
+        "title": "EFficacy and safEty of cRisugabalin on nocipLastic paIn in Patients With Parkinson's Disease (RELIEF-PD): a Multicentre, Double-blind, Randomised Controlled Trial",
+        "phase": "Phase 4",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Crisugabalin",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Guangdong Provincial People's Hospital",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 166,
+        "primary_endpoint": "Change from Baseline in Average Daily Pain Score (ADPS) at Weeks 12.",
+        "start_date": "2026-03-13",
+        "primary_completion": "2027-08-15",
+        "url": "https://clinicaltrials.gov/study/NCT07483398"
+      },
+      {
+        "registry_id": "NCT07187466",
+        "registry": "ClinicalTrials.gov",
+        "title": "Behavioral and/or Mirabegron to Treat Urinary Symptoms in Parkinson Disease",
+        "phase": "Phase 4",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "mirabegron",
+            "type": "DRUG"
+          },
+          {
+            "name": "Exercise-based behavioral therapy",
+            "type": "BEHAVIORAL"
+          }
+        ],
+        "sponsor": "VA Office of Research and Development",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 146,
+        "primary_endpoint": "ICIQ-OAB",
+        "start_date": "2026-11-09",
+        "primary_completion": "2030-03-31",
+        "url": "https://clinicaltrials.gov/study/NCT07187466"
+      },
+      {
+        "registry_id": "NCT07284290",
+        "registry": "ClinicalTrials.gov",
+        "title": "Elucidating the Role of Cholinergic Degeneration in Cognitive Fluctuations in Lewy Body Dementia",
+        "phase": "Phase 4",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Syn-One skin biopsy",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Multi modal MRI",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "Assessment of dynamic EEG features over 48-hour periods across all study aims",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "Plasma biomarkers",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "Galantamine HBr extended-release 8mg capsules (8mg ER).",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Virginia Commonwealth University",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 120,
+        "primary_endpoint": "Clinical Assessment of Fluctuations (CAF) (frequency and duration score)",
+        "start_date": "2025-12-08",
+        "primary_completion": "2029-11",
+        "url": "https://clinicaltrials.gov/study/NCT07284290"
+      },
+      {
+        "registry_id": "NCT05590637",
+        "registry": "ClinicalTrials.gov",
+        "title": "Comparing Antipsychotic Medications in LBD Over Time",
+        "phase": "Phase 4",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Pimavanserin",
+            "type": "DRUG"
+          },
+          {
+            "name": "Quetiapine",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "The University of Texas Health Science Center at San Antonio",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 94,
+        "primary_endpoint": "Neuropsychiatry Inventory Questionnaire (NPI-Q), Hallucinations + Delusions (H+D)",
+        "start_date": "2022-04-22",
+        "primary_completion": "2026-08",
+        "url": "https://clinicaltrials.gov/study/NCT05590637"
+      },
+      {
+        "registry_id": "NCT06234995",
+        "registry": "ClinicalTrials.gov",
+        "title": "Cortical Electrophysiology of Response Inhibition in Parkinson's Disease",
+        "phase": "Phase 4",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Levodopa",
+            "type": "DRUG"
+          },
+          {
+            "name": "Clinical DBS Setting",
+            "type": "DEVICE"
+          },
+          {
+            "name": "Sham DBS",
+            "type": "DEVICE"
+          },
+          {
+            "name": "DBS Setting Maximizing Prefrontal Activation",
+            "type": "DEVICE"
+          },
+          {
+            "name": "DBS Setting Minimizing Prefrontal Activation",
+            "type": "DEVICE"
+          }
+        ],
+        "sponsor": "Emory University",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 80,
+        "primary_endpoint": "Response Time During Go/No-Go (GNG) Task for Participants in Aim 1",
+        "start_date": "2021-08-09",
+        "primary_completion": "2027-09",
+        "url": "https://clinicaltrials.gov/study/NCT06234995"
+      },
+      {
+        "registry_id": "NCT05357612",
+        "registry": "ClinicalTrials.gov",
+        "title": "Characterization of the Serotonin 2A Receptor Selective PET Tracer [18F]MH.MZ in Patients With Neurodegenerative Diseases",
+        "phase": "Phase 4",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Pimavanserin",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Vanderbilt University Medical Center",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 75,
+        "primary_endpoint": "Change in 5HT2A receptor density measured using the PET radioligand MH.MZ",
+        "start_date": "2023-01-23",
+        "primary_completion": "2027-06",
+        "url": "https://clinicaltrials.gov/study/NCT05357612"
+      },
+      {
+        "registry_id": "NCT07839793",
+        "registry": "ClinicalTrials.gov",
+        "title": "A 12-Week Study of Flexilev With the OraFID Device and App in Parkinson's Patients",
+        "phase": "Phase 4",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "OraFID dosing device, Levodopa/Carbidopa minitablets delivered via OraFID dosing device",
+            "type": "DEVICE"
+          }
+        ],
+        "sponsor": "Navamedic AB",
+        "countries": [
+          "Sweden"
+        ],
+        "enrollment": 58,
+        "primary_endpoint": "Patient acceptability and satisfaction with the OraFID dosing device, self-reported via questionnaire",
+        "start_date": "2026-05-25",
+        "primary_completion": "2027-03-31",
+        "url": "https://clinicaltrials.gov/study/NCT07839793"
+      },
+      {
+        "registry_id": "NCT06951906",
+        "registry": "ClinicalTrials.gov",
+        "title": "Imaging Biomarkers of FOG Response to DBS",
+        "phase": "Phase 4",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "fMRI",
+            "type": "DIAGNOSTIC_TEST"
+          }
+        ],
+        "sponsor": "Medical University of South Carolina",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 54,
+        "primary_endpoint": "Turn Duration",
+        "start_date": "2024-11-11",
+        "primary_completion": "2029-11",
+        "url": "https://clinicaltrials.gov/study/NCT06951906"
+      },
+      {
+        "registry_id": "NCT07384429",
+        "registry": "ClinicalTrials.gov",
+        "title": "Effects of Lemborexant on Motor-sleep Comorbidity in Parkinson's Disease",
+        "phase": "Phase 4",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Lemborexant",
+            "type": "DRUG"
+          },
+          {
+            "name": "placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "YangPan",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 44,
+        "primary_endpoint": "Changes in the scores of the Parkinson's Disease Sleep Scale (PDSS)",
+        "start_date": "2026-08-19",
+        "primary_completion": "2026-12-01",
+        "url": "https://clinicaltrials.gov/study/NCT07384429"
+      },
+      {
+        "registry_id": "NCT07793461",
+        "registry": "ClinicalTrials.gov",
+        "title": "Gastrointestinal Dopamine Decarboxylase and Levodopa Pharmacokinetics",
+        "phase": "Phase 4",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Levodopa (L-dopa)",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Beth Israel Deaconess Medical Center",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 40,
+        "primary_endpoint": "levodopa pharmacodynamics",
+        "start_date": "2027-07",
+        "primary_completion": "2030-07",
+        "url": "https://clinicaltrials.gov/study/NCT07793461"
+      },
+      {
+        "registry_id": "NCT06805266",
+        "registry": "ClinicalTrials.gov",
+        "title": "Vortioxetine for Depressive Symptoms and Freezing of Gait in Parkinson Disease",
+        "phase": "Phase 4",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Vortioxetine (tablet)",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Marianna Amboni",
+        "countries": [],
+        "enrollment": 40,
+        "primary_endpoint": "Change in the score of the Freezing Of Gait (FOG) Questionnaire referred to the \"on state\"",
+        "start_date": "2025-02",
+        "primary_completion": "2026-12",
+        "url": "https://clinicaltrials.gov/study/NCT06805266"
+      },
+      {
+        "registry_id": "NCT06013956",
+        "registry": "ClinicalTrials.gov",
+        "title": "Personalized Real-Time DBS and PD Mechanisms",
+        "phase": "Phase 4",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Neurostimulation",
+            "type": "DEVICE"
+          },
+          {
+            "name": "Carbidopa 25/Levodopa 100Mg Tab",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "David Escobar",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 25,
+        "primary_endpoint": "Effect of eiDBS suppression vs. off-stimulation on finger tapping speed",
+        "start_date": "2023-08-29",
+        "primary_completion": "2028-06-30",
+        "url": "https://clinicaltrials.gov/study/NCT06013956"
+      },
+      {
+        "registry_id": "NCT06634641",
+        "registry": "ClinicalTrials.gov",
+        "title": "Clozapine-related Immunodeficiency in Parkinsons Disease",
+        "phase": "Phase 4",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "blood test",
+            "type": "BIOLOGICAL"
+          }
+        ],
+        "sponsor": "Centre Hospitalier Universitaire, Amiens",
+        "countries": [
+          "France"
+        ],
+        "enrollment": 24,
+        "primary_endpoint": "change in serum IgG levels",
+        "start_date": "2024-10-01",
+        "primary_completion": "2027-09",
+        "url": "https://clinicaltrials.gov/study/NCT06634641"
+      },
+      {
+        "registry_id": "NCT07138560",
+        "registry": "ClinicalTrials.gov",
+        "title": "BOOST-PD A Naturalistic Study on IPX-203 for Parkinson's Disease",
+        "phase": "Phase 4",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "CREXONT ER",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "The Cleveland Clinic",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 22,
+        "primary_endpoint": "Primary Endpoint",
+        "start_date": "2025-07-24",
+        "primary_completion": "2027-02-15",
+        "url": "https://clinicaltrials.gov/study/NCT07138560"
+      },
+      {
+        "registry_id": "NCT06316232",
+        "registry": "ClinicalTrials.gov",
+        "title": "DBS and Levodopa for Treating Freezing of Gait in Parkinson's Disease",
+        "phase": "Phase 4",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "STIM ON plus",
+            "type": "DEVICE"
+          },
+          {
+            "name": "MED ON plus",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "IRCCS Istituto delle Scienze Neurologiche di Bologna",
+        "countries": [
+          "Italy"
+        ],
+        "enrollment": 20,
+        "primary_endpoint": "Time spent with FOG during protocol",
+        "start_date": "2023-10-10",
+        "primary_completion": "2026-12-31",
+        "url": "https://clinicaltrials.gov/study/NCT06316232"
+      },
+      {
+        "registry_id": "NCT07627529",
+        "registry": "ClinicalTrials.gov",
+        "title": "Pilot Deprescribing of Antimuscarinic Overactive Bladder Medications in Parkinson Disease",
+        "phase": "Phase 4",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Overactive bladder antimuscarinic deprescribing",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Corporal Michael J. Crescenz VA Medical Center",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 20,
+        "primary_endpoint": "Effects of deprescribing overactive bladder antimuscarinics on cognitive function",
+        "start_date": "2026-06",
+        "primary_completion": "2027-04",
+        "url": "https://clinicaltrials.gov/study/NCT07627529"
+      },
+      {
+        "registry_id": "NCT07207057",
+        "registry": "ClinicalTrials.gov",
+        "title": "Edmond J. Safra Accelerating Clinical Trials in Parkinson's Disease: A Multiarm Multi-stage Platform Trial",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          },
+          {
+            "name": "Telmisartan",
+            "type": "DRUG"
+          },
+          {
+            "name": "Terazosin (Hytrin)",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "University College, London",
+        "countries": [
+          "United Kingdom"
+        ],
+        "enrollment": 1200,
+        "primary_endpoint": "Movement Disorder Society-Sponsored Revision of the Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Parts I and II combined",
+        "start_date": "2025-09-12",
+        "primary_completion": "2031-05",
+        "url": "https://clinicaltrials.gov/study/NCT07207057"
+      },
+      {
+        "registry_id": "NCT07174310",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study to Evaluate the Efficacy and Safety of Intravenous (IV) Prasinezumab in Participants With Early-Stage Parkinson's Disease",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Prasinezumab",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Hoffmann-La Roche",
+        "countries": [
+          "Australia",
+          "Austria",
+          "Brazil",
+          "Canada",
+          "China",
+          "Denmark",
+          "France",
+          "Germany",
+          "Italy",
+          "Mexico",
+          "Poland",
+          "Portugal",
+          "South Korea",
+          "Spain",
+          "Taiwan",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 900,
+        "primary_endpoint": "Time to Confirmed Motor Progression Event on Movement Disorder Society - Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Part III Score",
+        "start_date": "2025-11-24",
+        "primary_completion": "2029-06-30",
+        "url": "https://clinicaltrials.gov/study/NCT07174310"
+      },
+      {
+        "registry_id": "NCT04706910",
+        "registry": "ClinicalTrials.gov",
+        "title": "18F-DOPA II - PET Imaging Optimization",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "18F-DOPA",
+            "type": "DRUG"
+          },
+          {
+            "name": "Furosemide Injection",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "University of Alberta",
+        "countries": [
+          "Canada"
+        ],
+        "enrollment": 800,
+        "primary_endpoint": "Minimum lesion detectibility (size)",
+        "start_date": "2021-01-20",
+        "primary_completion": "2027-12",
+        "url": "https://clinicaltrials.gov/study/NCT04706910"
+      },
+      {
+        "registry_id": "NCT06976268",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study to Determine if BHV-8000 is Effective, Safe and Tolerable as a Treatment for Adults Living With Early Parkinson's Disease",
+        "phase": "Phase 2/Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "BHV-8000 10mg",
+            "type": "DRUG"
+          },
+          {
+            "name": "BHV-8000 20 mg",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Biohaven Therapeutics Ltd.",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 550,
+        "primary_endpoint": "Time to first qualifying worsening event on Movement Disorder Society-Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Part II",
+        "start_date": "2025-05-28",
+        "primary_completion": "2027-08",
+        "url": "https://clinicaltrials.gov/study/NCT06976268"
+      },
+      {
+        "registry_id": "NCT07284784",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study of Buntanetap in Participants With PD",
+        "phase": "Phase 2/Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "buntanetap/posiphen",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Annovis Bio Inc.",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 500,
+        "primary_endpoint": "Safety of buntanetap",
+        "start_date": "2026-01-09",
+        "primary_completion": "2029-09",
+        "url": "https://clinicaltrials.gov/study/NCT07284784"
+      },
+      {
+        "registry_id": "NCT07825402",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Trial of ONO-2808 in Participants With the Parkinsonian Subtype of Multiple System Atrophy (MSA-P)",
+        "phase": "Phase 3",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "ONO-2808",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "Ono Pharmaceutical Co., Ltd.",
+        "countries": [],
+        "enrollment": 486,
+        "primary_endpoint": "Change from Baseline in modified United Multiple System Atrophy Rating Scale (mUMSARS) Part I (excluding Item 11) with Collapsed Scoring (0-3)",
+        "start_date": "2027-01",
+        "primary_completion": "2029-10",
+        "url": "https://clinicaltrials.gov/study/NCT07825402"
+      },
+      {
+        "registry_id": "NCT04006210",
+        "registry": "ClinicalTrials.gov",
+        "title": "Efficacy, Safety and Tolerability Study of ND0612 vs. Oral Immediate Release Levodopa/Carbidopa (IR-LD/CD) in Subjects With Parkinson's Disease Experiencing Motor Fluctuations",
+        "phase": "Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "ND0612 Solution for SC infusion",
+            "type": "COMBINATION_PRODUCT"
+          },
+          {
+            "name": "Placebo for SC infusion",
+            "type": "COMBINATION_PRODUCT"
+          },
+          {
+            "name": "Oral IR-LD/CD",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo for Oral IR-LD/CD",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "NeuroDerm Ltd.",
+        "countries": [
+          "Austria",
+          "Belgium",
+          "Czechia",
+          "France",
+          "Hungary",
+          "Israel",
+          "Italy",
+          "Netherlands",
+          "Poland",
+          "Portugal",
+          "Russia",
+          "Slovakia",
+          "Spain",
+          "Ukraine",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 381,
+        "primary_endpoint": "The change in daily ON time without troublesome dyskinesia",
+        "start_date": "2019-09-30",
+        "primary_completion": "2022-11-01",
+        "url": "https://clinicaltrials.gov/study/NCT04006210"
+      },
+      {
+        "registry_id": "NCT06553027",
+        "registry": "ClinicalTrials.gov",
+        "title": "To Evaluate the Efficacy of CVN424 in Parkinson's Disease Participants With Motor Complications",
+        "phase": "Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "CVN424 75 mg",
+            "type": "DRUG"
+          },
+          {
+            "name": "CVN424 150 mg",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Cerevance",
+        "countries": [
+          "Australia",
+          "Czechia",
+          "France",
+          "Italy",
+          "Poland",
+          "Puerto Rico",
+          "Spain",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 330,
+        "primary_endpoint": "Change from Baseline to Week 12 in average daily OFF time on motor diaries for 150 mg CVN424 compared to placebo",
+        "start_date": "2024-09-20",
+        "primary_completion": "2026-08",
+        "url": "https://clinicaltrials.gov/study/NCT06553027"
+      },
+      {
+        "registry_id": "NCT05778617",
+        "registry": "ClinicalTrials.gov",
+        "title": "Ambroxol to Slow Progression in Parkinson Disease",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Ambroxol Hydrochloride (420mg)",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "University College, London",
+        "countries": [
+          "United Kingdom"
+        ],
+        "enrollment": 330,
+        "primary_endpoint": "Change in Movement Disorder Society Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Parts I- III score from baseline to Week 104.",
+        "start_date": "2025-02-25",
+        "primary_completion": "2029-02",
+        "url": "https://clinicaltrials.gov/study/NCT05778617"
+      },
+      {
+        "registry_id": "NCT07741045",
+        "registry": "ClinicalTrials.gov",
+        "title": "Phase Ⅲ Clinical Trial to Evaluate the Efficacy and Safety of TJ0113 Capsules in Patients With Early-Onset Parkinson's Disease",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "TJ0113 200mg",
+            "type": "DRUG"
+          },
+          {
+            "name": "TJ0113 400mg",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Hangzhou PhecdaMed Co., Ltd.",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 300,
+        "primary_endpoint": "Change from baseline in the Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Part III score in off-anti-PD medication state at Week 26. \"Off-anti-PD medication state\" is defined as: ≥12 hours after the last dose of anti-PD medication",
+        "start_date": "2026-11-05",
+        "primary_completion": "2028-01-15",
+        "url": "https://clinicaltrials.gov/study/NCT07741045"
+      },
+      {
+        "registry_id": "NCT07725562",
+        "registry": "ClinicalTrials.gov",
+        "title": "VG081821AC Tablets for Early to Mid-stage Parkinson's Disease",
+        "phase": "Phase 2/Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "VG081821AC",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "Zhejiang Vimgreen Pharmaceuticals, Ltd.",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 152,
+        "primary_endpoint": "To evaluate the efficacy of oral VG081821AC tablets in Chinese patients with early to mid-stage Parkinson's disease",
+        "start_date": "2026-07-17",
+        "primary_completion": "2027-10-01",
+        "url": "https://clinicaltrials.gov/study/NCT07725562"
+      },
+      {
+        "registry_id": "NCT07151378",
+        "registry": "ClinicalTrials.gov",
+        "title": "Intestinal Levodopa + Entacapone Therapy (Lecigon®) to Counteract Dopaminergic Desensitization and Neuropsychiatric Complications in Parkinson's Disease",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "LECIG (levodopa, carbidopa, entacapone intestinal gel)",
+            "type": "DRUG"
+          },
+          {
+            "name": "Best oral medication",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "University Hospital Tuebingen",
+        "countries": [
+          "Germany"
+        ],
+        "enrollment": 150,
+        "primary_endpoint": "Ardouin Behavioral Scale (hyperdopaminergic syndrome)",
+        "start_date": "2025-10-27",
+        "primary_completion": "2030-09-22",
+        "url": "https://clinicaltrials.gov/study/NCT07151378"
+      },
+      {
+        "registry_id": "NCT06120049",
+        "registry": "ClinicalTrials.gov",
+        "title": "[18F]-MFBG Versus [123I]-MIBG and [18F]-PE2I in PD vs. MSA and DLB vs. AD",
+        "phase": "Phase 2/Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "[18F]-MFBG PET CT",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "[18F]-FE-PE2I PET CT or PET MRI",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "[123I]-MIBG SPECT CT",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "[18F]-MFBG PET dosimetry scans",
+            "type": "DIAGNOSTIC_TEST"
+          }
+        ],
+        "sponsor": "prof. dr. Koen Van Laere",
+        "countries": [
+          "Belgium"
+        ],
+        "enrollment": 113,
+        "primary_endpoint": "Difference in diagnostic accuracy between [18F]-MFBG and [I123]-MIBG",
+        "start_date": "2024-01-19",
+        "primary_completion": "2026-07",
+        "url": "https://clinicaltrials.gov/study/NCT06120049"
+      },
+      {
+        "registry_id": "NCT06944522",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study to Investigate the Efficacy and Safety of Bemdaneprocel in Adults Who Have Parkinson's Disease",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "bemdaneprocel",
+            "type": "BIOLOGICAL"
+          },
+          {
+            "name": "Sham surgery",
+            "type": "PROCEDURE"
+          }
+        ],
+        "sponsor": "BlueRock Therapeutics",
+        "countries": [
+          "Australia",
+          "Canada",
+          "United States"
+        ],
+        "enrollment": 102,
+        "primary_endpoint": "Change from baseline in PD diary measure of ON-time without troublesome dyskinesia, adjusted for a 16-hour waking day",
+        "start_date": "2025-06-17",
+        "primary_completion": "2028-10",
+        "url": "https://clinicaltrials.gov/study/NCT06944522"
+      },
+      {
+        "registry_id": "NCT02339064",
+        "registry": "ClinicalTrials.gov",
+        "title": "Infusion of Apomorphine: Long-term Safety Study",
+        "phase": "Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "apomorphine infusion",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "MDD US Operations, LLC a subsidiary of Supernus Pharmaceuticals",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 99,
+        "primary_endpoint": "Percent of daily \"off\" time during the waking day",
+        "start_date": "2015-02",
+        "primary_completion": "2018-12",
+        "url": "https://clinicaltrials.gov/study/NCT02339064"
+      },
+      {
+        "registry_id": "NCT07055958",
+        "registry": "ClinicalTrials.gov",
+        "title": "Effect of Metformin as Add-on Therapy in Levodopa Treated Parkinson's Disease Patients",
+        "phase": "Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Metformin",
+            "type": "DRUG"
+          },
+          {
+            "name": "placebo",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "Bangabandhu Sheikh Mujib Medical University, Dhaka, Bangladesh",
+        "countries": [
+          "Bangladesh"
+        ],
+        "enrollment": 74,
+        "primary_endpoint": "motor aspects of daily living",
+        "start_date": "2024-12-29",
+        "primary_completion": "2025-06-30",
+        "url": "https://clinicaltrials.gov/study/NCT07055958"
+      },
+      {
+        "registry_id": "NCT05576818",
+        "registry": "ClinicalTrials.gov",
+        "title": "Effect of Synbiotic as an Adjuvant Therapy in the Treatment of Parkinson's Disease",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Lactobacillus acidophilus 10 billion colony forming unit (CFU) and prebiotic fibers",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Tanta University",
+        "countries": [
+          "Egypt"
+        ],
+        "enrollment": 66,
+        "primary_endpoint": "The change in MDS-Unified Parkinson's Disease Rating Scale.",
+        "start_date": "2022-06-30",
+        "primary_completion": "2025-06",
+        "url": "https://clinicaltrials.gov/study/NCT05576818"
+      },
+      {
+        "registry_id": "NCT07761936",
+        "registry": "ClinicalTrials.gov",
+        "title": "Safinamide vs Placebo for Pain in Patients With Parkinson's Disease and Motor Fluctuations",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Safinamide",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Universita di Verona",
+        "countries": [
+          "Italy"
+        ],
+        "enrollment": 60,
+        "primary_endpoint": "Change in Pain Intensity on the Numeric Rating Scale (NRS)",
+        "start_date": "2026-04-28",
+        "primary_completion": "2027-12",
+        "url": "https://clinicaltrials.gov/study/NCT07761936"
+      },
+      {
+        "registry_id": "NCT07229651",
+        "registry": "ClinicalTrials.gov",
+        "title": "Metformin in Parkinson Disease",
+        "phase": "Phase 2/Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Levodopa Carbidopa",
+            "type": "DRUG"
+          },
+          {
+            "name": "Metformin",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Tanta University",
+        "countries": [
+          "Egypt"
+        ],
+        "enrollment": 60,
+        "primary_endpoint": "change in The Unified Parkinson's Disease Rating Scale (UPDRS).",
+        "start_date": "2025-11-10",
+        "primary_completion": "2026-11-20",
+        "url": "https://clinicaltrials.gov/study/NCT07229651"
+      },
+      {
+        "registry_id": "NCT07229664",
+        "registry": "ClinicalTrials.gov",
+        "title": "Vinpocetine in Patients With Parkinsonian Disease",
+        "phase": "Phase 2/Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Levodopa Carbidopa",
+            "type": "DRUG"
+          },
+          {
+            "name": "Vinpocetine",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Tanta University",
+        "countries": [
+          "Egypt"
+        ],
+        "enrollment": 60,
+        "primary_endpoint": "Change in The Unified Parkinson's Disease Rating Scale (UPDRS).",
+        "start_date": "2025-11-10",
+        "primary_completion": "2026-11-20",
+        "url": "https://clinicaltrials.gov/study/NCT07229664"
+      }
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "pipeline": [
+    {
+      "approach": "Anti-alpha-synuclein monoclonal antibodies",
+      "target": "Aggregated alpha-synuclein (extracellular)",
+      "modality": "antibody",
+      "candidates": [
+        {
+          "name": "Prasinezumab",
+          "sponsor": "Roche (Prothena)",
+          "stage": "phase 3"
+        },
+        {
+          "name": "Cinpanemab",
+          "sponsor": "Biogen",
+          "stage": "discontinued"
+        },
+        {
+          "name": "Lu AF82422",
+          "sponsor": "Lundbeck",
+          "stage": "phase 1"
+        },
+        {
+          "name": "Exidavnemab (BAN0805)",
+          "sponsor": "BioArctic",
+          "stage": "phase 1"
+        }
+      ],
+      "rationale": "Antibodies against aggregated alpha-synuclein aim to reduce cell-to-cell spread of pathology.",
+      "latest_result": "Phase 2b PADOVA missed its primary endpoint (HR 0.84, p=0.066) but exploratory evidence of activity supports the phase 3 PARAISO trial; cinpanemab failed in phase 2.",
+      "claims": [
+        {
+          "text": "Prasinezumab binds aggregated alpha-synuclein; in the PASADENA phase 2 study the primary endpoint was not met, and prasinezumab-treated individuals showed slower progression on MDS-UPDRS part III.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38622249",
+              "quote": "Although in the PASADENA phase 2 study, the primary endpoint"
+            }
+          ]
+        },
+        {
+          "text": "In PADOVA (phase 2b, n=586), the primary endpoint was not met, but exploratory evidence suggested clinical activity supporting the ongoing phase 3 PARAISO trial.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42208564",
+              "quote": "Although PADOVA did not meet the primary endpoint, prespecified exploratory evidence suggests clinical activity of prasinezumab in early-stage Parkinson's disease"
+            }
+          ]
+        },
+        {
+          "text": "A phase 3 study (NCT07174310) of intravenous prasinezumab in early-stage Parkinson's disease is recruiting (about 900 participants).",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07174310",
+              "quote": "A Study to Evaluate the Efficacy and Safety of Intravenous (IV) Prasinezumab in Participants With Early-Stage Parkinson's Disease"
+            }
+          ]
+        },
+        {
+          "text": "Lu AF82422 was safe in a randomized phase 1 trial and showed central target engagement in PD at the highest dose.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38494847",
+              "quote": "The central target engagement observed in participants with PD indicates that the doses of Lu AF82422 tested may provide CSF concentrations sufficient to target aggregated forms of α-syn"
+            }
+          ]
+        },
+        {
+          "text": "Exidavnemab, a high-affinity anti-aggregated alpha-synuclein antibody, was generally well tolerated in phase 1 single-ascending-dose studies in healthy volunteers.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39105497",
+              "quote": "Exidavnemab was generally well tolerated"
+            }
+          ]
+        },
+        {
+          "text": "A quantitative systems pharmacology simulation suggests that monomeric alpha-synuclein engagement in the synaptic cleft is low (1-2%), whereas engagement of aggregated alpha-synuclein is predicted to be high.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37658103",
+              "quote": "Several anti-tau and anti-alpha synuclein (aSyn) antibodies have failed to provide clinical benefit in clinical trials despite substantial target engagement in the experimentally accessible cerebrospinal fluid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Active immunization against alpha-synuclein",
+      "target": "Pathological alpha-synuclein",
+      "modality": "vaccine",
+      "candidates": [
+        {
+          "name": "UB-312",
+          "sponsor": "Vaxxinity",
+          "stage": "phase 1"
+        },
+        {
+          "name": "AFFITOPE PD01A",
+          "sponsor": "AFFiRiS",
+          "stage": "phase 1"
+        }
+      ],
+      "rationale": "A vaccine could induce long-lasting antibodies against pathological alpha-synuclein.",
+      "latest_result": "UB-312 was immunogenic in phase 1 and reduced CSF alpha-synuclein seeds in a subset of patients (exploratory).",
+      "claims": [
+        {
+          "text": "UB-312 induced anti-alpha-synuclein antibodies in serum and CSF in a randomized phase 1 trial, with a reduction of seeds in CSF in a subset of treated patients (exploratory).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38902546",
+              "quote": "Exploratory analyses showed no statistical differences in clinical scales but a significant reduction of αSyn seeds in CSF of a subset of UB-312-treated patients"
+            }
+          ]
+        },
+        {
+          "text": "Reviewed vaccines and antibodies against alpha-synuclein face variable efficacy and trial discontinuations.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39666171",
+              "quote": "challenges such as variable efficacy and trial discontinuations persist"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "LRRK2 kinase inhibition and LRRK2 antisense",
+      "target": "LRRK2",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "BIIB122 (DNL151)",
+          "sponsor": "Biogen / Denali",
+          "stage": "phase 2"
+        },
+        {
+          "name": "DNL201",
+          "sponsor": "Denali",
+          "stage": "discontinued"
+        },
+        {
+          "name": "BIIB094 (ASO)",
+          "sponsor": "Biogen",
+          "stage": "phase 1"
+        }
+      ],
+      "rationale": "Pathogenic LRRK2 variants raise kinase activity; inhibition may correct lysosomal dysfunction in genetic and possibly sporadic PD.",
+      "latest_result": "BIIB122 achieved substantial peripheral and central LRRK2 inhibition in early studies; the phase 2b LUMA study (n=650) is registered as completed as of 2026 and no peer-reviewed efficacy results were found in this search.",
+      "claims": [
+        {
+          "text": "BIIB122 achieved substantial peripheral LRRK2 kinase inhibition and modulation of lysosomal pathways with evidence of CNS target inhibition at well-tolerated doses.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36807624",
+              "quote": "BIIB122 achieved substantial peripheral LRRK2 kinase inhibition and modulation of lysosomal pathways downstream of LRRK2, with evidence of CNS distribution and target inhibition"
+            }
+          ]
+        },
+        {
+          "text": "DNL201 inhibited LRRK2 and engaged lysosomal biomarkers with CSF penetration in phase 1 and 1b studies.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35675433",
+              "quote": "DNL201 at single and multiple doses inhibited LRRK2 and was well tolerated at doses demonstrating LRRK2 pathway engagement"
+            }
+          ]
+        },
+        {
+          "text": "The phase 2b study NCT05348785 of BIIB122 (650 participants, early-stage PD) is registered as completed.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05348785",
+              "quote": "A Study to Learn About the Safety of BIIB122 Tablets and Whether They Can Slow the Worsening of Early-Stage Parkinson's Disease in Adults Between the Ages of 30 and 80"
+            }
+          ]
+        },
+        {
+          "text": "LRRK2 inhibitors and the antisense oligonucleotide BIIB094 were safe in single and multiple ascending dose studies, with approval, if positive, expected to introduce personalized medicine.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37755071",
+              "quote": "in a single and multiple ascending dose study was safe and well tolerated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "GBA1 / glucocerebrosidase pathway enhancement",
+      "target": "Glucocerebrosidase (GCase)",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Ambroxol",
+          "sponsor": "UCL / University Medical Center Groningen",
+          "stage": "phase 3"
+        },
+        {
+          "name": "Venglustat",
+          "sponsor": "Sanofi",
+          "stage": "discontinued"
+        }
+      ],
+      "rationale": "Raising GCase activity (chaperone) or lowering substrate may reduce alpha-synuclein accumulation, especially in GBA1 carriers.",
+      "latest_result": "Ambroxol showed target engagement but no cognitive benefit in PD dementia (phase 2); phase 3 ASPro-PD in early PD is recruiting; venglustat failed in GBA1-PD.",
+      "claims": [
+        {
+          "text": "Open-label ambroxol reached the CSF, increased CSF GCase protein and was well tolerated in patients with and without GBA1 mutations.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31930374",
+              "quote": "The study results suggest that ambroxol therapy was safe and well tolerated; CSF penetration and target engagement of ambroxol were achieved"
+            }
+          ]
+        },
+        {
+          "text": "In a phase 2 trial in PD dementia, ambroxol was safe and engaged its target but cognitive effects were not confirmed.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40587145",
+              "quote": "ambroxol was safe, well-tolerated, and demonstrated target engagement. However, the effect of ambroxol on cognition was not confirmed"
+            }
+          ]
+        },
+        {
+          "text": "A UK phase 3 trial of ambroxol to slow progression of Parkinson disease (330 participants) is recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05778617",
+              "quote": "Ambroxol to Slow Progression in Parkinson Disease"
+            }
+          ]
+        },
+        {
+          "text": "A Dutch phase 2/3 trial of ambroxol in early PD is registered (80 participants).",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05830396",
+              "quote": "GRoningen Early-PD Ambroxol Treatment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "GLP-1 receptor agonists and incretin-based therapies",
+      "target": "GLP-1 receptor",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Lixisenatide",
+          "sponsor": "French Ministry of Health (LIXIPARK)",
+          "stage": "phase 2"
+        },
+        {
+          "name": "Exenatide",
+          "sponsor": "UCL / Cure Parkinson's",
+          "stage": "phase 3"
+        },
+        {
+          "name": "NLY01",
+          "sponsor": "Neuraly",
+          "stage": "discontinued"
+        }
+      ],
+      "rationale": "GLP-1 receptor agonists showed neuroprotective and anti-inflammatory effects in preclinical PD models and epidemiological links between diabetes treatment and PD risk.",
+      "latest_result": "Lixisenatide reduced progression on MDS-UPDRS part III in a 156-person phase 2 trial; the exenatide phase 3 and NLY01 phase 2 trials were negative.",
+      "claims": [
+        {
+          "text": "In the LIXIPARK phase 2 trial, lixisenatide produced less progression of motor disability than placebo at 12 months but with gastrointestinal side effects.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38598572",
+              "quote": "lixisenatide therapy resulted in less progression of motor disability than placebo at 12 months in a phase 2 trial but was associated with gastrointestinal side effects"
+            }
+          ]
+        },
+        {
+          "text": "A 2024 review frames GLP-1 receptor agonists as a new treatment avenue in PD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38612620",
+              "quote": "GLP-1 Receptor Agonists: A New Treatment in Parkinson's Disease"
+            }
+          ]
+        },
+        {
+          "text": "The 2025 UK exenatide phase 3 trial found no evidence to support exenatide as disease-modifying treatment.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39919773",
+              "quote": "We found no evidence to support exenatide as a disease-modifying treatment for people with Parkinson's disease"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Dopaminergic cell replacement (stem-cell-derived neurons)",
+      "target": "Nigrostriatal dopamine neurons",
+      "modality": "cell therapy",
+      "candidates": [
+        {
+          "name": "Bemdaneprocel (MSK-DA01, hES cell-derived)",
+          "sponsor": "BlueRock Therapeutics (Bayer)",
+          "stage": "phase 3"
+        },
+        {
+          "name": "iPS cell-derived dopaminergic progenitors (Kyoto trial)",
+          "sponsor": "Kyoto University / Sumitomo Pharma",
+          "stage": "phase 2"
+        },
+        {
+          "name": "A9-DPC (hESC-derived)",
+          "sponsor": "S.Biomedics",
+          "stage": "phase 2"
+        },
+        {
+          "name": "ANGE-S003 intranasal neural stem cells",
+          "sponsor": "Angecell",
+          "stage": "phase 1"
+        }
+      ],
+      "rationale": "Replace lost dopamine neurons by grafting stem-cell-derived progenitors into the putamen.",
+      "latest_result": "Two 2025 Nature phase 1/2 trials (iPS and hES cell products) showed graft survival on 18F-DOPA PET and no tumours, supporting definitive trials; a sham-controlled phase 3 (bemdaneprocel) is recruiting.",
+      "claims": [
+        {
+          "text": "In a Kyoto phase I/II trial, seven patients received allogeneic iPS cell-derived dopaminergic progenitors; grafts survived, produced dopamine and did not form tumours.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40240591",
+              "quote": "allogeneic iPS-cell-derived dopaminergic progenitors survived, produced dopamine and did not form tumours"
+            }
+          ]
+        },
+        {
+          "text": "In the bemdaneprocel phase I trial (12 patients), the product met safety objectives and putaminal 18F-DOPA uptake increased at 18 months, with no graft-induced dyskinesias.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40240592",
+              "quote": "The trial achieved its primary objectives of safety and tolerability one year after transplantation, with no adverse events related to the cell product"
+            }
+          ]
+        },
+        {
+          "text": "A phase 1/2a trial of hESC-derived A9 dopamine progenitors in 12 patients found no graft-related adverse events and improved off-medication motor scores.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41086804",
+              "quote": "No dose-limiting toxicities or graft-related adverse events were observed"
+            }
+          ]
+        },
+        {
+          "text": "A sham-surgery-controlled, double-blind phase 3 trial of bemdaneprocel (about 102 adults) is recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06944522",
+              "quote": "A Study to Investigate the Efficacy and Safety of Bemdaneprocel in Adults Who Have Parkinson's Disease"
+            }
+          ]
+        },
+        {
+          "text": "Intranasal ANGE-S003 neural stem cells were feasible and generally safe in an open-label phase 1 study, with the authors calling for a randomized phase 2.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38724232",
+              "quote": "Treatment with ANGE-S003 is feasible, generally safe and well tolerated"
+            }
+          ]
+        },
+        {
+          "text": "In rodents, needle trauma killed most grafted dopamine neurons and co-transplanted Treg cells improved graft survival.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37438521",
+              "quote": "co-transplanting autologous Treg cells effectively reduces the needle-trauma-induced death of mDANs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Gene therapy (neurotrophic factor, dopamine synthesis enzymes)",
+      "target": "GDNF; tyrosine hydroxylase and AADC",
+      "modality": "gene therapy",
+      "candidates": [
+        {
+          "name": "AB-1005 (AAV2-GDNF)",
+          "sponsor": "AskBio (Bayer)",
+          "stage": "phase 1"
+        },
+        {
+          "name": "BBM-P002 (AAV TH + AADC)",
+          "sponsor": "Belief BioMed",
+          "stage": "phase 1"
+        }
+      ],
+      "rationale": "Local viral delivery to the putamen could provide neurotrophic support or restore autonomous dopamine synthesis.",
+      "latest_result": "Phase 1 studies reported acceptable safety; efficacy is not established.",
+      "claims": [
+        {
+          "text": "A phase 1b trial of higher-dose intraputaminal AAV2-GDNF in 11 participants showed good tolerability and numerical stability or improvement at 18 months (open-label, single arm).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40395017",
+              "quote": "Bilateral intraputaminal AAV2-GDNF gene therapy was well tolerated and associated with numerical stability (mild cohort) and improvement (moderate cohort) in clinical assessments at 18 months posttreatment"
+            }
+          ]
+        },
+        {
+          "text": "A phase 1 trial of dual-target TH/AADC gene therapy (BBM-P002) in 10 participants achieved its primary safety outcome.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42271071",
+              "quote": "The trial achieved its primary outcome, as BBM-P002 demonstrated a favorable safety and tolerability profile within 12 months post-treatment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Neuroinflammation modulators (NLRP3 and TYK2/JAK1 inhibitors)",
+      "target": "NLRP3 inflammasome; TYK2/JAK1",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "NT-0796",
+          "sponsor": "NodThera",
+          "stage": "phase 1"
+        },
+        {
+          "name": "BHV-8000",
+          "sponsor": "Biohaven",
+          "stage": "phase 2"
+        }
+      ],
+      "rationale": "Chronic microglial and systemic inflammation may accelerate neurodegeneration; CNS-penetrant anti-inflammatories are being tested for PD.",
+      "latest_result": "NT-0796 reduced CSF and systemic inflammatory markers in a small phase 1b study; BHV-8000 is in a phase 2/3 trial in early PD.",
+      "claims": [
+        {
+          "text": "NT-0796, a CNS-penetrant NLRP3 inhibitor, reduced systemic inflammatory markers and neuroinflammation including IL-1 beta over 28 days in a small open-label phase 1b study in PD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40792655",
+              "quote": "CNS inhibition of NLRP3 with NT-0796 reduced neuroinflammation over a sustained 28-day dosing period"
+            }
+          ]
+        },
+        {
+          "text": "A 550-participant phase 2/3 trial of BHV-8000 in early Parkinson's disease is recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06976268",
+              "quote": "A Study to Determine if BHV-8000 is Effective, Safe and Tolerable as a Treatment for Adults Living With Early Parkinson's Disease"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Repurposed and metabolic neuroprotection in multi-arm platform trials",
+      "target": "Multiple (mitochondrial bioenergetics, glycolysis, inflammation, blood pressure pathways)",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Telmisartan and terazosin (ACT-PD platform)",
+          "sponsor": "UCL (Edmond J. Safra)",
+          "stage": "phase 3"
+        },
+        {
+          "name": "Ursodeoxycholic acid",
+          "sponsor": "Academic (UP study)",
+          "stage": "phase 2"
+        },
+        {
+          "name": "Nicotinamide riboside",
+          "sponsor": "Academic (NADPARK)",
+          "stage": "phase 1"
+        }
+      ],
+      "rationale": "Efficient screening of approved or well-characterised drugs for disease modification in a single platform.",
+      "latest_result": "ACT-PD MAMS platform (1200 participants) is recruiting; UDCA and nicotinamide riboside showed target engagement in small early studies.",
+      "claims": [
+        {
+          "text": "The Edmond J. Safra ACT-PD multi-arm multi-stage phase 3 platform trial (about 1200 participants) is recruiting, with telmisartan and terazosin arms.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07207057",
+              "quote": "Edmond J. Safra Accelerating Clinical Trials in Parkinson's Disease: A Multiarm Multi-stage Platform Trial"
+            }
+          ]
+        },
+        {
+          "text": "High-dose UDCA was safe and improved midbrain ATP hydrolysis markers in a 30-person phase 2 study, but MDS-UPDRS III showed no difference.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37246815",
+              "quote": "High-dose UDCA is safe and well tolerated in early PD"
+            }
+          ]
+        },
+        {
+          "text": "Nicotinamide riboside raised brain NAD levels and reduced inflammatory cytokines in a 30-person phase 1 trial.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35235774",
+              "quote": "NR decreased the levels of inflammatory cytokines in serum and cerebrospinal fluid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Next-generation symptomatic dopaminergic therapies",
+      "target": "Dopamine D1/D5 receptors; M4 positive allosteric modulation; continuous levodopa delivery",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Tavapadon (D1/D5 partial agonist)",
+          "sponsor": "AbbVie",
+          "stage": "phase 3"
+        },
+        {
+          "name": "CVN424",
+          "sponsor": "Cerevance",
+          "stage": "phase 3"
+        },
+        {
+          "name": "ND0612 (subcutaneous levodopa/carbidopa)",
+          "sponsor": "NeuroDerm / Mitsubishi Tanabe",
+          "stage": "phase 3"
+        }
+      ],
+      "rationale": "Improve motor control with fewer motor complications or adverse effects than current dopaminergic options.",
+      "latest_result": "Phase 3 TEMPO-2 (early PD) and TEMPO-3 (adjunct to levodopa) were positive for tavapadon, with nausea, dyskinesia and dizziness as common adverse events.",
+      "claims": [
+        {
+          "text": "In the TEMPO-2 phase 3 trial, tavapadon significantly improved MDS-UPDRS parts II+III versus placebo in early PD, with more discontinuations for adverse events.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42456682",
+              "quote": "Tavapadon showed significant and clinically meaningful improvements in Parkinson's disease motor symptoms"
+            }
+          ]
+        },
+        {
+          "text": "In TEMPO-3, tavapadon adjunctive to levodopa increased good on time by 1.10 hours versus placebo.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41860544",
+              "quote": "Tavapadon significantly increased daily good-on-time by 1.10 hours compared with placebo"
+            }
+          ]
+        },
+        {
+          "text": "A phase 3 trial of CVN424 in PD with motor complications is active, not recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06553027",
+              "quote": "To Evaluate the Efficacy of CVN424 in Parkinson's Disease Participants With Motor Complications"
+            }
+          ]
+        },
+        {
+          "text": "A phase 3 trial of ND0612 versus oral levodopa/carbidopa in patients with motor fluctuations is registered.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04006210",
+              "quote": "Efficacy, Safety and Tolerability Study of ND0612 vs. Oral Immediate Release Levodopa/Carbidopa (IR-LD/CD) in Subjects With Parkinson's Disease Experiencing Motor Fluctuations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Translational inhibitors and long-term safety studies of oral small molecules",
+      "target": "Translation of neurotoxic proteins (alpha-synuclein)",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Buntanetap (posiphen)",
+          "sponsor": "Annovis Bio",
+          "stage": "phase 3"
+        }
+      ],
+      "rationale": "Lowering the production of neurotoxic aggregating proteins including alpha-synuclein.",
+      "latest_result": "A 36-month open-label safety study is registered (500 participants); efficacy remains unestablished.",
+      "claims": [
+        {
+          "text": "A 36-month open-label long-term safety study of buntanetap in PD is recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07284784",
+              "quote": "A Study of Buntanetap in Participants With PD"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "intervention": "Cinpanemab (anti-alpha-synuclein antibody)",
+      "target": "Aggregated alpha-synuclein",
+      "phase": "phase 2 (SPARK)",
+      "year": 2022,
+      "outcome": "Stopped after the week 72 interim analysis for lack of efficacy; no difference from placebo on MDS-UPDRS or DaT-SPECT.",
+      "lesson": "Robust target engagement in CSF did not translate to clinical effect; epitope, timing and patient selection matter.",
+      "claims": [
+        {
+          "text": "SPARK enrolled 357 participants and was stopped for lack of efficacy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35921450",
+              "quote": "The trial was stopped after the week 72 interim analysis owing to lack of efficacy"
+            }
+          ]
+        },
+        {
+          "text": "Effects on clinical and DaT-SPECT measures of progression did not differ from placebo.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35921450",
+              "quote": "the effects of cinpanemab on clinical measures of disease progression and changes in DaT-SPECT imaging did not differ from those of placebo over a 52-week period"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Prasinezumab (PASADENA and PADOVA)",
+      "target": "Aggregated alpha-synuclein",
+      "phase": "phase 2 and 2b",
+      "year": 2022,
+      "outcome": "Primary endpoints missed in both trials; signals on motor progression in exploratory and subgroup analyses led to a phase 3.",
+      "lesson": "Even a failed primary endpoint can show biological activity; rapidly progressing subgroups may be more sensitive for 1-year trials.",
+      "claims": [
+        {
+          "text": "PASADENA found no meaningful effect on global or imaging measures of progression and infusion reactions occurred.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35921451",
+              "quote": "Prasinezumab therapy had no meaningful effect on global or imaging measures of Parkinson's disease progression as compared with placebo and was associated with infusion reactions"
+            }
+          ]
+        },
+        {
+          "text": "In exploratory analyses the effect on motor progression was greater in rapidly progressing subgroups; post hoc results need validation.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38622249",
+              "quote": "prasinezumab might reduce motor progression to a greater extent in individuals with more rapidly progressing Parkinson's disease"
+            }
+          ]
+        },
+        {
+          "text": "PADOVA missed its primary endpoint (HR 0.84, p=0.066).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42208564",
+              "quote": "The primary endpoint was not met"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Venglustat (glucosylceramide synthase inhibitor)",
+      "target": "Glucosylceramide synthase in GBA1-PD",
+      "phase": "phase 2 (MOVES-PD)",
+      "year": 2023,
+      "outcome": "No benefit versus placebo over 52 weeks in 221 GBA1 carriers.",
+      "lesson": "Substrate reduction may not be viable for GBA1-PD; enhancing GCase activity or other mechanisms are still being studied.",
+      "claims": [
+        {
+          "text": "Venglustat had a satisfactory safety profile but no beneficial treatment effect versus placebo.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37479372",
+              "quote": "venglustat had a satisfactory safety profile but showed no beneficial treatment effect compared with placebo"
+            }
+          ]
+        },
+        {
+          "text": "The authors concluded that glucosylceramide synthase inhibition might not be a viable approach in GBA1-PD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37479372",
+              "quote": "glucosylceramide synthase inhibition with venglustat might not be a viable therapeutic approach for GBA1-associated Parkinson's disease"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Exenatide once weekly (GLP-1 receptor agonist)",
+      "target": "GLP-1 receptor",
+      "phase": "phase 3 (Exenatide-PD3)",
+      "year": 2025,
+      "outcome": "No difference at 96 weeks on off-medication MDS-UPDRS III (194 participants). A 2026 Expression of Concern was later issued by the journal.",
+      "lesson": "Earlier positive phase 2 results did not replicate; brain target engagement and subgroup selection remain unresolved. Interpret the result with the journal notice in mind.",
+      "claims": [
+        {
+          "text": "At 96 weeks MDS-UPDRS III off-medication scores worsened by 5.7 points with exenatide and 4.5 points with placebo (p=0.47).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39919773",
+              "quote": "We found no evidence to support exenatide as a disease-modifying treatment for people with Parkinson's disease"
+            }
+          ]
+        },
+        {
+          "text": "The Lancet published an Expression of Concern for the exenatide phase 3 paper in 2026 (content of the concern not available in the PubMed record).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42330995",
+              "quote": "Expression of Concern: Exenatide once a week versus placebo as a potential disease-modifying treatment for people with Parkinson's disease in the UK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "NLY01 (long-acting GLP-1 receptor agonist)",
+      "target": "GLP-1 receptor / microglia",
+      "phase": "phase 2",
+      "year": 2024,
+      "outcome": "No difference from placebo on MDS-UPDRS parts II+III at 36 weeks in 255 untreated early PD participants.",
+      "lesson": "Anti-microglial GLP-1 mechanism not clinically confirmed in a short trial; subgroup signal in younger participants is exploratory.",
+      "claims": [
+        {
+          "text": "NLY01 at 2.5 and 5.0 mg did not differ from placebo on MDS-UPDRS parts II and III.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38101901",
+              "quote": "NLY01 at 2·5 and 5·0 mg was not associated with any improvement in Parkinson's disease motor or non-motor features compared with placebo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Isradipine (dihydropyridine calcium channel blocker)",
+      "target": "L-type calcium channels",
+      "phase": "phase 3 (STEADY-PD III)",
+      "year": 2020,
+      "outcome": "No slowing of clinical progression over 36 months in 336 patients.",
+      "lesson": "Observational protective associations did not predict benefit; the dose may have been insufficient to engage the target.",
+      "claims": [
+        {
+          "text": "Long-term treatment with immediate-release isradipine did not slow clinical progression of early PD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32227247",
+              "quote": "Long-term treatment with immediate-release isradipine did not slow the clinical progression of early-stage PD"
+            }
+          ]
+        },
+        {
+          "text": "The isradipine dose may have been insufficient to engage the target calcium channels.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32227247",
+              "quote": "The isradipine dose may have been insufficient to engage the target calcium channels"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Deferiprone (iron chelator)",
+      "target": "Nigrostriatal iron",
+      "phase": "phase 2 (FAIRPARK-II)",
+      "year": 2022,
+      "outcome": "Worse parkinsonism than placebo at 36 weeks (MDS-UPDRS total +9.3 points); more participants needed levodopa.",
+      "lesson": "Lowering brain iron can cause harm; target biology and dose need caution.",
+      "claims": [
+        {
+          "text": "Deferiprone was associated with worse scores in measures of parkinsonism than placebo over 36 weeks.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36449420",
+              "quote": "deferiprone was associated with worse scores in measures of parkinsonism than those with placebo over a period of 36 weeks"
+            }
+          ]
+        },
+        {
+          "text": "Serious adverse events with deferiprone included agranulocytosis and neutropenia.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36449420",
+              "quote": "The main serious adverse events with deferiprone were agranulocytosis in 2 participants and neutropenia in 3 participants"
+            }
+          ]
+        },
+        {
+          "text": "The SKY and EMBARK phase 2 studies also did not show benefit overall, with worsening in treatment-naive EMBARK participants.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39973479",
+              "quote": "In EMBARK, LSM (SE) changes from baseline in MDS-UPDRS Part III were nonsignificant (-1.6 [1.7]) and significant (8.3 [3.9]) for dopaminergic-treated and treatment-naïve patients"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Ambroxol in Parkinson disease dementia",
+      "target": "GCase chaperone",
+      "phase": "phase 2",
+      "year": 2025,
+      "outcome": "No difference versus placebo on ADAS-Cog-13 or CGIC despite target engagement.",
+      "lesson": "GCase activation did not improve cognition in established dementia; early-stage trials may be more informative.",
+      "claims": [
+        {
+          "text": "There was no evidence of differences between groups on primary or secondary outcomes, despite increased GCase levels.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40587145",
+              "quote": "There was no evidence to suggest differences between groups on primary or secondary outcomes"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repurposing": [
+    {
+      "drug": "GLP-1 receptor agonists (lixisenatide, exenatide) and other incretins",
+      "approved_for": "Type 2 diabetes",
+      "rationale": "Neuroprotective and anti-inflammatory effects in PD models, epidemiological links between diabetes and PD; mixed trial results (positive phase 2 lixisenatide, negative phase 3 exenatide).",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "Diabetes mellitus and insulin resistance increase the possibility of developing PD and may influence progression, opening a door to repurposing antidiabetic medications.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35017411",
+              "quote": "Diabetes mellitus and insulin resistance not only increase the possibility of developing Parkinson's disease but can also determine the prognosis and progression of Parkinsonian symptoms"
+            }
+          ]
+        },
+        {
+          "text": "Incretin receptor targeting is considered one of the most promising strategies for repurposing agents in AD/PD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37328112",
+              "quote": "targeting incretin receptors in the brain represents one of the most promising strategies for repurposing currently available agents for the treatment of AD/PD"
+            }
+          ]
+        },
+        {
+          "text": "A phase 2 lixisenatide trial reported less motor disability progression than placebo at 12 months.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38598572",
+              "quote": "lixisenatide therapy resulted in less progression of motor disability than placebo at 12 months in a phase 2 trial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Ambroxol",
+      "approved_for": "Respiratory mucolytic",
+      "rationale": "Chaperone for glucocerebrosidase that raised GCase levels and, in earlier work, lowered alpha-synuclein in cell and animal models; being tested for slowing progression in early PD.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "Ambroxol is a chaperone for beta-glucocerebrosidase, and raising beta-glucocerebrosidase levels lowers alpha-synuclein in cell and animal studies.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40587145",
+              "quote": "raising β-glucocerebrosidase levels lowers α-synuclein in cell and animals"
+            }
+          ]
+        },
+        {
+          "text": "A phase 3 trial of licensed ambroxol to slow PD progression is recruiting in the UK.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05778617",
+              "quote": "Ambroxol to Slow Progression in Parkinson Disease"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Telmisartan and terazosin",
+      "approved_for": "Hypertension; benign prostatic hyperplasia",
+      "rationale": "Selected from repurposing candidates for the ACT-PD platform trial; terazosin activates glycolysis in preclinical work.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "Telmisartan and terazosin are arms of the recruiting phase 3 ACT-PD platform trial.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07207057",
+              "quote": "Telmisartan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Metformin",
+      "approved_for": "Type 2 diabetes",
+      "rationale": "Epidemiological and mechanistic links between insulin signalling and PD; small trials registered.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "A phase 4 trial of metformin in PD (safety and efficacy) is registered as not yet recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07806019",
+              "quote": "Metformin in Parkinson's Disease: Safety and Efficacy"
+            }
+          ]
+        },
+        {
+          "text": "Reviews link antidiabetic agents to PD treatment repurposing.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37328112",
+              "quote": "Such a link has opened up a promising avenue for repurposing antidiabetic agents in the treatment of neurodegenerative disorders"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Sitagliptin and other DPP-4 inhibitors",
+      "approved_for": "Type 2 diabetes",
+      "rationale": "In a gut-brain axis rotenone mouse model, sitagliptin reduced alpha-synuclein accumulation and neuronal loss.",
+      "evidence_stage": "preclinical",
+      "claims": [
+        {
+          "text": "Sitagliptin alleviated alpha-synuclein deposition in gut and brain in a mouse model.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41043862",
+              "quote": "sitagliptin alleviated α-synuclein deposition in the gut and brain through modulation of TLR2-mediated inflammation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Epalrestat",
+      "approved_for": "Diabetic peripheral neuropathy",
+      "rationale": "Activates KEAP1/Nrf2 signalling and protects dopaminergic neurons in MPP+ cells and MPTP mice.",
+      "evidence_stage": "preclinical",
+      "claims": [
+        {
+          "text": "Epalrestat showed potent antiparkinsonian activity in PD cell and mouse models via KEAP1/Nrf2 activation.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40301912",
+              "quote": "EPS exhibited potent antiparkinsonian activity in PD models both in vivo and in vitro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Ursodeoxycholic acid",
+      "approved_for": "Cholestatic liver disease",
+      "rationale": "Mitochondrial rescue agent across preclinical PD models; phase 2 showed target engagement.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "UDCA has shown considerable promise as a mitochondrial rescue agent across preclinical models of PD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37246815",
+              "quote": "Ursodeoxycholic acid (UDCA) has shown considerable promise as a mitochondrial rescue agent across a range of preclinical in vitro and in vivo models of PD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Nicotinamide riboside",
+      "approved_for": "Dietary supplement (not an approved drug)",
+      "rationale": "NAD replenishment; raised cerebral NAD and altered cerebral metabolism in a phase 1 trial.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "NR increased cerebral NAD levels and was nominated as a potential neuroprotective therapy needing larger trials.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35235774",
+              "quote": "Our findings nominate NR as a potential neuroprotective therapy for PD, warranting further investigation in larger trials"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "research_landscape": {
+    "biomarkers": [
+      {
+        "text": "Alpha-synuclein seed amplification assay in CSF: 87.7% sensitivity and 96.3% specificity in PPMI, with lower positivity in LRRK2 PD; 86% of prodromal participants and 8% of non-manifesting carriers were positive.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37059509",
+            "quote": "This study represents the largest analysis so far of the α-synuclein SAA for the biochemical diagnosis of Parkinson's disease"
+          }
+        ]
+      },
+      {
+        "text": "SAA kinetic measures predicted cognitive decline in Parkinson's disease and might aid differentiation of PD from PSP with Lewy body co-pathology.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40541208",
+            "quote": "faster seeding kinetics are found in GBA1-Parkinson's disease and predict cognitive decline in Parkinson's disease independently of Alzheimer's disease co-pathology"
+          }
+        ]
+      },
+      {
+        "text": "A blood plasma proteomic panel of eight proteins classified 79% of pre-motor RBD individuals up to 7 years before motor onset.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38890280",
+            "quote": "classifies 79% of the pre-motor individuals up to 7 years before motor onset by analysing the expression of eight proteins"
+          }
+        ]
+      },
+      {
+        "text": "UK Biobank plasma proteomics identified 38 PD-related proteins and showed lipid metabolism dysfunction 15 years before PD onset.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39979637",
+            "quote": "Lipid metabolism dysfunction was evident 15 years before PD onset"
+          }
+        ]
+      },
+      {
+        "text": "GPNMB is elevated in PD plasma and associates with disease severity.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35981040",
+            "quote": "GPNMB was elevated in PD plasma, associating with disease severity"
+          }
+        ]
+      },
+      {
+        "text": "New imaging approaches and fluid biomarkers (seed amplification, extracellular vesicles) are being considered within biological staging systems.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38969680",
+            "quote": "We reflect on these biomarkers in the context of new biological staging systems"
+          }
+        ]
+      },
+      {
+        "text": "Dopamine transporter imaging, used as a secondary endpoint in antibody trials, showed no difference with active treatment.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35921450",
+            "quote": "DaT-SPECT imaging at week 52 showed no differences between the control group and any cinpanemab group"
+          }
+        ]
+      }
+    ],
+    "models": [
+      {
+        "text": "Alpha-synuclein preformed fibril injections in mice recapitulate pathological processes observed in human PD.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40983494",
+            "quote": "α-Synuclein preformed fibril (PFF) injections, which induce the aggregation of endogenous α-synuclein, remarkably recapitulate pathological processes observed in human PD"
+          }
+        ]
+      },
+      {
+        "text": "Common PD models include neurotoxin (MPTP, 6-OHDA, rotenone, paraquat), pharmacological and genetic (alpha-synuclein, LRRK2, DJ-1, PINK1, Parkin) models.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39029778",
+            "quote": "neurotoxin induction-based models (1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP), 6-Hydroxydopamine (6-OHDA) and agricultural pesticides (rotenone, paraquat)"
+          }
+        ]
+      },
+      {
+        "text": "Patient-derived GBA1 iPSC midbrain organoids reproduce dopamine neuron loss and Lewy-like pathology.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39570889",
+            "quote": "enabled the differentiation of midbrain organoids recapitulating dopaminergic neuron loss and fundamental features of Lewy pathology observed in human brains"
+          }
+        ]
+      },
+      {
+        "text": "Alpha-synuclein-targeting trials have given disappointing clinical results so far, despite positive preclinical findings.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40185524",
+            "quote": "with disappointing results so far, despite preclinical positive findings"
+          }
+        ]
+      }
+    ],
+    "cohorts_registries": [
+      {
+        "text": "The Parkinson's Progression Markers Initiative (PPMI) is a multicentre international observational cohort (33 sites) with healthy controls, prodromal and genetic carriers.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37059509",
+            "quote": "from 33 participating academic neurology outpatient practices worldwide"
+          }
+        ]
+      },
+      {
+        "text": "PPMI and a long-standing University of Pennsylvania cohort have been used to estimate dementia risk in PD over time.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39110916",
+            "quote": "Participants from the Parkinson's Progression Markers Initiative (PPMI), a multisite international study, and a long-standing PD research cohort at the University of Pennsylvania"
+          }
+        ]
+      },
+      {
+        "text": "UK Biobank (51,804 participants with plasma proteomics) enables incident PD biomarker and genetic studies.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39979637",
+            "quote": "We analyzed 2,920 Olink-measured plasma proteins in 51,804 UK Biobank participants"
+          }
+        ]
+      },
+      {
+        "text": "PPMI data served as an external comparator arm for the PASADENA open-label extension.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39379705",
+            "quote": "an external comparator arm derived from the Parkinson's Progression Markers Initiative observational study"
+          }
+        ]
+      }
+    ],
+    "consortia_funders": [
+      {
+        "text": "PPMI is funded by the Michael J Fox Foundation for Parkinson's Research and numerous industry partners.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37059509",
+            "quote": "PPMI is funded by the Michael J Fox Foundation for Parkinson's Research and funding partners"
+          }
+        ]
+      },
+      {
+        "text": "GWAS meta-analyses were funded by the US National Institute on Aging, The Michael J Fox Foundation and The Parkinson's Foundation.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31701892",
+            "quote": "The National Institute on Aging at the National Institutes of Health (USA), The Michael J Fox Foundation, and The Parkinson's Foundation"
+          }
+        ]
+      },
+      {
+        "text": "The UK exenatide phase 3 trial was funded by NIHR and Cure Parkinson's.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39919773",
+            "quote": "National Institute for Health and Care Research and Cure Parkinson's"
+          }
+        ]
+      },
+      {
+        "text": "The Edmond J. Safra ACT-PD platform trial is run from University College London.",
+        "sources": [
+          {
+            "type": "nct",
+            "id": "NCT07207057",
+            "quote": "University College, London"
+          }
+        ]
+      },
+      {
+        "text": "The LIXIPARK trial was funded by the French Ministry of Health and others.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38598572",
+            "quote": "Funded by the French Ministry of Health and others"
+          }
+        ]
+      }
+    ]
+  },
+  "open_questions": [
+    {
+      "question": "Can any intervention slow Parkinson's disease progression in a confirmed randomized trial?",
+      "why_it_matters": "No disease-modifying therapy exists; positive phase 2 signals (lixisenatide, prasinezumab subgroups) have not been confirmed, and phase 3 exenatide was negative.",
+      "claims": [
+        {
+          "text": "Only a limited number of disease-modifying treatments transition to phase 3.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39031388",
+              "quote": "only a limited number of DMTs are transitioning to Phase 3"
+            }
+          ]
+        },
+        {
+          "text": "Longer and larger trials are needed to determine lixisenatide's effects and safety.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38598572",
+              "quote": "Longer and larger trials are needed to determine the effects and safety of lixisenatide in persons with Parkinson's disease"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Should Parkinson's disease be defined biologically (alpha-synuclein seeds) rather than clinically?",
+      "why_it_matters": "Biological definitions would enable trials in the prodromal or presymptomatic stages, but assays are not yet validated for clinical use and may miss LRRK2 and other subgroups.",
+      "claims": [
+        {
+          "text": "A biological definition and staging system is proposed as essential to enable interventional trials at early disease stages.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38267190",
+              "quote": "A biological definition of neuronal α-synuclein disease and an NSD-ISS research framework are essential to enable interventional trials at early disease stages"
+            }
+          ]
+        },
+        {
+          "text": "SAA positivity is lower in LRRK2 Parkinson's disease and in sporadic PD without olfactory deficit.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37059509",
+              "quote": "Participants with LRRK2 variant and normal olfaction had an even lower α-synuclein SAA positivity rate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "How should disease heterogeneity and subtypes be handled in trial design?",
+      "why_it_matters": "Subtype-specific effects (e.g., rapidly progressing, GBA1, LRRK2) can be masked in unselected trials; precision trials are expected.",
+      "claims": [
+        {
+          "text": "In exploratory analyses prasinezumab's benefit was greater in rapidly progressing subgroups, which needs validation.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38622249",
+              "quote": "the effect of prasinezumab on slowing motor signs progression (MDS-UPDRS Part III) was greater in the rapidly progressing subpopulations"
+            }
+          ]
+        },
+        {
+          "text": "Results from precision trials targeting GBA and LRRK2 are expected in the next few years.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40185524",
+              "quote": "results on precision trials targeting genetic population or pathways (as β-glucocerebrosidase [GBA] or leucine-rich repeat kinase 2 mutations) are expected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What endpoints and biomarkers can sensitively measure progression and target engagement?",
+      "why_it_matters": "Insensitive clinical scales and lack of progression biomarkers increase trial size and duration and make early-phase decisions hard.",
+      "claims": [
+        {
+          "text": "Disease-modification efforts rely on robust end points, technology and reliable biomarkers for early diagnosis and monitoring progression.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39496848",
+              "quote": "The success of these efforts relies on establishing robust end points, incorporating technology, and identifying reliable biomarkers for early diagnosis and continuous monitoring of disease progression"
+            }
+          ]
+        },
+        {
+          "text": "Biomarkers are needed for accurate diagnosis, patient stratification and monitoring progression.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38969680",
+              "quote": "Biomarkers are urgently needed for accurate diagnosis, patient stratification, monitoring disease progression and precise treatment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Can PD be prevented or delayed in the prodromal phase?",
+      "why_it_matters": "A long prodromal period with identifiable markers (RBD, hyposmia) offers a window, but recognition currently has no clinical implication beyond symptom suppression.",
+      "claims": [
+        {
+          "text": "Presently, establishment of prodromal symptoms has no clinical implications other than symptom suppression.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "33848468",
+              "quote": "Presently, establishment of prodromal symptoms has no clinical implications other than symptom suppression"
+            }
+          ]
+        },
+        {
+          "text": "Multipronged prevention strategies, including primary, secondary and tertiary prevention, are required.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38245248",
+              "quote": "Multipronged prevention strategies are required that tackle population-based primary prevention, high-risk targeted secondary prevention, and Parkinson's disease-modifying therapies for tertiary prevention"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Will stem-cell-derived dopamine neuron grafts produce durable, clinically meaningful benefit in randomized, sham-controlled trials?",
+      "why_it_matters": "Early open-label phase 1 data are encouraging but uncontrolled, with immunosuppression requirements and unknown long-term benefit on non-dopaminergic symptoms.",
+      "claims": [
+        {
+          "text": "The bemdaneprocel phase I data support future definitive clinical studies.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40240592",
+              "quote": "These data demonstrate safety and support future definitive clinical studies"
+            }
+          ]
+        },
+        {
+          "text": "A larger randomised controlled phase 2 trial is warranted for intranasal neural stem cells.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38724232",
+              "quote": "a larger, longer-term, randomised, controlled phase 2 trial is warranted for further investigation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Why do GLP-1 receptor agonist trials give discordant results, and which patients might benefit?",
+      "why_it_matters": "Lixisenatide was positive in phase 2 while exenatide and NLY01 were negative; understanding brain exposure and subgroups guides next trials.",
+      "claims": [
+        {
+          "text": "Studies of agents with better target engagement or in specific subgroups are needed to establish any support for GLP-1 receptor agonists.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39919773",
+              "quote": "Studies with agents that show better target engagement or in specific subgroups of patients are needed to establish whether there is any support for the use of GLP-1 receptor agonists for Parkinson's disease"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "for_patients": {
+    "plain_summary": "Parkinson's disease is a condition where the brain slowly loses cells that make dopamine, a chemical that helps control movement. People may notice slowness, stiffness, shaking and also problems like poor sleep, low mood or memory trouble. Medicines such as levodopa, newer pumps that deliver medicine steadily, and an operation called deep brain stimulation can help many symptoms for years. Exercise and working with a team of health professionals also help. At the moment, no treatment is proven to slow the disease itself. Scientists are testing antibodies against a sticky protein called alpha-synuclein, drugs for genetic forms, and cell transplants that replace lost dopamine cells. Several trials were negative, and a few early results are still being checked. This page summarizes research and is not medical advice.",
+    "organizations": [
+      {
+        "name": "Michael J. Fox Foundation for Parkinson's Research",
+        "scope": "International research funder; PPMI cohort sponsor",
+        "url": "https://www.michaeljfox.org"
+      },
+      {
+        "name": "Parkinson's Foundation",
+        "scope": "US-based; research, Centers of Excellence, education",
+        "url": "https://www.parkinson.org"
+      },
+      {
+        "name": "European Parkinson's Disease Association (EPDA)",
+        "scope": "Europe-wide patient organisation umbrella",
+        "url": "https://www.epda.eu.com"
+      },
+      {
+        "name": "International Parkinson and Movement Disorder Society",
+        "scope": "Professional society; guidelines and evidence reviews",
+        "url": "https://www.movementdisorders.org"
+      },
+      {
+        "name": "Cure Parkinson's",
+        "scope": "UK-based, drug repurposing and trials",
+        "url": "https://www.cureparkinsons.org.uk"
+      },
+      {
+        "name": "Parkinson's UK",
+        "scope": "UK patient charity and research funder",
+        "url": "https://www.parkinsons.org.uk"
+      },
+      {
+        "name": "France Parkinson",
+        "scope": "French patient association",
+        "url": "https://www.franceparkinson.fr"
+      },
+      {
+        "name": "Parkinson Canada",
+        "scope": "Canadian patient organisation",
+        "url": "https://www.parkinson.ca"
+      },
+      {
+        "name": "Parkinson's Australia",
+        "scope": "Australian patient organisation",
+        "url": "https://www.parkinsons.org.au"
+      }
+    ],
+    "care_networks": [
+      "Parkinson's Foundation Centers of Excellence (USA and international)",
+      "Movement disorders centers within national reference centers (for example French NS-Park/FCS network)",
+      "European Reference Network for Rare Neurological Diseases (ERN-RND) covers atypical parkinsonian syndromes rather than typical Parkinson's disease",
+      "Specialist DBS multidisciplinary teams (movement neurologists, functional neurosurgeons, DBS nurses and neuropsychologists)"
+    ],
+    "finding_trials": "Search ClinicalTrials.gov (https://clinicaltrials.gov, condition: Parkinson Disease; filter recruiting) and the EU Clinical Trials Register / CTIS (https://euclinicaltrials.eu). Patient organisations such as the Michael J. Fox Foundation (Fox Trial Finder), Parkinson's UK (Take Part Hub) and Cure Parkinson's maintain trial-matching tools. Discuss any trial with your own neurologist first. This page summarizes research and is not medical advice."
+  },
+  "quality": {
+    "literature_searched_until": "2026-11-30",
+    "queries": [
+      "Parkinson disease --reviews --since 2022",
+      "Parkinson disease[ti] AND (global burden OR prevalence OR epidemiology) --since 2018",
+      "Parkinson disease[ti] AND disease-modifying therapy --reviews --since 2022",
+      "Parkinson disease[ti] AND (pathogenesis OR pathophysiology) --reviews --since 2022",
+      "alpha-synuclein AND Parkinson AND antibody AND randomized --since 2020",
+      "prasinezumab Parkinson",
+      "lixisenatide Parkinson",
+      "exenatide Parkinson phase 3",
+      "tavapadon Parkinson",
+      "LRRK2 inhibitor Parkinson --since 2020",
+      "BIIB122 LRRK2 Parkinson --since 2022",
+      "GBA Parkinson ambroxol OR venglustat --since 2020",
+      "ambroxol Parkinson",
+      "GLP-1 receptor agonist Parkinson randomized --since 2020",
+      "cell therapy Parkinson dopaminergic transplantation --since 2021",
+      "bemdaneprocel OR stem cell Parkinson phase 1",
+      "deep brain stimulation Parkinson --reviews --since 2021",
+      "levodopa Parkinson --reviews --since 2021",
+      "focused ultrasound Parkinson --since 2020",
+      "apomorphine OR foslevodopa OR levodopa infusion Parkinson --since 2020",
+      "istradefylline OR opicapone OR safinamide Parkinson --since 2018",
+      "Parkinson disease AND randomized placebo AND neuroprotection --since 2018",
+      "tideglusib OR isradipine OR inosine OR deferiprone Parkinson",
+      "Parkinson disease AND biomarker AND seed amplification --since 2021",
+      "Parkinson disease AND biological definition staging --since 2023",
+      "Parkinson disease AND (repurposing OR repositioning) --since 2020",
+      "Parkinson disease AND cohort AND (PPMI OR registry OR biobank) --since 2018",
+      "Parkinson disease AND animal model AND (alpha-synuclein OR MPTP) --reviews --since 2020",
+      "Parkinson disease AND genetics AND (monogenic OR GWAS) --since 2019",
+      "Parkinson disease AND (mortality OR survival OR life expectancy) --since 2018",
+      "Parkinson disease AND psychosis AND pimavanserin --since 2018",
+      "exercise Parkinson randomized --reviews --since 2021",
+      "GDNF Parkinson gene therapy --since 2018",
+      "AAV-GAD OR AADC gene therapy Parkinson",
+      "Parkinson disease AND (pesticide OR environmental risk factors) --since 2019",
+      "Parkinson disease AND NLRP3 OR neuroinflammation AND therapy --since 2021",
+      "Parkinson disease AND prodromal AND REM sleep behavior disorder --since 2019",
+      "Parkinson disease AND (vaccine OR active immunization) AND synuclein",
+      "Parkinson disease AND sporadic AND Braak",
+      "Parkinson disease diagnostic criteria MDS",
+      "tools/trials.py active \"Parkinson disease AND NOT PD-1\" (786 active interventional trials; plain \"Parkinson Disease\" returned 850 including non-PD false matches such as PD-1 oncology trials)"
+    ],
+    "known_gaps": [
+      "Registry count: the plain condition query 'Parkinson Disease' on ClinicalTrials.gov returned 850 active interventional trials, including oncology trials mis-matched via 'PD'; the dossier uses a PD-1-excluding query (786), which may still include a few non-PD trials. Only the top 40 trials by phase and enrollment are listed.",
+      "Survival and life-expectancy figures in PD were not extracted; mortality statistics are not covered by sourced claims.",
+      "Peer-reviewed efficacy results of the BIIB122 phase 2b LUMA trial and of exenatide-PD3 subgroup follow-up were not found; the exenatide phase 3 paper has a 2026 Expression of Concern whose content could not be read.",
+      "Several late-stage programs (for example other LRRK2 agents, buntanetap, Chinese stem-cell and gene therapy programs, AAV-GAD gene therapy) are only partially covered.",
+      "Approval years for some drugs (FDA/EMA) are not machine-verified and rely on regulator knowledge rather than PubMed quotes; verify with regulator labels.",
+      "Non-motor symptom management (autonomic, sleep, pain, depression) and atypical parkinsonisms are only briefly covered.",
+      "Preclinical models and non-European genetics could be expanded."
+    ],
+    "confidence": "medium"
+  }
+}

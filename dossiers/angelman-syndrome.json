@@ -1,0 +1,1648 @@
+{
+  "schema_version": "0.1",
+  "id": "angelman-syndrome",
+  "name": "Angelman syndrome",
+  "synonyms": [
+    "Angelman's syndrome",
+    "Happy puppet syndrome (obsolete)",
+    "AS"
+  ],
+  "category": "rare",
+  "therapeutic_area": "Neurodevelopment / Genetics",
+  "last_updated": "2026-11-30",
+  "contributors": [
+    {
+      "agent": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "date": "2026-11-30"
+    }
+  ],
+  "overview": {
+    "summary": "Angelman syndrome is an imprinting disorder caused by absent maternal UBE3A function, with severe developmental delay, absent speech, ataxia, sleep disturbance and epilepsy. No disease-modifying therapy is approved as of 2026 and management is symptomatic. The most advanced avenue is intrathecal antisense oligonucleotides targeting UBE3A-ATS to unsilence the paternal allele: rugonersen phase 1 showed dose-dependent EEG normalization and signals beyond natural history, and rugonersen and obudanersen (ION582) are in phase 3. The gaboxadol phase 3 failed its primary endpoint and the registry lists the GTX-102 phase 3 as terminated for lack of efficacy, so efficacy of UBE3A reinstatement remains unproven.",
+    "status_line": "No approved disease-modifying treatment; 7 active interventional trials on ClinicalTrials.gov (3 phase 3 ASO studies, 1 gene therapy phase 1/2); most advanced avenue is UBE3A-ATS ASOs, with one phase 3 (GTX-102) terminated for lack of efficacy.",
+    "claims": [
+      {
+        "text": "Angelman syndrome is a rare neurogenetic disorder caused by loss of function of UBE3A on the maternal allele.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39168152",
+            "quote": "Angelman syndrome (AS) is a rare neurogenetic disorder caused by a loss of function of UBE3A on the maternal allele."
+          }
+        ]
+      },
+      {
+        "text": "As of 2026, management of Angelman syndrome remains largely symptomatic, while several UBE3A-restoring approaches are in clinical development.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42446610",
+            "quote": "While current management remains largely symptomatic, the therapeutic landscape for AS is rapidly evolving."
+          }
+        ]
+      },
+      {
+        "text": "Three antisense oligonucleotide programs have shown early clinical signals on clinical outcomes and EEG biomarkers.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42446610",
+            "quote": "three ASO programs have demonstrated promising signals in early clinical development, with reported improvements in clinical outcomes and electroencephalography (EEG) biomarkers"
+          }
+        ]
+      },
+      {
+        "text": "The ClinicalTrials.gov record of the phase 3 GTX-102 study (NCT06617429) lists the study as terminated, with the stated reason 'Lack of efficacy'.",
+        "sources": [
+          {
+            "type": "nct",
+            "id": "NCT06617429",
+            "quote": "Lack of efficacy"
+          }
+        ]
+      }
+    ]
+  },
+  "identity": {
+    "codes": {
+      "orpha": "72",
+      "omim": [
+        "105830"
+      ],
+      "icd11": "LD90.0",
+      "mondo": "MONDO:0007113"
+    },
+    "epidemiology": [
+      {
+        "text": "Angelman syndrome occurs in approximately 1 in 12,000 individuals.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35150089",
+            "quote": "present in approximately 1/12,000 individuals"
+          }
+        ]
+      },
+      {
+        "text": "Angelman syndrome is among the most common imprinting disorders, together with Prader-Willi syndrome and Beckwith-Wiedemann syndrome.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37386011",
+            "quote": "The most common individual ImpDis are Prader-Willi syndrome, Angelman syndrome and Beckwith-Wiedemann syndrome."
+          }
+        ]
+      }
+    ],
+    "genetics": [
+      {
+        "text": "Four molecular mechanisms cause Angelman syndrome: maternal 15q11-q13 deletion, paternal uniparental disomy of chromosome 15, imprinting defects, and maternally inherited UBE3A mutations.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34203304",
+            "quote": "There are four molecular mechanisms of etiology: maternal deletion of chromosome 15q11-q13, paternal uniparental disomy of chromosome 15q11-q13, imprinting defects, and maternally inherited UBE3A mutations."
+          }
+        ]
+      },
+      {
+        "text": "The most common etiology is deletion of the 15q11q13 region.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37051256",
+            "quote": "The most common etiology is deletion of the maternal or paternal 15q11q13 region."
+          }
+        ]
+      },
+      {
+        "text": "In neurons the paternal UBE3A allele is intact but epigenetically silenced, so loss of the maternal allele nearly eliminates UBE3A protein in the brain.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38977672",
+            "quote": "because paternal UBE3A is epigenetically silenced by a long non-coding antisense (UBE3A-ATS) in neurons, this nearly eliminates UBE3A protein in the brain"
+          }
+        ]
+      },
+      {
+        "text": "The paternal UBE3A allele is silenced in cis by the UBE3A antisense transcript, the distal end of the SNHG14 transcription unit.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36947593",
+            "quote": "The paternal UBE3A allele is imprinted in neurons of the central nervous system (CNS) by the UBE3A antisense (UBE3A-AS) transcript, which represents the distal end of the small nucleolar host gene 14 (SNHG14) transcription unit."
+          }
+        ]
+      },
+      {
+        "text": "Approximately 10 percent of individuals with Angelman syndrome carry point mutations in the maternal UBE3A allele that produce full-length protein variants, frequently with compromised ligase activity.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38573110",
+            "quote": "approximately 10 percent of AS individuals harbor distinct point mutations in the maternal allele resulting in the expression of full-length E6AP variants that frequently display compromised ligase activity"
+          }
+        ]
+      },
+      {
+        "text": "The molecular subtype gives more accurate recurrence-risk information for parents and for the affected individual.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37051256",
+            "quote": "The molecular subtype of PWS/AS provides more accurate recurrence risk information for parents and for the individual affected with the condition."
+          }
+        ]
+      }
+    ],
+    "clinical_course": [
+      {
+        "text": "Clinical features include severe neurodevelopmental delay, epilepsy, sleep disturbances and behavioral disorders.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39168152",
+            "quote": "Clinical features include severe neurodevelopmental delay, epilepsy, sleep disturbances, and behavioral disorders."
+          }
+        ]
+      },
+      {
+        "text": "Core features include global developmental delay, severe intellectual disability, lack of speech, a happy disposition, ataxia and epilepsy.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34203304",
+            "quote": "AS is characterized by global developmental delay, severe intellectual disability, lack of speech, happy disposition, ataxia, epilepsy, and distinct behavioral profile."
+          }
+        ]
+      },
+      {
+        "text": "Deletion-type Angelman syndrome has a more severe phenotype (development, cognition, albinism, ataxia, autistic features) than other genotypes, while UBE3A mutations give less severe phenotypes.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34203304",
+            "quote": "AS caused by maternal deletion of 15q11-13 appears to have worse development, cognitive skills, albinism, ataxia, and more autistic features than those of other genotypes. Children with a UBE3A mutation have less severe phenotypes and a nearly normal development quotient."
+          }
+        ]
+      },
+      {
+        "text": "In a cohort of 100 children, a more severe phenotype was confirmed in the deletion subtype, and early-onset epilepsy was associated with a negative effect on development.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31729827",
+            "quote": "We confirmed the presence of a more severe phenotype in the 15q11.2-q13 deletion subtype. Novel findings were an association of (early onset of) epilepsy with a negative effect on development"
+          }
+        ]
+      },
+      {
+        "text": "Hyperphagia occurs across all genetic subtypes and nonconvulsive status epilepticus is common; crouch gait is frequent in older children with risk of declining mobility.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31729827",
+            "quote": "a high rate of crouch gait in the older children with risk of deterioration of mobility"
+          },
+          {
+            "type": "pmid",
+            "id": "31729827",
+            "quote": "a high occurrence of hyperphagia across all genetic subtypes"
+          }
+        ]
+      },
+      {
+        "text": "In a retrospective review of 53 adolescents and adults (mean age 24 years), active seizures were present in 35%, tremor in 55% and anxiety in 57%.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "29696750",
+            "quote": "Active seizures were present in 35%, nonepileptic myoclonus in 42%, and clinically significant tremors in 55%. Anxiety was present in 57%"
+          }
+        ]
+      },
+      {
+        "text": "In adulthood the prevalence of active seizures may decrease while movement disorders and anxiety increase; sleep dysfunction improves but remains a problem.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "29696750",
+            "quote": "the prevalence of active seizures may decrease in adulthood but that the prevalence of movement disorders such as tremor and nonepileptic myoclonus may increase"
+          }
+        ]
+      },
+      {
+        "text": "Constipation affected 81% and gastroesophageal reflux 53% of adults in the same review; scoliosis was reported in 30%.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "29696750",
+            "quote": "81% having constipation and 53% gastroesophageal reflux"
+          }
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "text": "Methylation analysis is the first-line molecular diagnostic test for Angelman syndrome, and MS-MLPA is the most sensitive test.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37051256",
+            "quote": "Methylation is the first line for molecular diagnostic testing; MS-MLPA is the most sensitive test."
+          }
+        ]
+      },
+      {
+        "text": "Standard-of-care testing involves SNRPN promoter methylation, microarray and genomic analyses.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39804213",
+            "quote": "Standard-of-care testing involves SNRPN promoter methylation, microarray and genomic analyses for individuals presenting with these features."
+          }
+        ]
+      },
+      {
+        "text": "A consensus statement proposes standards of care covering genetics, neurology, sleep, psychiatry, orthopedics, ophthalmology, communication and caregiver health.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35150089",
+            "quote": "genetics, developmental medicine, psychology, general health concerns, neurology (including movement disorders), sleep, psychiatry, orthopedics, ophthalmology, communication, early intervention and therapies, and caregiver health"
+          }
+        ]
+      },
+      {
+        "text": "Early identification is advocated given emerging gene-based therapies, and inclusion of Angelman syndrome in genomic newborn screening programs is being explored.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37599585",
+            "quote": "increasing efforts should be directed toward the early identification of AS implemented equitably"
+          },
+          {
+            "type": "pmid",
+            "id": "42446610",
+            "quote": "the inclusion of AS in broader genomic newborn screening programs is currently being explored"
+          }
+        ]
+      }
+    ],
+    "unmet_need": [
+      {
+        "text": "As of the 2025 rugonersen phase 1 report, Angelman syndrome had no approved disease-modifying treatment.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40646322",
+            "quote": "Angelman syndrome (AS) is a severe genetic neurodevelopmental disorder with no disease-modifying treatments."
+          }
+        ]
+      },
+      {
+        "text": "Care is based on collective provider experience because of limited evidence-based literature.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35150089",
+            "quote": "AS patients receive care based on collective provider experience due to limited evidence-based literature."
+          }
+        ]
+      },
+      {
+        "text": "Evidence for treating neurological manifestations mainly derives from poor-quality studies such as case reports, small case series and expert opinion.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35917229",
+            "quote": "Evidence for the treatment of neurological manifestations in AS mainly derives from poor quality studies (case reports, small case series, expert opinions)."
+          }
+        ]
+      },
+      {
+        "text": "Seizures are frequently pharmacoresistant.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "32893075",
+            "quote": "Seizures are frequently pharmacoresistant."
+          }
+        ]
+      }
+    ]
+  },
+  "mechanisms": [
+    {
+      "name": "Loss of maternal UBE3A expression",
+      "description": "UBE3A encodes the E3 ubiquitin ligase E6AP. Angelman syndrome results from absent function of the maternal allele through deletion, mutation, uniparental disomy or imprinting defect. In mature neurons the paternal copy is silenced, so no compensating expression occurs.",
+      "evidence": "established",
+      "claims": [
+        {
+          "text": "Angelman syndrome is caused by absent expression of the paternally imprinted gene UBE3A in the central nervous system.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35150089",
+              "quote": "AS is caused by absent expression of the paternally imprinted gene UBE3A in the central nervous system."
+            }
+          ]
+        },
+        {
+          "text": "The cause is loss of the neuronal ubiquitin E3 ligase UBE3A.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40884397",
+              "quote": "Angelman syndrome (AS) is a severe neurodevelopmental disorder caused by the loss of neuronal ubiquitin E3 ligase UBE3A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Neuron-specific imprinting by UBE3A-ATS",
+      "description": "A long non-coding antisense RNA (UBE3A-ATS) transcribed from the paternal chromosome silences paternal UBE3A in cis, only in neurons. This silencing is the target of antisense oligonucleotide, CRISPR and small-molecule strategies.",
+      "evidence": "established",
+      "claims": [
+        {
+          "text": "UBE3A-ATS has become a key therapeutic target, with ASOs, CRISPR-based editing, synthetic microRNA and other modalities developed to unsilence the paternal allele.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42446610",
+              "quote": "This UBE3A-ATS has become a key therapeutic target, with several approaches developed to unsilence the paternal allele, including antisense oligonucleotides (ASOs), CRISPR-based editing, synthetic microRNA, and other modalities."
+            }
+          ]
+        },
+        {
+          "text": "Targeting human UBE3A-ATS is challenging because of its selective expression in mature neurons and lack of sequence conservation across species.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40884397",
+              "quote": "developing molecules targeting human UBE3A-ATS is challenging due to its selective expression in mature neurons and lack of sequence conservation across species"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Imprinting-center defects and uniparental disomy",
+      "description": "A subset of patients carry imprinting defects or paternal disomy in which both copies of the region behave as paternal. In a mouse model of these subtypes, loss of UBE3A protein appeared to be the primary driver of the phenotype.",
+      "evidence": "strong",
+      "claims": [
+        {
+          "text": "In a mouse model of imprinting-center defects, loss of UBE3A protein was the primary factor underlying phenotypes, while other biallelically expressed genes in the locus played a marginal or unidentified role.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40877933",
+              "quote": "the loss of UBE3A protein is the primary factor underlying AS phenotypes in this mICD/UPD mouse model of AS, while the biallelic expressed genes in this locus play either a marginal or yet unidentified role"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Synaptic plasticity and GABAergic dysfunction",
+      "description": "UBE3A has roles in synaptic plasticity and in ubiquitin-dependent protein degradation. Models point to hyperexcitability linked to reduced GABAergic input, which may explain the epilepsy and EEG abnormalities.",
+      "evidence": "emerging",
+      "claims": [
+        {
+          "text": "Ube3a is dynamically regulated by neuronal activity and plays a crucial role in synaptic plasticity; abnormal plasticity in AS mice is frequently rescued, but seizure circuits are resistant.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31867793",
+              "quote": "Ube3a expression is dynamically regulated by neuronal activity and plays a crucial role in synaptic plasticity"
+            }
+          ]
+        },
+        {
+          "text": "Epilepsy pathophysiology may involve neocortical and thalamocortical hyperexcitability secondary to severe reduction of GABAergic input.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32893075",
+              "quote": "Underlying pathophysiology may involve neocortical and thalamocortical hyperexcitability secondary to severe reduction of GABAergic input"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sleep and melatonin dysregulation",
+      "description": "Sleep is disrupted in most patients and melatonin is reportedly low. Mouse data suggest reduced melatonin may be secondary rather than the root cause.",
+      "evidence": "hypothetical",
+      "claims": [
+        {
+          "text": "Most AS patients have severely reduced levels of melatonin, but AS mice have sleep problems despite lacking melatonin, suggesting melatonin may be a secondary factor.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32976638",
+              "quote": "This suggests the hypothesis that the change in nighttime melatonin may be a secondary factor rather than the root cause of the sleeping disorder."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dominant-negative or hypoactive UBE3A variants",
+      "description": "Missense variants can yield full-length but poorly active E6AP. This suggests that for these patients enzymatic activators, rather than gene unsilencing, could be relevant.",
+      "evidence": "emerging",
+      "claims": [
+        {
+          "text": "A high-throughput screen identified cyanocobalamin and alloxazine derivatives as activators of the AS-linked E6AP-F583S variant in vitro.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38573110",
+              "quote": "we identified cyanocobalamin, a vitamin B12-derivative, and several alloxazine derivatives as activators of the AS-linked E6AP-F583S variant"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "current_treatments": [
+    {
+      "name": "Antiseizure medications",
+      "category": "symptomatic",
+      "approvals": [],
+      "summary": "Used for the epilepsy affecting most patients. No agent is approved specifically for Angelman syndrome; choice rests on experience and small studies.",
+      "claims": [
+        {
+          "text": "Intractable seizures are present in 80-90% of patients with AS.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32893075",
+              "quote": "Intractable epileptic seizures since early childhood with characteristic EEG abnormalities are present in 80-90% patients with AS."
+            }
+          ]
+        },
+        {
+          "text": "Epilepsy onset is most prevalent between 1 and 3 years of age, with about 25% developing it before one year.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32893075",
+              "quote": "The onset of epilepsy is most prevalent between 1 and 3 years of age; however, approximately 25% of patients developed epilepsy before one year of age."
+            }
+          ]
+        },
+        {
+          "text": "Valproate, phenobarbital and clonazepam were used as first-line, but due to side effects there is a trend toward levetiracetam, clobazam, topiramate, lamotrigine, ethosuximide, VNS and carbohydrate-restricted diets.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32893075",
+              "quote": "a recent treatment approach involves priority use of levetiracetam, clobazam, topiramate, lamotrigine, ethosuximide, VNS, and carbohydrate-restricted diets"
+            }
+          ]
+        },
+        {
+          "text": "In a 101-child cohort, epilepsy was present in 75% and therapy-refractory epilepsy in 34% of those with epilepsy; both were more frequent in the deletion group.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42771958",
+              "quote": "Epilepsy was present in 75%, with a higher incidence in the deletion genotype."
+            },
+            {
+              "type": "pmid",
+              "id": "42771958",
+              "quote": "Therapy-refractory epilepsy was observed in 34% of AS children with epilepsy."
+            }
+          ]
+        },
+        {
+          "text": "In that cohort, ethosuximide and valproate gave a more than 50% seizure reduction in 78% and 75% of patients, and levetiracetam in 64%.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42771958",
+              "quote": "ethosuximide and valproate demonstrated the highest responder rate (>50% reduction of seizures) in 78% and 75% of patients, respectively, closely followed by levetiracetam (64%)"
+            }
+          ]
+        },
+        {
+          "text": "Fever-provoked seizures and frequent nonconvulsive status epilepticus are distinctive features of AS epilepsy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32893075",
+              "quote": "Fever provoked seizures, and frequent occurrence of nonconvulsive status epilepticus are two unique features."
+            }
+          ]
+        },
+        {
+          "text": "Sodium valproate, levetiracetam and benzodiazepines are the most commonly used anti-seizure medications.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35917229",
+              "quote": "Sodium valproate, levetiracetam, and benzodiazepines are the most commonly used anti-seizure medications."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sleep management (behavioral measures, melatonin)",
+      "category": "symptomatic",
+      "approvals": [],
+      "summary": "Melatonin and behavioral interventions are used for sleep disturbance; evidence is weak and mixed.",
+      "claims": [
+        {
+          "text": "A systematic review found provisional but weak evidence for behavioral sleep interventions and mixed outcomes for melatonin; all 10 studies reached only a suggestive level of certainty.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31869773",
+              "quote": "This review found provisional evidence but weak evidence for the effectiveness of behavioral interventions, and mixed outcomes for the effectiveness of Melatonin for the treatment of sleep problems in AS."
+            }
+          ]
+        },
+        {
+          "text": "Melatonin or mirtazapine seem to improve sleep quality.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35917229",
+              "quote": "Melatonin or mirtazapine seem to improve sleep quality."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Behavioral, developmental and multidisciplinary care",
+      "category": "supportive",
+      "approvals": [],
+      "summary": "Early intervention, communication support, physiotherapy, behavioral therapy and caregiver support under a multidisciplinary team.",
+      "claims": [
+        {
+          "text": "Management should include a multidisciplinary team of subspecialists and therapists, with early intervention services and individualized education programs.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37051256",
+              "quote": "Management should include a multidisciplinary team by various medical subspecialists and therapists."
+            }
+          ]
+        },
+        {
+          "text": "Recent studies emphasize the role of behavioral therapy for mental health concerns such as aggression and disordered sleep.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37599585",
+              "quote": "Recent studies emphasize the important role of behavioral therapy in addressing mental health concerns such as aggression and disordered sleep."
+            }
+          ]
+        },
+        {
+          "text": "In a 13-participant crossover trial an exogenous ketone formulation appeared safe, and more data are needed to determine its utility.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34510212",
+              "quote": "The exogenous KF appears safe. More data are needed to determine the utility of exogenous ketones as a nutritional approach in children with AS."
+            }
+          ]
+        },
+        {
+          "text": "Antipsychotics, antidepressants and anxiolytics have been proposed for behavioral manifestations, but no evidence-based studies are available.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35917229",
+              "quote": "Antipsychotics, antidepressants, and anxiolytics have been proposed for the treatment of behavioral manifestations, but no evidence-based studies are available."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Disease-modifying therapy",
+      "category": "disease-modifying",
+      "approvals": [],
+      "summary": "None approved as of 2026. UBE3A-ATS ASOs are in phase 3 development.",
+      "claims": [
+        {
+          "text": "Treatment of imprinting disorders is symptomatic, and targeted therapies are lacking.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37386011",
+              "quote": "Treatment of ImpDis is symptomatic. Targeted therapies are lacking owing to the rarity of these disorders"
+            }
+          ]
+        },
+        {
+          "text": "Therapy is evolving from symptomatic, supportive and antiseizure treatments toward alteration of mRNA expression, the subject of several ongoing clinical trials.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39168152",
+              "quote": "Therapy currently evolves from conventional symptomatic, supportive, and antiseizure treatments toward alteration of mRNA expression, which is subject of several ongoing clinical trials."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline": [
+    {
+      "approach": "UBE3A-ATS antisense oligonucleotides (intrathecal)",
+      "target": "UBE3A-ATS (paternal UBE3A silencer)",
+      "modality": "ASO",
+      "candidates": [
+        {
+          "name": "Rugonersen (RO7248824)",
+          "sponsor": "Roche / OHB Pediatrics",
+          "stage": "phase 3"
+        },
+        {
+          "name": "Obudanersen (ION582)",
+          "sponsor": "Ionis Pharmaceuticals",
+          "stage": "phase 3"
+        },
+        {
+          "name": "GTX-102",
+          "sponsor": "Ultragenyx",
+          "stage": "discontinued"
+        }
+      ],
+      "rationale": "Degrading UBE3A-ATS derepresses the silenced paternal UBE3A allele and restores UBE3A protein in neurons.",
+      "latest_result": "Rugonersen phase 1 (n=61): acceptable safety, dose-dependent partial normalization of EEG delta power and signals of clinical improvement beyond natural history; rugonersen phase 3 recruiting. ION582 phase 3 active; a further obudanersen phase 3 recruiting. GTX-102 phase 3 Aspire terminated per registry for lack of efficacy.",
+      "claims": [
+        {
+          "text": "Rugonersen reinstates UBE3A by derepressing the silenced paternal allele.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40646322",
+              "quote": "Rugonersen (RO7248824) is an antisense oligonucleotide that reinstates UBE3A by derepressing the silenced paternal allele."
+            }
+          ]
+        },
+        {
+          "text": "In the TANGELO phase 1 trial (n=61, ages 1-12) rugonersen met its safety primary endpoint with an acceptable tolerability profile.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40646322",
+              "quote": "The primary endpoint was met; rugonersen had an acceptable safety and tolerability profile."
+            }
+          ]
+        },
+        {
+          "text": "Rugonersen led to dose-dependent partial normalization of the AS-associated EEG abnormality and signals of clinical improvement beyond expectation from natural history data.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40646322",
+              "quote": "rugonersen led to a dose-dependent partial normalization of the AS-associated electroencephalogram abnormality and revealed signals of clinical improvement in core AS symptom domains beyond expectation from natural history data"
+            }
+          ]
+        },
+        {
+          "text": "Rugonersen was identified by screening LNA ASOs in patient-derived neurons and gave long-lasting paternal UBE3A reactivation in monkeys supporting infrequent intrathecal dosing.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40884397",
+              "quote": "Its sustained efficacy supports infrequent, IT dosing, and underlies its ongoing clinical development for AS."
+            }
+          ]
+        },
+        {
+          "text": "About 90% Ube3a-ats knockdown was required for 50% UBE3A upregulation in rugonersen preclinical studies.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40884397",
+              "quote": "requiring ∼90% knock-down for 50% upregulation"
+            }
+          ]
+        },
+        {
+          "text": "A phase 3 trial of rugonersen with a sham-procedure control is recruiting; its primary endpoint is change from baseline in Bayley-4 cognition and/or expressive communication raw scores at week 56.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07605429",
+              "quote": "Change from baseline in the Bayley-4 cognition and/or expressive communication raw scores without caregiver input at Week 56."
+            }
+          ]
+        },
+        {
+          "text": "An ASO targeting the start of the UBE3A-AS transcript reactivated paternal UBE3A in human iPSC-derived neurons and throughout the CNS of cynomolgus macaques after lumbar intrathecal injection.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36947593",
+              "quote": "human-targeted ASOs administered to the CNS of cynomolgus macaques by lumbar intrathecal injection repress UBE3A-AS and reactivate the expression of the paternal UBE3A allele throughout the CNS"
+            }
+          ]
+        },
+        {
+          "text": "A phase 3 trial of obudanersen (ION582) against placebo is active, not recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06914609",
+              "quote": "REVEAL: A Phase 3 Study of Obudanersen (ION582) in Angelman Syndrome"
+            }
+          ]
+        },
+        {
+          "text": "A further obudanersen phase 3 study is recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07782827",
+              "quote": "Phase 3"
+            }
+          ]
+        },
+        {
+          "text": "HALOS, the phase 1/2 multiple-ascending-dose study of ION582, is active, not recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05127226",
+              "quote": "HALOS"
+            }
+          ]
+        },
+        {
+          "text": "A reviewer states that three ASO programs have shown promising early signals on clinical outcomes and EEG biomarkers.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42446610",
+              "quote": "three ASO programs have demonstrated promising signals in early clinical development, with reported improvements in clinical outcomes and electroencephalography (EEG) biomarkers"
+            }
+          ]
+        },
+        {
+          "text": "GTX-102 (Ultragenyx) has a phase 3 study in deletion-type AS that enrolled 129 participants.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06617429",
+              "quote": "evaluate the effect of GTX-102 in cognitive function in participants with deletion-type Angelman Syndrome"
+            }
+          ]
+        },
+        {
+          "text": "Ultragenyx and Ionis describe their programs on company pages (not machine-verified).",
+          "sources": [
+            {
+              "type": "url",
+              "id": "https://www.ultragenyx.com/our-research/pipeline/",
+              "note": "company pipeline page"
+            },
+            {
+              "type": "url",
+              "id": "https://www.ionis.com/pipeline/",
+              "note": "company pipeline page"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "AAV gene therapy delivering UBE3A-ATS-targeting nucleases",
+      "target": "UBE3A-ATS (Snord115 repeat region)",
+      "modality": "gene therapy",
+      "candidates": [
+        {
+          "name": "MVX-220",
+          "sponsor": "MavriX Bio",
+          "stage": "phase 1"
+        },
+        {
+          "name": "AAV-dCas9 (preclinical)",
+          "sponsor": "Academic",
+          "stage": "preclinical"
+        },
+        {
+          "name": "AAV zinc-finger nuclease ZFN17/18",
+          "sponsor": "Academic",
+          "stage": "preclinical"
+        }
+      ],
+      "rationale": "A one-time vector could durably truncate or block UBE3A-ATS transcription.",
+      "latest_result": "MVX-220 phase 1/2 recruiting (n=12 planned). Preclinical Cas9/ZFN constructs unsilence paternal Ube3a in mice.",
+      "claims": [
+        {
+          "text": "Phase 1/2 study of the genetic intervention MVX-220 in Angelman syndrome is recruiting, with 12 participants planned and a safety primary endpoint.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07181837",
+              "quote": "MVX-220"
+            }
+          ]
+        },
+        {
+          "text": "AAV-delivered Cas9 targeting Snord115 genes unsilenced paternal Ube3a throughout the brain for at least 17 months and rescued phenotypes in AS mice treated early.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "33087932",
+              "quote": "This early treatment unsilenced paternal Ube3a throughout the brain for at least 17 months and rescued anatomical and behavioural phenotypes in AS mice."
+            }
+          ]
+        },
+        {
+          "text": "dNmCas9 delivered by AAV unsilenced paternal Ube3a in mouse and human neurons and partially rescued hind limb clasping in neonatal AS mice.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40897812",
+              "quote": "This vector also partially rescued the hind limb clasp phenotype when delivered to neonatal AS model mice."
+            }
+          ]
+        },
+        {
+          "text": "A multi-targeting zinc finger nuclease delivered by AAV unsilenced paternal UBE3A in AS mice for at least 9 weeks.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41291049",
+              "quote": "can unsilence patUBE3A in primary neuron cultures and in the brain of a mouse model of AS for at least 9 weeks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Small-molecule UBE3A unsilencers",
+      "target": "UBE3A-ATS transcription",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Topotecan (tool compound)",
+          "sponsor": "Academic",
+          "stage": "preclinical"
+        },
+        {
+          "name": "(S)-PHA533533",
+          "sponsor": "Academic",
+          "stage": "preclinical"
+        }
+      ],
+      "rationale": "Orally or peripherally delivered drugs could unsilence paternal UBE3A brain-wide without surgery or lumbar puncture.",
+      "latest_result": "(S)-PHA533533 increased paternal UBE3A in AS mice and patient-derived neurons (2024).",
+      "claims": [
+        {
+          "text": "Topotecan unsilenced paternal Ube3a in mouse cortical neurons and downregulated expression of the Ube3a antisense transcript.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "22190039",
+              "quote": "At nanomolar concentrations, topotecan upregulated catalytically active UBE3A in neurons from maternal Ube3a-null mice."
+            }
+          ]
+        },
+        {
+          "text": "(S)-PHA533533 unsilenced paternal UBE3A in AS patient-derived neurons and induced widespread neuronal UBE3A expression in AS mice after peripheral delivery.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38977672",
+              "quote": "peripheral delivery of (S)-PHA533533 in AS model mice induces widespread neuronal UBE3A expression"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Prenatal or early treatment",
+      "target": "UBE3A-ATS",
+      "modality": "ASO",
+      "candidates": [
+        {
+          "name": "Prenatal ASO (preclinical)",
+          "sponsor": "Academic",
+          "stage": "preclinical"
+        }
+      ],
+      "rationale": "Early reinstatement is predicted to give the greatest benefit.",
+      "latest_result": "Prenatal ASO restored UBE3A and improved rotarod and fear conditioning in AS mice.",
+      "claims": [
+        {
+          "text": "In utero ASO injection in AS mice restored UBE3A and improved accelerating rotarod and fear conditioning performance.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38327047",
+              "quote": "in utero injection of the ASO in a mouse model of AS also resulted in successful restoration of UBE3A and phenotypic improvements in treated mice on the accelerating rotarod and fear conditioning"
+            }
+          ]
+        },
+        {
+          "text": "A single ASO injection at P1 or P21 in AS mice rescued audiogenic seizure sensitivity, with UBE3A up to 74% of wild type in cortex.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34369389",
+              "quote": "with levels up to 74% of WT levels in the cortex and a full rescue of sensitivity to audiogenic seizures"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Downstream signaling and symptomatic pharmacology",
+      "target": "GABA-A receptor; downstream pathways",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Gaboxadol (OV101)",
+          "sponsor": "Ovid Therapeutics",
+          "stage": "discontinued"
+        }
+      ],
+      "rationale": "Extrasynaptic GABA-A delta-subunit agonism was proposed to compensate for GABAergic deficit.",
+      "latest_result": "Phase 3 NEPTUNE failed its primary endpoint.",
+      "claims": [
+        {
+          "text": "Gaboxadol is a highly selective orthosteric agonist of delta-subunit-containing extrasynaptic GABA-A receptors.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "33443117",
+              "quote": "Gaboxadol is a highly selective orthosteric agonist that activates δ-subunit-containing extrasynaptic γ-aminobutyric acid type A (GABAA) receptors."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "clinical_trials": {
+    "query": "Angelman Syndrome",
+    "total_active_interventional": 7,
+    "by_phase": {
+      "Phase 1/Phase 2": 2,
+      "N/A": 2,
+      "Phase 3": 3
+    },
+    "source": "ClinicalTrials.gov API v2",
+    "trials": [
+      {
+        "registry_id": "NCT07605429",
+        "registry": "ClinicalTrials.gov",
+        "title": "BEACON - Phase III Clinical Study of Rugonersen in Angelman Syndrome.",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "rugonersen",
+            "type": "DRUG"
+          },
+          {
+            "name": "Sham procedure",
+            "type": "PROCEDURE"
+          }
+        ],
+        "sponsor": "OHB Pediatrics Ltd.",
+        "countries": [
+          "Australia",
+          "South Korea",
+          "Spain",
+          "Taiwan",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 165,
+        "primary_endpoint": "Change from baseline in the Bayley-4 cognition and/or expressive communication raw scores without caregiver input at Week 56.",
+        "start_date": "2026-06-23",
+        "primary_completion": "2029-03",
+        "url": "https://clinicaltrials.gov/study/NCT07605429"
+      },
+      {
+        "registry_id": "NCT06914609",
+        "registry": "ClinicalTrials.gov",
+        "title": "REVEAL: A Phase 3 Study of Obudanersen (ION582) in Angelman Syndrome",
+        "phase": "Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "obudanersen",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Ionis Pharmaceuticals, Inc.",
+        "countries": [
+          "Australia",
+          "Canada",
+          "Germany",
+          "Israel",
+          "Italy",
+          "Japan",
+          "Poland",
+          "Singapore",
+          "South Korea",
+          "Spain",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 156,
+        "primary_endpoint": "Change in Performance on the Expressive Communication Subdomain Raw Score of the Bayley Scales for Infant and Toddler Development-4 (Bayley-4) Without Caregiver Input in Cohort 1",
+        "start_date": "2025-06-10",
+        "primary_completion": "2027-08",
+        "url": "https://clinicaltrials.gov/study/NCT06914609"
+      },
+      {
+        "registry_id": "NCT07782827",
+        "registry": "ClinicalTrials.gov",
+        "title": "CHAMPION: A Study to Evaluate the Efficacy and Safety of Obudanersen (ION582) in Children and Adults With Angelman Syndrome (AS)",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "obudanersen",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Ionis Pharmaceuticals, Inc.",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 30,
+        "primary_endpoint": "Change From Baseline in Performance on the Expressive Communication Domain Raw Score Without Caregiver Input of the Bayley Scales for Infant and Toddler Development-4 (Bayley-4) in Cohort 1",
+        "start_date": "2026-09-30",
+        "primary_completion": "2028-05",
+        "url": "https://clinicaltrials.gov/study/NCT07782827"
+      },
+      {
+        "registry_id": "NCT05127226",
+        "registry": "ClinicalTrials.gov",
+        "title": "HALOS: A Safety, Tolerability, Pharmacokinetics and Pharmacodynamics Study of Multiple Ascending Doses of ION582 in Participants With Angelman Syndrome",
+        "phase": "Phase 1/Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "ION582",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Ionis Pharmaceuticals, Inc.",
+        "countries": [
+          "Australia",
+          "France",
+          "Israel",
+          "Italy",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 71,
+        "primary_endpoint": "To evaluate the safety and tolerability of single and multiple doses of ION582 (incidence, severity, and dose-relationship of adverse effects and changes in the laboratory parameters).",
+        "start_date": "2021-12-22",
+        "primary_completion": "2032-03",
+        "url": "https://clinicaltrials.gov/study/NCT05127226"
+      },
+      {
+        "registry_id": "NCT07181837",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Phase 1/2 Study of the Safety and Efficacy of MVX-220 in Angelman Syndrome",
+        "phase": "Phase 1/Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "MVX-220",
+            "type": "GENETIC"
+          }
+        ],
+        "sponsor": "MavriX Bio, LLC",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 12,
+        "primary_endpoint": "Incidence of Adverse Events, Serious Adverse Events, and Adverse Events of Special Interest as assessed through clinical safety, laboratory tests, ECG, vital sign measurements, and physical examinations",
+        "start_date": "2025-10-29",
+        "primary_completion": "2028-03-31",
+        "url": "https://clinicaltrials.gov/study/NCT07181837"
+      },
+      {
+        "registry_id": "NCT03836300",
+        "registry": "ClinicalTrials.gov",
+        "title": "Parent and Infant Inter(X)Action Intervention (PIXI)",
+        "phase": "N/A",
+        "status": "ENROLLING_BY_INVITATION",
+        "interventions": [
+          {
+            "name": "Parent-Infant Inter(X)action Intervention (PIXI)",
+            "type": "BEHAVIORAL"
+          }
+        ],
+        "sponsor": "RTI International",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 120,
+        "primary_endpoint": "Social Validity and Acceptability",
+        "start_date": "2018-11-30",
+        "primary_completion": "2026-06-30",
+        "url": "https://clinicaltrials.gov/study/NCT03836300"
+      },
+      {
+        "registry_id": "NCT06139172",
+        "registry": "ClinicalTrials.gov",
+        "title": "Web Intervention for Parents of Youth With Genetic Syndromes (WINGS)",
+        "phase": "N/A",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Functional Behavioral Training (FBT)",
+            "type": "BEHAVIORAL"
+          },
+          {
+            "name": "Positive Parenting Strategies-Treatment as Usual",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "Rush University Medical Center",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 79,
+        "primary_endpoint": "Clinical Global Impression",
+        "start_date": "2023-09-15",
+        "primary_completion": "2026-12",
+        "url": "https://clinicaltrials.gov/study/NCT06139172"
+      }
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "failures": [
+    {
+      "intervention": "GTX-102 (intrathecal ASO), phase 3 Aspire",
+      "target": "UBE3A-ATS",
+      "phase": "Phase 3",
+      "year": 2026,
+      "outcome": "Registry status Terminated with reason 'Lack of efficacy' (registry data verified 2026-10); 129 participants enrolled, primary endpoint Bayley-4 cognitive raw score at day 338.",
+      "lesson": "UBE3A-ATS knockdown with one ASO did not translate to the cognitive endpoint in deletion-type AS in this trial; the full results had not been seen by this dossier and the registry reason is the only source. Endpoint choice, dose, timing and age may matter, and results from other ASOs should be judged separately.",
+      "claims": [
+        {
+          "text": "The ClinicalTrials.gov record for NCT06617429 (GTX-102 phase 3) has overall status TERMINATED with the stated reason 'Lack of efficacy'.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06617429",
+              "quote": "Lack of efficacy"
+            }
+          ]
+        },
+        {
+          "text": "The primary endpoint of the study was change from baseline in the Bayley-4 cognitive raw score without caregiver input at day 338.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06617429",
+              "quote": "Change from Baseline in Bayley-4 Cognitive Raw Score Without Caregiver Input at Day 338"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Gaboxadol (OV101), phase 3 NEPTUNE",
+      "target": "Extrasynaptic GABA-A receptor",
+      "phase": "Phase 3",
+      "year": 2023,
+      "outcome": "No significant difference in CGI-I-AS versus placebo at week 12 (mean 3.3 vs 3.2; p = 0.83; n = 104).",
+      "lesson": "A phase 2 signal on an adapted CGI-I scale in an exploratory analysis did not replicate in children; clinician-rated global scales are susceptible to placebo response, supporting investment in objective biomarkers.",
+      "claims": [
+        {
+          "text": "In the phase 3 trial, there was no significant difference in CGI-I-AS between gaboxadol and placebo after 12 weeks.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37639777",
+              "quote": "There was no significant difference in CGI-I-AS between gaboxadol and placebo after 12 weeks of study treatment in pediatric AS participants."
+            }
+          ]
+        },
+        {
+          "text": "The mean CGI-I-AS was 3.3 for gaboxadol and 3.2 for placebo, a least squares mean difference of zero.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37639777",
+              "quote": "at week 12, mean CGI-I-AS score was 3.3 (SD, 1.00) and 3.2 (SD, 1.05) in the gaboxadol and placebo groups, respectively, yielding a least squares mean difference of zero (p = 0.83)"
+            }
+          ]
+        },
+        {
+          "text": "In the phase 2 STARS trial, gaboxadol efficacy by CGI-I was observed in an exploratory analysis for the once-daily arm (p = 0.0006).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "33443117",
+              "quote": "Efficacy of gaboxadol, as measured by CGI-I improvement in an exploratory analysis, was observed in gaboxadol qd vs placebo (p = 0.0006)."
+            }
+          ]
+        },
+        {
+          "text": "Gaboxadol was well tolerated in all age groups of the phase 3 study.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37639777",
+              "quote": "Gaboxadol was well tolerated in all age groups of this study."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repurposing": [
+    {
+      "drug": "Topotecan",
+      "approved_for": "Ovarian and small cell lung cancer (oncology)",
+      "rationale": "Topoisomerase I inhibitor that unsilenced paternal Ube3a in neurons and in vivo in mice; considered impractical because of toxicity.",
+      "evidence_stage": "preclinical",
+      "claims": [
+        {
+          "text": "Topotecan unsilenced the paternal Ube3a allele in several regions of the mouse nervous system in vivo.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "22190039",
+              "quote": "When administered in vivo, topotecan unsilenced the paternal Ube3a allele in several regions of the nervous system"
+            }
+          ]
+        },
+        {
+          "text": "Topoisomerase inhibitors have therapeutic challenges that prompted a search for small-molecule unsilencers with different mechanisms.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38977672",
+              "quote": "We previously showed topoisomerase inhibitors can reactivate paternal UBE3A, but their therapeutic challenges prompted our search for small molecule unsilencers with a different mechanism of action."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Cyanocobalamin (vitamin B12)",
+      "approved_for": "Vitamin B12 deficiency",
+      "rationale": "Activated an AS-linked UBE3A missense variant (F583S) in vitro, relevant only to the subset with missense variants.",
+      "evidence_stage": "preclinical",
+      "claims": [
+        {
+          "text": "Authors suggest dietary vitamin B12 supplementation might benefit individuals with this variant; this is a biochemical hypothesis only.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38573110",
+              "quote": "Our data suggest that dietary supplementation with vitamin B12 can be beneficial for AS individuals."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Melatonin",
+      "approved_for": "Insomnia (varies by country)",
+      "rationale": "Low melatonin reported in AS; used for sleep with mixed evidence.",
+      "evidence_stage": "observational",
+      "claims": [
+        {
+          "text": "Emerging evidence suggests melatonin replacement can improve sleep in many AS patients.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32976638",
+              "quote": "emerging evidence suggests melatonin replacement therapy can improve sleep in many AS patients"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "research_landscape": {
+    "biomarkers": [
+      {
+        "text": "EEG delta power (2-4 Hz) was used as an exploratory pharmacodynamic endpoint in the rugonersen phase 1 trial.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40646322",
+            "quote": "Key exploratory endpoints assessing changes following rugonersen treatment were electroencephalogram δ-power (2-4 Hz) and domains of the Bayley Scales of Infant and Toddler Development-Third Edition and Vineland Adaptive Behavior Scales-Third Edition."
+          }
+        ]
+      },
+      {
+        "text": "Eye-tracking and BOD POD body composition were feasible outcome measures in 28 children, whereas fNIRS, indirect calorimetry and BIA were not.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38429713",
+            "quote": "Outcome measures obtained with eye-tracking and BOD POD met the definition of feasibility, while fNIRS, indirect calorimetry, and BIA did not."
+          }
+        ]
+      },
+      {
+        "text": "Standard clinical tests are difficult to apply because of the characteristics of AS, so feasible outcome measures are needed.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38429713",
+            "quote": "The characteristics of AS make it difficult to measure these children's functioning with standard clinical tests."
+          }
+        ]
+      }
+    ],
+    "models": [
+      {
+        "text": "Understanding of AS pathophysiology relies mostly on the murine model, with patient-stem-cell-derived models emerging.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "32087041",
+            "quote": "Current understanding of the pathophysiology of AS relies mostly on studies using the murine model of the disease, although alternative models based on patient-derived stem cells are now emerging."
+          }
+        ]
+      },
+      {
+        "text": "Human cerebral organoids have been used to model neurodevelopmental diseases including Angelman syndrome.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36253568",
+            "quote": "neurodevelopmental diseases, such as Timothy syndrome, Angelman syndrome and tuberous sclerosis"
+          }
+        ]
+      },
+      {
+        "text": "Mouse models cover imprinting-center defects/UPD subtypes as well as Ube3a-null.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40877933",
+            "quote": "Using a mouse line that harbors a maternally inherited mutation affecting the AS-PWS imprinting center ('mICD mice')"
+          }
+        ]
+      },
+      {
+        "text": "In AS mice, abnormal synaptic plasticity has frequently been rescued, but circuit symptoms such as seizure are resistant to treatment.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31867793",
+            "quote": "The abnormal synaptic plasticity uncovered in AS mice has been frequently rescued, but circuits symptoms like seizure are resistant to treatment."
+          }
+        ]
+      }
+    ],
+    "cohorts_registries": [
+      {
+        "text": "A natural history cohort of 101 children was seen at the Angelman center Munich between 2019 and early 2025.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42771958",
+            "quote": "A total of 101 children with AS who visited the Angelman center Munich between 2019 and first quarter of 2025 were included in this retrospective analysis."
+          }
+        ]
+      },
+      {
+        "text": "The ENCORE Expertise Center in Rotterdam provides structured prospective multidisciplinary follow-up of 100 children, supporting intervention studies.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31729827",
+            "quote": "This study presents a broad overview of health issues and psychomotor development of 100 children with Angelman syndrome (AS), seen at the ENCORE Expertise Center for AS in Rotterdam, the Netherlands."
+          }
+        ]
+      },
+      {
+        "text": "The Angelman Syndrome Clinic at Massachusetts General Hospital reported a chart review of 53 adolescents and adults.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "29696750",
+            "quote": "We reviewed the medical records of the 53 patients who were born prior to 2000 and seen at the Angelman Syndrome Clinic at Massachusetts General Hospital"
+          }
+        ]
+      },
+      {
+        "text": "Natural history data are needed to design future trials.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31729827",
+            "quote": "Natural history data are needed to design future trials."
+          }
+        ]
+      }
+    ],
+    "consortia_funders": [
+      {
+        "text": "The Angelman Syndrome Foundation and the FAST organization fund and coordinate research (not machine-verified).",
+        "sources": [
+          {
+            "type": "url",
+            "id": "https://www.angelman.org/",
+            "note": "Angelman Syndrome Foundation"
+          },
+          {
+            "type": "url",
+            "id": "https://www.cureangelman.org/",
+            "note": "FAST"
+          }
+        ]
+      },
+      {
+        "text": "A standards-of-care consensus was produced by working groups of specialists managing more than 5 individuals each.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35150089",
+            "quote": "Working groups were established to address each focus area with committees comprised of providers who manage >5 individuals."
+          }
+        ]
+      }
+    ]
+  },
+  "open_questions": [
+    {
+      "question": "Will UBE3A-ATS ASOs deliver clinically meaningful benefit in phase 3, given the terminated GTX-102 study?",
+      "why_it_matters": "Determines whether the leading disease-modifying strategy works and which endpoints are valid.",
+      "claims": [
+        {
+          "text": "Registry status for the GTX-102 phase 3 is terminated for lack of efficacy while rugonersen and ION582 (obudanersen) phase 3 studies are listed as recruiting or active.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06617429",
+              "quote": "Lack of efficacy"
+            },
+            {
+              "type": "nct",
+              "id": "NCT07605429"
+            },
+            {
+              "type": "nct",
+              "id": "NCT06914609"
+            },
+            {
+              "type": "nct",
+              "id": "NCT07782827"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "How much does age at treatment determine outcome, and how early should treatment start?",
+      "why_it_matters": "Informs trial age ranges, newborn screening and prenatal approaches.",
+      "claims": [
+        {
+          "text": "Potential for improved outcomes with early intervention is a rationale for newborn screening, and outcomes may depend on age or genotype.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42446610",
+              "quote": "outcomes dependent on their age or genotype"
+            }
+          ]
+        },
+        {
+          "text": "An elife commentary asks how late is too late for ASO treatment of AS.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36749315",
+              "quote": "How late is too late for treatment?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Will genotype (deletion vs non-deletion) predict response to UBE3A reinstatement?",
+      "why_it_matters": "Deletion patients are more severely affected and may differ in treatable potential.",
+      "claims": [
+        {
+          "text": "Different genetic types may show different phenotypes, which could offer an opportunity for individualized treatment.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34203304",
+              "quote": "Different genetic types may show different phenotypes in performance, seizure, behavior, sleep, and other aspects."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Which outcome measures reliably capture change in non-verbal, severely impaired children?",
+      "why_it_matters": "The failure of the gaboxadol phase 3 and the choice of Bayley-4 endpoints show that endpoint selection affects trial interpretation.",
+      "claims": [
+        {
+          "text": "Feasible outcome measures are needed to measure functioning and change over time in clinical practice and trials.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38429713",
+              "quote": "Feasible outcome measures are needed to measure current functioning and change over time, in clinical practice and clinical trials."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Is restoring UBE3A alone sufficient, or are combination approaches needed?",
+      "why_it_matters": "Preclinical gene therapy results were less effective than anticipated, and combination with downstream treatment has been proposed.",
+      "claims": [
+        {
+          "text": "Reinstatement of paternal UBE3A may not counteract existing CNS defects; combined approaches are proposed.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31914913",
+              "quote": "activation of paternal UBE3A cannot counteract the existing CNS defects"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "for_patients": {
+    "plain_summary": "Angelman syndrome is a rare genetic condition that affects the brain from very early in life. A gene called UBE3A does not work properly, usually because the copy inherited from the mother is missing or damaged. Children have severe delays in development, little or no speech, trouble with balance, trouble sleeping, and many have seizures. They are often described as very happy and sociable. Today there is no approved medicine that treats the cause; care focuses on seizure control, sleep, therapies, education and support for families. Researchers are testing medicines that switch on the father's copy of the gene, which is normally switched off in brain cells. Several of these studies are in late stages, but one large study was stopped because it did not show benefit, so it is not yet known which approaches will help. This page summarizes research and is not medical advice.",
+    "organizations": [
+      {
+        "name": "Angelman Syndrome Foundation (ASF)",
+        "scope": "US-based, international research and family support",
+        "url": "https://www.angelman.org/"
+      },
+      {
+        "name": "Foundation for Angelman Syndrome Therapeutics (FAST)",
+        "scope": "International research funding",
+        "url": "https://www.cureangelman.org/"
+      },
+      {
+        "name": "Angelman UK",
+        "scope": "United Kingdom family support",
+        "url": "https://www.angelmanuk.org/"
+      },
+      {
+        "name": "Orphanet: Angelman syndrome",
+        "scope": "Reference portal for rare diseases and expert centers",
+        "url": "https://www.orpha.net/"
+      }
+    ],
+    "care_networks": [
+      "European Reference Network ITHACA (intellectual disability, congenital malformations and neurodevelopmental conditions)",
+      "European Reference Network EpiCARE (rare and complex epilepsies)",
+      "Dedicated Angelman clinics, for example in Rotterdam (ENCORE), Munich and Boston (Massachusetts General Hospital)"
+    ],
+    "finding_trials": "Search ClinicalTrials.gov (https://clinicaltrials.gov/search?cond=Angelman%20Syndrome) and the EU Clinical Trials Register (https://www.clinicaltrialsregister.eu/) for Angelman syndrome, and ask an Angelman clinic or the patient organizations about eligibility. This page summarizes research and is not medical advice."
+  },
+  "quality": {
+    "literature_searched_until": "2026-11-30",
+    "queries": [
+      "\"Angelman syndrome\" --reviews --since 2022",
+      "\"Angelman syndrome\" AND (antisense OR UBE3A-ATS OR gene therapy) --since 2019",
+      "\"Angelman syndrome\" AND (phase 2 OR phase 3) AND randomized AND placebo",
+      "\"Angelman syndrome\" AND (prevalence OR incidence OR epidemiology)",
+      "\"Angelman syndrome\" AND (epilepsy OR seizures) --since 2015",
+      "\"Angelman syndrome\" AND (biomarker OR EEG OR outcome measure) --since 2018",
+      "\"Angelman syndrome\" AND (repurposing OR drug screen OR topotecan OR unsilence)",
+      "\"Angelman syndrome\" AND (natural history OR mouse model OR organoid OR iPSC) --since 2016",
+      "\"Angelman syndrome\" AND (imprinting OR UBE3A OR deletion OR uniparental disomy) --since 2016",
+      "\"Angelman syndrome\" AND (GTX-102 OR ION582 OR rugonersen OR antisense oligonucleotide)",
+      "Angelman syndrome prevalence",
+      "Angelman syndrome natural history cohort",
+      "Angelman syndrome sleep melatonin",
+      "Angelman syndrome Ube3a mouse model AS mice rescue",
+      "UBE3A ubiquitin ligase synaptic substrates Angelman --reviews"
+    ],
+    "known_gaps": [
+      "GTX-102 and ION582 company data and the GTX-102 phase 3 results are not in PubMed; the termination is taken from the ClinicalTrials.gov record only, no results publication was seen.",
+      "Prevalence estimate rests on one consensus paper; no recent population-based study retrieved.",
+      "ORPHA/OMIM/ICD-11 codes are from contributor knowledge, not machine-verified; MONDO left null.",
+      "Gaboxadol NEPTUNE registry details and other non-active/terminated or completed trials were not systematically reviewed.",
+      "Gene replacement and small-molecule programs in preclinical development by industry are likely under-represented.",
+      "Phase 2/3 results of ION582 and rugonersen have not yet been published as of the search date."
+    ],
+    "confidence": "medium"
+  }
+}

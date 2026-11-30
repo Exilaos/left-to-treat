@@ -1,0 +1,1223 @@
+{
+ "id": "sanfilippo-syndrome-type-a",
+ "verdicts": {
+  "b1aae16ff815": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[7].claims[1]",
+   "claim": "A Phase 1 study of cord blood transplant with intrathecal DUOC-01 in inherited metabolic diseases is recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "7e25082517af": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[1]",
+   "claim": "The Phase I/II/III gene transfer trial of scAAV9.U1a.hSGSH (UX111) is recruiting, with primary completion listed as 2029.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "6fb2e4010268": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[0]",
+   "claim": "A Phase 1/2 trial of modified autologous hematopoietic stem cells for MPS IIIA is active, not recruiting (University of Manchester).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "b2be361546ef": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[0]",
+   "claim": "UX111 (previously ABO-102) is an AAV-mediated SGSH gene therapy for MPS IIIA, studied in a Phase 3 long-term follow-up study with 41 participants.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "d32949864550": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[1]",
+   "claim": "JR-441 is in a Phase I/II study in patients with MPS IIIA (active, not recruiting).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "26cf48fa55e7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[0]",
+   "claim": "DNL126 is being studied in a Phase 1/2 trial in pediatric participants with MPS IIIA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "3687bd9bad28": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[6].claims[1]",
+   "claim": "A Phase 2/3 trial of cannabidiol (Epidiolex) versus placebo in Sanfilippo syndrome is recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "2aceb54ae4a7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[0]",
+   "claim": "GC1130A is in a Phase 1 study in patients with Sanfilippo syndrome type A.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "aa6f62d18c0b": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source says 'a large unbiased cohort'; 'one of the largest' is not stated.",
+   "suggested_fix": "Say 'a large unbiased cohort'.",
+   "path": "$.identity.epidemiology[3]",
+   "claim": "In the Netherlands, 110 MPS IIIA patients were identified by enzymatic studies, forming one of the largest unbiased cohorts described.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "acdff052743c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[3]",
+   "claim": "In the Dutch cohort, the variants p.R245H, p.Q380R, p.S66W and c.1080delC were associated with the classical severe phenotype, while p.S298P in combination with a severe allele gave a longer preservation of psychomotor function and longer survival.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "d51c8f954a83": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[4]",
+   "claim": "The Dutch cohort showed that the MPS IIIA clinical spectrum is broader than previously reported, with a significant genotype-phenotype correlation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "f9dce3ae2635": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[1]",
+   "claim": "Dutch cohort of 110 MPS IIIA patients with molecular data.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "c898998a5586": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[2]",
+   "claim": "In MPS IIIA mice, lentiviral SGSH-transduced wild-type HSCT achieved near-normalisation of brain HS and behavioural correction whereas conventional HSCT did not improve behaviour.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "0dd42e5e7fb8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[2].claims[2]",
+   "claim": "Conventional HSCT historically ineffective in MPS IIIA mice and humans, in contrast with MPS I.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "aa4da59091f6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[2]",
+   "claim": "Intra-CSF AAV9-sulfamidase corrected CNS and somatic pathology, behaviour and survival in MPS IIIA mice and expressed widely in dog CNS.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "4c71297d7652": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[1]",
+   "claim": "In a US cohort of 46 children with MPS IIIA, median age at diagnosis was 35 months, with a median delay of 24 months between first symptoms and diagnosis; speech delay was the most common first symptom.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "3ed37932df6e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[2]",
+   "claim": "All children with MPS IIIA in that cohort developed sleep difficulties and behavioural changes such as hyperactivity and aggression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "53d841b5934e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[3]",
+   "claim": "Kaplan-Meier analysis in that cohort showed a 60% probability of surviving past 17 years of age.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "0348bc6d3539": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[4]",
+   "claim": "Gross motor abilities are maintained during the early period of rapid cognitive decline, producing an active child with impaired cognition.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "87e5c80213ec": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[0]",
+   "claim": "Retrospective natural history of 46 US children with MPS IIIA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "effebe6e52c2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[1]",
+   "claim": "In a Spanish natural history cohort, MPS IIIA was the most frequent MPS III subtype (62% of 55 patients).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "58fda30bdcd3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[5]",
+   "claim": "A Spanish cohort found great allelic heterogeneity across MPS III subtypes without clear genotype-phenotype correlations in most cases.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "35e2681e32b8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[5]",
+   "claim": "In Spain, epilepsy developed in 45% of MPS III patients (median onset 8.7 years) and age of death for MPS IIIA patients was a median 15 years.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "e2276e558e33": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Spanish abstract does not state that diagnosis is typically late; it only says to consider Sanfilippo in children with non-specific signs and stresses early diagnosis procedures.",
+   "suggested_fix": "Drop 'Diagnosis is typically late' or cite the US cohort (PMID 24271936) for the delay.",
+   "path": "$.identity.diagnosis[1]",
+   "claim": "Diagnosis is typically late: speech delay, behavioural problems and mild dysmorphic features are non-specific, and Spanish authors stress the need for early diagnosis procedures.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "f21bc1f428de": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[2]",
+   "claim": "Spanish retrospective survey of 55 MPS III patients.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "3a4d51f7b60a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[2].claims[0]",
+   "claim": "Early umbilical cord blood transplantation in two MPS III patients with normal DQ did not prevent neurological deterioration or correct CSF HS.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "e9486b9f7b44": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[0]",
+   "claim": "Diagnosis relies on quantitative urinary glycosaminoglycan analysis, enzyme activity measurement in serum, leukocytes or fibroblasts, and mutational analysis of SGSH, NAGLU, HGSNAT or GNS to separate the four subtypes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "4289ba73f3e5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[0].claims[2]",
+   "claim": "In the phase 1/2 study, CSF heparan sulfate fell consistently after IT dosing, showing in vivo activity, but the study was small.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "f65f025ec3fd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[0]",
+   "claim": "Birth prevalence of all MPS types combined was about 1.5 per 100,000 live births in Japan and Switzerland, and MPS III made up roughly 16% of MPS in Japan and 24% in Switzerland.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "924dacfa3ee3": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement",
+    "other"
+   ],
+   "note": "Source reports 'increases' in anti-AAV8/AAV9 antibodies (seroprevalence) in 8-19 year-old MPS IIIA patients, without calling them significant; claim says 'MPS III patients showed significant increases' (only IIIA, and significance not stated for this).",
+   "suggested_fix": "Say 'increases in anti-AAV8 and anti-AAV9 seroprevalence were observed in 8- to 19-year-old MPS IIIA patients'.",
+   "path": "$.pipeline[0].claims[3]",
+   "claim": "Pre-existing anti-AAV antibodies are a translational challenge; MPS III patients showed significant increases in anti-AAV8 and anti-AAV9 antibodies at 8 to 19 years in MPS IIIA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "65095f99c83c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[1]",
+   "claim": "The deficient enzyme is sulfamidase (heparan-N-sulfatase), the only mammalian heparan N-sulfatase.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "71833e74464d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[5].claims[0]",
+   "claim": "Intravenous recombinant SGSH is not possible for brain disease because the molecule does not cross the blood-brain barrier.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "363afe606d5b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[2]",
+   "claim": "A transferrin-receptor antibody fused to sulfamidase reduced brain heparan sulfate after systemic administration in MPS IIIA mice.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "6fdbc72b3925": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Abstract says subQ PPS 'significantly impacted' brain neuropathology, inflammation and behavior (improvements in hyperactivity/anxiety and learning only for early subQ treatment); 'reduced' neuropathology/inflammation is not explicit.",
+   "suggested_fix": "Specify early subQ treatment and say 'significantly impacted brain neuropathology and inflammation, and improved behaviour'.",
+   "path": "$.repurposing[3].claims[0]",
+   "claim": "Subcutaneous pentosan polysulfate reduced plasma cytokines, brain neuropathology, inflammation and behavioural abnormalities in MPS IIIA mice.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "82cfd4b90dc3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[1]",
+   "claim": "In an MPS IIIB mouse model, trehalose improved clearance of autophagic vacuoles with activation of the TFEB network.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "0cbe1a4fbb0f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[1].claims[0]",
+   "claim": "Trehalose reduced retinal degeneration, neuroinflammation and storage in MPS IIIB mice, with TFEB activation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "51de977f23ac": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[0].claims[0]",
+   "claim": "In the phase IIb randomised trial, a clinical response occurred in only three treated patients and most secondary assessments were similar to untreated controls, so the primary neurocognitive endpoint was not met.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "54380e57ae68": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[2]",
+   "claim": "Diagnostic oligosaccharides (a heparan sulfate disaccharide in MPS IIIA) were elevated in urine, plasma and CSF of all MPS IIIA patients tested.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "84d2395582eb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[0]",
+   "claim": "GM2 and GM3 gangliosides were significantly higher in CSF of all MPS III subjects than controls and correlated with age of onset of first symptoms.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "e0d5541a897b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[2]",
+   "claim": "Enzyme activity did not inform on disease severity in MPS III, and HS disaccharides in different matrices did not correlate with each other.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "f8b9cc89f76e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[0]",
+   "claim": "AAVrh.10-CAG-SGSH (LYS-SAF302) reduced heparan sulfate storage and neuroinflammation in MPS IIIA mice and distributed widely in dog and monkey brains.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "3888782eea69": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[0]",
+   "claim": "MPS IIIA mice and large animals (dogs, cynomolgus monkeys) are used for gene therapy dose and distribution studies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "637b01d59516": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[1]",
+   "claim": "Post-mortem brain from neurological MPS patients showed increased heparan sulfate, GM2/GM3 storage, neuroinflammation and misfolded protein accumulation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "140be467f3ce": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[2].claims[1]",
+   "claim": "A single girl transplanted at 2.5 years showed slow cognitive development without regression compared with six genotype-matched controls, a single-case observation conflicting with the broader negative experience.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "e6b0968f4088": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[3]",
+   "claim": "Approved intravenous enzyme replacement therapies are ineffective for brain disease because they do not effectively cross the blood-brain barrier.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "ff01db9963f6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[4]",
+   "claim": "An Fc-based enzyme transport vehicle binding the transferrin receptor improved brain delivery of IDS in mice, correcting downstream brain pathology.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "4564212a2e03": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "date_or_status",
+    "outdated",
+    "scope"
+   ],
+   "note": "Source (2020 review) only says no disease-modifying therapy had yet been approved; 'Before 2026' framing and 'care limited to supportive management' are not in the source.",
+   "suggested_fix": "Rewrite as 'As of the 2020 review, no disease-modifying therapy had been approved' and drop the supportive-care clause or cite another source.",
+   "path": "$.identity.unmet_need[1]",
+   "claim": "Before 2026, no disease-modifying therapy was approved for MPS III, and care was limited to supportive management of neurological, behavioural and somatic symptoms.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "e31a83b5e9a0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[0]",
+   "claim": "Reviews conclude that early therapy before extensive neuronal loss is important for MPS III.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "1f5254b41734": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[3]",
+   "claim": "In MPS II, the transferrin-receptor-targeted pabinafusp alfa significantly decreased CSF heparan sulfate over 52 weeks in a Phase 2/3 trial, supporting the platform.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "96a7cd770a5e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[1]",
+   "claim": "In MPS IIIA mice, AAV9-SGSH normalised cognitive testing when given at 6 weeks of age only, not at 16 weeks.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "94e7528610a8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[2]",
+   "claim": "Systemic scAAV9.U1a.hSGSH corrected brain biochemistry in MPS IIIA mice at early and later stages of disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "bce9586dbef2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[1].claims[0]",
+   "claim": "High-dose genistein was not associated with clinically meaningful reductions in CSF heparan sulfate and no clinical efficacy was detected in 21 randomised participants.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "4bd761dcf69a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[0].claims[0]",
+   "claim": "High-dose genistein was tested in a randomised placebo-controlled trial and did not support its use in MPS III.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "291e400fc718": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[0].claims[1]",
+   "claim": "The long-term extension found IT rhHNS unable to slow neurocognitive decline and was terminated early as efficacy criteria were not met.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "c4984eaa5544": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[2]",
+   "claim": "Symptomatic treatment is difficult because of the complexity of symptoms and often untypical responses of MPS III patients to drugs.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "b92e81533008": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[1]",
+   "claim": "Optimising multidisciplinary care is crucial for managing the disease, including early diagnosis, optimised symptomatic treatment and support.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "98db2796367a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[1]",
+   "claim": "Heparan sulfate deposition occurs in MPS I, II, III and VII, all of which involve progressive neuropathy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "478613fa9ec1": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[3].claims[0]",
+   "claim": "Pre-existing anti-AAV antibodies are a critical challenge for the translation of AAV gene therapy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "034d6b4879a0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[4]",
+   "claim": "International consensus guidelines for Sanfilippo clinical care distilled 178 guideline statements covering management challenges and monitoring schedules.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "3ef475e0fd8f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[0]",
+   "claim": "As of the 2022 consensus, no standard global clinical care guidelines existed for Sanfilippo syndrome before that document was produced, and care relies on a multidisciplinary team.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "f9d9d0172697": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[0]",
+   "claim": "Clinical management of progressive neurological decline and multisystem involvement requires a multidisciplinary team experienced in neurodegenerative disorders.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "11af256c3666": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "Source says the literature-review findings were 'reviewed by' an international steering committee of clinical experts; 'authored' is not stated.",
+   "suggested_fix": "Say the guidelines were reviewed/developed with an international steering committee of clinical experts.",
+   "path": "$.research_landscape.consortia_funders[0]",
+   "claim": "An international steering committee of clinical experts authored the 2022 Sanfilippo consensus care guidelines.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "055e2e96198b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[0]",
+   "claim": "In MPS IIIA, sulfamidase deficiency leads to accumulation of partially degraded heparan sulfate within lysosomes throughout the body, causing a progressive severe neurological disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "bbd6add4dc33": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[1]",
+   "claim": "A single intracerebroventricular dose of recombinant sulfamidase in MPS IIIA mice reduced total HS and HS-NRE, with seven weekly doses giving a 99.5% reduction in HS-NRE.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "4555f89eb294": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[0]",
+   "claim": "Autophagy-inducing compounds (genistein, resveratrol, trehalose and others) accelerated degradation of accumulated heparan sulfate in fibroblasts of all MPS III subtypes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "409d6755f1e4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[2].claims[0]",
+   "claim": "Resveratrol at 50 mg/kg/day normalised urinary GAG and corrected hyperactivity and anxiety in MPS IIIB mice.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "1b740bdb0284": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[2]",
+   "claim": "Intracerebroventricular tralesinidase alfa in MPS IIIB (22 patients) normalised CSF HS at 300 mg, illustrating the ICV ERT approach for a related subtype.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "727e2443bfcc": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[4].claims[0]",
+   "claim": "Intravenous trehalose 15 g/week for 12 weeks in five MPS IIIA/IIIB patients raised quality-of-life scores and reduced ALT, but serum GAG changes were not statistically significant.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "2d8eeca54bb2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[1].claims[1]",
+   "claim": "An open-label study of intravenous trehalose in five MPS III patients reported improvements in quality-of-life and biomarkers.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "b1fcc4f5a1a8": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement",
+    "population"
+   ],
+   "note": "Source reports lesions investigated in ONE patient of the AAVance trial and the mechanism is only suggested ('Results suggest'); claim presents attribution without hedging and as trial-wide.",
+   "suggested_fix": "Say 'MRI monitoring in the AAVance trial revealed lesions around injection sites; investigation in one patient suggested dysfunction of transduced cells with extracellular spilling of lysosomal enzymes'.",
+   "path": "$.pipeline[1].claims[1]",
+   "claim": "In the AAVance trial, MRI showed focal lesions around injection sites, attributed to dysfunction of transduced cells with extracellular spilling of lysosomal enzymes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "2633837c2e0f": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement",
+    "population"
+   ],
+   "note": "Time course (onset 3 months, progression to 7 months, stabilisation with some regression) is stated, but for the investigated patient; cystic white matter degeneration is a hedged interpretation ('Results suggest ... causes').",
+   "suggested_fix": "Qualify as single-patient observation and hedge the cystic white matter degeneration; mention 'some regression'.",
+   "path": "$.failures[3].claims[0]",
+   "claim": "MRI lesions appeared from 3 months after therapy, progressed until 7 months and then stabilised, with cystic white matter degeneration at the site of highest expression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "a08bb0e0cc1b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[0]",
+   "claim": "Sanfilippo syndrome is a childhood-onset neurodegenerative disease: first symptoms (delayed language, hyperactivity, insomnia) appear from about 2 years of age, followed by loss of acquired skills, with a reported median age of death of 18 years.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "593565e7e10f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[3]",
+   "claim": "Newborn screening for Sanfilippo syndrome would enable pre-symptomatic diagnosis and optimal treatment benefit, but would identify many more patients than currently present with childhood dementia, so prognostic stratification tools are needed.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "a1c12705d13d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[3]",
+   "claim": "No tools or laboratory-based biomarkers currently provide pre-symptomatic prognosis; disease stage is judged from onset age, grey matter volume on MRI and developmental quotient.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "8ab4718cd59c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[4]",
+   "claim": "Neural-derived exosomes from blood are proposed as candidate blood-based biomarkers of Sanfilippo progression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "d6bf056373db": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[2].claims[0]",
+   "claim": "Prognostic tools are needed to decide which screened infants will need treatment in toddlerhood.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "719d03e2eab4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[2]",
+   "claim": "A narrative review reports an estimated incidence of 2 per 100,000 live births in Saudi Arabia, with higher prevalence in consanguineous families.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "dae79f563943": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[2]",
+   "claim": "Sanfilippo syndrome is autosomal recessive, so children of two carrier parents have a 25% chance of being affected.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "cee1996d40c3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[3]",
+   "claim": "Reviews before 2026 stated there was no approved curative medication that could halt or reverse Sanfilippo syndrome.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "867c32147c71": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[6]",
+   "claim": "Among 232 recorded deaths in MPS III, neurological deficits were the predominant cause of death, in contrast with cardiorespiratory causes in MPS I, II and VI.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "31303012d95a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[1]",
+   "claim": "A community consensus supports CSF HS as a biomarker for accelerated approval under FDA 2020 guidance, which had not yet been applied to any MPS candidate at the time.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "63b6e4b09f61": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement",
+    "other"
+   ],
+   "note": "Abstract describes a Reagan-Udall Foundation public workshop (FDA, advocacy, researchers, industry) exploring CSF HS as a biomarker for accelerated approval and FDA's 2020 guidance; it does not say the community 'engaged FDA on HS as a surrogate endpoint', and the cited quote concerns the guidance only.",
+   "suggested_fix": "Say 'a Feb 2024 Reagan-Udall Foundation workshop with FDA, patient groups, researchers and industry explored CSF HS as a biomarker to support accelerated approval in neuronopathic MPS'.",
+   "path": "$.research_landscape.consortia_funders[1]",
+   "claim": "A broad MPS community consensus has engaged FDA on HS as a surrogate endpoint for neuronopathic MPS.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "74d4ffb7b5b7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[2]",
+   "claim": "Microglia activated by Sanfilippo patient GAGs release extracellular vesicles that impair neuronal dendritic arborization in vitro.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "2ce14dbb7822": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[6].claims[0]",
+   "claim": "A decision framework for individual treatment trials in MPS identified adalimumab, abatacept, anakinra and cladribine as promising immunomodulators, with anakinra anticipated as the choice for neuronopathic MPS.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "8ac09ef59208": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[4].claims[0]",
+   "claim": "Immunomodulators are not licensed for MPS, and a risk-benefit framework was proposed to enable individual treatment trials.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "79d20bccfee3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[0]",
+   "claim": "4-Deoxy-N-acetylglucosamine peracetate reduced HS in MPS IIIA patient fibroblasts and mouse brain after oral dosing, suggesting blood-brain barrier passage.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "673675f93363": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[1]",
+   "claim": "Genistein is the most studied substrate reduction compound but did not improve neurodevelopmental outcomes in a clinical trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "89e3506b59c9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[2]",
+   "claim": "An MPS IIIC Drosophila model has been used to test substrate reduction compounds.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "48e8dab62cbc": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[1]",
+   "claim": "Reviews highlight TLR4 signalling, inflammasome activation, the cGAS-STING pathway and TFE-family lysosomal biogenesis regulators as emerging mechanisms of neuroinflammation in Sanfilippo syndrome.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "66bd07fa78bb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[4].claims[0]",
+   "claim": "The contribution of neuroinflammation to lysosomal storage disorders remains underexplored.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "b49d9b73d3b8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[7]",
+   "claim": "In Japanese MPS III patients (3 IIIA, 9 IIIB), regression was more gradual in MPS IIIB than in MPS IIIA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "9ca6a433bb60": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[2]",
+   "claim": "Most Japanese MPS III patients received daily care such as tube feeding and medications to control symptoms such as anticonvulsants.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "444de49a5d38": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[3]",
+   "claim": "Japan Registration System for Metabolic & Inherited Diseases data on 12 MPS III patients.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "bf17d8a34776": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[0]",
+   "claim": "Storage of partially degraded heparan sulfate in the CNS elicits inflammatory reactions involving the NLRP3 inflammasome in microglia and astrocytes, which compromise neuron survival.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "897b210b457e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[0]",
+   "claim": "CSF heparan sulfate reflects brain tissue HS in animal models and can be measured reliably by mass spectrometry, but regulatory acceptance remains challenging.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "67ba086dbfc0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[1].claims[0]",
+   "claim": "Regulatory acceptance of HS as a biomarker remains a challenge, and conventional randomised designs are considered not feasible or unethical.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "8ac7dbd8c76b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[7].claims[0]",
+   "claim": "Transplanted SGSH-expressing neural progenitors fully corrected spatial working memory deficits and reduced HS storage and astrogliosis in MPS IIIA mice.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "3e76ad1849ab": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[5].claims[0]",
+   "claim": "The screen identified at least nine repurposed compounds that mitigated lysosomal dysfunction, HS accumulation and neurodegeneration within two weeks in vitro.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "204b4eddf8b3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[1]",
+   "claim": "Patient-derived iPSC cortical cultures reproduce lysosomal dysfunction, HS accumulation, progressive neurodegeneration and astrocytic reactivity.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "10242846e921": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[1]",
+   "claim": "At 80 months after OTL-201 given at 30 months, SGSH was supra-physiological in leukocytes, plasma and CSF and heparan sulfate normalised in urine, plasma and CSF.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "9047c3c69ae0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[0]",
+   "claim": "Before the 2026 approval, no disease-modifying therapy had been approved for MPS IIIA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "a4a61ab06a3b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[0]",
+   "claim": "MPS IIIA is caused by biallelic pathogenic variants in SGSH, leading to heparan sulfate accumulation and progressive neurodegeneration.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "6e274d80e59f": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement",
+    "other"
+   ],
+   "note": "Approval for pediatric patients with preserved neurodevelopmental function is stated, and long-term follow-up is needed; but 'covers only' and the conclusion that symptomatic/advanced patients have no disease-modifying option are inferences not stated in the abstract.",
+   "suggested_fix": "Rephrase as 'approval is for neurological manifestations in pediatric patients with preserved neurodevelopmental function' and drop or separately source the claim about symptomatic/advanced patients.",
+   "path": "$.identity.unmet_need[4]",
+   "claim": "The 2026 FDA approval covers only pediatric patients with preserved neurodevelopmental function, leaving symptomatic and advanced patients without a disease-modifying option; long-term efficacy and durability still need to be established.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "5d84056cdee3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[0]",
+   "claim": "In September 2026 the US FDA approved rebisufligene etisparvovec-hopf (FAYUVI), an AAV9-mediated SGSH gene-addition therapy, for neurological manifestations in pediatric patients with preserved neurodevelopmental function.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "73c4ad11f115": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[1]",
+   "claim": "Evidence came primarily from the open-label Transpher A study, comparing 17 early-treated patients with 27 external natural history controls.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "5f79fb050ff3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[2]",
+   "claim": "Between 24 and 60 months of age the model-estimated difference in change in Bayley-III cognitive raw score was 23.5 points (95% CI 17.2-29.9) favouring treatment, and CSF heparan sulfate fell by a mean 57.1% at 24 months.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "0e42d58199a7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[3]",
+   "claim": "Among patients on the recommended dose, elevated liver enzymes (85%) and vomiting (67%) were common, and serious adverse events occurred in 18 of 33 patients across all dose levels.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "d1b08a53a3ee": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[4]",
+   "claim": "The label population is restricted and approval is described as the first disease-modifying therapy for MPS IIIA, with a need for postmarketing surveillance.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "8b30b2e12ba9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[0].claims[0]",
+   "claim": "Long-term efficacy, durability and safety of the approved gene therapy remain to be established.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:32Z"
+  },
+  "76717f174e57": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[3]",
+   "claim": "In the Netherlands, 110 MPS IIIA patients were identified by enzymatic studies, forming a large unbiased cohort.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "03bf6e0145a6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[1]",
+   "claim": "Spanish authors advise that physicians consider Sanfilippo syndrome in children with non-specific speech delay, behavioural abnormalities and/or mild dysmorphic features, and stress the need for early diagnosis procedures.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "4cbfe29df476": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[3]",
+   "claim": "Pre-existing anti-AAV antibodies are a translational challenge; increases in anti-AAV8 and anti-AAV9 seroprevalence were observed in 8- to 19-year-old MPS IIIA patients.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "543dcb64bfc6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[3].claims[0]",
+   "claim": "In MPS IIIA mice, subcutaneous pentosan polysulfate significantly impacted brain neuropathology and inflammation and improved behaviour, with behavioural benefit seen for early subcutaneous treatment.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "56bd85767e07": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[1]",
+   "claim": "As of a 2020 review, no disease-modifying therapy had yet been approved for MPS III.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "18176ecdb0d3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[0]",
+   "claim": "The 2022 Sanfilippo consensus care guidelines were reviewed by an international steering committee of clinical experts with extensive experience managing patients with Sanfilippo syndrome.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "37ba53b471de": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[1]",
+   "claim": "MRI monitoring in the AAVance trial revealed lesions around injection sites; investigation in one patient suggested dysfunction of transduced cells with extracellular spilling of lysosomal enzymes.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "3cd5051fc8e0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[3].claims[0]",
+   "claim": "In one investigated AAVance patient, MRI lesions appeared from 3 months after therapy, progressed until 7 months and then stabilised with some regression; results suggest local sulfamidase overexpression may cause cystic white matter degeneration at the site of highest gene expression.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "a1120219c313": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[1]",
+   "claim": "A February 2024 Reagan-Udall Foundation workshop with FDA, patient groups, researchers and industry explored CSF heparan sulfate as a biomarker to support accelerated approval in neuronopathic MPS; FDA issued related final guidance in 2020.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "bc86fc5ebd4a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[4]",
+   "claim": "The 2026 FDA approval is for neurological manifestations in pediatric patients with preserved neurodevelopmental function; ongoing follow-up and postmarketing surveillance are needed to establish long-term efficacy, durability and safety.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  }
+ },
+ "updated_at": "2026-11-30T09:50:28Z"
+}

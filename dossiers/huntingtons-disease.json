@@ -1,0 +1,3786 @@
+{
+  "schema_version": "0.1",
+  "id": "huntingtons-disease",
+  "name": "Huntington's disease",
+  "synonyms": [
+    "Huntington disease",
+    "Huntington's chorea",
+    "HD"
+  ],
+  "category": "rare",
+  "therapeutic_area": "Neurology",
+  "last_updated": "2026-11-30",
+  "contributors": [
+    {
+      "agent": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "date": "2026-11-30"
+    }
+  ],
+  "overview": {
+    "summary": "Huntington's disease (HD) is an autosomal dominant neurodegenerative disorder caused by a CAG repeat expansion in HTT, producing progressive motor, cognitive and psychiatric decline. As of November 2026 no disease-modifying therapy is approved; approved drugs (tetrabenazine, deutetrabenazine, valbenazine) treat chorea only. The pipeline is dominated by huntingtin-lowering approaches (ASOs, AAV-miRNA gene therapy, oral splicing modulators, siRNA) and, more recently, inhibition of somatic CAG expansion through DNA mismatch repair targets such as MSH3. Phase 3 and phase 2/3 programs of oral splicing modulators (votoplam, SKY-0515) and pridopidine are now enrolling, while the tominersen phase 3 and several other trials failed or were stopped.",
+    "status_line": "As of 2026-11-30: no approved disease-modifying therapy; 43 active interventional trials on ClinicalTrials.gov; most advanced avenues are oral HTT-splicing modulators (votoplam phase 3, SKY-0515 phase 2/3), pridopidine (phase 3) and AMT-130 gene therapy (phase 1/2 data discussed for accelerated approval).",
+    "claims": [
+      {
+        "text": "No disease-modifying intervention was available for people with Huntington's disease as of the 2022 Lancet Neurology review.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35716694",
+            "quote": "no disease-modifying interventions are available for patients with this disease"
+          }
+        ]
+      },
+      {
+        "text": "The only interventions with an approved indication target chorea (as of 2024).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38861215",
+            "quote": "the only intervention(s) with approved indication target the treatment of chorea"
+          }
+        ]
+      },
+      {
+        "text": "Huntingtin-lowering strategies have not yet shown meaningful clinical benefit despite multiple clinical trials (as of 2026).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42585290",
+            "quote": "Despite multiple clinical trials, huntingtin (HTT)-lowering strategies have yet to show meaningful clinical benefit."
+          }
+        ]
+      },
+      {
+        "text": "In 2026 the HD trials literature reported the launch of two phase 3 efficacy trials, INVEST-HD (votoplam) and PRECISE-HD (pridopidine).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42895253",
+            "quote": "the launch of two phase III efficacy trials: INVEST-HD, evaluating votoplam (Novartis Pharmaceuticals), and PRECISE-HD, evaluating pridopidine (Prilenia)"
+          }
+        ]
+      }
+    ]
+  },
+  "identity": {
+    "codes": {
+      "orpha": "399",
+      "omim": [
+        "143100"
+      ],
+      "icd11": "8A01.10",
+      "mondo": "MONDO:0007739"
+    },
+    "epidemiology": [
+      {
+        "text": "A 2022 meta-analysis of 33 studies published 2010-2022 estimated pooled HD prevalence at 4.88 per 100,000 (95% CI 3.38-7.06).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36161673",
+            "quote": "Pooled prevalence was 4.88 per 100,000 (95% CI, 3.38-7.06)."
+          }
+        ]
+      },
+      {
+        "text": "Pooled HD incidence was estimated at 0.48 cases per 100,000 person-years.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36161673",
+            "quote": "Pooled incidence was 0.48 cases per 100,000 person-years (95% CI, 0.33-0.63)."
+          }
+        ]
+      },
+      {
+        "text": "Incidence is significantly higher in Europe and North America than in Asia.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36161673",
+            "quote": "Subgroup analysis by continent demonstrated a significantly higher incidence of HD in Europe and North America than in Asia."
+          }
+        ]
+      },
+      {
+        "text": "The apparent rise in prevalence may reflect broader molecular testing, earlier diagnosis, longer life expectancy and de novo mutations.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36161673",
+            "quote": "could relate to the enhanced availability of molecular testing, earlier diagnosis, increased life expectancy, and de novo mutations"
+          }
+        ]
+      },
+      {
+        "text": "Prevalence is higher than previously thought, geographically variable and increasing (2015 Primer).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "27188817",
+            "quote": "prevalence is higher than previously thought, geographically variable and increasing"
+          }
+        ]
+      },
+      {
+        "text": "HD is the most frequent autosomal dominant neurodegenerative disorder.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35716694",
+            "quote": "Huntington's disease is the most frequent autosomal dominant neurodegenerative disorder"
+          }
+        ]
+      }
+    ],
+    "genetics": [
+      {
+        "text": "HD is caused by abnormal expansion of CAG repeats in the huntingtin gene (HTT), producing mutant huntingtin (mHTT) with a polyglutamine stretch.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38612657",
+            "quote": "HD) arises from the abnormal expansion of CAG repeats in the huntingtin gene (HTT), resulting in the production of the mutant huntingtin protein (mHTT) with a polyglutamine stretch in its N-terminus"
+          }
+        ]
+      },
+      {
+        "text": "HD is inherited in an autosomal dominant manner through a CAG repeat expansion in exon 1 of HTT.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38861215",
+            "quote": "is an autosomal-dominant disorder caused by a pathological expansion of a trinucleotide repeat (CAG) on exon 1 of the huntingtin (HTT) gene"
+          }
+        ]
+      },
+      {
+        "text": "Alleles with more than 35 CAG repeats are pathogenic.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41238315",
+            "quote": "CAG repeat expansions (>35) in the huntingtin gene"
+          }
+        ]
+      },
+      {
+        "text": "CAG length accounts for over half of the variance in age at onset; the rest is influenced by other genetic factors, mostly DNA maintenance genes.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36064847",
+            "quote": "The length of the CAG tract accounts for over half the variance in age at onset of disease, and is influenced by other genetic factors, mostly implicating the DNA maintenance machinery."
+          }
+        ]
+      },
+      {
+        "text": "Glutamine-encoding CAA interruptions show that a property of the uninterrupted CAG repeat sequence, rather than polyglutamine length, dictates the pace of disease.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31398342",
+            "quote": "Variable, glutamine-encoding, CAA interruptions indicate that a property of the uninterrupted HTT CAG repeat sequence, distinct from the length of huntingtin's polyglutamine segment, dictates the rate at which Huntington's disease (HD) develops."
+          }
+        ]
+      },
+      {
+        "text": "Loss of a CAA interruption is associated with early onset, notably in carriers of reduced-penetrance alleles (CAG 36-39).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "33098802",
+            "quote": "A variant that results in the loss of CAA interruption is associated with early onset"
+          }
+        ]
+      },
+      {
+        "text": "Early GWAS identified a chromosome 15 locus that shifts onset by 6.1 years earlier or 1.4 years later, with MLH1 association implicating DNA repair.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "26232222",
+            "quote": "A chromosome 15 locus displays two independent effects that accelerate or delay onset by 6.1 years and 1.4 years, respectively"
+          }
+        ]
+      },
+      {
+        "text": "Genetic modifiers of somatic expansion include the DNA repair genes MSH3, PMS2 and FAN1.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40490511",
+            "quote": "In addition to shared (DNA repair genes MSH3, PMS2 and FAN1) and distinct trans-modifiers"
+          }
+        ]
+      },
+      {
+        "text": "A TCERG1 hexamer repeat modifies age at motor onset, each added hexamer lowering onset by about one year.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36064847",
+            "quote": "each added repeat hexamer reducing age at onset by one year"
+          }
+        ]
+      },
+      {
+        "text": "Juvenile-onset HD usually involves repeats above 55, by anticipation, usually through paternal transmission.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38669553",
+            "quote": "Repeat length in JHD is usually > 55 and caused by anticipation, usually via paternal transmission."
+          }
+        ]
+      }
+    ],
+    "clinical_course": [
+      {
+        "text": "HD is characterised by neuropsychiatric symptoms, a movement disorder (most commonly choreiform) and progressive cognitive impairment.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34413240",
+            "quote": "inherited neurodegenerative disease characterised by neuropsychiatric symptoms, a movement disorder (most commonly choreiform) and progressive cognitive impairment"
+          }
+        ]
+      },
+      {
+        "text": "Functional decline progresses over approximately 20 years.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40770775",
+            "quote": "leading to progressive functional decline over approximately 20 years"
+          }
+        ]
+      },
+      {
+        "text": "Symptoms result mainly from loss of medium spiny neurons in the striatum.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41233526",
+            "quote": "primarily resulting from loss of medium spiny neurons in the striatum"
+          }
+        ]
+      },
+      {
+        "text": "Premanifest carriers about 23 years before predicted motor diagnosis show elevated CSF neurofilament light and caudate and putamen atrophy without clinical decline.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39825149",
+            "quote": "cerebrospinal fluid (CSF) markers showed very early signs of neurodegeneration in HDGE with elevated neurofilament light (NfL) protein"
+          },
+          {
+            "type": "pmid",
+            "id": "39825149",
+            "quote": "accompanied by brain atrophy, predominantly in the caudate"
+          }
+        ]
+      },
+      {
+        "text": "Juvenile HD progresses faster and has a shorter duration than adult-onset HD.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38669553",
+            "quote": "Disease progression of JHD is faster compared to AOHD and the disease duration is shorter"
+          }
+        ]
+      },
+      {
+        "text": "Juvenile HD has specific features including epilepsy, ataxia, spasticity and pain, and can be mistaken for autism spectrum disorder or ADHD.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38669553",
+            "quote": "JHD specific features are epilepsy, ataxia, spasticity, pain, itching, and possibly liver steatosis"
+          },
+          {
+            "type": "pmid",
+            "id": "38669553",
+            "quote": "may be confused with autism spectrum disorder or attention deficit hyperactivity disorder"
+          }
+        ]
+      },
+      {
+        "text": "The HD Integrated Staging System defines Stage 0 (mutation without detectable change), Stage 1 (pathophysiology markers), Stage 2 (clinical phenotype) and Stage 3 (functional decline).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35716693",
+            "quote": "The HD-ISS characterises individuals for research purposes from birth, starting at Stage 0"
+          }
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "text": "Diagnosis is usually confirmed by identifying an increased CAG repeat length in HTT in a patient with clinical features.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34413240",
+            "quote": "The diagnosis is usually confirmed through identification of an increased CAG repeat length in the huntingtin gene in a patient with clinical features of the condition."
+          }
+        ]
+      },
+      {
+        "text": "HD mimics, including rare genetic causes, must be considered after a negative HD genetic test.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34413240",
+            "quote": "A growing number of conditions can mimic HD, including rare genetic causes, which must be considered in the event of a negative HD genetic test."
+          }
+        ]
+      },
+      {
+        "text": "C9orf72 and IgLON5 disorders are recognised HD mimics.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36222771",
+            "quote": "HD mimics (eg, C9orf72 and IgLON5)"
+          }
+        ]
+      },
+      {
+        "text": "Specialist multidisciplinary clinics are the recommended setting for management and genetic testing.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34413240",
+            "quote": "Patients are best managed in specialist multidisciplinary clinics, including when considering genetic testing."
+          }
+        ]
+      },
+      {
+        "text": "The definition of HD has shifted toward pathological rather than clinical markers because of genetic testing and imaging biomarkers.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40748130",
+            "quote": "has shifted toward pathologic instead of clinical markers"
+          }
+        ]
+      },
+      {
+        "text": "Presymptomatic testing is a personal choice, since no therapeutic prevention exists, and fewer than 20% of at-risk individuals choose it.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41238315",
+            "quote": "no therapeutic prevention currently exists for Huntington disease, making testing a personal choice rather than a medical recommendation"
+          },
+          {
+            "type": "pmid",
+            "id": "41238315",
+            "quote": "less than 20% of at-risk individuals choose to be tested"
+          }
+        ]
+      }
+    ],
+    "unmet_need": [
+      {
+        "text": "Current treatments are symptomatic, directed at chorea and neurobehavioural problems, with limited supporting trial evidence.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34413240",
+            "quote": "Current treatments are symptomatic, and largely directed at the chorea and neurobehavioural problems, although supporting trial evidence for these is often limited."
+          }
+        ]
+      },
+      {
+        "text": "No treatment slows progression: no disease-modifying therapy exists.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38861215",
+            "quote": "Currently, there are no disease-modifying therapies (DMTs) for HD"
+          }
+        ]
+      },
+      {
+        "text": "Antidopaminergic medications widely used for HD symptoms were associated with faster decline in a post hoc analysis of the PROOF-HD placebo arm, although residual confounding cannot be excluded.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42912861",
+            "quote": "On-ADM participants demonstrated faster clinical decline across multiple outcome measures."
+          },
+          {
+            "type": "pmid",
+            "id": "42912861",
+            "quote": "Residual confounding by disease severity cannot be fully excluded"
+          }
+        ]
+      },
+      {
+        "text": "There is no pharmacological or multidisciplinary guideline for treating juvenile HD.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38669553",
+            "quote": "There are no pharmacological and multidisciplinary guidelines for JHD treatment."
+          }
+        ]
+      },
+      {
+        "text": "Predictive testing leaves carriers in a prolonged waiting state, so psychological support is essential.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41238315",
+            "quote": "Psychological support is essential, as an unfavorable result puts individuals in a prolonged liminal state, waiting for disease onset."
+          }
+        ]
+      }
+    ]
+  },
+  "mechanisms": [
+    {
+      "name": "Mutant huntingtin toxicity (full-length and fragments)",
+      "evidence": "established",
+      "description": "The expanded CAG repeat produces mutant huntingtin with a polyglutamine tract that is prone to misfolding, proteolytic fragmentation and aggregation. Both full-length and N-terminal fragment species are toxic. This gain of toxic function underlies most HTT-lowering strategies.",
+      "claims": [
+        {
+          "text": "Toxicity arises from full-length expanded huntingtin and N-terminal fragments that are prone to misfolding.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35716694",
+              "quote": "toxicity that arises from full-length expanded huntingtin and N-terminal fragments of huntingtin, which are both prone to misfolding due to proteolysis"
+            }
+          ]
+        },
+        {
+          "text": "mHTT forms aggregates that accumulate in neuronal nuclei and processes and disrupt multiple cellular functions.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38612657",
+              "quote": "mHTT forms aggregates and accumulates abnormally in neuronal nuclei and processes, leading to disruptions in multiple cellular functions"
+            }
+          ]
+        },
+        {
+          "text": "Post-translational modifications affect toxicity, location and aggregation of mHTT.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41349897",
+              "quote": "Phosphorylation, SUMOylation, O-GlcNAcylation, and ubiquitination are some of the post-translational modifications (PTMs) that affect the toxicity, location, and aggregation of this altered protein."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Somatic CAG repeat expansion and DNA mismatch repair",
+      "evidence": "strong",
+      "description": "The CAG repeat keeps expanding in non-dividing neurons, especially striatal medium spiny neurons, through a mismatch repair process involving MSH3 and other genes. Human GWAS and mouse genetics link the expansion rate to age at onset and progression. This is the basis for DNA-level interventions.",
+      "claims": [
+        {
+          "text": "GWAS-identified DNA repair modifiers point to somatic CAG expansion in affected tissues as a key pathological mechanism.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41233526",
+              "quote": "These findings point to somatic CAG repeat expansions in affected tissues as a key pathological mechanism."
+            }
+          ]
+        },
+        {
+          "text": "CAG expansions arise in striatal medium spiny neurons and cholinergic interneurons and are associated with higher MSH2 and MSH3 levels.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38291334",
+              "quote": "CAG expansions arise at mHTT in striatal medium spiny neurons (MSNs), cholinergic interneurons and cerebellar Purkinje neurons"
+            },
+            {
+              "type": "pmid",
+              "id": "38291334",
+              "quote": "CAG expansions in MSNs are associated with higher levels of MSH2 and MSH3"
+            }
+          ]
+        },
+        {
+          "text": "In Q140 mice, Msh3 or Pms1 deficiency prevents mHtt aggregation by keeping somatic CAG length in medium spiny neurons below 150.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39938516",
+              "quote": "Msh3 or Pms1 deficiency prevents mHtt aggregation by keeping somatic MSN CAG length below 150."
+            }
+          ]
+        },
+        {
+          "text": "Blood somatic expansion ratio predicts subsequent caudate and putamen atrophy in HD gene carriers.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39825149",
+              "quote": "Longitudinal increase in somatic CAG repeat expansion ratio (SER) in blood was a significant predictor of subsequent caudate"
+            }
+          ]
+        },
+        {
+          "text": "CAG expansions appear necessary but may not be sufficient for cell death.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38291334",
+              "quote": "Our data support a model in which CAG expansions are necessary but may not be sufficient for cell death"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Aberrant HTT intron-1 splicing and exon 1 fragment (HTT1a)",
+      "evidence": "strong",
+      "description": "Aberrant splicing of expanded HTT generates a short exon 1 transcript (HTT1a) whose protein product aggregates readily. It may add pathology beyond full-length mHTT, which motivates exon 1-targeting therapies.",
+      "claims": [
+        {
+          "text": "The exon 1 HTT protein translated from the aberrantly spliced HTT1a transcript is prone to aggregate and may contribute to pathology.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39155061",
+              "quote": "the expanded exon 1 HTT (HTTexon1) protein that is translated from the HTT1a transcript generated by aberrant splicing is prone to aggregate and might contribute to HD pathology"
+            }
+          ]
+        },
+        {
+          "text": "Aberrant intron-1 splicing is one of the three recognised sources of toxicity.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35716694",
+              "quote": "aberrant intron-1 splicing of the HTT gene"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Transcriptional, mitochondrial, proteostasis and transport dysfunction",
+      "evidence": "established",
+      "description": "mHTT disrupts transcription, mitochondrial function, autophagy and nucleocytoplasmic transport. Oxidative stress markers are raised in experimental models. These downstream pathways are targets for small molecules and neuroprotective strategies but have not yet yielded an effective drug.",
+      "claims": [
+        {
+          "text": "mHTT disrupts transcription and interferes with immune and mitochondrial function.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32796930",
+              "quote": "Mutant HTT (mHTT) disrupts transcription, interferes with immune and mitochondrial function, and is aberrantly modified post-translationally."
+            }
+          ]
+        },
+        {
+          "text": "In animal models nucleocytoplasmic transport is disrupted and restoring it is neuroprotective.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32796930",
+              "quote": "In animal models of HD, nucleocytoplasmic transport is disrupted and its restoration is neuroprotective."
+            }
+          ]
+        },
+        {
+          "text": "Neuronal survival depends on autophagy, vesicle trafficking, transcriptional control and mitochondrial function, all disrupted by mHTT.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41349897",
+              "quote": "The survival of neurons depends on autophagy, vesicle trafficking, transcriptional control, and mitochondrial function, all of which are disrupted by HTT."
+            }
+          ]
+        },
+        {
+          "text": "Most experimental studies show increased oxidative stress markers, decreased antioxidants, or both.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40305278",
+              "quote": "Most studies addressing this issue in experimental models of HD have shown an increase in markers or oxidative stress, a decrease in antioxidant substances, or both."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Neuroinflammation and immune dysregulation",
+      "evidence": "emerging",
+      "description": "Evidence suggests the immune system, and possibly the microbiome, is altered in HD and contributes to progression. Immune-targeted trials have been limited and early ones have not met primary endpoints.",
+      "claims": [
+        {
+          "text": "Accumulating evidence suggests the immune system plays an integral role in HD pathology and progression.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38758356",
+              "quote": "there is now accumulating evidence that the immune system may play an integral role in disease pathology and progression"
+            }
+          ]
+        },
+        {
+          "text": "Trials targeting immune aspects of HD have been limited in number.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38758356",
+              "quote": "To date, the number of trials targeting immune aspects of HD has been limited."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Prion-like seeding and spreading of mHTT aggregates",
+      "evidence": "emerging",
+      "description": "Self-propagating mHTT species may spread and drive progression. Seeding activity can be measured in CSF and tracks disease state, which also makes it a candidate biomarker.",
+      "claims": [
+        {
+          "text": "Self-propagating amyloidogenic mHTT aggregates may drive HD progression.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "30193095",
+              "quote": "Self-propagating, amyloidogenic mutant huntingtin (mHTT) aggregates may drive progression of Huntington's disease (HD)."
+            }
+          ]
+        },
+        {
+          "text": "Seeding-competent mHTT in patient CSF is elevated at disease onset and with neuropathological grade.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "33219289",
+              "quote": "seeding-competent mHTT species in HD CSF are significantly elevated upon disease onset and with the progression of neuropathological grades"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Impaired glymphatic clearance",
+      "evidence": "hypothetical",
+      "description": "In mouse models, CSF clearance is reduced before symptoms and aquaporin-4 is reduced in mouse and human HD brain. Whether this contributes causally to human disease is unknown.",
+      "claims": [
+        {
+          "text": "HD mice show diminished CSF clearance efficiency before phenotypic onset, worsening with progression.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39226105",
+              "quote": "We found significantly diminished CSF clearance efficiency in HD mice before phenotypic onset."
+            }
+          ]
+        },
+        {
+          "text": "Aquaporin-4 is reduced in both HD mouse brain and human HD brain.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39226105",
+              "quote": "was significantly diminished in both HD mouse brain and human HD brain"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "current_treatments": [
+    {
+      "name": "Tetrabenazine",
+      "category": "symptomatic",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "approved",
+          "year": 2008
+        }
+      ],
+      "summary": "First VMAT2 inhibitor approved for chorea associated with HD. Reduces chorea but does not alter disease course; depression and suicidality are boxed-warning risks.",
+      "claims": [
+        {
+          "text": "In a 12-week randomised trial of 84 patients, tetrabenazine reduced UHDRS chorea by 5.0 units versus 1.5 with placebo.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "16476934",
+              "quote": "TBZ treatment resulted in a reduction of 5.0 units in chorea severity compared with a reduction of 1.5 units on placebo treatment"
+            }
+          ]
+        },
+        {
+          "text": "Serious adverse events in tetrabenazine-treated patients included drowning suicide and suicidal ideation.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "16476934",
+              "quote": "five serious adverse events (SAEs) in four subjects (drowning suicide, complicated fall, restlessness/suicidal ideation, and breast cancer)"
+            }
+          ]
+        },
+        {
+          "text": "Tetrabenazine and deutetrabenazine are FDA-approved to treat chorea associated with HD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34905160",
+              "quote": "Tetrabenazine and deutetrabenazine are FDA-approved to treat chorea associated with HD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Deutetrabenazine",
+      "category": "symptomatic",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "approved",
+          "year": 2017
+        }
+      ],
+      "summary": "Deuterated VMAT2 inhibitor with longer active-metabolite half-lives and more stable exposure than tetrabenazine, approved for HD chorea in several countries.",
+      "claims": [
+        {
+          "text": "Deutetrabenazine is approved in the USA, China, Australia, Israel, Brazil and South Korea for HD chorea.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36242718",
+              "quote": "Deutetrabenazine is approved in the USA, China, Australia, Israel, Brazil, and South Korea for the treatment of chorea associated with Huntington disease."
+            }
+          ]
+        },
+        {
+          "text": "The First-HD randomised trial enrolled 90 ambulatory adults at 34 Huntington Study Group sites.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "27380342",
+              "quote": "randomized to receive deutetrabenazine (n = 45) or placebo (n = 45) in a double-blind fashion at 34 Huntington Study Group sites"
+            }
+          ]
+        },
+        {
+          "text": "In the open-label extension, 84% of patients completed at least one year of deutetrabenazine treatment.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36242718",
+              "quote": "100 (84%) completed"
+            }
+          ]
+        },
+        {
+          "text": "Deuteration attenuates CYP2D6 metabolism and increases active metabolite half-lives.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "27380342",
+              "quote": "attenuates CYP2D6 metabolism and increases active metabolite half-lives"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Valbenazine",
+      "category": "symptomatic",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "approved",
+          "year": 2023
+        }
+      ],
+      "summary": "Selective VMAT2 inhibitor, the third approved for HD chorea. KINECT-HD showed significant chorea reduction over 12 weeks.",
+      "claims": [
+        {
+          "text": "In the phase 3 KINECT-HD trial, valbenazine reduced Total Maximal Chorea versus placebo (least-squares mean difference -3.2).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37210099",
+              "quote": "least-squares mean difference -3·2, 95% CI -4·4 to -2·0; p<0·0001"
+            }
+          ]
+        },
+        {
+          "text": "Somnolence was the most common adverse event in KINECT-HD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37210099",
+              "quote": "The most commonly reported treatment-emergent adverse event was somnolence"
+            }
+          ]
+        },
+        {
+          "text": "Valbenazine became the third VMAT2 inhibitor available for HD chorea.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40748130",
+              "quote": "A third vesicular monoamine transporter 2 inhibitor, valbenazine, is available for the management of chorea in HD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VMAT2 inhibitors as a class (evidence synthesis)",
+      "category": "symptomatic",
+      "approvals": [],
+      "summary": "Meta-analytic evidence supports chorea benefit of the class. Class-level concerns include sedation, depression and a possible association of antidopaminergic drugs with faster trial-measured decline.",
+      "claims": [
+        {
+          "text": "A 2025 meta-analysis of seven randomised trials found VMAT2 inhibitors improved UHDRS TMS (MD -3.80) and TMC (MD -3.05) versus placebo.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41003150",
+              "quote": "VMAT 2 inhibitors significantly improved motor outcomes versus placebo (UHDRS TMS: MD -3.80, 95% CI -5.76 to -1.83; TMC: MD -3.05, 95% CI -3.84 to -2.26; both I2 = 0%)"
+            }
+          ]
+        },
+        {
+          "text": "VMAT2 inhibitors are therapeutically effective in hyperkinetic disorders including HD, and CYP enzyme variation influences their metabolism.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40783291",
+              "quote": "show therapeutic efficacy in managing hyperkinetic movement disorders, including Huntington's disease, tardive dyskinesia, and Tourette's syndrome"
+            },
+            {
+              "type": "pmid",
+              "id": "40783291",
+              "quote": "Genetic variations, particularly in the cytochrome P450 enzyme family, influence VMAT2 inhibitor metabolism"
+            }
+          ]
+        },
+        {
+          "text": "In the PROOF-HD placebo arm, VMAT2-inhibitor-only use was associated with greater decline in cUHDRS and TFC than no antidopaminergic use.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42912861",
+              "quote": "Antipsychotic-only, VMAT2 inhibitor-only, and higher-dose ADMs were each associated with greater clinical decline in cUHDRS and TFC as compared with off-ADMs."
+            }
+          ]
+        },
+        {
+          "text": "Real-world adherence to tetrabenazine and deutetrabenazine has been analysed retrospectively in insurance claims data from the Symphony Health Solutions Integrated Dataverse (05/2017-05/2019).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34905160",
+              "quote": "Insurance claims data from the Symphony Health Solutions Integrated Dataverse (05/2017-05/2019) were retrospectively analyzed for patients diagnosed with HD (ICD-10-CM code G10)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Antipsychotics and other psychotropics (off-label symptomatic care)",
+      "category": "symptomatic",
+      "approvals": [],
+      "summary": "Antipsychotics, antidepressants and other psychotropics are used for psychiatric and motor symptoms without HD-specific approval; the supporting trial evidence is limited.",
+      "claims": [
+        {
+          "text": "Antidopaminergic medications, including antipsychotics, are widely used to manage motor and psychiatric symptoms in HD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42912861",
+              "quote": "Antidopaminergic medications (ADMs), including vesicular monoamine transporter-2 (VMAT2) inhibitors and antipsychotics, are widely used to manage motor and psychiatric symptoms in Huntington disease (HD)."
+            }
+          ]
+        },
+        {
+          "text": "Treatment targets chorea and neurobehavioural problems, but the supporting trial evidence is often limited.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34413240",
+              "quote": "Current treatments are symptomatic, and largely directed at the chorea and neurobehavioural problems, although supporting trial evidence for these is often limited."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Multidisciplinary specialist care and genetic counselling",
+      "category": "supportive",
+      "approvals": [],
+      "summary": "Care in specialist multidisciplinary clinics with genetic counselling and psychological support is the standard supportive framework.",
+      "claims": [
+        {
+          "text": "Specialist multidisciplinary clinics are the best setting for management, including before genetic testing.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34413240",
+              "quote": "Patients are best managed in specialist multidisciplinary clinics, including when considering genetic testing."
+            }
+          ]
+        },
+        {
+          "text": "Presymptomatic testing requires an interdisciplinary approach with genetic counselling and psychological support.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41238315",
+              "quote": "Its implementation requires an interdisciplinary approach, including genetic counseling and psychological support, to ensure comprehensive care."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "clinical_trials": {
+    "query": "Huntington Disease",
+    "total_active_interventional": 43,
+    "by_phase": {
+      "Phase 1/Phase 2": 7,
+      "Phase 2": 4,
+      "Phase 3": 3,
+      "N/A": 20,
+      "Phase 2/Phase 3": 4,
+      "Phase 1": 4,
+      "Early phase 1": 1
+    },
+    "source": "ClinicalTrials.gov API v2",
+    "trials": [
+      {
+        "registry_id": "NCT07326709",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study to Investigate the Efficacy, Safety and Tolerability of Votoplam in Participants With Huntington's Disease",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Votoplam (blinded)",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Novartis Pharmaceuticals",
+        "countries": [
+          "Argentina",
+          "Australia",
+          "Belgium",
+          "Bulgaria",
+          "Canada",
+          "China",
+          "Colombia",
+          "Czechia",
+          "Denmark",
+          "France",
+          "Germany",
+          "Hungary",
+          "Israel",
+          "Italy",
+          "Japan",
+          "Netherlands",
+          "Poland",
+          "Portugal",
+          "Romania",
+          "Saudi Arabia",
+          "Slovakia",
+          "South Korea",
+          "Spain",
+          "Switzerland",
+          "Taiwan",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 770,
+        "primary_endpoint": "Change from Baseline in cUHDRS score",
+        "start_date": "2026-03-24",
+        "primary_completion": "2030-04-02",
+        "url": "https://clinicaltrials.gov/study/NCT07326709"
+      },
+      {
+        "registry_id": "NCT07537075",
+        "registry": "ClinicalTrials.gov",
+        "title": "An Extension of SKY-0515 in Participants With Huntington's Disease",
+        "phase": "Phase 2/Phase 3",
+        "status": "ENROLLING_BY_INVITATION",
+        "interventions": [
+          {
+            "name": "SKY-0515",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Skyhawk Therapeutics, Inc.",
+        "countries": [
+          "Australia",
+          "New Zealand"
+        ],
+        "enrollment": 500,
+        "primary_endpoint": "Long-term safety and tolerability of SKY-0515",
+        "start_date": "2026-04-10",
+        "primary_completion": "2029-12",
+        "url": "https://clinicaltrials.gov/study/NCT07537075"
+      },
+      {
+        "registry_id": "NCT07609108",
+        "registry": "ClinicalTrials.gov",
+        "title": "Pridopidine Phase 3 Study in Huntington's Disease",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Pridopidine",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Prilenia",
+        "countries": [
+          "Belgium",
+          "Canada",
+          "Czechia",
+          "France",
+          "Germany",
+          "Italy",
+          "Netherlands",
+          "Poland",
+          "Portugal",
+          "Spain",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 400,
+        "primary_endpoint": "Change in Composite Unified Huntington's Disease Rating Scale (cUHDRS)",
+        "start_date": "2026-07-01",
+        "primary_completion": "2028-06",
+        "url": "https://clinicaltrials.gov/study/NCT07609108"
+      },
+      {
+        "registry_id": "NCT07378644",
+        "registry": "ClinicalTrials.gov",
+        "title": "Study to Evaluate the Pharmacodynamics, Safety and Efficacy of SKY-0515 in Participants With Huntington's Disease",
+        "phase": "Phase 2/Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "SKY-0515",
+            "type": "DRUG"
+          },
+          {
+            "name": "SKY-0515 Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Skyhawk Therapeutics, Inc.",
+        "countries": [
+          "Argentina",
+          "Brazil",
+          "Canada",
+          "Chile",
+          "Colombia",
+          "Georgia",
+          "Germany",
+          "Spain",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 400,
+        "primary_endpoint": "Change From Baseline in the Z-score from the Composite Unified Huntington's Disease Rating Scale (cUHDRS)",
+        "start_date": "2026-01-06",
+        "primary_completion": "2028-12",
+        "url": "https://clinicaltrials.gov/study/NCT07378644"
+      },
+      {
+        "registry_id": "NCT06873334",
+        "registry": "ClinicalTrials.gov",
+        "title": "Study of SKY-0515 for Safety, Efficacy, and Pharmacodynamics in Participants With Huntington's Disease",
+        "phase": "Phase 2/Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "SKY-0515",
+            "type": "DRUG"
+          },
+          {
+            "name": "SKY-0515 Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Skyhawk Therapeutics, Inc.",
+        "countries": [
+          "Australia",
+          "New Zealand"
+        ],
+        "enrollment": 120,
+        "primary_endpoint": "Changes in blood mHTT protein levels",
+        "start_date": "2025-05-27",
+        "primary_completion": "2027-05",
+        "url": "https://clinicaltrials.gov/study/NCT06873334"
+      },
+      {
+        "registry_id": "NCT04713982",
+        "registry": "ClinicalTrials.gov",
+        "title": "Impact of Deutetrabenazine on Functional Speech and Gait Dynamics in Huntington Disease",
+        "phase": "Phase 2/Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Deutetrabenazine",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Vanderbilt University Medical Center",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 30,
+        "primary_endpoint": "Sentence Intelligibility Test (SIT)",
+        "start_date": "2021-11-19",
+        "primary_completion": "2027-06-30",
+        "url": "https://clinicaltrials.gov/study/NCT04713982"
+      },
+      {
+        "registry_id": "NCT06312189",
+        "registry": "ClinicalTrials.gov",
+        "title": "Long-term Study to Evaluate Safety and Tolerability of Valbenazine in Participants With Chorea Associated With Huntington Disease in Canada",
+        "phase": "Phase 3",
+        "status": "ENROLLING_BY_INVITATION",
+        "interventions": [
+          {
+            "name": "Valbenazine",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Neurocrine Biosciences",
+        "countries": [
+          "Canada"
+        ],
+        "enrollment": 7,
+        "primary_endpoint": "Number of Participants with Treatment-Emergent Adverse Events (TEAEs)",
+        "start_date": "2024-04-24",
+        "primary_completion": "2028-04",
+        "url": "https://clinicaltrials.gov/study/NCT06312189"
+      },
+      {
+        "registry_id": "NCT05509153",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Randomised Controlled Trial, Of N-Acetyl Cysteine (NAC), for Premanifest Huntingtin Gene Expansion Carriers",
+        "phase": "Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "NAC",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Western Sydney Local Health District",
+        "countries": [
+          "Australia"
+        ],
+        "enrollment": 160,
+        "primary_endpoint": "Caudate Atrophy Rate on volumetric MRI",
+        "start_date": "2024-06-01",
+        "primary_completion": "2026-11-01",
+        "url": "https://clinicaltrials.gov/study/NCT05509153"
+      },
+      {
+        "registry_id": "NCT06254482",
+        "registry": "ClinicalTrials.gov",
+        "title": "An Extension Study to Evaluate the Long-Term Safety and Efficacy of Votoplam in Participants With Huntington's Disease (HD)",
+        "phase": "Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Votoplam",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Novartis Pharmaceuticals",
+        "countries": [
+          "Australia",
+          "Austria",
+          "Canada",
+          "France",
+          "Germany",
+          "Italy",
+          "Netherlands",
+          "New Zealand",
+          "Spain",
+          "United Kingdom"
+        ],
+        "enrollment": 144,
+        "primary_endpoint": "Number of Participants With Treatment-emergent Adverse Events (TEAEs)",
+        "start_date": "2023-08-25",
+        "primary_completion": "2029-07-16",
+        "url": "https://clinicaltrials.gov/study/NCT06254482"
+      },
+      {
+        "registry_id": "NCT06853743",
+        "registry": "ClinicalTrials.gov",
+        "title": "The NAD-HD Study: A Study to Investigate Efficacy and Safety of Nicotinamide Riboside Compared With Placebo in Huntington's Disease",
+        "phase": "Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Nicotinamide Riboside (NR)",
+            "type": "DIETARY_SUPPLEMENT"
+          },
+          {
+            "name": "Placebo",
+            "type": "DIETARY_SUPPLEMENT"
+          }
+        ],
+        "sponsor": "Oslo University Hospital",
+        "countries": [
+          "Norway"
+        ],
+        "enrollment": 120,
+        "primary_endpoint": "Change from Baseline in the composite Unified Huntington's Disease Rating Scale at 730 days",
+        "start_date": "2025-03-18",
+        "primary_completion": "2029-03",
+        "url": "https://clinicaltrials.gov/study/NCT06853743"
+      },
+      {
+        "registry_id": "NCT05822908",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Safety and Pharmacokinetics Trial of VO659 in SCA1, SCA3 and HD",
+        "phase": "Phase 1/Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "VO659",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Vico Therapeutics B. V.",
+        "countries": [
+          "Denmark",
+          "France",
+          "Germany",
+          "Israel",
+          "Netherlands",
+          "United Kingdom"
+        ],
+        "enrollment": 68,
+        "primary_endpoint": "Incidence & dose relationships of treatment-related AEs, SAEs, AEs of special interest (AESI), severe events (NCI- CTCAE Grade 3 or higher).",
+        "start_date": "2023-02-14",
+        "primary_completion": "2028-04-01",
+        "url": "https://clinicaltrials.gov/study/NCT05822908"
+      },
+      {
+        "registry_id": "NCT06826612",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Randomized Study of SPK-10001 Gene Therapy in Participants With Huntington's Disease",
+        "phase": "Phase 1/Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "SPK-10001",
+            "type": "GENETIC"
+          },
+          {
+            "name": "Placebo Surgery Control",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "Hoffmann-La Roche",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 53,
+        "primary_endpoint": "Number of Participants with Treatment-emergent Adverse Events (TEAEs)",
+        "start_date": "2025-02-21",
+        "primary_completion": "2035-01-12",
+        "url": "https://clinicaltrials.gov/study/NCT06826612"
+      },
+      {
+        "registry_id": "NCT04120493",
+        "registry": "ClinicalTrials.gov",
+        "title": "Safety and Proof-of-Concept (POC) Study With AMT-130 in Adults With Early Manifest Huntington's Disease",
+        "phase": "Phase 1/Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "intra-striatal rAAV5-miHTT",
+            "type": "GENETIC"
+          },
+          {
+            "name": "Imitation (sham) surgery",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "UniQure Biopharma B.V.",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 43,
+        "primary_endpoint": "Number and type of Adverse Events (AE)",
+        "start_date": "2019-09-06",
+        "primary_completion": "2029-06",
+        "url": "https://clinicaltrials.gov/study/NCT04120493"
+      },
+      {
+        "registry_id": "NCT07339514",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Phase I Clinical Study of ER2001 Injection for the Treatment of Early Manifest Huntington's Disease.",
+        "phase": "Phase 1/Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "ER2001 intravenous injection",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "ExoRNA Bioscience",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 27,
+        "primary_endpoint": "Incidence and Severity of adverse events (AEs) and serious adverse events (SAEs).",
+        "start_date": "2025-02-11",
+        "primary_completion": "2026-04-01",
+        "url": "https://clinicaltrials.gov/study/NCT07339514"
+      },
+      {
+        "registry_id": "NCT04478734",
+        "registry": "ClinicalTrials.gov",
+        "title": "Trial of the Combined Use of Thiamine and Biotin in Patients With Huntington's Disease",
+        "phase": "Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Moderate doses of Thiamine y Biotin",
+            "type": "DRUG"
+          },
+          {
+            "name": "High doses of Thiamine y Biotin",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Fundación Pública Andaluza para la gestión de la Investigación en Sevilla",
+        "countries": [
+          "Spain"
+        ],
+        "enrollment": 24,
+        "primary_endpoint": "Incidence of Treatment-Emergent Adverse Events as assessed by clinical examination anamnesis and Analytical monitoring with hematological and biochemical control (hepatic and renal function)",
+        "start_date": "2023-04-12",
+        "primary_completion": "2025-06-30",
+        "url": "https://clinicaltrials.gov/study/NCT04478734"
+      },
+      {
+        "registry_id": "NCT07451613",
+        "registry": "ClinicalTrials.gov",
+        "title": "Safety and Tolerability Study of Human Neural Stem Cells for Huntington's Disease",
+        "phase": "Phase 1/Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "hNSC-01",
+            "type": "BIOLOGICAL"
+          }
+        ],
+        "sponsor": "Leslie Thompson",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 21,
+        "primary_endpoint": "Number of participants with treatment-related adverse events as assessed by CTCAE v5.0 after 6 and 12 weeks after dosing.",
+        "start_date": "2026-04-06",
+        "primary_completion": "2028-06",
+        "url": "https://clinicaltrials.gov/study/NCT07451613"
+      },
+      {
+        "registry_id": "NCT05243017",
+        "registry": "ClinicalTrials.gov",
+        "title": "Safety and Efficacy of AMT-130 in European Adults With Early Manifest Huntington's Disease",
+        "phase": "Phase 1/Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "intra-striatal rAAV5-miHTT",
+            "type": "GENETIC"
+          }
+        ],
+        "sponsor": "UniQure Biopharma B.V.",
+        "countries": [
+          "Poland",
+          "United Kingdom"
+        ],
+        "enrollment": 14,
+        "primary_endpoint": "Evaluate the safety and tolerability of bilateral striatal delivery of AMT-130 as a total HTT gene lowering therapy in adult subjects with early manifest HD assessed by Adverse Events",
+        "start_date": "2021-10-07",
+        "primary_completion": "2029-03",
+        "url": "https://clinicaltrials.gov/study/NCT05243017"
+      },
+      {
+        "registry_id": "NCT05541627",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study to Evaluate AB-1001 Striatal Administration in Adults With Early Manifest Huntington's Disease",
+        "phase": "Phase 1/Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "AB-1001 Gene Therapy",
+            "type": "GENETIC"
+          }
+        ],
+        "sponsor": "AskBio France, SAS, a subsidiary of AskBio Inc.",
+        "countries": [
+          "France"
+        ],
+        "enrollment": 5,
+        "primary_endpoint": "Incidence of Dose-Limiting Toxicities (DLTs), Treatment-Emergent Adverse Events (TEAEs), and Serious Adverse Events (SAEs)",
+        "start_date": "2022-10-12",
+        "primary_completion": "2024-04-04",
+        "url": "https://clinicaltrials.gov/study/NCT05541627"
+      },
+      {
+        "registry_id": "NCT06585449",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study to Evaluate ALN-HTT02 in Adult Patients With Huntington's Disease",
+        "phase": "Phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "ALN-HTT02",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Alnylam Pharmaceuticals",
+        "countries": [
+          "Canada",
+          "Germany",
+          "United Kingdom"
+        ],
+        "enrollment": 66,
+        "primary_endpoint": "Frequency of Adverse Events (AEs) in the Double-blind Part of the Study",
+        "start_date": "2024-10-14",
+        "primary_completion": "2028-07-05",
+        "url": "https://clinicaltrials.gov/study/NCT06585449"
+      },
+      {
+        "registry_id": "NCT07536061",
+        "registry": "ClinicalTrials.gov",
+        "title": "A First-in-human Study of the Effects of SRP-1005 in Participants With Huntington's Disease",
+        "phase": "Phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "SRP-1005",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Sarepta Therapeutics, Inc.",
+        "countries": [
+          "Australia",
+          "New Zealand",
+          "South Korea",
+          "Switzerland",
+          "United Kingdom"
+        ],
+        "enrollment": 32,
+        "primary_endpoint": "Number of Participants with a Treatment-emergent Adverse Event (TEAE), Serious Adverse Event (SAE), and Adverse Event of Special Interest (AESI)",
+        "start_date": "2026-05-12",
+        "primary_completion": "2027-11-30",
+        "url": "https://clinicaltrials.gov/study/NCT07536061"
+      },
+      {
+        "registry_id": "NCT07516899",
+        "registry": "ClinicalTrials.gov",
+        "title": "Mass Balance Study of [14C] LPM3770164 in Healthy Participants",
+        "phase": "Phase 1",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "[14C] LPM3770164",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Luye Pharma Group Ltd.",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 8,
+        "primary_endpoint": "Recovery of total radioactivity in excreta (urine and feces) per collection period;",
+        "start_date": "2026-04-30",
+        "primary_completion": "2026-06-30",
+        "url": "https://clinicaltrials.gov/study/NCT07516899"
+      },
+      {
+        "registry_id": "NCT07246941",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of RG6496 in Huntington's Disease",
+        "phase": "Phase 1",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "RG6496",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Hoffmann-La Roche",
+        "countries": [
+          "Argentina",
+          "Australia",
+          "Canada",
+          "New Zealand",
+          "United Kingdom"
+        ],
+        "enrollment": 3,
+        "primary_endpoint": "Part 1: Number of Participants With Adverse Events (AEs)",
+        "start_date": "2025-11-19",
+        "primary_completion": "2026-12-01",
+        "url": "https://clinicaltrials.gov/study/NCT07246941"
+      },
+      {
+        "registry_id": "NCT06634628",
+        "registry": "ClinicalTrials.gov",
+        "title": "iMagemHTT-009- FIH Evaluation of Novel Mutant Huntingtin PET Radioligand [11C]CHDI-00491009",
+        "phase": "Early phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Radioligand [11C]CHDI-00491009",
+            "type": "RADIATION"
+          }
+        ],
+        "sponsor": "CHDI Foundation, Inc.",
+        "countries": [
+          "Belgium"
+        ],
+        "enrollment": 27,
+        "primary_endpoint": "The VT (volume of distribution total) of the PET radioligand will be measured with PET imaging.",
+        "start_date": "2026-02-24",
+        "primary_completion": "2028-03",
+        "url": "https://clinicaltrials.gov/study/NCT06634628"
+      },
+      {
+        "registry_id": "NCT05596760",
+        "registry": "ClinicalTrials.gov",
+        "title": "Promoting Goals-of-Care Discussions for Patients With Memory Problems and Their Caregivers",
+        "phase": "N/A",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Jumpstart Guide",
+            "type": "BEHAVIORAL"
+          }
+        ],
+        "sponsor": "University of Washington",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 1802,
+        "primary_endpoint": "EHR documentation of Goals of Care discussions",
+        "start_date": "2023-09-11",
+        "primary_completion": "2026-05-19",
+        "url": "https://clinicaltrials.gov/study/NCT05596760"
+      },
+      {
+        "registry_id": "NCT07136844",
+        "registry": "ClinicalTrials.gov",
+        "title": "Gait Analysis Parameter and Upper Limb Evaluation in Adult Patients With Neurological or Metabolic Pathology",
+        "phase": "N/A",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Syde",
+            "type": "DEVICE"
+          },
+          {
+            "name": "Dynamometric measurements of muscle strength",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "The 6-minute walk test (6MWT)",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "The 10-meter test (10MWT)",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "The 4 stair-climbing test (4SC)",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "Test of rising from the floor (TRF)",
+            "type": "DIAGNOSTIC_TEST"
+          }
+        ],
+        "sponsor": "Centre Hospitalier Universitaire de Liege",
+        "countries": [
+          "Belgium"
+        ],
+        "enrollment": 300,
+        "primary_endpoint": "95th Centile of Stride Velocity (SV95C)",
+        "start_date": "2024-03-29",
+        "primary_completion": "2029-12",
+        "url": "https://clinicaltrials.gov/study/NCT07136844"
+      },
+      {
+        "registry_id": "NCT07213648",
+        "registry": "ClinicalTrials.gov",
+        "title": "Modification of Threat Interpretation Bias to Reduce Anxiety in Neurodegenerative Movement Disorders (Aim 3)",
+        "phase": "N/A",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "MindTrails-Movement",
+            "type": "BEHAVIORAL"
+          },
+          {
+            "name": "Waitlist Control",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "University of Virginia",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 136,
+        "primary_endpoint": "Quality of Life in Neurological Disorders (NeuroQoL) Anxiety short form",
+        "start_date": "2025-11-20",
+        "primary_completion": "2026-08",
+        "url": "https://clinicaltrials.gov/study/NCT07213648"
+      },
+      {
+        "registry_id": "NCT04012411",
+        "registry": "ClinicalTrials.gov",
+        "title": "Study of BDNF Pathway Biomarkers in the Cerebrospinal Fluid in Patients With Huntington's Disease",
+        "phase": "N/A",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Brain MRI",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Lumbar Punction",
+            "type": "PROCEDURE"
+          },
+          {
+            "name": "Blood sample",
+            "type": "GENETIC"
+          },
+          {
+            "name": "Cognitive evaluation",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "University Hospital, Montpellier",
+        "countries": [
+          "France"
+        ],
+        "enrollment": 135,
+        "primary_endpoint": "BDNF(csf) in HD subjects compared to age-matched control subjects (+/- 5 years)",
+        "start_date": "2020-03-03",
+        "primary_completion": "2027-09",
+        "url": "https://clinicaltrials.gov/study/NCT04012411"
+      },
+      {
+        "registry_id": "NCT07902206",
+        "registry": "ClinicalTrials.gov",
+        "title": "Creatine and Beta-Hydroxy-Beta-Methylbutyrate (HMB) Supplementation Plus Home-Based Exercise for Sarcopenia in Huntington's Disease",
+        "phase": "N/A",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Creatine monohydrate",
+            "type": "DIETARY_SUPPLEMENT"
+          },
+          {
+            "name": "Beta-hydroxy-beta-methylbutyrate (HMB)",
+            "type": "DIETARY_SUPPLEMENT"
+          },
+          {
+            "name": "Placebo (microcrystalline cellulose)",
+            "type": "DIETARY_SUPPLEMENT"
+          },
+          {
+            "name": "Home-based multicomponent exercise program",
+            "type": "BEHAVIORAL"
+          }
+        ],
+        "sponsor": "Universidad de Burgos",
+        "countries": [
+          "Spain"
+        ],
+        "enrollment": 88,
+        "primary_endpoint": "Change in Total Functional Capacity (TFC)",
+        "start_date": "2026-11",
+        "primary_completion": "2028-12",
+        "url": "https://clinicaltrials.gov/study/NCT07902206"
+      },
+      {
+        "registry_id": "NCT05808153",
+        "registry": "ClinicalTrials.gov",
+        "title": "Innovative Imaging and Cognitive BIOmarkers to Predict Huntington's Disease Progression",
+        "phase": "N/A",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "radiotracer injection",
+            "type": "RADIATION"
+          }
+        ],
+        "sponsor": "Assistance Publique - Hôpitaux de Paris",
+        "countries": [
+          "France"
+        ],
+        "enrollment": 80,
+        "primary_endpoint": "Genetic markers",
+        "start_date": "2024-03-21",
+        "primary_completion": "2025-04-02",
+        "url": "https://clinicaltrials.gov/study/NCT05808153"
+      },
+      {
+        "registry_id": "NCT07409597",
+        "registry": "ClinicalTrials.gov",
+        "title": "Autobiographical Memory, Future Thought, and Eye Movements in Huntington's Disease",
+        "phase": "N/A",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "neuropsychological tests",
+            "type": "OTHER"
+          },
+          {
+            "name": "Eye tracker use",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "University Hospital, Angers",
+        "countries": [
+          "France"
+        ],
+        "enrollment": 80,
+        "primary_endpoint": "Assess the recall of personal memories and mental simulation of future personal events in patients with genetically confirmed HD, through analysis of the specificity",
+        "start_date": "2026-04-01",
+        "primary_completion": "2029-04-01",
+        "url": "https://clinicaltrials.gov/study/NCT07409597"
+      },
+      {
+        "registry_id": "NCT07280650",
+        "registry": "ClinicalTrials.gov",
+        "title": "Feasibility and Acceptability of an LLM-based Chatbot for Family Caregivers: Evaluation Study",
+        "phase": "N/A",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "LLM-based Chatbot",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "University of Michigan",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 60,
+        "primary_endpoint": "Feasibility and Acceptability as measured by the Feasibility Questionnaire",
+        "start_date": "2026-09-02",
+        "primary_completion": "2027-06-30",
+        "url": "https://clinicaltrials.gov/study/NCT07280650"
+      },
+      {
+        "registry_id": "NCT06807892",
+        "registry": "ClinicalTrials.gov",
+        "title": "Comparison of Two Cognitive-Motor Rehabilitation Approaches Via Exergames: a Study of Cognitive, Motor and Behavioral Functions in Huntington's Disease Patients",
+        "phase": "N/A",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Synergistic management",
+            "type": "OTHER"
+          },
+          {
+            "name": "Sequential management",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "University Hospital, Angers",
+        "countries": [
+          "France"
+        ],
+        "enrollment": 40,
+        "primary_endpoint": "Berg Balance Scale (BBS)",
+        "start_date": "2025-07-31",
+        "primary_completion": "2027-10-17",
+        "url": "https://clinicaltrials.gov/study/NCT06807892"
+      },
+      {
+        "registry_id": "NCT06626412",
+        "registry": "ClinicalTrials.gov",
+        "title": "Longitudinal SV2A PET and MRI in Premanifest HD",
+        "phase": "N/A",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Diagnostic Test: 18F-SynVesT-1 PET",
+            "type": "DIAGNOSTIC_TEST"
+          },
+          {
+            "name": "Volumetric MRI",
+            "type": "DIAGNOSTIC_TEST"
+          }
+        ],
+        "sponsor": "Universitaire Ziekenhuizen KU Leuven",
+        "countries": [
+          "Belgium"
+        ],
+        "enrollment": 40,
+        "primary_endpoint": "Baseline differences in synaptic density.",
+        "start_date": "2024-12-04",
+        "primary_completion": "2028-12-31",
+        "url": "https://clinicaltrials.gov/study/NCT06626412"
+      },
+      {
+        "registry_id": "NCT06194006",
+        "registry": "ClinicalTrials.gov",
+        "title": "Long Term Follow-up Grafted Huntington's Disease Patients",
+        "phase": "N/A",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Follow-up",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "Assistance Publique - Hôpitaux de Paris",
+        "countries": [
+          "France"
+        ],
+        "enrollment": 39,
+        "primary_endpoint": "Progression of the Unified Huntington's Disease Rating Scale (UHDRS) motor score",
+        "start_date": "2024-01-01",
+        "primary_completion": "2034-01-01",
+        "url": "https://clinicaltrials.gov/study/NCT06194006"
+      },
+      {
+        "registry_id": "NCT05360082",
+        "registry": "ClinicalTrials.gov",
+        "title": "Comparison Between [11C]UCB-J and [18F]SynVest-1 PET in HD.",
+        "phase": "N/A",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "[11C]UCB-J PET",
+            "type": "OTHER"
+          },
+          {
+            "name": "[18F]SynVest-1 PET",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "Universitaire Ziekenhuizen KU Leuven",
+        "countries": [
+          "Belgium"
+        ],
+        "enrollment": 35,
+        "primary_endpoint": "Compare Vt of [11C]UCB-J and [18F]SynVest-1 in manifest HD and healthy controls",
+        "start_date": "2024-11-18",
+        "primary_completion": "2026-12",
+        "url": "https://clinicaltrials.gov/study/NCT05360082"
+      },
+      {
+        "registry_id": "NCT06976983",
+        "registry": "ClinicalTrials.gov",
+        "title": "Transcranial Static Magnetic Stimulation (tSMS) in Huntington's Disease (HD)",
+        "phase": "N/A",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Portable ergonomic helmet for real tSMS",
+            "type": "DEVICE"
+          },
+          {
+            "name": "portable ergonomic helmet for placebo tSMS",
+            "type": "DEVICE"
+          }
+        ],
+        "sponsor": "Neuromed IRCCS",
+        "countries": [],
+        "enrollment": 30,
+        "primary_endpoint": "Reduction of choreic hyperkinesias and akathisia in patients with HD",
+        "start_date": "2025-09-01",
+        "primary_completion": "2026-04-30",
+        "url": "https://clinicaltrials.gov/study/NCT06976983"
+      },
+      {
+        "registry_id": "NCT07513844",
+        "registry": "ClinicalTrials.gov",
+        "title": "Optimizing Parameters of Low-Intensity Focused Ultrasound for Pallidal Modulation in Huntington's Disease",
+        "phase": "N/A",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Low-Intensity Focused Ultrasound Stimulation（LIFU）",
+            "type": "DEVICE"
+          }
+        ],
+        "sponsor": "First Affiliated Hospital of Fujian Medical University",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 24,
+        "primary_endpoint": "Safety: Incidence of Dose-Limiting Toxicity (DLT)",
+        "start_date": "2026-04-20",
+        "primary_completion": "2026-10-31",
+        "url": "https://clinicaltrials.gov/study/NCT07513844"
+      },
+      {
+        "registry_id": "NCT06626308",
+        "registry": "ClinicalTrials.gov",
+        "title": "Early Biomarkers in Premanifest Huntington's Disease Gene Carriers: a Pilot Study",
+        "phase": "N/A",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "brain functional MRI",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "University Hospital, Grenoble",
+        "countries": [
+          "France"
+        ],
+        "enrollment": 20,
+        "primary_endpoint": "Brain functional MRI biomarker investigation",
+        "start_date": "2025-02-20",
+        "primary_completion": "2026-12",
+        "url": "https://clinicaltrials.gov/study/NCT06626308"
+      },
+      {
+        "registry_id": "NCT06828471",
+        "registry": "ClinicalTrials.gov",
+        "title": "Social Cognition Training in Individuals With Huntington's Disease",
+        "phase": "N/A",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Social Cognition Training",
+            "type": "BEHAVIORAL"
+          }
+        ],
+        "sponsor": "Rush University Medical Center",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 20,
+        "primary_endpoint": "Proportion of participants willing to consider study out of those who have been approached",
+        "start_date": "2025-11-15",
+        "primary_completion": "2027-12-15",
+        "url": "https://clinicaltrials.gov/study/NCT06828471"
+      },
+      {
+        "registry_id": "NCT06843252",
+        "registry": "ClinicalTrials.gov",
+        "title": "Home-based TDCS (Transcranial Direct Current Stimulation) for Cognitive and Behavioral Symptoms in Huntington's Disease",
+        "phase": "N/A",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Transcranial direct current stimulation (tDCS)",
+            "type": "DEVICE"
+          },
+          {
+            "name": "Sham tDCS",
+            "type": "DEVICE"
+          }
+        ],
+        "sponsor": "The University of Texas Health Science Center at San Antonio",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 16,
+        "primary_endpoint": "Percentage of Participants that met Inclusion Criteria",
+        "start_date": "2025-09-02",
+        "primary_completion": "2026-12",
+        "url": "https://clinicaltrials.gov/study/NCT06843252"
+      },
+      {
+        "registry_id": "NCT06414967",
+        "registry": "ClinicalTrials.gov",
+        "title": "Study to Evaluate Music Therapy on Irritability and Impulsivity in Patients With Huntington's Disease (MUSIC-HD)",
+        "phase": "N/A",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Music Intervention",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "Poitiers University Hospital",
+        "countries": [
+          "France"
+        ],
+        "enrollment": 15,
+        "primary_endpoint": "Describe evolution of irritability in patients with Huntington's disease after 3 months of music therapy combined with conventional management",
+        "start_date": "2024-10-15",
+        "primary_completion": "2026-07",
+        "url": "https://clinicaltrials.gov/study/NCT06414967"
+      },
+      {
+        "registry_id": "NCT02252380",
+        "registry": "ClinicalTrials.gov",
+        "title": "ExAblate Transcranial MRgFUS for the Management of Treatment-Refractory Movement Disorders",
+        "phase": "N/A",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Transcranial ExAblate System",
+            "type": "DEVICE"
+          }
+        ],
+        "sponsor": "InSightec",
+        "countries": [
+          "Canada"
+        ],
+        "enrollment": 10,
+        "primary_endpoint": "Severity of Device and Procedure Related Complications",
+        "start_date": "2015-05",
+        "primary_completion": "2026-06",
+        "url": "https://clinicaltrials.gov/study/NCT02252380"
+      },
+      {
+        "registry_id": "NCT05326451",
+        "registry": "ClinicalTrials.gov",
+        "title": "Home-based Transcranial Direct Current Stimulation Open Trial for Behavioral and Cognitive Symptoms in Huntington's Disease",
+        "phase": "N/A",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "active tDCS",
+            "type": "DEVICE"
+          }
+        ],
+        "sponsor": "The University of Texas Health Science Center, Houston",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 10,
+        "primary_endpoint": "Feasibility as assessed by the number of participants included and who successfully completed the protocol",
+        "start_date": "2023-06-21",
+        "primary_completion": "2026-12-31",
+        "url": "https://clinicaltrials.gov/study/NCT05326451"
+      }
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "pipeline": [
+    {
+      "approach": "Non-allele-selective huntingtin-lowering ASO (tominersen)",
+      "target": "HTT mRNA (total huntingtin)",
+      "modality": "ASO",
+      "candidates": [
+        {
+          "name": "Tominersen (RG6042)",
+          "sponsor": "Roche",
+          "stage": "discontinued"
+        }
+      ],
+      "rationale": "Intrathecal ASO that degrades HTT mRNA to lower mutant huntingtin in the CNS.",
+      "latest_result": "Phase 1/2a showed dose-dependent CSF mHTT reduction; the phase 3 GENERATION HD1 was stopped early; as of the August 2026 update Roche discontinued the phase 2 GENERATION HD2 study.",
+      "claims": [
+        {
+          "text": "Intrathecal HTTRx (tominersen) produced dose-dependent CSF mHTT reduction of up to about 42% without serious adverse events in a phase 1-2a trial.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31059641",
+              "quote": "HTTRx treatment resulted in a dose-dependent reduction in the concentration of mutant huntingtin in CSF"
+            }
+          ]
+        },
+        {
+          "text": "Roche discontinued the phase 2 GENERATION HD2 study of tominersen.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42895253",
+              "quote": "Roche's discontinuation of the phase II GENERATION HD2 study of tominersen"
+            }
+          ]
+        },
+        {
+          "text": "PK/PD modelling of 915 participants suggests lower tominersen CSF exposure may offer a better benefit-risk profile.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41287980",
+              "quote": "The ER analysis suggests that lower tominersen exposure levels may offer a better benefit-risk profile."
+            }
+          ]
+        },
+        {
+          "text": "Tominersen increased resting-state EEG theta/alpha activity versus placebo in early-manifest HD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35774187",
+              "quote": "Patients on tominersen showed increased resting-state activity within a 4-8 Hz frequency range compared with patients receiving placebo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Allele-selective huntingtin-lowering ASOs",
+      "target": "Mutant HTT allele (SNP or repeat-targeted)",
+      "modality": "ASO",
+      "candidates": [
+        {
+          "name": "RG6496",
+          "sponsor": "Roche",
+          "stage": "discontinued"
+        },
+        {
+          "name": "WVE-120101 / WVE-120102",
+          "sponsor": "Wave Life Sciences",
+          "stage": "discontinued"
+        },
+        {
+          "name": "VO659",
+          "sponsor": "Vico Therapeutics",
+          "stage": "phase 1"
+        }
+      ],
+      "rationale": "Selectively lowering mutant HTT while sparing wild-type huntingtin could improve safety.",
+      "latest_result": "POINT-HD of RG6496 was launched and then discontinued; the earlier Wave programs gave initial negative results.",
+      "claims": [
+        {
+          "text": "RG6496 is an allele-selective ASO designed to lower mutant huntingtin while largely preserving wild-type expression; POINT-HD was launched and subsequently discontinued.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42895253",
+              "quote": "an allele-selective antisense oligonucleotide designed to selectively lower mutant huntingtin while largely preserving wild-type huntingtin expression"
+            }
+          ]
+        },
+        {
+          "text": "The ASOs WVE-120101 and WVE-120102 gave initial negative results.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38861215",
+              "quote": "After initial negative results with ASO molecules Tominersen and WVE-120101/ WVE-120102"
+            }
+          ]
+        },
+        {
+          "text": "VO659 is in a first-in-human phase 1/2 safety trial in SCA1, SCA3 and HD.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05822908"
+            }
+          ]
+        },
+        {
+          "text": "RG6496 phase 1 trial is registered as active, not recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07246941"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "AAV-delivered miRNA gene therapy (one-time striatal infusion)",
+      "target": "HTT mRNA (including exon 1 transcript)",
+      "modality": "gene therapy",
+      "candidates": [
+        {
+          "name": "AMT-130",
+          "sponsor": "uniQure",
+          "stage": "phase 2"
+        },
+        {
+          "name": "AB-1001",
+          "sponsor": "AskBio",
+          "stage": "phase 2"
+        },
+        {
+          "name": "SPK-10001",
+          "sponsor": "Roche / Spark Therapeutics",
+          "stage": "phase 2"
+        }
+      ],
+      "rationale": "A single stereotactic infusion of AAV5 carrying an engineered miRNA gives sustained HTT lowering in caudate and putamen.",
+      "latest_result": "uniQure reported positive 36-month topline phase 1/2 data for AMT-130; by 2026 the sponsor indicated the data may support an accelerated approval filing.",
+      "claims": [
+        {
+          "text": "AMT-130 is a one-time AAV5-miHTT gene therapy delivered to the caudate and putamen by stereotactic infusion.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41497150",
+              "quote": "AMT-130 is a one-time gene therapy that utilizes an adeno-associated virus serotype 5 (AAV5) vector to deliver an engineered microRNA (miHTT) into the caudate and putamen via stereotactic intracerebral infusion"
+            }
+          ]
+        },
+        {
+          "text": "Early phase 1/2 AMT-130 data indicate a favourable safety profile, lower neurofilament light and stabilisation of decline in high-dose cohorts.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41497150",
+              "quote": "Early Phase I/II clinical data indicate a favorable safety profile, reductions in neurofilament light chain levels, and stabilization of motor and functional decline, particularly in high-dose cohorts"
+            }
+          ]
+        },
+        {
+          "text": "Positive topline 36-month phase 1/2 data from AMT-130 were reported in 2025.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41295902",
+              "quote": "positive topline data from uniQure's phase I/II clinical trial of AMT-130 after 36 months of follow-up"
+            }
+          ]
+        },
+        {
+          "text": "uniQure announced that three-year data may support a Biologics License Application for accelerated approval.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42895253",
+              "quote": "3-year data from the phase I/II AMT-130 study may support a Biologics License Application seeking accelerated approval"
+            }
+          ]
+        },
+        {
+          "text": "The sham-controlled AMT-130 phase 1/2 study enrolled 43 participants.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04120493"
+            }
+          ]
+        },
+        {
+          "text": "AMT-130 is also being studied in adults with early manifest HD.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05243017"
+            }
+          ]
+        },
+        {
+          "text": "AB-1001 striatal gene therapy is in a phase 1/2 dose-finding study sponsored by AskBio France SAS.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05541627"
+            }
+          ]
+        },
+        {
+          "text": "Roche is running a randomised, sham-surgery-controlled phase 1/2 study of SPK-10001 gene therapy.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06826612"
+            }
+          ]
+        },
+        {
+          "text": "AAV5-miHTT lowered human mutant huntingtin mRNA and protein in all brain regions transduced by the vector in a transgenic minipig model.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "30007561",
+              "quote": "We detected widespread dose-dependent distribution of AAV5-miHTT throughout the tgHD minipig brain that correlated with the engineered microRNA expression."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Oral HTT-splicing modulators",
+      "target": "HTT pre-mRNA splicing (pseudoexon inclusion leading to degradation)",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Votoplam (PTC518)",
+          "sponsor": "Novartis / PTC Therapeutics",
+          "stage": "phase 3"
+        },
+        {
+          "name": "SKY-0515",
+          "sponsor": "Skyhawk Therapeutics",
+          "stage": "phase 3"
+        },
+        {
+          "name": "Branaplam",
+          "sponsor": "Novartis",
+          "stage": "discontinued"
+        }
+      ],
+      "rationale": "Orally bioavailable, brain-penetrant small molecules lower HTT mRNA and protein systemically and in the CNS.",
+      "latest_result": "Votoplam entered phase 3 (INVEST-HD) in 2026; SKY-0515 is in a phase 2/3 trial; branaplam was stopped for peripheral neuropathy.",
+      "claims": [
+        {
+          "text": "PTC518 (votoplam) is an oral, centrally and peripherally distributed HTT pre-mRNA splicing modifier.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39155237",
+              "quote": "PTC518 is an orally administered, centrally and peripherally distributed huntingtin (HTT) pre-mRNA splicing modifier"
+            }
+          ]
+        },
+        {
+          "text": "In healthy volunteers PTC518 reduced HTT mRNA by up to about 60% and HTT protein by up to 35%.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39155237",
+              "quote": "A significant dose-dependent reduction of up to approximately 60% in HTT mRNA and a significant dose-dependent, time-dependent and sustained reduction in HTT protein levels of up to 35% were observed"
+            }
+          ]
+        },
+        {
+          "text": "Votoplam can be taken with or without food.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41320912",
+              "quote": "Votoplam can be administered with or without food in patients."
+            }
+          ]
+        },
+        {
+          "text": "INVEST-HD, a phase 3 trial of votoplam on cUHDRS change, is recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07326709"
+            }
+          ]
+        },
+        {
+          "text": "The votoplam phase 2 extension study is active, not recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06254482"
+            }
+          ]
+        },
+        {
+          "text": "SKY-0515 has a phase 2/3 efficacy trial with cUHDRS as primary endpoint, a related phase 2/3 study and an extension study.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07378644"
+            },
+            {
+              "type": "nct",
+              "id": "NCT06873334"
+            },
+            {
+              "type": "nct",
+              "id": "NCT07537075"
+            }
+          ]
+        },
+        {
+          "text": "Interim 12-month clinical results from SKY-0515 were reported in 2026.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42895253",
+              "quote": "interim 12-month clinical results from SKY-0515 (Skyhawk Therapeutics)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "RNA interference (siRNA) huntingtin lowering",
+      "target": "HTT mRNA",
+      "modality": "siRNA",
+      "candidates": [
+        {
+          "name": "ALN-HTT02",
+          "sponsor": "Alnylam Pharmaceuticals",
+          "stage": "phase 1"
+        },
+        {
+          "name": "SRP-1005",
+          "sponsor": "Sarepta Therapeutics",
+          "stage": "phase 1"
+        },
+        {
+          "name": "HRN001",
+          "sponsor": "Harness Therapeutics",
+          "stage": "preclinical"
+        }
+      ],
+      "rationale": "Chemically modified siRNAs delivered to the CNS can silence HTT with durable effect.",
+      "latest_result": "ALN-HTT02 and SRP-1005 are in first-in-human phase 1 studies; HRN001 is preclinical.",
+      "claims": [
+        {
+          "text": "ALN-HTT02 is in an ongoing phase 1 clinical trial (March 2025 update).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40302443",
+              "quote": "we expand on the ongoing phase I clinical trial of ALN-HTT02 from Alynlam Pharmaceuticals"
+            }
+          ]
+        },
+        {
+          "text": "ALN-HTT02 phase 1 trial is recruiting adults with HD.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06585449"
+            }
+          ]
+        },
+        {
+          "text": "SRP-1005 is in a first-in-human phase 1 study in HD participants.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07536061"
+            }
+          ]
+        },
+        {
+          "text": "Preclinical updates for SRP-1005 and HRN001 were reported in 2026.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42895253",
+              "quote": "preclinical updates for LQT-23 (LoQus23), SRP-1005 (Sarepta Therapeutics) and HRN001 (Harness Therapeutics)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Inhibition of somatic CAG expansion (MSH3 and mismatch repair)",
+      "target": "MSH3, PMS1/PMS2, FAN1 pathway",
+      "modality": "other",
+      "candidates": [
+        {
+          "name": "MSH3-targeting ASO / siRNA / small molecules",
+          "sponsor": "Multiple academic and industry groups",
+          "stage": "preclinical"
+        },
+        {
+          "name": "LQT-23",
+          "sponsor": "LoQus23 Therapeutics",
+          "stage": "preclinical"
+        }
+      ],
+      "rationale": "Stopping repeat expansion in striatal neurons could slow or prevent disease, and MSH3 loss of function is relatively tolerated in humans.",
+      "latest_result": "Preclinical proof of concept in iPSC striatal neurons and mice; combined MSH3 and HTT silencing synergised in mice. No MSH3-directed drug had clinical results as of this dossier.",
+      "claims": [
+        {
+          "text": "An MSH3-targeting ASO reduced MSH3 and stalled CAG repeat expansion in HD iPSC-derived striatal neurons.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39937881",
+              "quote": "ASO treatment led to a dose-dependent reduction of MSH3 and subsequent stalling of CAG repeat expansion in these striatal neurons"
+            }
+          ]
+        },
+        {
+          "text": "MSH3 is relatively tolerant of loss-of-function variation in humans, making it a potential target.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39937881",
+              "quote": "MSH3 is relatively tolerant of loss-of-function variation in humans, making it a potential therapeutic target"
+            }
+          ]
+        },
+        {
+          "text": "Di-valent siRNA against Msh3 blocked CAG expansion in the striatum of two HD mouse models.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37177784",
+              "quote": "siRNA-mediated silencing of Msh3 effectively blocked CAG-repeat expansion in the striatum of two HD mouse models"
+            }
+          ]
+        },
+        {
+          "text": "Combined MSH3 and HTT silencing synergistically eliminated inclusions and restored transcriptomic profiles in Q111 mice.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42585290",
+              "quote": "combined MSH3/HTT targeting synergistically eliminated inclusions and restored transcriptomic profiles"
+            }
+          ]
+        },
+        {
+          "text": "Unlike other mismatch repair genes, MSH3 nullizygosity does not cause malignancies of mismatch repair deficiency.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38387080",
+              "quote": "unlike other mismatch repair genes, nullizygosity for MSH3 does not cause malignancies associated with mismatch repair deficiency"
+            }
+          ]
+        },
+        {
+          "text": "In vivo CRISPR screening in knock-in mice is identifying new modifiers of somatic CAG instability.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39843658",
+              "quote": "we used CRISPR-Cas9 editing in Huntington's disease knock-in mice to enable in vivo screening of expansion-modifier candidates at scale"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Sigma-1 receptor agonism (pridopidine)",
+      "target": "Sigma-1 receptor",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Pridopidine",
+          "sponsor": "Prilenia Therapeutics",
+          "stage": "phase 3"
+        }
+      ],
+      "rationale": "Selective sigma-1 receptor agonist proposed to be neuroprotective and to improve function.",
+      "latest_result": "PROOF-HD missed its primary and key secondary endpoints in the overall population; a subgroup not on antidopaminergic drugs showed a favourable trend and a new phase 3 (PRECISE-HD) was launched.",
+      "claims": [
+        {
+          "text": "PROOF-HD did not meet its TFC and cUHDRS endpoints in the overall population.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40913168",
+              "quote": "The primary and key secondary endpoints, change in total functional capacity (TFC) and composite Unified Huntington's Disease Rating Scale (cUHDRS) score at week 65, were not met in the overall population."
+            }
+          ]
+        },
+        {
+          "text": "A subgroup never treated with antidopaminergic medications showed a consistent pattern favouring pridopidine.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40913168",
+              "quote": "Sensitivity analysis in a subgroup of participants not treated with antidopaminergic medications at any time demonstrated a consistent pattern favoring pridopidine"
+            }
+          ]
+        },
+        {
+          "text": "A new pridopidine phase 3 study is recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07609108"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Immunomodulation and anti-inflammatory approaches",
+      "target": "SEMA4D, microglial/innate immune pathways",
+      "modality": "antibody",
+      "candidates": [
+        {
+          "name": "Pepinemab (anti-SEMA4D)",
+          "sponsor": "Vaccinex",
+          "stage": "phase 2"
+        },
+        {
+          "name": "Laquinimod",
+          "sponsor": "Teva",
+          "stage": "discontinued"
+        }
+      ],
+      "rationale": "Neuroinflammation correlates with progression, and immune markers can be measured peripherally and by PET.",
+      "latest_result": "Pepinemab SIGNAL missed co-primary endpoints but supported a phase 3 design; laquinimod LEGATO-HD missed its motor endpoint.",
+      "claims": [
+        {
+          "text": "Pepinemab, a SEMA4D-blocking antibody, was tested in a 265-participant phase 2 trial in early manifest and late prodromal HD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35941373",
+              "quote": "The trial enrolled a total of 265 HD gene expansion carriers with either early manifest (EM, n = 179) or late prodromal (LP, n = 86) HD"
+            }
+          ]
+        },
+        {
+          "text": "Many immune-modulating drugs already exist, and inflammation can be measured in blood, CSF and by PET.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38758356",
+              "quote": "inflammation can be measured both peripherally and, to some extent, centrally using CSF and PET imaging"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Cell therapy",
+      "target": "Striatal neuron replacement or trophic support",
+      "modality": "cell therapy",
+      "candidates": [
+        {
+          "name": "hNSC-01 (human neural stem cells)",
+          "sponsor": "Leslie Thompson (UC Irvine)",
+          "stage": "phase 2"
+        },
+        {
+          "name": "NestaCell (hDPSC)",
+          "sponsor": "Cellavita",
+          "stage": "phase 2"
+        }
+      ],
+      "rationale": "Replace lost spiny projection neurons or deliver neurotrophic and anti-inflammatory support.",
+      "latest_result": "A phase 2 intravenous hDPSC trial of 35 patients reported improved UHDRS-TMS; stem-cell-derived striatal products remain early.",
+      "claims": [
+        {
+          "text": "Early fetal tissue studies were limited by heterogeneity; recent trials use mesenchymal stem cells and human pluripotent stem cell products are emerging.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41168620",
+              "quote": "Early studies using human fetal tissue were hindered by sample heterogeneity and inconsistent outcomes, ultimately limiting their clinical applicability."
+            }
+          ]
+        },
+        {
+          "text": "In a 35-patient phase 2 trial, NestaCell improved UHDRS-TMS versus placebo (p = 0.005).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40770775",
+              "quote": "Both doses significantly improved UHDRS-TMS compared to placebo (p = 0.005)"
+            }
+          ]
+        },
+        {
+          "text": "A phase 1/2 safety study of human neural stem cells (hNSC-01) is recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07451613"
+            }
+          ]
+        },
+        {
+          "text": "A long-term follow-up study of grafted HD patients, sponsored by AP-HP, is registered (not yet recruiting).",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06194006"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Genome editing (CRISPR/Cas9 and related)",
+      "target": "HTT or somatic-instability genes",
+      "modality": "gene editing",
+      "candidates": [],
+      "rationale": "Permanent allele correction or disruption of HTT or expansion-driving genes.",
+      "latest_result": "Preclinical only: HD iPSC lines have been corrected in vitro; no human trial.",
+      "claims": [
+        {
+          "text": "CRISPR/Cas9 can correct HD-iPSC lines, with isogenic controls recovering phenotypic abnormalities.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36482283",
+              "quote": "HD-iPSCs can be corrected through the CRISPR/Cas9 system and the cut-and-paste mechanism using isogenic control iPSCs."
+            }
+          ]
+        },
+        {
+          "text": "Reviews discuss prime editing as a potential application for targeting HD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34098113",
+              "quote": "this review discusses a potential application of recent CRISPR prime editing technology in targeting HD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Novel symptomatic agents (chorea, cognition, irritability)",
+      "target": "VMAT1/2 and beta1 (SOM3355), NMDA receptor (dalzanemdor)",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "SOM3355 (bevantolol)",
+          "sponsor": "SOM Biotech",
+          "stage": "phase 2"
+        },
+        {
+          "name": "Dalzanemdor (SAGE-718)",
+          "sponsor": "Sage Therapeutics",
+          "stage": "discontinued"
+        },
+        {
+          "name": "Valbenazine long-term extension",
+          "sponsor": "Neurocrine Biosciences",
+          "stage": "phase 3"
+        }
+      ],
+      "rationale": "Symptom control with improved tolerability, and cognitive enhancement.",
+      "latest_result": "SOM3355 missed the primary endpoint in phase 2b but a phase 3 is planned; the dalzanemdor phase 3 PURVIEW was terminated.",
+      "claims": [
+        {
+          "text": "SOM3355 is a beta1-blocker and VMAT1/2 inhibitor developed for HD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42857615",
+              "quote": "SOM3355 is a β1-blocker and a vesicular monoamine transporter type 1 and 2 inhibitor developed for the treatment of Huntington's disease (HD)."
+            }
+          ]
+        },
+        {
+          "text": "A long-term valbenazine safety study in HD is enrolling by invitation.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06312189"
+            }
+          ]
+        },
+        {
+          "text": "A phase 2/3 study of deutetrabenazine on functional speech and gait in HD is active.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04713982"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "intervention": "Tominersen, GENERATION HD1 (phase 3)",
+      "target": "HTT mRNA",
+      "phase": "phase 3",
+      "year": 2021,
+      "outcome": "Early termination of dosing; clinical data did not show benefit, with transient elevations in neuroinjury and inflammation markers at the highest exposures.",
+      "lesson": "Higher exposure may be harmful; exposure-response modelling suggests lower, less frequent dosing may have a better benefit-risk, motivating the (later discontinued) GENERATION HD2. Placebo and practice effects also complicate readouts.",
+      "claims": [
+        {
+          "text": "The early termination of tominersen trials prompted the field to reflect on lessons learned.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35716694",
+              "quote": "The early termination of trials of the antisense oligonucleotide tominersen suggest that it is time to reflect on lessons learned"
+            }
+          ]
+        },
+        {
+          "text": "The highest tominersen exposure quartile reached 54% mHTT reduction with transient elevations in neuroinjury and inflammation biomarkers.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41287980",
+              "quote": "the highest exposure quartile showed a 54% mHTT reduction at steady state and transient elevations in biomarkers of neuroinjury and inflammation"
+            }
+          ]
+        },
+        {
+          "text": "In GENERATION HD1 placebo, motor and cognitive scores improved after baseline, indicating placebo and practice effects.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40315394",
+              "quote": "significant improvements (outside the 95% CI of the model) were observed after baseline for Total Motor Score (TMS), Symbol Digit Modalities Test (SDMT) score, and Stroop Word Reading (SWR) score"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Tominersen, GENERATION HD2 (phase 2, lower dose)",
+      "target": "HTT mRNA",
+      "phase": "phase 2",
+      "year": 2026,
+      "outcome": "Discontinued by Roche.",
+      "lesson": "Even revised dosing did not sustain the program; the field turned to oral, allele-selective and DNA-level approaches.",
+      "claims": [
+        {
+          "text": "Roche discontinued the phase 2 GENERATION HD2 study of tominersen.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42895253",
+              "quote": "Roche's discontinuation of the phase II GENERATION HD2 study of tominersen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "WVE-120101 and WVE-120102 (allele-selective ASOs)",
+      "target": "Mutant HTT allele via SNPs",
+      "phase": "phase 1/2",
+      "year": 2021,
+      "outcome": "Initial negative results (no meaningful target engagement reported in the literature cited).",
+      "lesson": "Allele selectivity alone did not deliver sufficient mutant protein lowering.",
+      "claims": [
+        {
+          "text": "WVE-120101 and WVE-120102 gave initial negative results.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38861215",
+              "quote": "After initial negative results with ASO molecules Tominersen and WVE-120101/ WVE-120102"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Branaplam (VIBRANT-HD)",
+      "target": "HTT splicing",
+      "phase": "phase 2",
+      "year": 2022,
+      "outcome": "Terminated early because 18 of 21 participants at 56 mg weekly developed signs of peripheral neuropathy, although CSF mHTT fell.",
+      "lesson": "Splicing modulators have a narrow therapeutic window; off-target p53-related nucleolar stress can cause neurotoxicity. Staggered cohorts and NfL monitoring enabled early detection.",
+      "claims": [
+        {
+          "text": "Of 21 participants in the initial VIBRANT-HD cohort, 18 (85.7%) showed at least one sign or symptom of peripheral neuropathy, triggering early termination.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41491108",
+              "quote": "Of the 21 participants in the initial cohort receiving branaplam 56 mg weekly, 18 (85.7%) showed at least one sign or symptom of peripheral neuropathy"
+            }
+          ]
+        },
+        {
+          "text": "Branaplam was the first splicing modulator to lower CSF mutant HTT in people with HD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41491108",
+              "quote": "making branaplam the first splicing modulator to lower mutant HTT levels in the cerebrospinal fluid of individuals with HD"
+            }
+          ]
+        },
+        {
+          "text": "Branaplam activates p53 and induces nucleolar stress in iPSC-derived motor neurons, increasing neurotoxic BBC3 expression.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40343270",
+              "quote": "branaplam activates p53, induces nucleolar stress in human induced pluripotent stem cell (iPSC)-derived motor neurons (iPSC-MN), and thereby enhanced expression of the neurotoxic p53-target gene BBC3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Pridopidine (PRIDE-HD phase 2 and PROOF-HD phase 3)",
+      "target": "Sigma-1 receptor",
+      "phase": "phase 3",
+      "year": 2025,
+      "outcome": "PRIDE-HD did not change UHDRS-TMS at week 26; PROOF-HD missed TFC and cUHDRS in the overall population.",
+      "lesson": "Post hoc subgroup signals (patients off antidopaminergic drugs) require prospective confirmation.",
+      "claims": [
+        {
+          "text": "Pridopidine did not significantly change UHDRS-TMS at 26 weeks at any dose in PRIDE-HD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "30563778",
+              "quote": "Pridopidine did not significantly change the UHDRS-TMS at 26 weeks compared with placebo at any dose."
+            }
+          ]
+        },
+        {
+          "text": "PROOF-HD TFC difference was -0.18 (P = 0.26).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40913168",
+              "quote": "The TFC least-squares mean difference between pridopidine and placebo was -0.18 (95% confidence interval -0.49 to 0.14; P = 0.26)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Laquinimod (LEGATO-HD)",
+      "target": "CNS inflammatory pathways",
+      "phase": "phase 2",
+      "year": 2024,
+      "outcome": "No significant effect on UHDRS-TMS at week 52; caudate volume loss was significantly reduced.",
+      "lesson": "Imaging effects may not translate into clinical benefit within 52 weeks.",
+      "claims": [
+        {
+          "text": "Laquinimod did not show a significant effect on motor symptoms but significantly reduced caudate volume loss.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38280392",
+              "quote": "Laquinimod did not show a significant effect on motor symptoms assessed by the UHDRS-TMS, but significantly reduced caudate volume loss compared with placebo at week 52."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Pepinemab (SIGNAL)",
+      "target": "SEMA4D",
+      "phase": "phase 2",
+      "year": 2022,
+      "outcome": "Did not meet prespecified primary outcomes; post hoc imaging and cognitive signals supported a phase 3 design.",
+      "lesson": "Primary cognitive and global endpoints may be insensitive in short trials.",
+      "claims": [
+        {
+          "text": "Because no significant effect was seen on CGIC, SIGNAL did not meet its prespecified primary outcomes.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35941373",
+              "quote": "the study did not meet its prespecified primary outcomes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "PBT2 (Reach2HD)",
+      "target": "Metal-protein attenuation",
+      "phase": "phase 2",
+      "year": 2015,
+      "outcome": "Safe and tolerated but did not improve the composite cognition Z score.",
+      "lesson": "Small, short trials with a cognitive primary endpoint were underpowered to show benefit.",
+      "claims": [
+        {
+          "text": "Neither PBT2 100 mg nor 250 mg significantly improved the main composite cognition Z score at 26 weeks.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "25467848",
+              "quote": "neither PBT2 100 mg (least-squares mean 0·02, 95% CI -0·10 to 0·14; p=0·772) nor PBT2 250 mg (0·07, -0·05 to 0·20; p=0·240) significantly improved the main composite cognition Z score between baseline and 26 weeks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Triheptanoin",
+      "target": "Brain energy metabolism (Krebs cycle)",
+      "phase": "phase 2",
+      "year": 2025,
+      "outcome": "No difference in caudate atrophy (cBSI) at 6 months.",
+      "lesson": "A metabolic rationale did not produce a measurable structural effect; GI side effects caused 10 of 14 withdrawals.",
+      "claims": [
+        {
+          "text": "There was no difference in caudate boundary shift integral at 6 months between triheptanoin and placebo.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39804569",
+              "quote": "There was no difference in cBSI at 6 months between groups"
+            }
+          ]
+        },
+        {
+          "text": "Ten of fourteen withdrawals were due to gastrointestinal effects.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39804569",
+              "quote": "Fourteen patients withdrew from the study, including 10 because of gastrointestinal effects."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Dalzanemdor (SAGE-718), DIMENSION and PURVIEW",
+      "target": "NMDA receptor positive allosteric modulation",
+      "phase": "phase 2/3",
+      "year": 2025,
+      "outcome": "The open-label phase 3 PURVIEW study was terminated after phase 2 DIMENSION results.",
+      "lesson": "Cognitive enhancers face high bars for demonstrating clinically meaningful benefit.",
+      "claims": [
+        {
+          "text": "The dalzanemdor open-label phase III PURVIEW study was terminated.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40302443",
+              "quote": "the recent termination of the open-label phase III PURVIEW study"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "SOM3355 (SOMCT03)",
+      "target": "VMAT1/2 and beta1-adrenergic receptor",
+      "phase": "phase 2",
+      "year": 2026,
+      "outcome": "Primary TMC endpoint not met in the intention-to-treat population; a prespecified analysis excluding antipsychotic users was significant.",
+      "lesson": "Concomitant antidopaminergic medication can mask efficacy in chorea trials.",
+      "claims": [
+        {
+          "text": "The SOMCT03 primary efficacy outcome was not met (TMC difference -1.0, p = 0.0961).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42857615",
+              "quote": "Although the primary efficacy outcome of this phase 2b study was not met"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "RG6496 (POINT-HD)",
+      "target": "Mutant HTT allele",
+      "phase": "phase 1",
+      "year": 2026,
+      "outcome": "First-in-human study launched then discontinued.",
+      "lesson": "Reason not specified in the cited source; allele-selective ASO development remains unproven.",
+      "claims": [
+        {
+          "text": "POINT-HD, the first-in-human study of RG6496, was launched and subsequently discontinued.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42895253",
+              "quote": "the launch and subsequent discontinuation of POINT-HD, the first-in-human phase I study of RG6496"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repurposing": [
+    {
+      "drug": "N-acetylcysteine",
+      "approved_for": "Acetaminophen overdose, mucolytic",
+      "rationale": "Antioxidant; most experimental-model studies of HD show increased oxidative stress markers, decreased antioxidants, or both.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "A phase 2 RCT of NAC in premanifest HD is recruiting, sponsored by Western Sydney Local Health District.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05509153"
+            }
+          ]
+        },
+        {
+          "text": "Most experimental-model studies of HD show increased oxidative stress markers, decreased antioxidant substances, or both.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40305278",
+              "quote": "Most studies addressing this issue in experimental models of HD have shown an increase in markers or oxidative stress, a decrease in antioxidant substances, or both."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Nicotinamide riboside",
+      "approved_for": "Dietary supplement (NAD+ precursor)",
+      "rationale": "Boosting NAD+ to counter mitochondrial dysfunction.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "The NAD-HD phase 2 study of nicotinamide riboside is recruiting at Oslo University Hospital.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06853743"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Thiamine and biotin (high dose)",
+      "approved_for": "Vitamin supplementation",
+      "rationale": "Correcting brain energy deficiency.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "A phase 2 trial compares moderate and high doses of thiamine and biotin in HD.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04478734"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Triheptanoin",
+      "approved_for": "Long-chain fatty acid oxidation disorders",
+      "rationale": "Anaplerotic Krebs-cycle substrate to restore brain energetics.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "Triheptanoin targets the Krebs cycle and can restore a normal brain energetic profile in HD, but a phase 2 RCT showed no effect on caudate atrophy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39804569",
+              "quote": "Triheptanoin, a drug that targets the Krebs cycle, can restore a normal brain energetic profile in patients with HD."
+            },
+            {
+              "type": "pmid",
+              "id": "39804569",
+              "quote": "There was no difference in cBSI at 6 months between groups"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Deutetrabenazine (functional outcomes)",
+      "approved_for": "HD chorea, tardive dyskinesia",
+      "rationale": "Testing effects on speech and gait beyond chorea.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "A phase 2/3 study evaluates deutetrabenazine effects on functional speech and gait dynamics in HD.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04713982"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Creatine and HMB (supplements)",
+      "approved_for": "Dietary supplements",
+      "rationale": "Muscle and energy support combined with home exercise.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "A trial of creatine plus HMB supplementation with home-based exercise in HD is registered.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07902206"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Repurposing screens for rare neurodegenerative disorders (general)",
+      "approved_for": "Various",
+      "rationale": "Drug repurposing offers a cost- and time-saving route for rare diseases including HD.",
+      "evidence_stage": "in silico",
+      "claims": [
+        {
+          "text": "Repurposing is described as a cost- and time-saving strategy for rare neurodegenerative disorders, with a focus on HD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34992533",
+              "quote": "Drug repurposing-based approaches appear then as cost- and time-saving strategies for the development of therapeutic opportunities for rare diseases."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "research_landscape": {
+    "biomarkers": [
+      {
+        "text": "CSF mutant huntingtin fell dose-dependently with HTTRx treatment.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31059641",
+            "quote": "HTTRx treatment resulted in a dose-dependent reduction in the concentration of mutant huntingtin in CSF"
+          }
+        ]
+      },
+      {
+        "text": "Neurofilament light (NfL) rises in CSF and blood with HD progression.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39380076",
+            "quote": "Neurofilament light chain (NfL) is a biomarker of neurodegeneration that increases in cerebrospinal fluid (CSF) and blood with progression of HD."
+          }
+        ]
+      },
+      {
+        "text": "CSF proenkephalin is reduced and NfL elevated in carriers decades before predicted motor diagnosis.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39825149",
+            "quote": "reduced proenkephalin (PENK), a surrogate marker for the state of striatal medium spiny neurons"
+          }
+        ]
+      },
+      {
+        "text": "Plasma NfL is elevated in juvenile-onset and premanifest children; it was associated with caudate and putamen volumes in carriers within 20 years of predicted onset and in juvenile-onset patients.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35437792",
+            "quote": "plasma NfL level was associated with caudate and putamen volumes"
+          }
+        ]
+      },
+      {
+        "text": "Novel CSF and plasma biomarkers are among the earliest detectable changes in premanifest HD.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "32796930",
+            "quote": "Novel cerebrospinal fluid (CSF) and plasma biomarkers are among the earliest detectable changes in individuals with premanifest HD"
+          }
+        ]
+      },
+      {
+        "text": "The FRASE assay quantifies mHTT seeding activity and tracks disease progression in models.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "30193095",
+            "quote": "FRET-based mHTT aggregate seeding (FRASE) assay"
+          }
+        ]
+      },
+      {
+        "text": "Tau has been proposed as a biomarker of HD cognition.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37749233",
+            "quote": "proteins such as tau could specifically be used to detect/predict cognitive affectations"
+          }
+        ]
+      },
+      {
+        "text": "A mutant huntingtin PET radioligand is in first-in-human evaluation.",
+        "sources": [
+          {
+            "type": "nct",
+            "id": "NCT06634628"
+          }
+        ]
+      },
+      {
+        "text": "SV2A PET and MRI are being used longitudinally in premanifest HD.",
+        "sources": [
+          {
+            "type": "nct",
+            "id": "NCT06626412"
+          }
+        ]
+      },
+      {
+        "text": "The cUHDRS is influenced by placebo and practice effects.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40315394",
+            "quote": "the composite UHDRS (cUHDRS) score, a linear combination of TFC, TMS, SDMT, and SWR, is influenced by both placebo and practice effects"
+          }
+        ]
+      }
+    ],
+    "models": [
+      {
+        "text": "Q140 and Q111 HD mice reproduce somatic expansion, mHTT aggregation or inclusions, and transcriptional dysregulation.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39938516",
+            "quote": "Q140"
+          },
+          {
+            "type": "pmid",
+            "id": "42585290",
+            "quote": "Q111 HD mice (>110 CAGs), which develop robust expansion, mutant HTT inclusions, and transcriptional dysregulation by 12 months"
+          }
+        ]
+      },
+      {
+        "text": "YAC128 transgenic mice are used to test HTT ASO effects on NfL.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39380076",
+            "quote": "YAC128 transgenic mouse model of HD"
+          }
+        ]
+      },
+      {
+        "text": "OVT73 transgenic sheep offer larger brains and abundant biofluids for monitoring therapies.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37661892",
+            "quote": "They also have larger brains, longer lifespan, and greater motor and cognitive capacities more aligned with humans, and can provide abundant biofluids for in vivo monitoring of therapeutic interventions."
+          }
+        ]
+      },
+      {
+        "text": "The transgenic HD minipig is used to test brain distribution of gene therapy.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "30007561",
+            "quote": "transgenic HD (tgHD) minipig model"
+          }
+        ]
+      },
+      {
+        "text": "Patient-derived iPSC striatal neurons carrying 125 CAG repeats model somatic expansion.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39937881",
+            "quote": "induced pluripotent stem cell (iPSC)-derived striatal neurons obtained from a patient with HD carrying 125 HTT CAG repeats"
+          }
+        ]
+      },
+      {
+        "text": "iPSC-derived neurons and cerebral organoids serve as disease models in neurodegeneration.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40332425",
+            "quote": "Patient-derived or CRISPR-edited cerebral neurons and organoids now serve as ideal disease models"
+          }
+        ]
+      }
+    ],
+    "cohorts_registries": [
+      {
+        "text": "Enroll-HD is a worldwide observational study and platform operating in 21 countries at 159 sites with almost 25,000 participants.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34484094",
+            "quote": "Enroll-HD is now operating worldwide in 21 countries at 159 clinical sites across four continents-Europe, North America, Latin America, and Australasia-and has recruited almost 25,000 participants"
+          }
+        ]
+      },
+      {
+        "text": "Enroll-HD data and biosamples are accessible to any researcher at a verifiable research organisation.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34484094",
+            "quote": "any researcher at a verifiable research organization can access the clinical datasets and biosamples from Enroll-HD and nested studies"
+          }
+        ]
+      },
+      {
+        "text": "TRACK-HD and European REGISTRY data underpinned a GWAS of HD progression.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "28642124",
+            "quote": "We generated a progression score on the basis of principal component analysis of prospectively acquired longitudinal changes in motor, cognitive, and imaging measures in the 218 indivd"
+          }
+        ]
+      },
+      {
+        "text": "Kids-HD and Kids-JHD studies provide pediatric samples and data.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35437792",
+            "quote": "Kids-HD and Kids-JHD studies"
+          }
+        ]
+      },
+      {
+        "text": "Enroll-HD natural history data (8,071 participants) were used to model progression for trial design.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40315394",
+            "quote": "We included 8,071 Enroll-HD participants"
+          }
+        ]
+      }
+    ],
+    "consortia_funders": [
+      {
+        "text": "CHDI Foundation sponsors a first-in-human PET radioligand study of mutant huntingtin.",
+        "sources": [
+          {
+            "type": "nct",
+            "id": "NCT06634628"
+          }
+        ]
+      },
+      {
+        "text": "European Huntington's Disease Network (EHDN) coordinates European HD research.",
+        "sources": [
+          {
+            "type": "url",
+            "id": "https://www.ehdn.org/"
+          }
+        ]
+      },
+      {
+        "text": "The HD Clinical Trials Update series (J Huntingtons Dis) lists all registered ongoing HD trials.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42895253",
+            "quote": "Finally, we provide an updated listing of registered and ongoing clinical trials in Huntington's disease."
+          }
+        ]
+      }
+    ]
+  },
+  "open_questions": [
+    {
+      "question": "Will huntingtin lowering produce clinically meaningful benefit, and how much lowering in which brain regions is needed?",
+      "why_it_matters": "No HTT-lowering drug has shown clinical benefit yet; the answer determines the whole pipeline.",
+      "claims": [
+        {
+          "text": "HTT-lowering strategies have yet to show meaningful clinical benefit.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42585290",
+              "quote": "Despite multiple clinical trials, huntingtin (HTT)-lowering strategies have yet to show meaningful clinical benefit."
+            }
+          ]
+        },
+        {
+          "text": "Exposure-response data suggest lower tominersen exposure may be more favourable.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41287980",
+              "quote": "The ER analysis suggests that lower tominersen exposure levels may offer a better benefit-risk profile."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What is the optimal timing for somatic expansion inhibitors and how can efficacy be shown in the brain?",
+      "why_it_matters": "Repeat expansion is DNA-level and may be irreversible; trial design in premanifest stages needs surrogate endpoints.",
+      "claims": [
+        {
+          "text": "The optimal point for intervention and the way to show phenotypic improvement remain challenges.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41233526",
+              "quote": "determining the optimal point for therapeutic intervention and how best to establish phenotypic improvement in clinical trials when the target tissue is the brain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What is the pathogenic CAG repeat threshold in the brain?",
+      "why_it_matters": "Defines how much expansion must be stopped or reversed to be therapeutic.",
+      "claims": [
+        {
+          "text": "Under the hypothesis that somatic CAG expansion is required for pathogenesis, the pathogenic repeat threshold in brain would be longer than 40 CAGs and is currently unknown; the same authors' mouse data question that requirement.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38387080",
+              "quote": "Taken together, these results have led to the hypothesis that somatic CAG repeat expansion in Huntington's disease brains is required for pathogenesis. Therefore, the pathogenic repeat threshold in brain is longer than (CAG)40, as measured in blood, and is currently unknown."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "How should trials handle placebo, practice and antidopaminergic-medication effects?",
+      "why_it_matters": "Confounding can mask or mimic drug effects in slowly progressing disease.",
+      "claims": [
+        {
+          "text": "Clinical scores in HD trials are susceptible to long-term placebo responses.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40315394",
+              "quote": "Our results suggest that clinical scores in Huntington disease trials are susceptible to long-term placebo responses."
+            }
+          ]
+        },
+        {
+          "text": "Antidopaminergic exposure, class and dose should be considered in trial design.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42912861",
+              "quote": "ADM exposure, class, and dose should be systematically considered when designing and interpreting HD clinical trials"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Is allele-selective lowering safer or more effective than total lowering?",
+      "why_it_matters": "Wild-type huntingtin has essential functions, but early allele-selective programs have not succeeded.",
+      "claims": [
+        {
+          "text": "Wild-type huntingtin is essential and involved in vesicle transport, transcription regulation and autophagy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34098113",
+              "quote": "Wild-type huntingtin protein (HTT) is essential, involved in a variety of crucial cellular functions such as vesicle transportation, cell division, transcription regulation, autophagy, and tissue maintenance."
+            }
+          ]
+        },
+        {
+          "text": "An allele-selective ASO program (RG6496) was discontinued after launch.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42895253",
+              "quote": "the launch and subsequent discontinuation of POINT-HD, the first-in-human phase I study of RG6496"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Can splicing modulators widen the window between HTT lowering and off-target toxicity?",
+      "why_it_matters": "Branaplam caused peripheral neuropathy; votoplam and SKY-0515 are advancing to late-phase trials.",
+      "claims": [
+        {
+          "text": "Splicing modulators show a small therapeutic window between lowering huntingtin and neuropathy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40343270",
+              "quote": "a small therapeutic window between lowering huntingtin levels and the clinically relevant off-target effect of neuropathy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Can brain delivery of gene therapies and other agents be made safer and less invasive?",
+      "why_it_matters": "Intrathecal and intrastriatal delivery are invasive; reach to deep and cortical regions is uncertain.",
+      "claims": [
+        {
+          "text": "Challenges persist in long-term assessment, delivery strategy and off-target effects.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40874597",
+              "quote": "challenges persist, particularly in long-term assessment, delivery strategy, and off-target effects"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Can treatment start before clinical diagnosis, using biological staging?",
+      "why_it_matters": "Neurodegeneration begins decades before symptoms; prevention trials need staging frameworks.",
+      "claims": [
+        {
+          "text": "HD-ISS could facilitate trials targeting populations before clinical motor diagnosis.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35716693",
+              "quote": "The adoption of the HD-ISS could facilitate the design of clinical trials targeting populations before clinical motor diagnosis"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "for_patients": {
+    "plain_summary": "Huntington's disease is an inherited brain condition. It is passed down in families through a change in one gene called HTT, and a child of an affected parent has a 50% chance of carrying it. Over many years it causes uncontrolled movements, changes in thinking and memory, and mood or behaviour problems. Today there are medicines that can calm the jerky movements (chorea) and care teams that help with daily life, but no treatment yet slows the disease. Researchers are testing ways to turn down the harmful huntingtin protein, using injections into the spine, one-time gene therapy given into the brain, and pills. Others are trying to stop the gene change from growing longer inside brain cells. Several trials have failed or been stopped, which has taught scientists a lot, and larger studies of pills are now starting. This page summarizes research and is not medical advice.",
+    "organizations": [
+      {
+        "name": "Huntington's Disease Society of America (HDSA)",
+        "scope": "United States; Centers of Excellence, education, research",
+        "url": "https://hdsa.org/"
+      },
+      {
+        "name": "European Huntington's Disease Network (EHDN)",
+        "scope": "Europe; research network and Enroll-HD",
+        "url": "https://www.ehdn.org/"
+      },
+      {
+        "name": "International Huntington Association (IHA)",
+        "scope": "International umbrella of national patient associations",
+        "url": "https://www.huntington-disease.org/"
+      },
+      {
+        "name": "HDYO (Huntington's Disease Youth Organization)",
+        "scope": "International; young people and families",
+        "url": "https://hdyo.org/"
+      },
+      {
+        "name": "Huntington's Disease Association (UK)",
+        "scope": "United Kingdom",
+        "url": "https://www.hda.org.uk/"
+      },
+      {
+        "name": "Huntington Society of Canada",
+        "scope": "Canada",
+        "url": "https://www.huntingtonsociety.ca/"
+      },
+      {
+        "name": "Association Huntington France",
+        "scope": "France",
+        "url": "https://www.huntington.fr/"
+      },
+      {
+        "name": "CHDI Foundation",
+        "scope": "International research funder",
+        "url": "https://chdifoundation.org/"
+      }
+    ],
+    "care_networks": [
+      {
+        "text": "Enroll-HD operates at 159 clinical sites in 21 countries across four continents.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34484094",
+            "quote": "Enroll-HD is now operating worldwide in 21 countries at 159 clinical sites across four continents-Europe, North America, Latin America, and Australasia"
+          }
+        ]
+      },
+      {
+        "text": "The European Reference Network for Rare Neurological Diseases (ERN-RND) covers Huntington's disease.",
+        "sources": [
+          {
+            "type": "url",
+            "id": "https://www.ern-rnd.eu/"
+          }
+        ]
+      },
+      {
+        "text": "In France, presymptomatic testing has been available since 1992 within interdisciplinary centres.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41238315",
+            "quote": "Available in France since 1992"
+          }
+        ]
+      }
+    ],
+    "finding_trials": "Search ClinicalTrials.gov (https://clinicaltrials.gov/search?cond=Huntington%20Disease) and the EU Clinical Trials Register / CTIS (https://euclinicaltrials.eu/), and join Enroll-HD (https://enroll-hd.org/) to be matched with studies. Ask your HD specialist centre before joining any trial. This page summarizes research and is not medical advice."
+  },
+  "quality": {
+    "literature_searched_until": "2026-11-30",
+    "queries": [
+      "Huntington disease --reviews --since 2022",
+      "Huntington disease AND (therapy OR treatment OR clinical trial) --reviews --since 2022",
+      "Huntington disease AND (pathogenesis OR mechanism OR pathophysiology) --reviews --since 2021",
+      "Huntington disease AND (prevalence OR incidence OR epidemiology)",
+      "Huntington disease AND (phase 2 OR phase 3) AND randomized AND placebo",
+      "Huntington disease AND biomarker --since 2021",
+      "Huntington disease AND (repurposing OR repositioning OR drug screen)",
+      "tominersen Huntington",
+      "AMT-130 OR miHTT Huntington gene therapy",
+      "Huntington MSH3 somatic expansion --since 2020",
+      "votoplam OR PTC518 Huntington",
+      "SKY-0515 OR branaplam OR splicing modulator Huntington",
+      "deutetrabenazine OR tetrabenazine Huntington chorea",
+      "tetrabenazine chorea Huntington randomized placebo",
+      "Huntington disease neurofilament light",
+      "Huntington disease Enroll-HD",
+      "Huntington disease CAG repeat age at onset modifiers genome-wide",
+      "WVE-120101 OR WVE-120102 allele-selective Huntington",
+      "Huntington disease stem cell fetal striatal transplantation",
+      "Huntington disease genetic testing guidelines predictive testing",
+      "ClinicalTrials.gov condition 'Huntington Disease' (active interventional)"
+    ],
+    "known_gaps": [
+      "Primary GENERATION HD1 phase 3 results paper (NEJM letters in PubMed have no abstract) was not quoted directly; details rest on reviews and exposure-response analysis.",
+      "No peer-reviewed abstract retrieved for AMT-130 pivotal 36-month data; status relies on journal clinical-trials updates and sponsor communications.",
+      "Tetrabenazine (2008), deutetrabenazine (2017) and valbenazine (2023) FDA approval years are stated from regulatory knowledge, not from a retrieved abstract; EMA/other regulators not fully mapped.",
+      "Several preprints (e.g. Msh3 CRISPR editing in mice) were not cited because bioRxiv preprints are not peer reviewed.",
+      "Nonmotor symptom management (depression, irritability, sleep, dysphagia) and nutrition/physiotherapy guidance were not systematically searched.",
+      "Candidate modalities for some programs (e.g. SRP-1005, ER2001, LPM3770164) are not stated in the registry records retrieved.",
+      "Search and trial retrieval date 2026-11-30; fast-moving field."
+    ],
+    "confidence": "medium"
+  }
+}

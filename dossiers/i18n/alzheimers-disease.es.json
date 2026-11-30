@@ -1,0 +1,1815 @@
+{
+ "id": "alzheimers-disease",
+ "lang": "es",
+ "strings": {
+  "$.name": {
+   "src": "d5be631cdc",
+   "text": "Enfermedad de Alzheimer"
+  },
+  "$.therapeutic_area": {
+   "src": "1af157eb1f",
+   "text": "Neurología"
+  },
+  "$.overview.summary": {
+   "src": "caa327e6d8",
+   "text": "La enfermedad de Alzheimer es la principal causa de demencia, definida por placas de amiloide-beta y ovillos de tau con pérdida sináptica, neuroinflamación y riesgo dependiente de APOE, y se desarrolla durante dos décadas antes de los síntomas. Desde 2023, los anticuerpos anti-amiloide lecanemab y donanemab han demostrado que eliminar el amiloide agregado ralentiza el deterioro en la enfermedad sintomática temprana en aproximadamente una cuarta a una tercera parte en el CDR-SB, a costa de las ARIA, de una carga de monitorización y de una relevancia clínica incierta. Se han probado muchas otras vías sin éxito (muchos fármacos anti-tau fueron suspendidos, la semaglutida oral fracasó en la enfermedad de Alzheimer temprana, el simufilam fracasó en fase 3 y un anticuerpo agonista de TREM2 fue negativo en fase 2). El pipeline se concentra ahora en el tratamiento más temprano (preclínico), anticuerpos más seguros, subcutáneos o con transporte cerebral (brain-shuttle), la reducción de tau, la neuroinflamación, las estrategias dirigidas a APOE y metabólicas, y la prevención. Las pruebas de biomarcadores en sangre que alcanzan al menos un 90 % de sensibilidad y especificidad pueden sustituir a la PET o al análisis del LCR en la atención especializada de la memoria, según una guía de práctica clínica."
+  },
+  "$.overview.status_line": {
+   "src": "93b7e4868b",
+   "text": "Dos anticuerpos anti-amiloide modificadores de la enfermedad aprobados (lecanemab 2023, donanemab 2024) con un beneficio modesto; 781 ensayos intervencionistas activos en ClinicalTrials.gov a fecha de 2026-11-30; la vía más avanzada es la inmunoterapia anti-amiloide que avanza hacia ensayos de prevención en fase preclínica."
+  },
+  "$.overview.claims[0].text": {
+   "src": "5ce2c5c392",
+   "text": "Lecanemab y donanemab son anticuerpos anti-amiloide que ralentizan moderadamente el deterioro en la enfermedad de Alzheimer sintomática temprana, y las anomalías de imagen relacionadas con el amiloide (ARIA) figuran entre los eventos adversos."
+  },
+  "$.overview.claims[1].text": {
+   "src": "e6e88cb866",
+   "text": "Se han probado muchos mecanismos además del amiloide, y los ensayos de muchos posibles fármacos anti-tau fueron suspendidos por toxicidad y/o falta de eficacia; la semaglutida oral (un agonista de GLP-1) no fue eficaz para ralentizar la progresión clínica en la enfermedad de Alzheimer temprana."
+  },
+  "$.overview.claims[2].text": {
+   "src": "47b4b4c286",
+   "text": "Una guía de práctica clínica establece que las pruebas de biomarcadores en sangre con al menos un 90 % de sensibilidad y especificidad pueden sustituir a la PET amiloide o al análisis de biomarcadores en LCR en pacientes con deterioro cognitivo que acuden a atención especializada de la memoria."
+  },
+  "$.identity.epidemiology[0].text": {
+   "src": "049749f8ca",
+   "text": "A fecha de 2023, se estimaba que 32 millones de personas en el mundo tenían demencia por enfermedad de Alzheimer, 69 millones tenían EA prodrómica y 315 millones tenían EA preclínica, en total unos 416 millones de personas, es decir, el 22 % de todas las personas de 50 años o más; los autores señalan que las estimaciones para las fases previas a la demencia son inciertas."
+  },
+  "$.identity.epidemiology[1].text": {
+   "src": "efe1b83670",
+   "text": "La enfermedad de Alzheimer es la causa más frecuente de demencia en el mundo y su prevalencia aumenta con la mayor esperanza de vida."
+  },
+  "$.identity.epidemiology[2].text": {
+   "src": "3181086464",
+   "text": "La incidencia mundial estandarizada por edad de la enfermedad de Alzheimer y otras demencias se ha mantenido más o menos estable, pero el número absoluto de casos sigue aumentando por el envejecimiento de la población, sobre todo en las regiones de ingresos medios y altos (análisis del Global Burden of Disease 2021)."
+  },
+  "$.identity.epidemiology[3].text": {
+   "src": "40b165e58e",
+   "text": "En Estados Unidos, el total de pagos en 2024 por atención sanitaria, cuidados de larga duración y cuidados paliativos para personas de 65 años o más con demencia se estimó en 360 mil millones de dólares."
+  },
+  "$.identity.epidemiology[4].text": {
+   "src": "47ca36fdfa",
+   "text": "La Comisión permanente de The Lancet de 2024 sobre prevención, intervención y atención de la demencia identificó 14 factores de riesgo potencialmente modificables, que se estima que explican alrededor del 45 % de los casos de demencia en el mundo."
+  },
+  "$.identity.genetics[0].text": {
+   "src": "bf7b874248",
+   "text": "APOE epsilon-2 y epsilon-4 son, respectivamente, la variante genética común más protectora y la que más aumenta el riesgo de enfermedad de Alzheimer de inicio tardío."
+  },
+  "$.identity.genetics[1].text": {
+   "src": "bc19bc2d90",
+   "text": "APOE es el factor de riesgo genético más fuerte y más prevalente, y se estima que influye en más de la mitad de todos los casos de EA."
+  },
+  "$.identity.genetics[2].text": {
+   "src": "8d75c78612",
+   "text": "Un análisis de 2024 del National Alzheimer's Coordinating Center y de cinco cohortes de biomarcadores propuso que los homocigotos APOE4 representan una forma genética distinta de EA, con una penetrancia casi total de la biología de la EA (a los 65 años casi todos tenían amiloide anormal en LCR y el 75 % tenía gammagrafías de amiloide positivas) y un inicio medio de los síntomas alrededor de los 65 años."
+  },
+  "$.identity.genetics[3].text": {
+   "src": "fcd7cdd3d4",
+   "text": "El riesgo asociado a APOE varía según la edad, el sexo y la ascendencia; por ejemplo, un mayor riesgo en las mujeres portadoras de APOE epsilon-3/4 se reprodujo entre los 60 y los 70 años."
+  },
+  "$.identity.genetics[4].text": {
+   "src": "8aef1070f5",
+   "text": "Las variantes raras heterocigotas de TREM2 (por ejemplo R47H) se asocian con un aumento significativo del riesgo de enfermedad de Alzheimer."
+  },
+  "$.identity.genetics[5].text": {
+   "src": "1c84624f65",
+   "text": "La enfermedad de Alzheimer de herencia dominante (DIAD) se estudia a través de la plataforma DIAN-TU, y la secuencia de biomarcadores en los homocigotos APOE4 refleja la de la EA autosómica dominante y la del síndrome de Down."
+  },
+  "$.identity.genetics[6].text": {
+   "src": "45a81d6555",
+   "text": "Una variante protectora rara de APOE (APOE3-R136S, Christchurch), en su forma homocigota, corrigió la patología tau, la neurodegeneración y la neuroinflamación inducidas por APOE4 en modelos de ratón y de neuronas derivadas de células iPS humanas, lo que ofrece una diana para el desarrollo terapéutico."
+  },
+  "$.identity.genetics[7].text": {
+   "src": "6b14591948",
+   "text": "El mayor riesgo de enfermedad de Alzheimer en las mujeres podría servir de pista para comprender mejor los mecanismos que implican inflamación, metabolismo y autofagia."
+  },
+  "$.identity.clinical_course[0].text": {
+   "src": "32985189e6",
+   "text": "La EA se caracteriza desde el punto de vista patológico por placas de beta-amiloide y ovillos neurofibrilares de tau con pérdida de sinapsis y de neuronas, lo que acaba provocando demencia."
+  },
+  "$.identity.clinical_course[1].text": {
+   "src": "0ea8dad7c6",
+   "text": "La enfermedad de Alzheimer es una enfermedad progresiva, irreversible y mortal."
+  },
+  "$.identity.clinical_course[2].text": {
+   "src": "78f98bf952",
+   "text": "Existe una larga fase preclínica en la que el beta-amiloide se acumula durante más de una década antes de que aparezcan la tauopatía cortical extendida, la neurodegeneración y los síntomas."
+  },
+  "$.identity.clinical_course[3].text": {
+   "src": "901b33a748",
+   "text": "Se cree que la patología tarda al menos 20 años en acumularse, lo que crea una larga ventana para la predicción y la prevención."
+  },
+  "$.identity.clinical_course[4].text": {
+   "src": "e5690dca4c",
+   "text": "Las fases clínicas utilizadas en los ensayos son el deterioro cognitivo leve debido a EA y la demencia leve por EA ('enfermedad de Alzheimer temprana'), confirmadas mediante PET de amiloide o análisis del líquido cefalorraquídeo."
+  },
+  "$.identity.clinical_course[5].text": {
+   "src": "9fc5759e36",
+   "text": "El International Working Group sostiene que la mayoría de las personas cognitivamente normales con biomarcadores positivos no llegarán a tener síntomas en un plazo próximo, y que deben considerarse en riesgo en lugar de etiquetarse como personas con EA."
+  },
+  "$.identity.clinical_course[6].text": {
+   "src": "113b1a31d5",
+   "text": "La PET de tau neocortical es el mejor predictor del deterioro cognitivo entre las personas mayores cognitivamente sanas con imagen de tau, lo que sugiere que el depósito de tau es el que está más estrechamente ligado al deterioro clínico."
+  },
+  "$.identity.clinical_course[7].text": {
+   "src": "c24d95db2d",
+   "text": "La demencia avanzada se asocia con neumonías frecuentes, episodios febriles y problemas de alimentación, y con una alta mortalidad a los 6 meses; la demencia es una de las principales causas de muerte, pero se reconoce poco como enfermedad terminal."
+  },
+  "$.identity.diagnosis[0].text": {
+   "src": "10b8eda7e3",
+   "text": "El International Working Group (2024) recomienda definir la EA como un constructo clínico-biológico, a diferencia de los criterios revisados de la Alzheimer's Association, que permiten una definición puramente biológica."
+  },
+  "$.identity.diagnosis[1].text": {
+   "src": "88e83fb90e",
+   "text": "La guía de práctica clínica de la Alzheimer's Association de 2025 establece que las pruebas de sangre con una sensibilidad de al menos el 90 % y una especificidad de al menos el 75 % pueden servir para el triaje, y que las pruebas con una sensibilidad y una especificidad de al menos el 90 % pueden sustituir a la PET de amiloide o al análisis del LCR en las unidades especializadas de memoria, y señala que muchas pruebas comerciales no alcanzan estos umbrales."
+  },
+  "$.identity.diagnosis[2].text": {
+   "src": "88c11c7a61",
+   "text": "En un estudio prospectivo en atención primaria y secundaria (1213 pacientes), una prueba basada en p-tau217 plasmática tuvo una alta precisión diagnóstica para la EA con puntos de corte predefinidos, y los especialistas en demencia acertaron en el 73 % de los casos sin la prueba frente al 91 % con ella."
+  },
+  "$.identity.diagnosis[3].text": {
+   "src": "e2dbcc32fa",
+   "text": "Un metanálisis de Lancet Neurology de 2025 concluyó que la p-tau217 plasmática es un biomarcador muy sensible y específico de la patología de la EA, aunque alrededor del 90 % de los estudios tenían un alto riesgo de sesgo por no usar umbrales predefinidos."
+  },
+  "$.identity.diagnosis[4].text": {
+   "src": "dfb21d01a0",
+   "text": "La comparación directa de las principales pruebas de sangre comerciales encontró que las mediciones de p-tau217 plasmática clasificaban con mayor precisión el estado del amiloide y de tau, mientras que la razón Abeta42/Abeta40 plasmática tenía una precisión relativamente baja."
+  },
+  "$.identity.diagnosis[5].text": {
+   "src": "bc5d926172",
+   "text": "La p-tau217 plasmática muestra una mayor exactitud predictiva de la patología de la enfermedad de Alzheimer en personas con deterioro cognitivo que en personas sin deterioro cognitivo."
+  },
+  "$.identity.diagnosis[6].text": {
+   "src": "d462d22f9e",
+   "text": "La razón pTau217/Abeta1-42 plasmática (Lumipulse) fue descrita en 2025 como la primera prueba de biomarcador en sangre autorizada por la FDA para el diagnóstico de la enfermedad de Alzheimer."
+  },
+  "$.identity.diagnosis[7].text": {
+   "src": "2b98abb926",
+   "text": "Un inmunoensayo comercial de p-tau217 plasmática identificó la EA biológica con una precisión comparable a la de los biomarcadores del LCR y detectó el cambio longitudinal, incluso en la fase preclínica."
+  },
+  "$.identity.diagnosis[8].text": {
+   "src": "3b32f2c42e",
+   "text": "El tratamiento anti-amiloide exige confirmar la patología amiloide y una monitorización de seguridad mediante RM para detectar las anomalías de imagen relacionadas con el amiloide (ARIA); las sociedades de neurorradiología han publicado protocolos de imagen para la vigilancia de ARIA."
+  },
+  "$.identity.diagnosis[9].text": {
+   "src": "348bca377a",
+   "text": "Los criterios revisados de la Alzheimer's Association de 2024 establecen que un resultado anormal de un biomarcador Core 1 basta para establecer el diagnóstico de EA, y que los biomarcadores Core 2, que cambian más tarde (biofluidos y PET de tau), aportan información pronóstica; además proponen un esquema integrado de estadificación biológica y clínica."
+  },
+  "$.identity.diagnosis[10].text": {
+   "src": "b410a75dc2",
+   "text": "El Marco de Investigación NIA-AA de 2018 propuso definir la EA como un constructo biológico basado en biomarcadores, para permitir ensayos intervencionistas más precisos."
+  },
+  "$.identity.diagnosis[11].text": {
+   "src": "d958240788",
+   "text": "El rendimiento de la razón p-tau217/Abeta42 plasmática fue equivalente al de las pruebas del LCR en cohortes clínicas y comunitarias."
+  },
+  "$.identity.diagnosis[12].text": {
+   "src": "b589c9e703",
+   "text": "La neuropatología (placas y ovillos) sigue siendo central para el diagnóstico postmortem de la EA."
+  },
+  "$.identity.unmet_need[0].text": {
+   "src": "e1057df6ae",
+   "text": "Los ensayos de inmunoterapia anti-amiloide solo han mostrado un beneficio clínico modesto: los autores de una revisión de Cell piden una comprensión más profunda de los mecanismos de la enfermedad y una intervención temprana en la cascada patogénica."
+  },
+  "$.identity.unmet_need[1].text": {
+   "src": "c61f1812f2",
+   "text": "Un metaanálisis de 2024 concluyó que las mejoras cognitivas y funcionales de los anticuerpos dirigidos al amiloide están muy por debajo de la diferencia mínima clínicamente importante y se acompañan de daños clínicamente significativos."
+  },
+  "$.identity.unmet_need[2].text": {
+   "src": "29645224f3",
+   "text": "Los fármacos sintomáticos solo dan beneficios pequeños: en los análisis Cochrane, donepezilo produjo beneficios pequeños sobre la cognición, la vida diaria y el estado global, y la heterogeneidad clínica hace poco probable que un único fármaco tenga un efecto grande."
+  },
+  "$.identity.unmet_need[3].text": {
+   "src": "b7b86fe121",
+   "text": "Los anticuerpos anti-amiloide conllevan un riesgo frecuente de ARIA: por ejemplo, un 24,0 % de ARIA-E con donanemab y un 12,6 % con lecanemab en los ensayos pivotales."
+  },
+  "$.identity.unmet_need[4].text": {
+   "src": "bc6fb2dfae",
+   "text": "Un modelo estadounidense de 2024 concluyó que ni el tratamiento dirigido con lecanemab ni el tratamiento sin restricción según el genotipo APOE e4 fueron costo-efectivos frente a la atención estándar sola en el deterioro cognitivo leve o la demencia leve debidos a la enfermedad de Alzheimer, y en una cohorte de la vida real el 19,8 % de los pacientes interrumpió el tratamiento por las ARIA, barreras económicas, comorbilidades o preferencia personal."
+  },
+  "$.identity.unmet_need[5].text": {
+   "src": "69f5aeadcc",
+   "text": "Los ensayos de muchos fármacos anti-tau fueron suspendidos por toxicidad y/o falta de eficacia."
+  },
+  "$.mechanisms[0].name": {
+   "src": "5762085829",
+   "text": "Acumulación de beta-amiloide (cascada amiloide)"
+  },
+  "$.mechanisms[0].description": {
+   "src": "2a241f9da7",
+   "text": "Se cree que la agregación del beta-amiloide en placas y en oligómeros o protofibrillas solubles inicia o potencia la patología posterior, incluidos los cambios de tau, la inflamación y la pérdida neuronal. La hipótesis se ha visto respaldada por la genética de la EA de herencia dominante y, desde 2022-2023, por los anticuerpos anti-amiloide que ralentizan el deterioro clínico de forma modesta, pero los críticos sostienen que el amiloide desempeña un papel etiológico menor y que se necesitan modelos multifactoriales."
+  },
+  "$.mechanisms[0].claims[0].text": {
+   "src": "2c06c5432b",
+   "text": "La agregación del beta-amiloide puede iniciar o potenciar los procesos patológicos de la EA, y lecanemab se une a las protofibrillas solubles de Abeta."
+  },
+  "$.mechanisms[0].claims[1].text": {
+   "src": "b66bf22411",
+   "text": "Los ensayos recientes de inmunoterapia contra Abeta dieron la primera prueba clara de que eliminar el Abeta agregado del cerebro de pacientes sintomáticos puede ralentizar la progresión de la enfermedad de Alzheimer."
+  },
+  "$.mechanisms[0].claims[2].text": {
+   "src": "c3dd045b98",
+   "text": "Una revisión crítica sostiene que los ensayos clínicos de anticuerpos anti-amiloide indican un efecto clínico nulo o incierto y que Abeta desempeña un papel etiológico menor, y se inclina por modelos de la enfermedad multifactoriales."
+  },
+  "$.mechanisms[0].claims[3].text": {
+   "src": "55252e0028",
+   "text": "Abeta actúa por encima de tau y desencadena la conversión de tau a un estado tóxico, pero la tau tóxica también puede aumentar la toxicidad de Abeta mediante un bucle de retroalimentación."
+  },
+  "$.mechanisms[0].claims[4].text": {
+   "src": "d8a11e6e6b",
+   "text": "Algunos autores interpretan el fracaso de los anticuerpos anti-amiloide anteriores y los éxitos posteriores de lecanemab, donanemab y remternetug como un apoyo al papel de Abeta en la patogenia de la EA."
+  },
+  "$.mechanisms[1].name": {
+   "src": "40b18f4c97",
+   "text": "Hiperfosforilación, agregación y propagación de tau"
+  },
+  "$.mechanisms[1].description": {
+   "src": "e6564898cf",
+   "text": "La tau fosforilada forma ovillos neurofibrilares que se correlacionan con la gravedad de los síntomas más estrechamente que el amiloide. El Abeta y la tau mal plegados pueden autopropagarse y extenderse por redes conectadas de forma similar a los priones. Por ello, tau es una diana terapéutica importante, aunque varios anticuerpos anti-tau han fracasado."
+  },
+  "$.mechanisms[1].claims[0].text": {
+   "src": "0168c68635",
+   "text": "Tau muestra una correlación más fuerte con la gravedad de los síntomas que el Abeta, por lo que se considera más probable que actuar sobre tau sea eficaz una vez que comienza el deterioro cognitivo; la falta de eficacia de los tratamientos dirigidos al Abeta llevó a un giro hacia tau."
+  },
+  "$.mechanisms[1].claims[1].text": {
+   "src": "c61155cc3a",
+   "text": "Los agregados tóxicos solubles tanto de Abeta como de tau pueden autopropagarse y extenderse por el cerebro mediante mecanismos de tipo priónico."
+  },
+  "$.mechanisms[1].claims[2].text": {
+   "src": "1f69047e09",
+   "text": "En TRAILBLAZER-ALZ, la ralentización de la acumulación de tau inducida por donanemab fue más pronunciada en los participantes con eliminación completa del amiloide y en las regiones afectadas más tarde en la secuencia patológica."
+  },
+  "$.mechanisms[1].claims[3].text": {
+   "src": "4001ee60d7",
+   "text": "La p-tau217 plasmática aumentó cada año solo en las personas con amiloide positivo, con el mayor aumento en las que tenían tau positivo, lo que vincula in vivo el amiloide con la progresión de tau."
+  },
+  "$.mechanisms[2].name": {
+   "src": "abccd79a30",
+   "text": "Activación microglial y neuroinflamación (incluido TREM2)"
+  },
+  "$.mechanisms[2].description": {
+   "src": "7865796f27",
+   "text": "La microglía y los astrocitos responden al amiloide y a tau y pueden tanto eliminar como dañar el tejido. Las variantes genéticas de riesgo en TREM2 y en otros genes inmunitarios sitúan la inmunidad innata por encima de la enfermedad, y se ha descrito la eliminación de sinapsis por la microglía mediada por el complemento. Los anticuerpos agonistas de TREM2 son la primera prueba clínica de esta vía."
+  },
+  "$.mechanisms[2].claims[0].text": {
+   "src": "ddb14232b0",
+   "text": "Las pruebas procedentes de estudios experimentales, epidemiológicos, neuropatológicos y genéticos apuntan a un papel central de los procesos inmunitarios en la patogenia de la EA."
+  },
+  "$.mechanisms[2].claims[1].text": {
+   "src": "c4dd682608",
+   "text": "Las variantes de TREM2 aumentan el riesgo de EA de inicio tardío y TREM2 se expresa sobre todo en la microglía; el TREM2 soluble es un biomarcador emergente de la progresión clínica."
+  },
+  "$.mechanisms[2].claims[2].text": {
+   "src": "dc3729a422",
+   "text": "En la EA de herencia dominante, la reducción del amiloide fibrilar provocada por gantenerumab afectó a los marcadores de neuroinflamación y de neurodegeneración en LCR y en plasma."
+  },
+  "$.mechanisms[2].claims[3].text": {
+   "src": "153a1a1981",
+   "text": "Un anticuerpo agonista de TREM2 (AL002) fue negativo en un ensayo de fase 2 con 381 participantes con enfermedad de Alzheimer temprana, el primer ensayo de un anticuerpo agonista de TREM2 en la enfermedad de Alzheimer temprana."
+  },
+  "$.mechanisms[3].name": {
+   "src": "c5662644bf",
+   "text": "Vías lipídicas, amiloides y gliales dependientes de APOE"
+  },
+  "$.mechanisms[3].description": {
+   "src": "e10e62dfdb",
+   "text": "ApoE media el transporte de lípidos en el cerebro; la isoforma epsilon-4 siembra más amiloide y más temprano, y altera las respuestas de la microglía y de los astrocitos, la patología tau y la pérdida de sinapsis. La homocigosis para APOE4 podría ser una forma genética distinta de EA. No hay ninguna terapia dirigida a APOE aprobada."
+  },
+  "$.mechanisms[3].claims[0].text": {
+   "src": "1c39e2a9da",
+   "text": "ApoE siembra las placas de amiloide, y apoE4 provoca un amiloide más temprano y más abundante; actúa por múltiples vías dependientes e independientes de Abeta."
+  },
+  "$.mechanisms[3].claims[1].text": {
+   "src": "eb8546bebd",
+   "text": "Los enfoques dirigidos a APOE (modular los niveles, la lipidación, bloquear la interacción apoE-Abeta, cambiar de isoforma) funcionaron en modelos de ratón con APOE humanizado, pero su traslado a ensayos en humanos ha resultado difícil y a fecha de 2021 no había ninguna terapia dirigida a APOE disponible."
+  },
+  "$.mechanisms[3].claims[2].text": {
+   "src": "fba0633ac7",
+   "text": "Las interacciones entre neutrófilos y microglía con APOE4 mediadas por IL-17F se vincularon con un deterioro cognitivo dependiente del sexo en modelos de ratón, lo que sugiere una vía inmunitaria para el riesgo de APOE4 en las mujeres."
+  },
+  "$.mechanisms[3].claims[3].text": {
+   "src": "69b4e44c90",
+   "text": "APOE4 agravó la pérdida de sinapsis y la neurodegeneración en organoides cerebrales derivados de iPSC de pacientes con EA."
+  },
+  "$.mechanisms[4].name": {
+   "src": "ab61ae21f5",
+   "text": "Disfunción y degeneración sináptica"
+  },
+  "$.mechanisms[4].description": {
+   "src": "d923fe0826",
+   "text": "La pérdida de sinapsis es el correlato estructural más fuerte del deterioro cognitivo. Los mecanismos propuestos incluyen la ingestión excesiva de sinapsis por la glía, la activación del complemento y la propagación transináptica de la patología. Los marcadores sinápticos se utilizan como biomarcadores y como posibles dianas terapéuticas."
+  },
+  "$.mechanisms[4].claims[0].text": {
+   "src": "17d4a93c8a",
+   "text": "La EA provoca atrofia cerebral causada por la pérdida neuronal y la degeneración de las sinapsis, y se considera esencial comprender la degeneración sináptica para desarrollar nuevas intervenciones."
+  },
+  "$.mechanisms[4].claims[1].text": {
+   "src": "4a9f03a79f",
+   "text": "Una hipótesis es que la glía ingiere sinapsis en exceso y modula la propagación transináptica de la patología."
+  },
+  "$.mechanisms[4].claims[2].text": {
+   "src": "1fcf9896ba",
+   "text": "El complemento y la microglía median la pérdida temprana de sinapsis en modelos de ratón de Alzheimer."
+  },
+  "$.mechanisms[5].name": {
+   "src": "dd92c1301e",
+   "text": "Disfunción metabólica, de la señalización de la insulina y vascular"
+  },
+  "$.mechanisms[5].description": {
+   "src": "f79a713b7d",
+   "text": "La resistencia cerebral a la insulina, el hipometabolismo de la glucosa y la enfermedad vascular (hipertensión, enfermedad de pequeño vaso) se proponen como factores contribuyentes y factores de riesgo modificables. Las pruebas observacionales y de ensayos sobre los agonistas del receptor de GLP-1 y el control de la presión arterial son mixtas, y los principales ensayos de fase 3 con GLP-1 fueron negativos en la EA establecida."
+  },
+  "$.mechanisms[5].claims[0].text": {
+   "src": "e1a097935f",
+   "text": "Las pruebas de estudios en animales, clínicos y del mundo real sugerían una reducción del riesgo de demencia y de EA tras la exposición a agonistas del receptor de GLP-1, lo que motivó los ensayos evoke y evoke+."
+  },
+  "$.mechanisms[5].claims[1].text": {
+   "src": "5f4aef4fb8",
+   "text": "En un metanálisis de ensayos aleatorizados de fármacos hipoglucemiantes cardioprotectores, los agonistas del receptor de GLP-1 (no los inhibidores de SGLT2) se asociaron con una reducción significativa de la demencia por cualquier causa (odds ratio 0,55)."
+  },
+  "$.mechanisms[5].claims[2].text": {
+   "src": "6c50050af1",
+   "text": "En SPRINT-MIND, la reducción intensiva de la presión arterial redujo la tasa combinada de deterioro cognitivo leve o demencia probable (HR 0,85), aunque el criterio de valoración de demencia por sí solo no se redujo de forma significativa."
+  },
+  "$.mechanisms[6].name": {
+   "src": "5b75bae5e0",
+   "text": "Infección, eje intestino-cerebro y otros factores hipotéticos"
+  },
+  "$.mechanisms[6].description": {
+   "src": "2aa525bc6d",
+   "text": "Se ha propuesto que los herpesvirus neurotropos, los cambios en la microbiota intestinal y otras exposiciones sistémicas contribuyen a la EA. Los datos de experimentos naturales sobre la vacunación contra el zóster son sugerentes, pero el mecanismo causal no está demostrado."
+  },
+  "$.mechanisms[6].claims[0].text": {
+   "src": "348192587b",
+   "text": "Los herpesvirus neurotrópicos podrían estar implicados en el desarrollo de la demencia, y un experimento natural en Gales encontró que la vacunación contra el zóster con virus vivo atenuado redujo los diagnósticos de demencia."
+  },
+  "$.mechanisms[6].claims[1].text": {
+   "src": "cfac83372e",
+   "text": "Un cuasiexperimento australiano encontró que la elegibilidad para la vacunación contra el zóster redujo la aparición de demencia en 1,8 puntos porcentuales a lo largo de 7,4 años."
+  },
+  "$.mechanisms[6].claims[2].text": {
+   "src": "7372aa304b",
+   "text": "Se propuso que el oligomanato de sodio (GV-971) actúa remodelando la microbiota intestinal y suprimiendo la neuroinflamación derivada de las bacterias intestinales."
+  },
+  "$.current_treatments[0].name": {
+   "src": "053163f4ff",
+   "text": "Lecanemab (Leqembi)"
+  },
+  "$.current_treatments[0].approvals[0].status": {
+   "src": "a6eec8dbab",
+   "text": "aprobado (acelerada en enero de 2023, tradicional en julio de 2023)"
+  },
+  "$.current_treatments[0].approvals[1].status": {
+   "src": "c9560d94ee",
+   "text": "aprobado"
+  },
+  "$.current_treatments[0].approvals[2].status": {
+   "src": "2b7410481b",
+   "text": "aprobado con restricciones según el genotipo APOE e4"
+  },
+  "$.current_treatments[0].summary": {
+   "src": "4c72397b47",
+   "text": "Anticuerpo intravenoso contra las protofibrillas de amiloide para la EA temprana (DCL o demencia leve con amiloide confirmado). En el ensayo Clarity AD de 18 meses ralentizó el deterioro en la CDR-SB en 0,45 puntos (27 %) frente a placebo y redujo el amiloide en la PET, con ARIA y reacciones a la perfusión como principales riesgos."
+  },
+  "$.current_treatments[0].claims[0].text": {
+   "src": "a3c68da77c",
+   "text": "Clarity AD (1795 participantes, 18 meses): el cambio en la CDR-SB fue de 1,21 con lecanemab frente a 1,66 con placebo (diferencia -0,45, IC del 95 %: -0,67 a -0,23), con una reducción del amiloide cerebral de 59,1 centiloides mayor que con placebo."
+  },
+  "$.current_treatments[0].claims[1].text": {
+   "src": "5814961644",
+   "text": "En Clarity AD, se produjeron reacciones relacionadas con la perfusión en el 26,4 % y ARIA con edema o derrames en el 12,6 % de los participantes tratados con lecanemab."
+  },
+  "$.current_treatments[0].claims[2].text": {
+   "src": "eb10e55ecc",
+   "text": "La FDA concedió la aprobación acelerada a lecanemab el 22 de enero de 2023."
+  },
+  "$.current_treatments[0].claims[3].text": {
+   "src": "dd1e932c9e",
+   "text": "La Agencia Europea de Medicamentos autorizó lecanemab en 2025 con restricciones ligadas al genotipo APOE e4 por el riesgo de ARIA."
+  },
+  "$.current_treatments[0].claims[4].text": {
+   "src": "915bdc5446",
+   "text": "Los datos de la extensión abierta (36 meses) mostraron un beneficio continuado y ninguna nueva señal de seguridad; tras los primeros 6 meses, las tasas de ARIA fueron bajas y similares a las del placebo, sin asociación entre ARIA y una progresión acelerada."
+  },
+  "$.current_treatments[0].claims[5].text": {
+   "src": "080f4d3863",
+   "text": "En el conjunto de datos de seguridad del estudio principal más la extensión abierta, ARIA-E fue más frecuente en los participantes homocigotos APOE e4 (34,5 %) y por lo general apareció en los 3 a 6 meses de tratamiento."
+  },
+  "$.current_treatments[0].claims[6].text": {
+   "src": "fd0dcc9434",
+   "text": "Las recomendaciones de uso apropiado restringen lecanemab a la EA temprana (DCL o demencia leve) con patología amiloide confirmada y exigen que los clínicos y las instituciones estén preparados para los acontecimientos graves."
+  },
+  "$.current_treatments[0].claims[7].text": {
+   "src": "2d925a19f5",
+   "text": "Una cohorte del mundo real en un centro terciario comunicó la viabilidad y la seguridad de lecanemab, pero el 19,8 % de los pacientes lo interrumpió."
+  },
+  "$.current_treatments[1].name": {
+   "src": "63c3204efc",
+   "text": "Donanemab (Kisunla)"
+  },
+  "$.current_treatments[1].approvals[0].status": {
+   "src": "c9560d94ee",
+   "text": "aprobado"
+  },
+  "$.current_treatments[1].approvals[1].status": {
+   "src": "c9560d94ee",
+   "text": "aprobado"
+  },
+  "$.current_treatments[1].approvals[2].status": {
+   "src": "2b7410481b",
+   "text": "aprobado con restricciones según el genotipo APOE e4"
+  },
+  "$.current_treatments[1].summary": {
+   "src": "ee88f9fe3e",
+   "text": "Anticuerpo intravenoso mensual contra el Abeta con piroglutamato N-terminal en las placas, con un concepto de dosificación que se detiene al eliminarse el amiloide. En TRAILBLAZER-ALZ 2 ralentizó el deterioro (iADRS, CDR-SB) durante 76 semanas en la EA sintomática temprana con amiloide y tau, con ARIA-E en alrededor del 24 %."
+  },
+  "$.current_treatments[1].claims[0].text": {
+   "src": "518882082a",
+   "text": "TRAILBLAZER-ALZ 2 (1736 participantes) alcanzó su criterio de valoración principal: donanemab ralentizó la progresión clínica a las 76 semanas en la población con tau bajo/intermedio y en la población combinada, con una diferencia en la CDR-SB de unos -0,7 puntos."
+  },
+  "$.current_treatments[1].claims[1].text": {
+   "src": "d7fcc6d7dc",
+   "text": "Los participantes con donanemab pasaron a placebo ciego cuando se cumplieron los criterios de finalización de la dosis por eliminación del amiloide."
+  },
+  "$.current_treatments[1].claims[2].text": {
+   "src": "0a2f7a9f50",
+   "text": "En TRAILBLAZER-ALZ 2, ARIA con edema o derrame se produjo en el 24,0 % con donanemab (52 participantes sintomáticos) frente al 2,1 % con placebo, y tres muertes del grupo de donanemab se consideraron relacionadas con el tratamiento."
+  },
+  "$.current_treatments[1].claims[3].text": {
+   "src": "ee96ebb2f5",
+   "text": "Los factores de riesgo de ARIA-E con donanemab incluyen el número de alelos APOE e4, las microhemorragias, la siderosis superficial cortical, una mayor carga de placas de amiloide y una presión arterial más alta; el uso de antihipertensivos redujo el riesgo."
+  },
+  "$.current_treatments[1].claims[4].text": {
+   "src": "dc1e2cdca1",
+   "text": "Un esquema de titulación gradual en TRAILBLAZER-ALZ 6 redujo ARIA-E a las 24 semanas del 23,7 % (estándar) al 13,7 %, con una reducción similar del amiloide."
+  },
+  "$.current_treatments[1].claims[5].text": {
+   "src": "e6611d9a77",
+   "text": "Donanemab está aprobado en Estados Unidos para la EA sintomática temprana, con RM de vigilancia antes de la 2.ª, 3.ª, 4.ª y 7.ª perfusión y con la consideración de suspenderlo una vez que la PET muestre la eliminación del amiloide."
+  },
+  "$.current_treatments[1].claims[6].text": {
+   "src": "dae1d7fe08",
+   "text": "La Agencia Europea de Medicamentos autorizó donanemab en 2025 con restricciones ligadas al genotipo APOE e4."
+  },
+  "$.current_treatments[1].claims[7].text": {
+   "src": "b780731672",
+   "text": "Se informó de que los análisis de relevancia clínica en TRAILBLAZER-ALZ 2 respaldan efectos clínicamente relevantes de donanemab sobre la cognición y la función."
+  },
+  "$.current_treatments[2].name": {
+   "src": "21d4421cb8",
+   "text": "Aducanumab (Aduhelm)"
+  },
+  "$.current_treatments[2].approvals[0].status": {
+   "src": "c020dffa6d",
+   "text": "aprobación acelerada en 2021, posteriormente discontinuado por el promotor"
+  },
+  "$.current_treatments[2].summary": {
+   "src": "09a65b5da3",
+   "text": "Primer anticuerpo anti-amiloide aprobado (por la vía acelerada, basada en la reducción del amiloide) a pesar de un ensayo de fase 3 positivo y otro negativo; retirado comercialmente en 2024 y ya no es una opción actual."
+  },
+  "$.current_treatments[2].claims[0].text": {
+   "src": "37584e1f51",
+   "text": "La FDA concedió a aducanumab la aprobación acelerada el 21 de junio de 2021."
+  },
+  "$.current_treatments[2].claims[1].text": {
+   "src": "8b97cd7686",
+   "text": "EMERGE alcanzó su criterio de valoración principal (diferencia en la CDR-SB con la dosis alta de -0,39), pero ENGAGE no (diferencia de +0,03), después de que ambos ensayos se detuvieran por futilidad en un análisis intermedio conjunto."
+  },
+  "$.current_treatments[2].claims[2].text": {
+   "src": "8dd0ea0db5",
+   "text": "ARIA-E se produjo en el 35,2 % de los pacientes con aducanumab 10 mg/kg que tenían al menos una RM posterior al inicio, y el 26,0 % de ellos fue sintomático."
+  },
+  "$.current_treatments[3].name": {
+   "src": "2f0861c83c",
+   "text": "Inhibidores de la colinesterasa (donepezilo, rivastigmina, galantamina)"
+  },
+  "$.current_treatments[3].approvals[0].status": {
+   "src": "dcdf7563dc",
+   "text": "aprobado (donepezilo 1996; rivastigmina 2000; galantamina 2001)"
+  },
+  "$.current_treatments[3].summary": {
+   "src": "57549eb3de",
+   "text": "Aumentan la acetilcolina sináptica; tratamiento sintomático de primera línea para la EA leve a moderada (donepezilo también en la grave), con beneficios medios pequeños sobre la cognición, la función diaria y el estado global que no modifican la enfermedad subyacente."
+  },
+  "$.current_treatments[3].claims[0].text": {
+   "src": "49ed07abe2",
+   "text": "Revisión Cochrane: donepezilo en la EA leve, moderada o grave produce beneficios pequeños en la cognición, las actividades de la vida diaria y el estado global valorado por el clínico durante 12 a 24 semanas."
+  },
+  "$.current_treatments[3].claims[1].text": {
+   "src": "47819b7633",
+   "text": "Donepezilo 23 mg/día no fue más beneficioso que 10 mg/día, mientras que las retiradas y los acontecimientos adversos aumentaron con la dosis."
+  },
+  "$.current_treatments[4].name": {
+   "src": "8c21ae3e3e",
+   "text": "Memantina"
+  },
+  "$.current_treatments[4].approvals[0].status": {
+   "src": "bc60fdb1f5",
+   "text": "aprobado para la EA moderada a grave"
+  },
+  "$.current_treatments[4].summary": {
+   "src": "40e6674fb2",
+   "text": "Antagonista del receptor NMDA autorizado para la EA moderada a grave; el beneficio es pequeño y no está establecido en la enfermedad leve."
+  },
+  "$.current_treatments[4].claims[0].text": {
+   "src": "03511e0777",
+   "text": "Memantina está autorizada para la EA moderada y grave y se usa mucho fuera de indicación en la EA leve en EE. UU., pero la revisión Cochrane encontró que las pruebas van en contra de un beneficio en la EA leve."
+  },
+  "$.current_treatments[5].name": {
+   "src": "f188ac647c",
+   "text": "Brexpiprazol (agitación asociada a la demencia por EA)"
+  },
+  "$.current_treatments[5].approvals[0].status": {
+   "src": "49ff89d3d4",
+   "text": "aprobado para la agitación asociada a la demencia debida a la enfermedad de Alzheimer"
+  },
+  "$.current_treatments[5].summary": {
+   "src": "ad6db3f290",
+   "text": "Antipsicótico atípico y primer fármaco aprobado por la FDA específicamente para la agitación en la demencia por EA; el beneficio a las 12 semanas es modesto y la clase lleva una advertencia de recuadro negro por mortalidad en pacientes ancianos con demencia."
+  },
+  "$.current_treatments[5].claims[0].text": {
+   "src": "e6cce8a8a1",
+   "text": "En un ensayo aleatorizado de 12 semanas, brexpiprazol 2 o 3 mg mejoró la agitación en la demencia por Alzheimer frente a placebo y fue en general bien tolerado."
+  },
+  "$.current_treatments[5].claims[1].text": {
+   "src": "3daeb93f57",
+   "text": "El uso de antipsicóticos en la demencia se asocia con resultados adversos, entre ellos un mayor riesgo de dependencia de cuidados de larga duración y de institucionalización; la monitorización y la retirada temprana cuando sea clínicamente posible pueden mitigar estos riesgos."
+  },
+  "$.current_treatments[5].claims[2].text": {
+   "src": "f62661dd0a",
+   "text": "En un metanálisis en red de antipsicóticos de segunda generación para los síntomas conductuales de la demencia, olanzapina tuvo la peor tolerabilidad y aripiprazol la mayor aceptabilidad."
+  },
+  "$.current_treatments[6].name": {
+   "src": "d8d14e2cfc",
+   "text": "Cuidados de apoyo, apoyo a los cuidadores y manejo de los factores de riesgo"
+  },
+  "$.current_treatments[6].summary": {
+   "src": "baa7a2a970",
+   "text": "Atención multidisciplinar, tratamiento de las comorbilidades, apoyo a los cuidadores, manejo no farmacológico de los síntomas neuropsiquiátricos y cuidados paliativos en la demencia avanzada; ninguno de ellos modifica la enfermedad subyacente."
+  },
+  "$.current_treatments[6].claims[0].text": {
+   "src": "3ec418d34f",
+   "text": "La neumonía, los episodios febriles y los problemas de alimentación son complicaciones frecuentes de la demencia avanzada y se asocian con una alta mortalidad a los 6 meses; los pacientes cuyos representantes comprenden el pronóstico reciben cuidados menos agresivos al final de la vida."
+  },
+  "$.current_treatments[6].claims[1].text": {
+   "src": "b5d52a3aff",
+   "text": "El informe estadounidense 'Facts and Figures' documenta la carga sobre los cuidadores familiares, el personal sanitario dedicado a la demencia y la sociedad, y examina la orientación en la atención."
+  },
+  "$.current_treatments[6].claims[2].text": {
+   "src": "cac9668aa1",
+   "text": "En el ensayo estadounidense POINTER en adultos mayores en riesgo, una intervención estructurada multidominio sobre el estilo de vida tuvo un efecto estadísticamente significativo mayor sobre la cognición global que una intervención autoguiada."
+  },
+  "$.current_treatments[6].claims[3].text": {
+   "src": "530e6927bb",
+   "text": "En EXERT, 12 meses de ejercicio supervisado no se diferenciaron de los estiramientos en cuanto a la cognición en el DCL amnésico, aunque la cognición se mantuvo estable en ambos grupos."
+  },
+  "$.current_treatments[6].claims[4].text": {
+   "src": "bdc23adc84",
+   "text": "Un programa intensivo de estilo de vida podría mejorar la cognición y la función tras 20 semanas en algunos pacientes con deterioro cognitivo leve o demencia incipiente debidos a la enfermedad de Alzheimer, según un pequeño ensayo aleatorizado sin enmascaramiento con control en lista de espera."
+  },
+  "$.pipeline[0].approach": {
+   "src": "03240d8505",
+   "text": "Anticuerpos anti-amiloide (aprobados y de segunda generación)"
+  },
+  "$.pipeline[0].target": {
+   "src": "fb49367aeb",
+   "text": "Placas y protofibrillas de beta-amiloide"
+  },
+  "$.pipeline[0].modality": {
+   "src": "5b0d4be101",
+   "text": "anticuerpo"
+  },
+  "$.pipeline[0].rationale": {
+   "src": "e34646435b",
+   "text": "Eliminar el amiloide agregado del cerebro ralentiza de forma modesta el deterioro clínico en la EA temprana; el desarrollo actual se centra en una dosificación más segura, una administración más cómoda (subcutánea) y una eliminación del amiloide más rápida y profunda."
+  },
+  "$.pipeline[0].latest_result": {
+   "src": "f36502fb27",
+   "text": "A fecha de 2026, lecanemab y donanemab están aprobados en varias regiones; los ensayos de fase 3 de remternetug y trontinemab están en curso, con finalización primaria prevista en 2028-2029."
+  },
+  "$.pipeline[0].claims[0].text": {
+   "src": "87fa7e4300",
+   "text": "Remternetug se está probando en un ensayo de fase 3 en la enfermedad de Alzheimer temprana, con el tiempo hasta una progresión clínicamente significativa en el CDR como criterio de valoración principal."
+  },
+  "$.pipeline[0].claims[1].text": {
+   "src": "fcbd422b09",
+   "text": "Roche está realizando dos ensayos de fase 3 de trontinemab en la EA sintomática temprana, con el cambio en la CDR-SB a la semana 72 como criterio de valoración principal."
+  },
+  "$.pipeline[0].claims[2].text": {
+   "src": "b31be86128",
+   "text": "El registro del estudio Clarity AD incluye un grupo de lecanemab subcutáneo junto con lecanemab intravenoso y placebo."
+  },
+  "$.pipeline[0].claims[3].text": {
+   "src": "7d23c988fc",
+   "text": "Los anticuerpos atraviesan mal la barrera hematoencefálica, y trontinemab es un anticuerpo biespecífico monovalente anti-receptor de transferrina diseñado para llegar al cerebro, cuya farmacocinética en plasma y LCR humanos fue bien predicha por un modelo del receptor de transferrina."
+  },
+  "$.pipeline[0].claims[4].text": {
+   "src": "55ffab36c0",
+   "text": "Un metanálisis en red encontró que aducanumab, lecanemab y donanemab no se diferenciaban en eficacia sobre la función cognitiva, y que donanemab y lecanemab eran menos aceptables y tolerables que el placebo."
+  },
+  "$.pipeline[1].approach": {
+   "src": "4e989c4b87",
+   "text": "Optimización de la dosificación para reducir el riesgo de ARIA"
+  },
+  "$.pipeline[1].target": {
+   "src": "9e957f0f9c",
+   "text": "Placas de beta-amiloide"
+  },
+  "$.pipeline[1].modality": {
+   "src": "5b0d4be101",
+   "text": "anticuerpo"
+  },
+  "$.pipeline[1].rationale": {
+   "src": "f2296b3ae3",
+   "text": "ARIA es la principal limitación de seguridad de los anticuerpos anti-amiloide, por lo que se están probando el aumento gradual de la dosis y la estratificación del riesgo según el genotipo APOE y la RM."
+  },
+  "$.pipeline[1].latest_result": {
+   "src": "9b80018b67",
+   "text": "Una titulación modificada redujo ARIA-E a las 24, 52 y 76 semanas con una reducción similar del amiloide."
+  },
+  "$.pipeline[1].claims[0].text": {
+   "src": "643e478544",
+   "text": "A las 76 semanas en TRAILBLAZER-ALZ 6, la frecuencia de ARIA-E fue del 15,6 % con la titulación modificada frente al 24,2 % con la dosificación estándar, con menor gravedad radiográfica."
+  },
+  "$.pipeline[1].claims[1].text": {
+   "src": "578aca10fc",
+   "text": "TRAILBLAZER-ALZ 6 (NCT05738486) es un estudio de fase 3 cuyo resultado principal es la frecuencia de ARIA-E."
+  },
+  "$.pipeline[2].approach": {
+   "src": "81d25e26d7",
+   "text": "Prevención secundaria y primaria con anticuerpos anti-amiloide"
+  },
+  "$.pipeline[2].target": {
+   "src": "e9b88124c6",
+   "text": "Beta-amiloide en la EA preclínica"
+  },
+  "$.pipeline[2].modality": {
+   "src": "5b0d4be101",
+   "text": "anticuerpo"
+  },
+  "$.pipeline[2].rationale": {
+   "src": "e30ddcdea4",
+   "text": "El amiloide se acumula durante más de una década antes de los síntomas, por lo que tratar a personas con amiloide positivo y sin deterioro cognitivo podría prevenir el deterioro; esto pone a prueba la mayor incógnita abierta, la del momento del tratamiento."
+  },
+  "$.pipeline[2].latest_result": {
+   "src": "1e047941de",
+   "text": "A4 con solanezumab fue negativo en 2023; AHEAD 3-45 y TRAILBLAZER-ALZ 3 tienen la finalización primaria en 2027-2028."
+  },
+  "$.pipeline[2].claims[0].text": {
+   "src": "be73bd0f10",
+   "text": "AHEAD 3-45 es el primer ensayo de prevención secundaria que utiliza biomarcadores plasmáticos para acelerar el cribado y pone a prueba si lecanemab puede ralentizar la acumulación de tau y prevenir el deterioro en la EA preclínica."
+  },
+  "$.pipeline[2].claims[1].text": {
+   "src": "81d0fbd995",
+   "text": "AHEAD 3-45 (1400 participantes) está activo, con el cambio en la PACC5 como criterio de valoración principal del ensayo A45."
+  },
+  "$.pipeline[2].claims[2].text": {
+   "src": "9f1383c7dd",
+   "text": "TRAILBLAZER-ALZ 3 pone a prueba donanemab en la EA preclínica, con el tiempo hasta la progresión clínica en un compuesto de la CDR como criterio de valoración principal."
+  },
+  "$.pipeline[2].claims[3].text": {
+   "src": "046a3dc055",
+   "text": "Roche ha iniciado un ensayo de fase 3 de trontinemab en personas sin deterioro cognitivo con riesgo de progresar a EA sintomática (en reclutamiento)."
+  },
+  "$.pipeline[2].claims[4].text": {
+   "src": "dc68480f91",
+   "text": "En el estudio A4, solanezumab no ralentizó el deterioro cognitivo a lo largo de 240 semanas en la EA preclínica (diferencia en la PACC -0,30, P=0,26)."
+  },
+  "$.pipeline[3].approach": {
+   "src": "9dfbd912b6",
+   "text": "Plataforma para la EA de herencia dominante (DIAN-TU)"
+  },
+  "$.pipeline[3].target": {
+   "src": "7048c816c6",
+   "text": "Beta-amiloide y otras dianas en portadores de mutaciones causales"
+  },
+  "$.pipeline[3].modality": {
+   "src": "d0941e68da",
+   "text": "otro"
+  },
+  "$.pipeline[3].rationale": {
+   "src": "23bf4c1de4",
+   "text": "Los portadores de mutaciones tienen un inicio de síntomas predecible, por lo que se pueden realizar ensayos de prevención con criterios de valoración biomarcadores y clínicos en una década o menos."
+  },
+  "$.pipeline[3].latest_result": {
+   "src": "7b2c1a3ee1",
+   "text": "La extensión abierta a largo plazo de gantenerumab sugirió un retraso del inicio de los síntomas con la eliminación completa del amiloide, pero el diseño limita las conclusiones."
+  },
+  "$.pipeline[3].claims[0].text": {
+   "src": "a56ee2eb20",
+   "text": "En la extensión abierta de DIAN-TU, la eliminación parcial o a corto plazo del amiloide no mostró un efecto clínico significativo, pero la eliminación completa a largo plazo del amiloide posiblemente retrasó el inicio de los síntomas y la progresión de la demencia; el diseño (controles externos) limita la conclusión."
+  },
+  "$.pipeline[3].claims[1].text": {
+   "src": "b4f52e97b2",
+   "text": "DIAN-TU está probando remternetug (criterios de valoración de acumulación de amiloide de estadio 1) en portadores en riesgo (asintomáticos) de mutaciones de la enfermedad de Alzheimer de herencia dominante."
+  },
+  "$.pipeline[3].claims[2].text": {
+   "src": "36311bcde3",
+   "text": "El DIAN-TU Amyloid Removal Trial administra lecanemab a portadores y está activo."
+  },
+  "$.pipeline[3].claims[3].text": {
+   "src": "dddc9d3b7a",
+   "text": "Un ensayo de fase 2/3 está probando donanemab, RG6289 o su combinación en portadores de PSEN1 E280A."
+  },
+  "$.pipeline[4].approach": {
+   "src": "a710d4d084",
+   "text": "Inmunoterapia anti-tau y vacunas contra tau"
+  },
+  "$.pipeline[4].target": {
+   "src": "f2f9424893",
+   "text": "Especies de tau extracelulares"
+  },
+  "$.pipeline[4].modality": {
+   "src": "5b0d4be101",
+   "text": "anticuerpo"
+  },
+  "$.pipeline[4].rationale": {
+   "src": "052b784dbe",
+   "text": "La patología tau se correlaciona mejor con los síntomas que el amiloide; los anticuerpos dirigidos a la región media podrían bloquear la propagación de neurona a neurona mejor que los anticuerpos N-terminales."
+  },
+  "$.pipeline[4].latest_result": {
+   "src": "4017a99baf",
+   "text": "Los anticuerpos N-terminales fracasaron; el anticuerpo de región media bepranemab no alcanzó su criterio de valoración principal, pero mostró diferencias generadoras de hipótesis en la PET de tau y en la ADAS-Cog14."
+  },
+  "$.pipeline[4].claims[0].text": {
+   "src": "0f8319eae9",
+   "text": "El ensayo de fase 2 de bepranemab en EA de fase prodrómica a leve no alcanzó su criterio de valoración principal, con diferencias generadoras de hipótesis a favor de bepranemab en la PET de tau y en la ADAS-Cog14."
+  },
+  "$.pipeline[4].claims[1].text": {
+   "src": "2561d63c90",
+   "text": "Los anticuerpos contra tau probados antes (sobre todo con epítopos N-terminales) no lograron ralentizar la progresión de tau ni el deterioro cognitivo."
+  },
+  "$.pipeline[4].claims[2].text": {
+   "src": "4a85338e1e",
+   "text": "Las vacunas activas contra tau (AADvac1, ACI-35, AV-1980R) muestran una reducción selectiva de la tau patológica con resultados preclínicos y clínicos iniciales prometedores."
+  },
+  "$.pipeline[4].claims[3].text": {
+   "src": "9e7df503a5",
+   "text": "Una perspectiva de Cell de 2025 destaca los enfoques dirigidos a tau con ralentización de la acumulación de tau medida por PET y signos iniciales de beneficio cognitivo."
+  },
+  "$.pipeline[5].approach": {
+   "src": "da023d8fd8",
+   "text": "Reducción de la síntesis de tau con oligonucleótidos antisentido"
+  },
+  "$.pipeline[5].target": {
+   "src": "478224c65e",
+   "text": "ARNm de MAPT"
+  },
+  "$.pipeline[5].modality": {
+   "src": "c7e69d12d0",
+   "text": "ASO"
+  },
+  "$.pipeline[5].rationale": {
+   "src": "2834302bf6",
+   "text": "Reducir la producción de tau disminuye la patología tau posterior; los ASO intratecales han mostrado compromiso de la diana."
+  },
+  "$.pipeline[5].latest_result": {
+   "src": "a7dd49f3e4",
+   "text": "La fase 1b redujo la tau, la p-tau181 en LCR y la PET de tau, con tendencias exploratorias hacia un deterioro más lento; un ensayo de fase 2 está evaluando los resultados clínicos."
+  },
+  "$.pipeline[5].claims[0].text": {
+   "src": "b2920741af",
+   "text": "En un estudio de fase 1b aleatorizado y controlado con placebo en EA leve, BIIB080 redujo la t-tau y la p-tau181 en LCR y la PET de tau."
+  },
+  "$.pipeline[5].claims[1].text": {
+   "src": "26e631e3c4",
+   "text": "Los análisis clínicos exploratorios mostraron una tendencia constante hacia un deterioro más lento en las medidas cognitivas, funcionales y globales en los grupos de dosis alta."
+  },
+  "$.pipeline[6].approach": {
+   "src": "1a42e8e4db",
+   "text": "Inhibidor de la agregación de tau"
+  },
+  "$.pipeline[6].target": {
+   "src": "5a74e92afb",
+   "text": "Agregación de tau"
+  },
+  "$.pipeline[6].modality": {
+   "src": "8612099e03",
+   "text": "molécula pequeña"
+  },
+  "$.pipeline[6].rationale": {
+   "src": "d46be3b31d",
+   "text": "Inhibición oral de la agregación de tau con actividad sintomática independiente de tau."
+  },
+  "$.pipeline[6].latest_result": {
+   "src": "208d89acce",
+   "text": "La fase 3 no alcanzó los criterios de valoración principales a las 52 semanas por la actividad sintomática en el grupo control; se observó separación en el DCL a las 78 y 104 semanas."
+  },
+  "$.pipeline[6].claims[0].text": {
+   "src": "662ae02e31",
+   "text": "En el ensayo de fase 3, HMTM 16 mg/día detuvo la progresión de la neurodegeneración y redujo la atrofia de la sustancia gris a las 52 semanas, pero la actividad sintomática en el grupo control impidió la separación en los criterios de valoración clínicos principales."
+  },
+  "$.pipeline[7].approach": {
+   "src": "cf71568371",
+   "text": "Moduladores de la microglía y de la neuroinflamación"
+  },
+  "$.pipeline[7].target": {
+   "src": "e61ad20b6f",
+   "text": "TREM2, mastocitos/microglía, otras vías inmunitarias"
+  },
+  "$.pipeline[7].modality": {
+   "src": "d0941e68da",
+   "text": "otro"
+  },
+  "$.pipeline[7].rationale": {
+   "src": "6ad0d4e71a",
+   "text": "Las variantes genéticas de riesgo (TREM2) y la patología implican a la inmunidad innata por encima de la neurodegeneración; modular la microglía podría sumarse a la acción sobre el amiloide o tau."
+  },
+  "$.pipeline[7].latest_result": {
+   "src": "75bed7d1a1",
+   "text": "AL002 fue negativo en fase 2 en 2026; masitinib tiene una fase 3 confirmatoria prevista."
+  },
+  "$.pipeline[7].claims[0].text": {
+   "src": "ece414fb54",
+   "text": "AL002, un anticuerpo agonista de TREM2, no modificó la CDR-SB frente a placebo en la semana 96 en 381 participantes con EA temprana."
+  },
+  "$.pipeline[7].claims[1].text": {
+   "src": "9d69a08e90",
+   "text": "Un ensayo de fase 3 de masitinib, que actúa sobre los mastocitos y la microglía, mostró un posible beneficio con 4,5 mg/kg/día en la EA leve a moderada y se inició un estudio confirmatorio."
+  },
+  "$.pipeline[7].claims[2].text": {
+   "src": "8a8b7a811c",
+   "text": "Está registrada, pero todavía no recluta, una fase 3 confirmatoria de masitinib en EA leve (criterio de valoración principal: cambio en la iADRS en la semana 24)."
+  },
+  "$.pipeline[7].claims[3].text": {
+   "src": "5718d80e1a",
+   "text": "Está registrado un ensayo de fase 3 de GV1001 subcutáneo en la EA moderada a grave (criterio de valoración principal: Severe Impairment Battery)."
+  },
+  "$.pipeline[8].approach": {
+   "src": "23742813b8",
+   "text": "Moléculas pequeñas orales (varios mecanismos)"
+  },
+  "$.pipeline[8].target": {
+   "src": "b18569a388",
+   "text": "Receptor Sigma-1, oligómeros de Abeta, traducción de proteínas neurotóxicas, PDE5, 11-beta-HSD1, PPAR"
+  },
+  "$.pipeline[8].modality": {
+   "src": "8612099e03",
+   "text": "molécula pequeña"
+  },
+  "$.pipeline[8].rationale": {
+   "src": "8582aa21eb",
+   "text": "Los agentes orales y cómodos con mecanismos distintos podrían complementar o sustituir a los anticuerpos en perfusión; la calidad de las pruebas varía, y varios solo tienen hallazgos positivos exploratorios o post hoc."
+  },
+  "$.pipeline[8].latest_result": {
+   "src": "4635e5ff6a",
+   "text": "Valiltramiprosato no alcanzó su criterio de valoración principal en homocigotos APOE4/4; simufilam fracasó en dos ensayos de fase 3; blarcamesina comunicó una señal en fase 2b/3 que no se ha confirmado de forma independiente."
+  },
+  "$.pipeline[8].claims[0].text": {
+   "src": "4c2540e465",
+   "text": "En el ensayo de fase 3 APOLLOE4 de valiltramiprosato en homocigotos APOE4/4 con EA temprana, no se observó una eficacia clínica significativa a las 78 semanas, pero sí una ralentización significativa de la atrofia cerebral."
+  },
+  "$.pipeline[8].claims[1].text": {
+   "src": "ea2f80da32",
+   "text": "El promotor de blarcamesina comunicó en un ensayo de fase 2b/3 que el tratamiento ralentizó la progresión clínica en un 49,8 % en la ADAS-Cog13 a las 48 semanas en el subgrupo SIGMAR1 de tipo silvestre (análisis de subgrupos comunicado por el promotor)."
+  },
+  "$.pipeline[8].claims[2].text": {
+   "src": "01f64d8963",
+   "text": "Buntanetap fue bien tolerado hasta 80 mg una vez al día en pacientes con EA y enfermedad de Parkinson en un ensayo inicial, y hay un ensayo de fase 3 activo en EA temprana (ADAS-Cog13)."
+  },
+  "$.pipeline[8].claims[3].text": {
+   "src": "14b033079f",
+   "text": "AR1001 (AriBio) está en un ensayo de fase 3 con la CDR-SB como criterio de valoración principal (1535 participantes)."
+  },
+  "$.pipeline[8].claims[4].text": {
+   "src": "c72256323f",
+   "text": "Xanamem 10 mg está en un ensayo de fase 2/3 en demencia por EA; T3D-959 en un ensayo de fase 2b/3."
+  },
+  "$.pipeline[8].claims[5].text": {
+   "src": "f6cbd92d0a",
+   "text": "Un ensayo de fase 3 del oligomanato de sodio (GV-971) en China informó una mejora cognitiva a lo largo de 36 semanas, y un ensayo de fase 4 está reclutando."
+  },
+  "$.pipeline[8].claims[6].text": {
+   "src": "1d7e435204",
+   "text": "Dos ensayos de fase 3 de simufilam en EA leve a moderada no alcanzaron los criterios de valoración coprimarios ni secundarios."
+  },
+  "$.pipeline[9].approach": {
+   "src": "0e24a77170",
+   "text": "Agentes metabólicos y de la señalización de la insulina"
+  },
+  "$.pipeline[9].target": {
+   "src": "f8caa89158",
+   "text": "Receptor de GLP-1, señalización cerebral de la insulina, metabolismo de las cetonas, AMPK"
+  },
+  "$.pipeline[9].modality": {
+   "src": "8612099e03",
+   "text": "molécula pequeña"
+  },
+  "$.pipeline[9].rationale": {
+   "src": "1b5606e1da",
+   "text": "Los vínculos epidemiológicos entre la diabetes, la obesidad y la demencia, y la resistencia cerebral a la insulina motivaron el reposicionamiento de fármacos metabólicos, pero los primeros ensayos definitivos en la EA sintomática fueron negativos."
+  },
+  "$.pipeline[9].latest_result": {
+   "src": "32b10aa82c",
+   "text": "Semaglutida oral fracasó en evoke y evoke+ (2026); liraglutida en fase 2b mostró cierta señal en el dominio ejecutivo sin efecto funcional."
+  },
+  "$.pipeline[9].claims[0].text": {
+   "src": "da2e6254be",
+   "text": "Semaglutida oral no ralentizó la progresión clínica en la EA temprana en los dos ensayos de fase 3 evoke."
+  },
+  "$.pipeline[9].claims[1].text": {
+   "src": "95f061691e",
+   "text": "En el ensayo de fase 2b ELAD, liraglutida fue en general segura en pacientes no diabéticos con EA leve a moderada, pero no mostró diferencias significativas en la ADCS-ADL ni en la CDR-SB."
+  },
+  "$.pipeline[9].claims[2].text": {
+   "src": "26f2fc481c",
+   "text": "Metformina en la prevención de la demencia de Alzheimer (MAP, fase 2/3, 326 participantes) utiliza la FCSRT como criterio de valoración principal y está activo."
+  },
+  "$.pipeline[9].claims[3].text": {
+   "src": "8394959293",
+   "text": "Un ensayo de fase 3 de tricaprilina está registrado pero aún no recluta."
+  },
+  "$.pipeline[9].claims[4].text": {
+   "src": "0817a88588",
+   "text": "La insulina intranasal no dio ningún beneficio cognitivo ni funcional a lo largo de 12 meses en la cohorte principal de un ensayo multicéntrico."
+  },
+  "$.pipeline[10].approach": {
+   "src": "3a4b03f862",
+   "text": "Terapias dirigidas a APOE"
+  },
+  "$.pipeline[10].target": {
+   "src": "a23f355055",
+   "text": "ApoE (lipidación, estructura, cambio de isoforma, expresión)"
+  },
+  "$.pipeline[10].modality": {
+   "src": "d0941e68da",
+   "text": "otro"
+  },
+  "$.pipeline[10].rationale": {
+   "src": "361edb2239",
+   "text": "APOE4 es el factor de riesgo genético común más fuerte y los homocigotos APOE4 podrían representar una forma genética distinta de EA, lo que respalda una terapia específica según el genotipo."
+  },
+  "$.pipeline[10].latest_result": {
+   "src": "fd807d0a9b",
+   "text": "Los enfoques dirigidos a APOE funcionan en modelos de ratón; ninguno ha mostrado beneficio clínico en humanos."
+  },
+  "$.pipeline[10].claims[0].text": {
+   "src": "50413be29c",
+   "text": "Las estrategias terapéuticas dirigidas a APOE en desarrollo incluyen correctores de la estructura, agentes que potencian la lipidación y el transporte de lípidos mediado por receptores, la modulación antiinflamatoria y terapias génicas para el cambio de isoforma o el silenciamiento de alelos."
+  },
+  "$.pipeline[10].claims[1].text": {
+   "src": "864539d7d9",
+   "text": "La variante homocigota APOE3-R136S Christchurch corrigió en modelos la patología tau y la neuroinflamación inducidas por APOE4, lo que ofrece una diana para el desarrollo terapéutico."
+  },
+  "$.pipeline[11].approach": {
+   "src": "97fcd6313d",
+   "text": "Tratamientos de los síntomas neuropsiquiátricos"
+  },
+  "$.pipeline[11].target": {
+   "src": "7d9dc3fa90",
+   "text": "Agitación, psicosis, apatía, sueño"
+  },
+  "$.pipeline[11].modality": {
+   "src": "8612099e03",
+   "text": "molécula pequeña"
+  },
+  "$.pipeline[11].rationale": {
+   "src": "6e63df13bf",
+   "text": "La agitación, la psicosis y la alteración del sueño aumentan la carga del cuidador y la institucionalización, y las opciones actuales están limitadas por su seguridad."
+  },
+  "$.pipeline[11].latest_result": {
+   "src": "6620b0d775",
+   "text": "Varios ensayos de fase 3 con agentes muscarínicos y 5-HT para la psicosis y la agitación en la EA están reclutando."
+  },
+  "$.pipeline[11].claims[0].text": {
+   "src": "8e8e09bd1c",
+   "text": "Los programas de fase 3 de KarXT en la psicosis y la agitación de la EA están reclutando."
+  },
+  "$.pipeline[11].claims[1].text": {
+   "src": "d26b4b124c",
+   "text": "ACP-204 está en un ensayo de fase 2/3 en psicosis de la enfermedad de Alzheimer (1074 participantes)."
+  },
+  "$.pipeline[11].claims[2].text": {
+   "src": "0dff5b84b5",
+   "text": "Los cannabinoides (nabilona) se están probando para la agitación en la EA en un ensayo de fase 3 ciego."
+  },
+  "$.pipeline[11].claims[3].text": {
+   "src": "6b4945a294",
+   "text": "El litio en dosis bajas no fue eficaz para la agitación en la EA, pero fue seguro y se asoció con una mejoría global en un ensayo de cuatro centros."
+  },
+  "$.pipeline[12].approach": {
+   "src": "6549ac21e2",
+   "text": "Tecnologías de administración y dispositivos de neuromodulación"
+  },
+  "$.pipeline[12].target": {
+   "src": "d226abe3b6",
+   "text": "Barrera hematoencefálica, actividad cerebral"
+  },
+  "$.pipeline[12].modality": {
+   "src": "f3a929b336",
+   "text": "dispositivo"
+  },
+  "$.pipeline[12].rationale": {
+   "src": "673161728c",
+   "text": "Abrir la barrera hematoencefálica o aplicar ultrasonidos pulsados de baja intensidad podría mejorar la llegada de anticuerpos o modular la función cerebral."
+  },
+  "$.pipeline[12].latest_result": {
+   "src": "d7e3d06b12",
+   "text": "Los primeros estudios en humanos mostraron una apertura segura y reversible de la barrera hematoencefálica, con una reducción numéricamente mayor del amiloide en las regiones tratadas."
+  },
+  "$.pipeline[12].claims[0].text": {
+   "src": "44507773cc",
+   "text": "Los ultrasonidos focalizados aplicados junto con seis perfusiones mensuales de aducanumab abrieron temporalmente la barrera hematoencefálica, y la reducción del amiloide fue numéricamente mayor en las regiones tratadas."
+  },
+  "$.pipeline[12].claims[1].text": {
+   "src": "4b0250fe3d",
+   "text": "Los ultrasonidos focalizados pueden abrir la barrera hematoencefálica en el hipocampo humano de forma segura, no invasiva, transitoria y reproducible."
+  },
+  "$.pipeline[12].claims[2].text": {
+   "src": "aaddbeb261",
+   "text": "Un ensayo de fase 3 de LIPUS-Brain en la enfermedad de Alzheimer temprana (ADAS-J-cog-14 en la semana 72) está activo."
+  },
+  "$.pipeline[13].approach": {
+   "src": "3579da4d54",
+   "text": "Prevención: vacunación, estilo de vida y control del riesgo vascular"
+  },
+  "$.pipeline[13].target": {
+   "src": "b7666aba61",
+   "text": "Factores de riesgo modificables e infección"
+  },
+  "$.pipeline[13].modality": {
+   "src": "7f5b51b6f7",
+   "text": "vacuna"
+  },
+  "$.pipeline[13].rationale": {
+   "src": "e2c7f33c76",
+   "text": "Una gran parte del riesgo de demencia es potencialmente modificable, por lo que las intervenciones a escala poblacional podrían retrasar la aparición con independencia de la biología del amiloide."
+  },
+  "$.pipeline[13].latest_result": {
+   "src": "7607ed7dfb",
+   "text": "Los experimentos naturales sobre la vacunación contra el zóster sugieren una reducción de la demencia; se está llevando a cabo una confirmación aleatorizada."
+  },
+  "$.pipeline[13].claims[0].text": {
+   "src": "eaef0e313f",
+   "text": "Un ensayo aleatorizado de fase 4 (n=33 609, Finlandia) está probando si la vacuna recombinante contra el zóster reduce los nuevos diagnósticos de demencia, con finalización prevista en 2030."
+  },
+  "$.pipeline[13].claims[1].text": {
+   "src": "9a837f317f",
+   "text": "FINGER fue un ensayo de intervención multidominio de 2 años (dieta, ejercicio, entrenamiento cognitivo, control del riesgo vascular) frente a un control en adultos mayores en riesgo."
+  },
+  "$.pipeline[13].claims[2].text": {
+   "src": "8baf31c4d1",
+   "text": "El ensayo ACHIEVE de intervención auditiva no redujo el deterioro cognitivo a 3 años en la cohorte total, pero el efecto difirió entre las dos poblaciones del estudio, y los participantes de mayor riesgo posiblemente se beneficiaron."
+  },
+  "$.failures[0].intervention": {
+   "src": "ea0ebee827",
+   "text": "Bapineuzumab (anticuerpo anti-amiloide)"
+  },
+  "$.failures[0].target": {
+   "src": "ca0f5d09bb",
+   "text": "Beta-amiloide"
+  },
+  "$.failures[0].phase": {
+   "src": "42bd95cd6d",
+   "text": "fase 3"
+  },
+  "$.failures[0].outcome": {
+   "src": "5118f624f1",
+   "text": "Ningún beneficio clínico en dos ensayos de fase 3 a pesar de los efectos en biomarcadores en portadores de APOE e4; ARIA dependiente de la dosis."
+  },
+  "$.failures[0].lesson": {
+   "src": "97c3eee3c6",
+   "text": "Demostración temprana de que la unión al amiloide por sí sola es insuficiente y de que ARIA, ligada a APOE e4, limita la dosificación."
+  },
+  "$.failures[0].claims[0].text": {
+   "src": "e4d0626c9a",
+   "text": "Bapineuzumab no mejoró los resultados clínicos en la EA leve a moderada a pesar de las diferencias en biomarcadores en portadores de APOE e4."
+  },
+  "$.failures[1].intervention": {
+   "src": "42678ac153",
+   "text": "Solanezumab (anticuerpo contra el amiloide monomérico)"
+  },
+  "$.failures[1].target": {
+   "src": "adc3a691a5",
+   "text": "Beta-amiloide soluble"
+  },
+  "$.failures[1].phase": {
+   "src": "42bd95cd6d",
+   "text": "fase 3"
+  },
+  "$.failures[1].outcome": {
+   "src": "6425f20a5d",
+   "text": "Fracasó en la EA leve a moderada (EXPEDITION 1 y 2) y en la EA preclínica (A4, 240 semanas)."
+  },
+  "$.failures[1].lesson": {
+   "src": "08bea64469",
+   "text": "Actuar sobre el amiloide monomérico soluble, incluso de forma temprana, no ralentizó el deterioro; la eliminación de las placas parece importar."
+  },
+  "$.failures[1].claims[0].text": {
+   "src": "25163c4e64",
+   "text": "EXPEDITION 1 y 2 mostraron que solanezumab no mejoró la cognición ni la capacidad funcional en la EA leve a moderada."
+  },
+  "$.failures[1].claims[1].text": {
+   "src": "452409c94d",
+   "text": "En A4, 1169 participantes preclínicos no mostraron una diferencia significativa en la PACC a las 240 semanas."
+  },
+  "$.failures[2].intervention": {
+   "src": "7737504a2d",
+   "text": "Crenezumab (anticuerpo contra el amiloide oligomérico)"
+  },
+  "$.failures[2].target": {
+   "src": "7f28760677",
+   "text": "Oligómeros de beta-amiloide"
+  },
+  "$.failures[2].phase": {
+   "src": "42bd95cd6d",
+   "text": "fase 3"
+  },
+  "$.failures[2].outcome": {
+   "src": "f1af9b0ad7",
+   "text": "CREAD y CREAD2 se detuvieron tras el análisis intermedio; diferencia en la CDR-SB de -0,17 (P=0,63)."
+  },
+  "$.failures[2].lesson": {
+   "src": "7e8335ffb5",
+   "text": "Una baja actividad de eliminación de placas con un anticuerpo IgG4 de bajo efector no dio beneficio clínico; sin nuevas señales de seguridad, ARIA poco frecuente."
+  },
+  "$.failures[2].claims[0].text": {
+   "src": "4c7b82f85d",
+   "text": "Crenezumab fue bien tolerado, pero no redujo el deterioro clínico en la EA temprana, y ambos ensayos de fase 3 se interrumpieron tras el análisis intermedio."
+  },
+  "$.failures[3].intervention": {
+   "src": "14e9488d25",
+   "text": "Gantenerumab (anticuerpo contra el amiloide agregado)"
+  },
+  "$.failures[3].target": {
+   "src": "9e957f0f9c",
+   "text": "Placas de beta-amiloide"
+  },
+  "$.failures[3].phase": {
+   "src": "42bd95cd6d",
+   "text": "fase 3"
+  },
+  "$.failures[3].outcome": {
+   "src": "f37f5ce0ff",
+   "text": "GRADUATE I y II no alcanzaron la significación estadística en la CDR-SB a la semana 116 a pesar de una sólida reducción del amiloide; ARIA-E 24,9 %."
+  },
+  "$.failures[3].lesson": {
+   "src": "c9454e7f4e",
+   "text": "La reducción del amiloide fue demasiado lenta y demasiado tardía para producir una separación clínica, y la reducción del amiloide por sí sola no predijo el beneficio; datos posteriores sugieren que la eliminación completa podría retrasar el inicio en la DIAD."
+  },
+  "$.failures[3].claims[0].text": {
+   "src": "911e081bc5",
+   "text": "GRADUATE I y II: la diferencia en la CDR-SB a la semana 116 fue de -0,31 (P=0,10) y -0,19 (P=0,30), con una menor carga de placas pero sin un deterioro clínico más lento."
+  },
+  "$.failures[3].claims[1].text": {
+   "src": "e83b71fe94",
+   "text": "ARIA-E y ARIA con hemosiderina se produjeron en el 24,9 % y el 22,9 % de los participantes tratados con gantenerumab en los ensayos GRADUATE y sus extensiones."
+  },
+  "$.failures[4].intervention": {
+   "src": "a6680d40cd",
+   "text": "Aducanumab (ENGAGE, EMERGE)"
+  },
+  "$.failures[4].target": {
+   "src": "0164561ea8",
+   "text": "Beta-amiloide agregado"
+  },
+  "$.failures[4].phase": {
+   "src": "42bd95cd6d",
+   "text": "fase 3"
+  },
+  "$.failures[4].outcome": {
+   "src": "af88bccf44",
+   "text": "Un análisis de futilidad detuvo ambos ensayos; el reanálisis mostró beneficio en EMERGE pero ninguno en ENGAGE; ARIA-E 35,2 % con 10 mg/kg; aprobado por la vía acelerada en 2021 y discontinuado por el promotor en 2024."
+  },
+  "$.failures[4].lesson": {
+   "src": "09ede9378d",
+   "text": "Unos ensayos pivotales contradictorios hacen polémica la aprobación basada en un sustituto (la reducción del amiloide); ARIA y el genotipo APOE e4 afectan a la relación beneficio-riesgo."
+  },
+  "$.failures[4].claims[0].text": {
+   "src": "80426a708a",
+   "text": "EMERGE y ENGAGE dieron resultados discordantes tras la interrupción por futilidad."
+  },
+  "$.failures[5].intervention": {
+   "src": "5540e379fe",
+   "text": "Verubecestat, lanabecestat, atabecestat (inhibidores de BACE1)"
+  },
+  "$.failures[5].target": {
+   "src": "7eb084c726",
+   "text": "BACE1 (producción de Abeta)"
+  },
+  "$.failures[5].phase": {
+   "src": "42bd95cd6d",
+   "text": "fase 3"
+  },
+  "$.failures[5].outcome": {
+   "src": "b249426b6a",
+   "text": "Verubecestat en EA prodrómica se detuvo por futilidad, con peores resultados con 40 mg; lanabecestat también fracasó; atabecestat se detuvo por toxicidad hepática."
+  },
+  "$.failures[5].lesson": {
+   "src": "d9d47d3b5d",
+   "text": "Reducir la producción de Abeta en las fases sintomáticas no ayuda y puede empeorar la cognición; la inhibición de BACE1 tiene efectos adversos basados en el mecanismo."
+  },
+  "$.failures[5].claims[0].text": {
+   "src": "3054e246c8",
+   "text": "Verubecestat no mejoró las puntuaciones clínicas en la EA prodrómica y algunas medidas sugirieron una cognición y una función peores que con placebo."
+  },
+  "$.failures[5].claims[1].text": {
+   "src": "d6c5c7917b",
+   "text": "Tanto verubecestat como lanabecestat no lograron ralentizar el deterioro, y muchas medidas cognitivas mostraron un empeoramiento asociado al tratamiento."
+  },
+  "$.failures[5].claims[2].text": {
+   "src": "fe649bc083",
+   "text": "Verubecestat aumentó las caídas y las lesiones, las ideas suicidas, la pérdida de peso, la alteración del sueño, el exantema y el cambio de color del pelo."
+  },
+  "$.failures[5].claims[3].text": {
+   "src": "f12e25667a",
+   "text": "Los inhibidores de BACE1 tuvieron una eficacia limitada y efectos adversos importantes; se proponen inhibidores específicos del SNC."
+  },
+  "$.failures[6].intervention": {
+   "src": "3f5ef12e09",
+   "text": "Semagacestat (inhibidor de gamma-secretasa)"
+  },
+  "$.failures[6].target": {
+   "src": "74b5bb73cd",
+   "text": "Gamma-secretasa"
+  },
+  "$.failures[6].phase": {
+   "src": "42bd95cd6d",
+   "text": "fase 3"
+  },
+  "$.failures[6].outcome": {
+   "src": "1a1f20ec5f",
+   "text": "Ningún beneficio cognitivo, empeoramiento funcional con la dosis más alta, más cánceres de piel e infecciones."
+  },
+  "$.failures[6].lesson": {
+   "src": "ad037a9a18",
+   "text": "La inhibición amplia de la gamma-secretasa afecta a Notch y a otros sustratos y no es segura en este contexto."
+  },
+  "$.failures[6].claims[0].text": {
+   "src": "4426417793",
+   "text": "Semagacestat no mejoró el estado cognitivo, la dosis alta empeoró la capacidad funcional y causó más cánceres de piel e infecciones."
+  },
+  "$.failures[7].intervention": {
+   "src": "d69a058870",
+   "text": "Idalopirdina (antagonista de 5-HT6, complemento de los inhibidores de la colinesterasa)"
+  },
+  "$.failures[7].target": {
+   "src": "c418adcaf9",
+   "text": "Receptor 5-HT6"
+  },
+  "$.failures[7].phase": {
+   "src": "42bd95cd6d",
+   "text": "fase 3"
+  },
+  "$.failures[7].outcome": {
+   "src": "01b591370d",
+   "text": "Metanálisis de ECA: no es eficaz, con elevación de las enzimas hepáticas y vómitos."
+  },
+  "$.failures[7].lesson": {
+   "src": "c4f76d08eb",
+   "text": "Las estrategias sintomáticas complementarias que mostraron señales en fase 2 no se reprodujeron en fase 3."
+  },
+  "$.failures[7].claims[0].text": {
+   "src": "136de1697f",
+   "text": "Idalopirdina no es eficaz en la EA y aumenta las enzimas hepáticas y los vómitos."
+  },
+  "$.failures[8].intervention": {
+   "src": "765a407542",
+   "text": "Anticuerpos anti-tau (semorinemab, tilavonemab)"
+  },
+  "$.failures[8].target": {
+   "src": "e163169a1b",
+   "text": "Tau N-terminal extracelular"
+  },
+  "$.failures[8].phase": {
+   "src": "6dcdc235f4",
+   "text": "fase 2"
+  },
+  "$.failures[8].outcome": {
+   "src": "0f019cd271",
+   "text": "Semorinemab no ralentizó la progresión clínica en la EA de fase prodrómica a leve y fue negativo en los criterios de valoración coprimarios en la EA leve a moderada; tilavonemab no mostró beneficio en la CDR-SB a las 96 semanas."
+  },
+  "$.failures[8].lesson": {
+   "src": "58b154281a",
+   "text": "Los epítopos N-terminales de tau podrían no ser la diana adecuada; se están probando anticuerpos de región media y ensayos estratificados por PET de tau."
+  },
+  "$.failures[8].claims[0].text": {
+   "src": "8b8473030d",
+   "text": "Semorinemab no ralentizó la progresión clínica de la EA a lo largo de 73 semanas, pero fue bien tolerado."
+  },
+  "$.failures[8].claims[1].text": {
+   "src": "e43fa6eb9f",
+   "text": "El ensayo Lauriet de semorinemab en EA leve a moderada fue negativo en sus criterios de valoración coprimarios especificados de antemano."
+  },
+  "$.failures[8].claims[2].text": {
+   "src": "5be652ec66",
+   "text": "Tilavonemab fue bien tolerado, pero no demostró eficacia en la EA temprana, y se consideró que no estaba justificada una investigación adicional."
+  },
+  "$.failures[9].intervention": {
+   "src": "5385a1f50e",
+   "text": "Simufilam (modulador de la filamina A)"
+  },
+  "$.failures[9].target": {
+   "src": "bb310aafcd",
+   "text": "Filamina A / señalización Abeta-alpha7 nAChR"
+  },
+  "$.failures[9].phase": {
+   "src": "42bd95cd6d",
+   "text": "fase 3"
+  },
+  "$.failures[9].outcome": {
+   "src": "6f2e62cf11",
+   "text": "REFOCUS-ALZ y RETHINK-ALZ no alcanzaron los criterios de valoración coprimarios ni secundarios."
+  },
+  "$.failures[9].lesson": {
+   "src": "b141f2bba9",
+   "text": "Las señales de fase 2 procedentes de análisis pequeños, abiertos o post hoc no se confirmaron."
+  },
+  "$.failures[9].claims[0].text": {
+   "src": "4e5e95c6d7",
+   "text": "Simufilam no alcanzó los criterios de valoración coprimarios ni secundarios en dos ensayos de fase 3."
+  },
+  "$.failures[10].intervention": {
+   "src": "3b7a05563a",
+   "text": "Semaglutida oral (agonista del receptor de GLP-1)"
+  },
+  "$.failures[10].target": {
+   "src": "6b1239851a",
+   "text": "Receptor de GLP-1"
+  },
+  "$.failures[10].phase": {
+   "src": "42bd95cd6d",
+   "text": "fase 3"
+  },
+  "$.failures[10].outcome": {
+   "src": "4a5c11bb76",
+   "text": "evoke y evoke+ (unos 3800 participantes) no mostraron ralentización de la progresión; diferencia en la CDR-SB no significativa."
+  },
+  "$.failures[10].lesson": {
+   "src": "5a3e28945d",
+   "text": "Las señales epidemiológicas y en animales de los agonistas de GLP-1 no se tradujeron en el tratamiento de la EA temprana establecida; la prevención sigue sin probarse."
+  },
+  "$.failures[10].claims[0].text": {
+   "src": "c33dc58538",
+   "text": "Semaglutida oral no fue eficaz para ralentizar la progresión clínica en la EA temprana."
+  },
+  "$.failures[11].intervention": {
+   "src": "c1d11c094e",
+   "text": "AL002 (anticuerpo agonista de TREM2)"
+  },
+  "$.failures[11].target": {
+   "src": "435a9bb3fb",
+   "text": "TREM2"
+  },
+  "$.failures[11].phase": {
+   "src": "6dcdc235f4",
+   "text": "fase 2"
+  },
+  "$.failures[11].outcome": {
+   "src": "969ea7b7c3",
+   "text": "Ningún beneficio en la CDR-SB en la semana 96 con ninguna dosis; los cambios en la RM de tipo ARIA fueron los acontecimientos adversos más frecuentes."
+  },
+  "$.failures[11].lesson": {
+   "src": "01970c5550",
+   "text": "Primera prueba clínica de la activación de TREM2 en la microglía; hallazgos de tipo ARIA relacionados con el mecanismo y ningún beneficio clínico."
+  },
+  "$.failures[11].claims[0].text": {
+   "src": "d75985035d",
+   "text": "Los acontecimientos adversos más frecuentes de AL002 fueron cambios en la RM que se asemejaban a ARIA."
+  },
+  "$.failures[12].intervention": {
+   "src": "93999e1be8",
+   "text": "Ginkgo biloba e insulina intranasal (prevención y tratamiento)"
+  },
+  "$.failures[12].target": {
+   "src": "78fcd38696",
+   "text": "Neuroprotección / señalización cerebral de la insulina"
+  },
+  "$.failures[12].phase": {
+   "src": "42bd95cd6d",
+   "text": "fase 3"
+  },
+  "$.failures[12].outcome": {
+   "src": "59cfe3ebc0",
+   "text": "Ginkgo no redujo la incidencia de demencia en adultos mayores; la insulina intranasal no dio ningún beneficio cognitivo ni funcional a lo largo de 12 meses."
+  },
+  "$.failures[12].lesson": {
+   "src": "189294991f",
+   "text": "Los suplementos de uso extendido y los mecanismos metabólicos plausibles necesitan ensayos con potencia adecuada; los resultados negativos son informativos."
+  },
+  "$.failures[12].claims[0].text": {
+   "src": "8185e783da",
+   "text": "Ginkgo biloba 120 mg dos veces al día no redujo la incidencia global de demencia ni de EA en personas mayores con cognición normal o DCL."
+  },
+  "$.failures[12].claims[1].text": {
+   "src": "6b94a163e3",
+   "text": "La insulina intranasal no mostró beneficio en la ADAS-cog-12 a los 12 meses."
+  },
+  "$.repurposing[0].approved_for": {
+   "src": "4cf90fcc51",
+   "text": "Diabetes tipo 2, obesidad"
+  },
+  "$.repurposing[0].rationale": {
+   "src": "fd3af652b2",
+   "text": "Datos observacionales y metanalíticos de ensayos vinculan los agonistas de GLP-1 con un menor riesgo de demencia, pero los ensayos de fase 3 de semaglutida en EA temprana fueron negativos y la prevención sigue abierta."
+  },
+  "$.repurposing[0].evidence_stage": {
+   "src": "34356a0bb9",
+   "text": "ensayo clínico"
+  },
+  "$.repurposing[0].claims[0].text": {
+   "src": "ca76285f2b",
+   "text": "Un metanálisis de ensayos aleatorizados encontró que los agonistas del receptor de GLP-1 se asociaban con una reducción significativa de la demencia por cualquier causa."
+  },
+  "$.repurposing[0].claims[1].text": {
+   "src": "0a75fe29d1",
+   "text": "Semaglutida oral fracasó en la EA sintomática temprana."
+  },
+  "$.repurposing[1].approved_for": {
+   "src": "cb6c8de575",
+   "text": "Diabetes tipo 2"
+  },
+  "$.repurposing[1].rationale": {
+   "src": "98b789242c",
+   "text": "Metformina se está probando en la prevención de la demencia de Alzheimer y como tratamiento para mantener la respuesta clínica, basándose en mecanismos metabólicos y relacionados con el envejecimiento."
+  },
+  "$.repurposing[1].evidence_stage": {
+   "src": "34356a0bb9",
+   "text": "ensayo clínico"
+  },
+  "$.repurposing[1].claims[0].text": {
+   "src": "8b04ecc5e8",
+   "text": "El ensayo MAP (fase 2/3, 326 participantes) está probando metformina de liberación prolongada para la prevención de la EA."
+  },
+  "$.repurposing[1].claims[1].text": {
+   "src": "47b96307f6",
+   "text": "Un ensayo de fase 3 en el Reino Unido está evaluando atomoxetina y metformina para la respuesta clínica sostenida durante 18 meses en la EA sintomática."
+  },
+  "$.repurposing[2].approved_for": {
+   "src": "59683adf63",
+   "text": "Prevención del herpes zóster"
+  },
+  "$.repurposing[2].rationale": {
+   "src": "7eeff8e599",
+   "text": "Los experimentos naturales sugieren que las personas vacunadas tienen menos diagnósticos de demencia, quizá por la supresión de la reactivación de virus neurotropos o por efectos inmunitarios inespecíficos."
+  },
+  "$.repurposing[2].evidence_stage": {
+   "src": "26c3d6173a",
+   "text": "observacional"
+  },
+  "$.repurposing[2].claims[0].text": {
+   "src": "ac5dffc468",
+   "text": "Un experimento natural en Gales (y confirmado en Inglaterra y Gales) encontró un efecto de la vacunación contra el zóster que previene o retrasa la demencia y que es menos vulnerable a los factores de confusión que los datos de asociación."
+  },
+  "$.repurposing[2].claims[1].text": {
+   "src": "b6f91c13d8",
+   "text": "Un cuasiexperimento australiano encontró una reducción de la demencia de 1,8 puntos porcentuales a lo largo de 7,4 años entre los elegibles para la vacunación."
+  },
+  "$.repurposing[3].approved_for": {
+   "src": "362ba15336",
+   "text": "Insomnio"
+  },
+  "$.repurposing[3].rationale": {
+   "src": "961dc3c809",
+   "text": "El antagonismo dual del receptor de orexina redujo de forma aguda la fosforilación de tau y el beta-amiloide en el LCR humano, lo que sugiere un enfoque de prevención basado en el sueño."
+  },
+  "$.repurposing[3].evidence_stage": {
+   "src": "34356a0bb9",
+   "text": "ensayo clínico"
+  },
+  "$.repurposing[3].claims[0].text": {
+   "src": "4c04fd5dbb",
+   "text": "Suvorexant disminuyó de forma aguda la fosforilación de tau y las concentraciones de beta-amiloide en el SNC humano; se necesitan estudios con tratamiento crónico."
+  },
+  "$.repurposing[4].approved_for": {
+   "src": "b008abe32b",
+   "text": "Trastorno bipolar"
+  },
+  "$.repurposing[4].rationale": {
+   "src": "ed9e46a536",
+   "text": "La inhibición de GSK-3 podría reducir la fosforilación de tau; el litio en dosis bajas fue seguro pero no redujo la agitación, y las pruebas sobre la cognición son limitadas."
+  },
+  "$.repurposing[4].evidence_stage": {
+   "src": "34356a0bb9",
+   "text": "ensayo clínico"
+  },
+  "$.repurposing[4].claims[0].text": {
+   "src": "d82d7f0b6f",
+   "text": "El litio en dosis bajas no fue eficaz para la agitación en la EA, pero fue seguro, con una mejoría clínica global."
+  },
+  "$.repurposing[4].claims[1].text": {
+   "src": "d991a9ac9d",
+   "text": "Un metanálisis en red sugirió que el litio en dosis bajas podría ser más seguro que aducanumab, lecanemab o donanemab, aunque la eficacia comparativa no está determinada."
+  },
+  "$.repurposing[5].approved_for": {
+   "src": "62b79f6699",
+   "text": "Hipercolesterolemia"
+  },
+  "$.repurposing[5].rationale": {
+   "src": "7e0f76f480",
+   "text": "Un metanálisis observacional no muestra riesgo neurocognitivo y sí una posible asociación protectora, pero faltan pruebas aleatorizadas."
+  },
+  "$.repurposing[5].evidence_stage": {
+   "src": "26c3d6173a",
+   "text": "observacional"
+  },
+  "$.repurposing[5].claims[0].text": {
+   "src": "73ed2694de",
+   "text": "Un metanálisis de estudios observacionales no encontró riesgo neurocognitivo con el tratamiento con estatinas y sí un posible papel favorable, y pide ensayos aleatorizados."
+  },
+  "$.repurposing[6].approved_for": {
+   "src": "78d3f6997e",
+   "text": "Epilepsia"
+  },
+  "$.repurposing[6].rationale": {
+   "src": "9cd028efd5",
+   "text": "Se está probando la prevención de las crisis en adultos con síndrome de Down y EA sintomática; las crisis son frecuentes en esta población."
+  },
+  "$.repurposing[6].evidence_stage": {
+   "src": "34356a0bb9",
+   "text": "ensayo clínico"
+  },
+  "$.repurposing[6].claims[0].text": {
+   "src": "6b7dc05494",
+   "text": "Un ensayo de fase 3 (n=120) evalúa levetiracetam para prevenir las crisis en la EA sintomática en adultos con síndrome de Down."
+  },
+  "$.repurposing[7].approved_for": {
+   "src": "e2db64b112",
+   "text": "Terapia hormonal de la menopausia"
+  },
+  "$.repurposing[7].rationale": {
+   "src": "a13f029d25",
+   "text": "El riesgo específico según el sexo (mayor en las mujeres) motiva ensayos de terapia hormonal en torno a la menopausia con criterios de valoración de reactividad cerebrovascular."
+  },
+  "$.repurposing[7].evidence_stage": {
+   "src": "34356a0bb9",
+   "text": "ensayo clínico"
+  },
+  "$.repurposing[7].claims[0].text": {
+   "src": "223b4b6174",
+   "text": "El Alzheimer's Risk Intervention Trial with Estradiol (fase 2/3, 400 participantes) está registrado, pero todavía no recluta."
+  },
+  "$.repurposing[7].claims[1].text": {
+   "src": "ccb025fe59",
+   "text": "El mayor riesgo de EA en las mujeres podría servir como pista sobre los mecanismos de la enfermedad."
+  },
+  "$.research_landscape.biomarkers[0].text": {
+   "src": "c7fb927445",
+   "text": "La PET de amiloide (centiloides) se utiliza como criterio de valoración farmacodinámico: lecanemab redujo el amiloide en 59,1 centiloides más que el placebo."
+  },
+  "$.research_landscape.biomarkers[1].text": {
+   "src": "041f4f3ebf",
+   "text": "La p-tau217 plasmática es el biomarcador en sangre con mejor rendimiento para el estado del amiloide y de tau; las mediciones de p-tau217 plasmática se correlacionaron más con el grosor cortical que la cadena ligera de neurofilamentos."
+  },
+  "$.research_landscape.biomarkers[2].text": {
+   "src": "d220b691f1",
+   "text": "La PET de tau mostró una menor acumulación de tau frente a placebo en la semana 25 (n = 13) con el oligonucleótido antisentido reductor de tau BIIB080."
+  },
+  "$.research_landscape.biomarkers[3].text": {
+   "src": "f68e8e6dd1",
+   "text": "El TREM2 soluble (sTREM2) está surgiendo como un biomarcador candidato prometedor de la progresión clínica de la enfermedad de Alzheimer."
+  },
+  "$.research_landscape.biomarkers[4].text": {
+   "src": "f665db254d",
+   "text": "En la EA de herencia dominante, los marcadores en LCR y plasma de disfunción sináptica, neuroinflamación y neurodegeneración cambian con la eliminación del amiloide fibrilar."
+  },
+  "$.research_landscape.models[0].text": {
+   "src": "df0c32165a",
+   "text": "Los modelos de ratón de EA familiar (5xFAD, APPswe/PSEN1dE9) desarrollan hiperfosforilación de tau, pero los efectos del envejecimiento difieren según el modelo, por lo que la elección del modelo debe ajustarse a la fase de la enfermedad."
+  },
+  "$.research_landscape.models[1].text": {
+   "src": "5c69959a08",
+   "text": "Los organoides cerebrales derivados de iPSC humanas de pacientes APOE e4/e4 reproducen la pérdida de sinapsis y la neurodegeneración relacionadas con APOE4."
+  },
+  "$.research_landscape.models[2].text": {
+   "src": "a621bd307f",
+   "text": "Los organoides de pacientes con mutaciones de PSEN1 o PSEN2 desarrollan marcadores específicos de la EA, pero muestran defectos en la organización del tejido y un desarrollo alterado."
+  },
+  "$.research_landscape.models[3].text": {
+   "src": "9326407e46",
+   "text": "Los modelos de ratón muestran una pérdida de sinapsis mediada por el complemento y la microglía, inducida por oligómeros solubles de Abeta."
+  },
+  "$.research_landscape.models[4].text": {
+   "src": "628ca929a2",
+   "text": "Se utilizaron modelos de ratón con APOE humanizado para probar enfoques dirigidos a APOE, pero su traslado a ensayos en humanos ha sido difícil."
+  },
+  "$.research_landscape.cohorts_registries[0].text": {
+   "src": "18172985ea",
+   "text": "Los estudios A4 y LEARN siguieron longitudinalmente a personas mayores sin deterioro cognitivo, con amiloide positivo y con amiloide negativo, y aportan datos de historia natural sobre el amiloide, tau y el deterioro."
+  },
+  "$.research_landscape.cohorts_registries[1].text": {
+   "src": "8354e143a9",
+   "text": "La base de datos del National Alzheimer's Coordinating Center y cinco grandes cohortes de biomarcadores se combinaron para estudiar APOE4 en 3297 personas desde el punto de vista patológico y en 10.039 desde el punto de vista clínico."
+  },
+  "$.research_landscape.cohorts_registries[2].text": {
+   "src": "bf87952541",
+   "text": "DIAN-TU-001 fue un ensayo de gantenerumab y solanezumab en portadores de mutaciones de la enfermedad de Alzheimer de herencia dominante."
+  },
+  "$.research_landscape.cohorts_registries[3].text": {
+   "src": "e74e091e26",
+   "text": "La Alzheimer's Disease Neuroimaging Initiative (ADNI) ofrece datos longitudinales abiertos de imagen, de biomarcadores en fluidos y clínicos."
+  },
+  "$.research_landscape.cohorts_registries[4].text": {
+   "src": "b580b65b36",
+   "text": "ALZ-NET (Alzheimer's Network for Treatment and Research) es un registro estadounidense del mundo real de personas que reciben terapias anti-amiloide."
+  },
+  "$.research_landscape.consortia_funders[0].text": {
+   "src": "93cebe7364",
+   "text": "El estudio A4 fue financiado por el US National Institute on Aging y otros, y DIAN-TU por el National Institute on Aging, la Alzheimer's Association, la GHR Foundation y Roche/Genentech."
+  },
+  "$.research_landscape.consortia_funders[1].text": {
+   "src": "901109146e",
+   "text": "Clarity AD fue financiado por Eisai y Biogen, y el ensayo de fase 2 de bepranemab por UCB."
+  },
+  "$.research_landscape.consortia_funders[2].text": {
+   "src": "1c8f907119",
+   "text": "La Alzheimer's Drug Discovery Foundation financia el descubrimiento de fármacos en fases tempranas y el trabajo en biomarcadores."
+  },
+  "$.research_landscape.consortia_funders[3].text": {
+   "src": "8bb3418d2f",
+   "text": "La Alzheimer's Association, Alzheimer's Research UK y Alzheimer Europe financian la investigación y coordinan la participación de los pacientes."
+  },
+  "$.open_questions[0].question": {
+   "src": "3cc61caf19",
+   "text": "¿La eliminación más temprana del amiloide (antes de los síntomas) previene o retrasa la EA clínica, y durante cuánto tiempo debe continuar el tratamiento?"
+  },
+  "$.open_questions[0].why_it_matters": {
+   "src": "059fa41b3f",
+   "text": "El beneficio de los anticuerpos es modesto en las fases sintomáticas, y los ensayos en EA preclínica (AHEAD 3-45, TRAILBLAZER-ALZ 3) determinarán si tratar más pronto cambia los resultados."
+  },
+  "$.open_questions[0].claims[0].text": {
+   "src": "1b73642138",
+   "text": "Los revisores de la inmunoterapia sostienen que es necesario intervenir pronto en la cascada patogénica y que hay que optimizar el momento de la intervención."
+  },
+  "$.open_questions[0].claims[1].text": {
+   "src": "c647559023",
+   "text": "Los datos abiertos sugieren que el beneficio sigue acumulándose hasta los 36 meses y que la eliminación completa del amiloide a largo plazo podría retrasar el inicio en la DIAD, pero estos datos no tienen control o tienen control externo."
+  },
+  "$.open_questions[1].question": {
+   "src": "6b41477b53",
+   "text": "¿Puede una terapia dirigida a tau ralentizar la enfermedad y en quién?"
+  },
+  "$.open_questions[1].why_it_matters": {
+   "src": "415b8b2cb4",
+   "text": "Tau se correlaciona mejor con los síntomas que el amiloide, por lo que las terapias contra tau podrían añadirse o sustituir al tratamiento anti-amiloide, pero la mayoría de los anticuerpos han fracasado."
+  },
+  "$.open_questions[1].claims[0].text": {
+   "src": "4d8bfe479e",
+   "text": "La fase 2 de bepranemab no alcanzó su criterio de valoración principal, pero sugirió efectos sobre la PET de tau y la cognición que deberían probarse en ensayos estratificados por la carga basal de tau y el estado APOE e4."
+  },
+  "$.open_questions[2].question": {
+   "src": "7ff63202a4",
+   "text": "¿Qué relevancia clínica tienen los efectos de los anticuerpos anti-amiloide, y los beneficios superan los riesgos de ARIA en cada paciente?"
+  },
+  "$.open_questions[2].why_it_matters": {
+   "src": "c2311087e2",
+   "text": "Los reguladores, los pagadores y los pacientes necesitan sopesar una ralentización modesta frente a ARIA, la carga de las perfusiones y de la monitorización, y el coste."
+  },
+  "$.open_questions[2].claims[0].text": {
+   "src": "047949fb67",
+   "text": "Un metanálisis encontró mejorías por debajo de las diferencias mínimas clínicamente importantes con daños clínicamente relevantes."
+  },
+  "$.open_questions[2].claims[1].text": {
+   "src": "8acfa78c07",
+   "text": "Un análisis alternativo comunicó efectos clínicamente relevantes de donanemab sobre la cognición y la función en TRAILBLAZER-ALZ 2."
+  },
+  "$.open_questions[3].question": {
+   "src": "c988e4df6a",
+   "text": "¿Cómo debe orientar el genotipo APOE el tratamiento, y se puede tratar de forma segura a los homocigotos APOE4?"
+  },
+  "$.open_questions[3].why_it_matters": {
+   "src": "8b59d0b801",
+   "text": "Los homocigotos APOE e4 tienen el mayor riesgo de ARIA y a la vez son el grupo con una penetrancia casi total de la biología de la EA; los reguladores en Europa restringieron las indicaciones según el genotipo."
+  },
+  "$.open_questions[3].claims[0].text": {
+   "src": "dc3e556b93",
+   "text": "ARIA-E fue más frecuente en los participantes homocigotos APOE e4 tratados con lecanemab (34,5 %)."
+  },
+  "$.open_questions[3].claims[1].text": {
+   "src": "e9ab52b0ee",
+   "text": "Se ha propuesto que la homocigosis para APOE4 representa una forma genética de EA, lo que sugiere la necesidad de estrategias de prevención y de ensayos individualizados."
+  },
+  "$.open_questions[4].question": {
+   "src": "5492db2095",
+   "text": "¿Cómo deben usarse los biomarcadores en sangre en atención primaria y en personas sin deterioro cognitivo, y debe etiquetarse como personas con EA a las que tienen biomarcadores positivos y no tienen síntomas?"
+  },
+  "$.open_questions[4].why_it_matters": {
+   "src": "bba4d120b3",
+   "text": "Las pruebas de p-tau217 plasmática están entrando en la práctica clínica antes de que se comprendan las consecuencias de etiquetar a personas asintomáticas."
+  },
+  "$.open_questions[4].claims[0].text": {
+   "src": "e12c7172b6",
+   "text": "El International Working Group recomienda no etiquetar como personas con EA a la mayoría de las personas cognitivamente normales con biomarcadores positivos."
+  },
+  "$.open_questions[4].claims[1].text": {
+   "src": "99fefd9461",
+   "text": "La mayoría de los estudios de p-tau plasmática utilizaron umbrales no predefinidos; se necesitan estudios prospectivos de implementación en el mundo real."
+  },
+  "$.open_questions[5].question": {
+   "src": "84d2861b26",
+   "text": "¿Pueden las dianas distintas del amiloide y de tau (microglía, sinapsis, APOE, metabolismo, infección) aportar un beneficio clínico, solas o en combinación?"
+  },
+  "$.open_questions[5].why_it_matters": {
+   "src": "fff2c10e03",
+   "text": "El efecto modesto de la eliminación del amiloide y la patología multifactorial sugieren que se necesitan estrategias combinadas o alternativas."
+  },
+  "$.open_questions[5].claims[0].text": {
+   "src": "650c55cbcd",
+   "text": "Los críticos sostienen que los modelos de enfermedad multifactoriales en evolución fundamentarán mejor la búsqueda de estrategias más eficaces."
+  },
+  "$.open_questions[5].claims[1].text": {
+   "src": "bb96ba3839",
+   "text": "El primer ensayo de un anticuerpo agonista de TREM2 en la enfermedad de Alzheimer temprana fue negativo."
+  },
+  "$.open_questions[6].question": {
+   "src": "dfe0035553",
+   "text": "¿Qué estrategias de prevención (control de la presión arterial, audición, estilo de vida, vacunación) reducen realmente la incidencia de demencia?"
+  },
+  "$.open_questions[6].why_it_matters": {
+   "src": "793cb975bc",
+   "text": "Una parte importante del riesgo de demencia es potencialmente modificable, pero las pruebas aleatorizadas sobre criterios de valoración de demencia son limitadas."
+  },
+  "$.open_questions[6].claims[0].text": {
+   "src": "6452d0128a",
+   "text": "El control intensivo de la presión arterial no redujo de forma significativa la demencia probable en SPRINT MIND, que pudo tener una potencia insuficiente."
+  },
+  "$.open_questions[6].claims[1].text": {
+   "src": "d7b1237619",
+   "text": "En ACHIEVE, los hallazgos sugirieron que una intervención auditiva podría reducir el cambio cognitivo solo en los participantes con mayor riesgo de deterioro cognitivo, no en los de menor riesgo."
+  },
+  "$.open_questions[7].question": {
+   "src": "1265112d48",
+   "text": "¿Por qué los efectos sobre los biomarcadores (reducción del amiloide o de tau) no siempre se traducen en beneficio clínico?"
+  },
+  "$.open_questions[7].why_it_matters": {
+   "src": "8c2adabc54",
+   "text": "La aprobación basada en sustitutos y el diseño de los ensayos dependen de comprender la relación entre los biomarcadores y los resultados clínicos, como se vio con gantenerumab y aducanumab."
+  },
+  "$.open_questions[7].claims[0].text": {
+   "src": "3387a562c0",
+   "text": "Gantenerumab redujo el amiloide (unos 56 a 66 centiloides) y alteró la p-tau181 del LCR, pero no ralentizó de forma significativa el deterioro clínico."
+  },
+  "$.open_questions[7].claims[1].text": {
+   "src": "606ee66b16",
+   "text": "Una revisión de 2025 sugiere que deberían considerarse los aumentos del Abeta1-42 en LCR y los biomarcadores posteriores para entender la eficacia de futuros ensayos."
+  },
+  "$.for_patients.plain_summary": {
+   "src": "f1b2bae4c5",
+   "text": "La enfermedad de Alzheimer es una enfermedad del cerebro que daña poco a poco la memoria, el pensamiento y las habilidades de la vida diaria. Es la causa más común de demencia y suele empezar después de los 65 años, aunque puede empezar antes. Dentro del cerebro, durante muchos años se acumulan grumos pegajosos de dos proteínas, llamadas amiloide y tau, y se pierden células nerviosas y las conexiones entre ellas. Hoy no existe una cura. Dos medicamentos que se administran por goteo, lecanemab y donanemab, pueden eliminar el amiloide y frenar un poco el empeoramiento en personas con la enfermedad en fase inicial, pero necesitan escáneres cerebrales periódicos porque pueden causar hinchazón o sangrado en el cerebro. Las pastillas más antiguas, como donepezilo y memantina, pueden aliviar algunos síntomas durante un tiempo sin detener la enfermedad. Los investigadores están probando tratamientos para fases más tempranas, fármacos dirigidos a tau y a la inflamación del cerebro, análisis de sangre más sencillos para el diagnóstico y formas de reducir el riesgo, como controlar la presión arterial y mantenerse activo. Esta página resume investigaciones y no es un consejo médico."
+  },
+  "$.for_patients.organizations[0].scope": {
+   "src": "776fbc7cf1",
+   "text": "Federación internacional de asociaciones de Alzheimer"
+  },
+  "$.for_patients.organizations[1].scope": {
+   "src": "f66d239f64",
+   "text": "Red europea de asociaciones de Alzheimer"
+  },
+  "$.for_patients.organizations[2].scope": {
+   "src": "768685ca58",
+   "text": "Estados Unidos"
+  },
+  "$.for_patients.organizations[3].scope": {
+   "src": "9769121f10",
+   "text": "Reino Unido"
+  },
+  "$.for_patients.organizations[4].scope": {
+   "src": "edfd9e9931",
+   "text": "Reino Unido, financiador de la investigación"
+  },
+  "$.for_patients.organizations[5].scope": {
+   "src": "e3772ac4b4",
+   "text": "Francia"
+  },
+  "$.for_patients.organizations[6].scope": {
+   "src": "17d53e0e6a",
+   "text": "Alemania"
+  },
+  "$.for_patients.organizations[7].scope": {
+   "src": "cd6a7b8768",
+   "text": "Canadá"
+  },
+  "$.for_patients.organizations[8].scope": {
+   "src": "ceafb51e2b",
+   "text": "Australia"
+  },
+  "$.for_patients.finding_trials": {
+   "src": "64ca9ff612",
+   "text": "Busca en ClinicalTrials.gov (https://clinicaltrials.gov/) la enfermedad 'Alzheimer Disease' y filtra por estado de reclutamiento y por tu país; el EU Clinical Trials Register (https://www.clinicaltrialsregister.eu/) y las asociaciones nacionales de Alzheimer también enumeran estudios. TrialMatch de la Alzheimer's Association (https://www.alz.org/alzheimers-dementia/research_progress/clinical-trials/about-clinical-trials) puede ayudar a emparejar a los pacientes con estudios. Habla con un médico de una unidad de memoria antes de decidir. Esta página resume investigaciones y no es un consejo médico."
+  },
+  "$.quality.known_gaps[0]": {
+   "src": "11469145bd",
+   "text": "Las declaraciones regulatorias (fechas de aprobación y restricciones de la ficha técnica de la FDA, la EMA y la PMDA) se basan en URL de los reguladores que no están verificadas automáticamente y deben volver a comprobarse en las páginas de las agencias."
+  },
+  "$.quality.known_gaps[1]": {
+   "src": "41a605e077",
+   "text": "Los programas de fase 2 y fase 3 en curso (por ejemplo, ASO contra tau, el estado regulatorio de blarcamesina, otros agentes orales) se describen a partir de registros de ensayos y de publicaciones vinculadas a los promotores; la confirmación independiente es limitada."
+  },
+  "$.quality.known_gaps[2]": {
+   "src": "6dc4401598",
+   "text": "Los cuidados no farmacológicos, las intervenciones para cuidadores, los cuidados paliativos de la demencia avanzada y las pruebas económico-sanitarias solo se cubren en parte."
+  },
+  "$.quality.known_gaps[3]": {
+   "src": "a1882162f3",
+   "text": "La inflamación relacionada con la angiopatía amiloide cerebral, el deterioro cognitivo vascular y las patologías mixtas (cuerpos de Lewy, TDP-43 / LATE) como moduladores de la respuesta al tratamiento de la EA no se cubren en detalle."
+  },
+  "$.quality.known_gaps[4]": {
+   "src": "d146e4749f",
+   "text": "Solo 100 de los 781 ensayos intervencionistas activos figuran en la sección clinical_trials; el recuento completo se indica en total_active_interventional."
+  },
+  "$.quality.known_gaps[5]": {
+   "src": "14f8f40c2c",
+   "text": "Las pruebas sobre los enfoques relacionados con el sueño, el microbioma intestinal, los senolíticos, las vacunas y la terapia génica son escasas, en su mayoría preclínicas o clínicas iniciales."
+  }
+ },
+ "updated_at": "2026-11-30T09:50:38Z"
+}

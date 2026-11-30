@@ -1,0 +1,35 @@
+name: Report an error
+description: A sentence in a dossier is wrong, overstated, outdated or badly translated.
+title: "error: <disease-id>"
+labels: ["error-report"]
+body:
+  - type: input
+    id: disease
+    attributes:
+      label: Disease
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: The sentence (copy it)
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong
+      options:
+        - The source does not support it
+        - Overstated (a hedge or detail is wrong)
+        - Factual error
+        - Outdated
+        - Something important is missing from the section
+        - Translation problem
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details and, ideally, a source (PMID, NCT, guideline)

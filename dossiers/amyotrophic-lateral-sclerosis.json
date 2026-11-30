@@ -1,0 +1,3919 @@
+{
+  "schema_version": "0.1",
+  "id": "amyotrophic-lateral-sclerosis",
+  "name": "Amyotrophic lateral sclerosis",
+  "synonyms": [
+    "ALS",
+    "Motor neuron disease",
+    "Motor neurone disease (MND)",
+    "Lou Gehrig's disease",
+    "Charcot disease"
+  ],
+  "category": "rare",
+  "therapeutic_area": "Neurology",
+  "last_updated": "2026-11-30",
+  "contributors": [
+    {
+      "agent": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "date": "2026-11-30"
+    }
+  ],
+  "overview": {
+    "summary": "Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disease of upper and lower motor neurons, with a mean survival of 3 to 5 years from diagnosis. About 10-15% of cases are familial, and C9orf72, SOD1, TARDBP and FUS are the most common genes; cytoplasmic TDP-43 pathology is present in nearly all cases. As of 2026, riluzole, edaravone and, for SOD1 carriers only, tofersen are the approved disease-modifying options, each with modest or genotype-restricted benefit. The pipeline includes gene-targeted antisense therapies (FUS, C9orf72), platform trials, anti-inflammatory and cell-based approaches, but most recent phase 2/3 neuroprotective trials, including the confirmatory AMX0035 trial, were negative.",
+    "status_line": "As of 2026, three FDA-approved disease-modifying options exist (riluzole, edaravone, tofersen for SOD1 only); 196 active interventional trials are registered on ClinicalTrials.gov, and the most advanced avenues are SOD1/FUS antisense therapy and multi-arm platform trials.",
+    "claims": [
+      {
+        "text": "As of 2026, three disease-modifying drugs are FDA-approved for ALS: riluzole, edaravone and tofersen (SOD1 only), with riluzole and edaravone slowing progression by up to 2 to 4 months.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42113599",
+            "quote": "Three US Food and Drug Administration (FDA)-approved disease-modifying therapies are available in the United States."
+          },
+          {
+            "type": "pmid",
+            "id": "42113599",
+            "quote": "Riluzole and edaravone are oral medications that slow ALS progression by up to 2 to 4 months"
+          }
+        ]
+      },
+      {
+        "text": "Tofersen is the first and only approved therapy for adults with SOD1 variants.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41661214",
+            "quote": "is the first and only approved therapy for the treatment of ALS in adults who have a variant in the SOD1 gene"
+          }
+        ]
+      },
+      {
+        "text": "Despite approved therapies, ALS is progressive and fatal with mean survival of 3 to 5 years after diagnosis.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42113599",
+            "quote": "Patients with ALS survive a mean of 3 to 5 years after diagnosis"
+          }
+        ]
+      },
+      {
+        "text": "Recent HEALEY platform trials of trehalose and DNL343 did not show evidence of slowing ALS disease progression compared with placebo.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40409314",
+            "quote": "there was no evidence to suggest a difference in ALS disease progression compared with placebo in this study"
+          },
+          {
+            "type": "pmid",
+            "id": "42771346",
+            "quote": "did not show evidence of slowing disease progression in ALS"
+          }
+        ]
+      },
+      {
+        "text": "ALS is one of the few neurodegenerative diseases with approved disease-modifying therapies and is considered poised for therapeutic translation.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36543887",
+            "quote": "ALS is one of the few neurodegenerative diseases for which disease-modifying therapies are approved."
+          }
+        ]
+      }
+    ]
+  },
+  "identity": {
+    "codes": {
+      "orpha": "803",
+      "omim": [
+        "105400"
+      ],
+      "icd11": "8B60.0",
+      "mondo": "MONDO:0004976"
+    },
+    "epidemiology": [
+      {
+        "text": "ALS is a rare neurodegenerative disorder affecting upper and lower motor neurons.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37308302",
+            "quote": "Amyotrophic lateral sclerosis (ALS) is a rare neurodegenerative disorder affecting upper and lower motor neurons."
+          }
+        ]
+      },
+      {
+        "text": "A 2023 systematic review of population-based studies found incidence from 0.26 per 100,000 person-years in Ecuador to 23.46 per 100,000 person-years in Japan.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37308302",
+            "quote": "Incidence ranged from 0.26 per 100,000 person-years in Ecuador to 23.46 per 100,000 person-years in Japan."
+          }
+        ]
+      },
+      {
+        "text": "The same review reported point prevalence from 1.57 per 100,000 in Iran to 11.80 per 100,000 in the United States, with large gaps in registry coverage worldwide.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37308302",
+            "quote": "Point prevalence ranged from 1.57 per 100,000 in Iran to 11.80 per 100,000 in the United States."
+          },
+          {
+            "type": "pmid",
+            "id": "37308302",
+            "quote": "gaps in reporting of the global epidemiology of ALS"
+          }
+        ]
+      },
+      {
+        "text": "A 2020 meta-analysis estimated crude worldwide ALS prevalence at 4.42 per 100,000 population and incidence at 1.59 per 100,000 person-years.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31797084",
+            "quote": "4.42 (95% CI 3.92-4.96) per 1,00,000 population and 1.59 (95% CI 1.39-1.81) per 1,00,000 person-years"
+          }
+        ]
+      },
+      {
+        "text": "ALS prevalence and incidence rise with age up to the 70-79 age band.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31797084",
+            "quote": "ALS prevalence and incidence increased by age until the age of 70-79"
+          }
+        ]
+      },
+      {
+        "text": "Pooled estimates differ by region: prevalence of 6.22 per 100,000 in Europe and 5.20 per 100,000 in North America, with incidence of 2.31 and 2.35 per 100,000 person-years respectively.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34247168",
+            "quote": "Pooled prevalence rates (per 100,000 persons) and incidence rates (per 100,000 person-years) were 6.22 and 2.31 for Europe, 5.20 and 2.35 for North America"
+          }
+        ]
+      },
+      {
+        "text": "Across 22 countries in Europe, the Americas and Asia, about 121,000 prevalent and 41,000 incident ALS cases were estimated for 2020.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34247168",
+            "quote": "The estimated number of 2020 ALS cases across the 22 countries is 121,028 prevalent and 41,128 incident cases."
+          }
+        ]
+      },
+      {
+        "text": "In the United States ALS affects approximately 25,000 individuals.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42113599",
+            "quote": "It affects approximately 25 000 individuals in the United States."
+          }
+        ]
+      }
+    ],
+    "genetics": [
+      {
+        "text": "About 85% of people with ALS have sporadic disease and about 15% have familial ALS.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42113599",
+            "quote": "approximately 85% have sporadic ALS, which is not associated with known environmental or genetic factors, and 15% have familial ALS"
+          }
+        ]
+      },
+      {
+        "text": "More than 60 genes have been associated with ALS, most of them autosomal dominant.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42113599",
+            "quote": "More than 60 genes have been associated with ALS, and most are autosomal dominant."
+          }
+        ]
+      },
+      {
+        "text": "The four most common ALS genes are C9orf72, SOD1, TARDBP and FUS, and some ALS genes are shared with frontotemporal dementia.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38967083",
+            "quote": "The most common ALS genes are C9orf72 , SOD1 , TARDBP and FUS"
+          },
+          {
+            "type": "pmid",
+            "id": "38967083",
+            "quote": "Some of the causative genes of ALS are shared with frontotemporal dementia"
+          }
+        ]
+      },
+      {
+        "text": "C9orf72 variants account for about 40% of familial ALS and SOD1 variants for about 20% of familial ALS.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42113599",
+            "quote": "Pathogenic variants in chromosome 9 open reading frame 72 (C9orf72) are found in 40% of all familial ALS cases, and pathogenic variants in superoxide dismutase 1 (SOD1) are found in 20% of patients with familial ALS."
+          }
+        ]
+      },
+      {
+        "text": "In European populations the pooled mutation frequencies are C9orf72 33.7% (familial) and 5.1% (sporadic), SOD1 14.8% and 1.2%, TARDBP 4.2% and 0.8%, FUS 2.8% and 0.3%.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "28057713",
+            "quote": "In European populations, the most common mutations were the C9orf72 repeat expansions (FALS 33.7%, SALS 5.1%), followed by SOD1 (FALS 14.8%, SALS 1.2%), TARDBP (FALS 4.2%, SALS 0.8%) and FUS mutations (FALS 2.8%, SALS 0.3%)"
+          }
+        ]
+      },
+      {
+        "text": "The genetic architecture differs in Asian populations, where SOD1 is the most frequent mutated gene (30.0% of familial cases).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "28057713",
+            "quote": "in Asian populations the most common mutations were SOD1 mutations (FALS 30.0%, SALS 1.5%)"
+          }
+        ]
+      },
+      {
+        "text": "About 2% of all ALS cases are attributable to a pathogenic SOD1 variant.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41661214",
+            "quote": "Approximately 2% of amyotrophic lateral sclerosis (ALS) cases are attributable to a pathogenic variant in the superoxide dismutase 1 (SOD1) gene."
+          }
+        ]
+      },
+      {
+        "text": "GGGGCC repeat expansions in C9orf72 are a common genetic cause of ALS in people of European ancestry and can also cause frontotemporal dementia.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39986312",
+            "quote": "GGGGCC repeat expansions in C9orf72 are a common genetic cause of amyotrophic lateral sclerosis in people of European ancestry"
+          },
+          {
+            "type": "pmid",
+            "id": "39986312",
+            "quote": "C9orf72 repeat expansions can also cause frontotemporal dementia."
+          }
+        ]
+      },
+      {
+        "text": "An estimated majority of SOD1 and C9orf72 ALS cases may be found among those with sporadic ALS (no reported family history), so classification of familial ALS based on reported family history does not capture the full picture of ALS of genetic origin.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34247168",
+            "quote": "the majority of SOD1 and C9orf72 ALS cases may be found among those with sALS"
+          },
+          {
+            "type": "pmid",
+            "id": "34247168",
+            "quote": "classification of fALS based on reported family history does not capture the full picture of ALS of genetic origin"
+          }
+        ]
+      },
+      {
+        "text": "Large genetic studies have identified more than 40 genes contributing to ALS susceptibility, with rare variants of variable effect size and common variants of small effect.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38967083",
+            "quote": "Large-scale genetic studies have uncovered more than 40 genes contributing to ALS susceptibility."
+          },
+          {
+            "type": "pmid",
+            "id": "38967083",
+            "quote": "Both rare variants with variable effect size and more common variants with small effect size have been identified."
+          }
+        ]
+      },
+      {
+        "text": "TDP-43 pathology links familial and sporadic ALS: cytoplasmic aggregates are a hallmark of nearly all cases irrespective of TARDBP mutation status.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "32799899",
+            "quote": "cytoplasmic aggregates are a hallmark of nearly all cases, regardless of TDP-43 mutational status"
+          }
+        ]
+      }
+    ],
+    "clinical_course": [
+      {
+        "text": "ALS presents as progressive painless weakness that starts in one body region and spreads; limb onset (about 65%), bulbar onset (20-25%) and axial onset (5-10%) are the main patterns.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42113599",
+            "quote": "progressive painless muscle weakness that typically begins in a focal region of the body"
+          },
+          {
+            "type": "pmid",
+            "id": "42113599",
+            "quote": "limb muscle weakness causing hand weakness or foot drop (65%), cranial muscle weakness causing speech or swallowing problems (20%-25%), or axial muscle weakness causing bent posture (5%-10%)"
+          }
+        ]
+      },
+      {
+        "text": "Death typically results from respiratory muscle weakness, and patients survive a mean of 3 to 5 years after diagnosis.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42113599",
+            "quote": "typically causes death due to respiratory muscle weakness"
+          },
+          {
+            "type": "pmid",
+            "id": "42113599",
+            "quote": "Patients with ALS survive a mean of 3 to 5 years after diagnosis"
+          }
+        ]
+      },
+      {
+        "text": "Respiratory failure limits survival to 2-5 years after onset in most patients.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "32526057",
+            "quote": "failure of respiratory muscles typically limits survival to 2-5 years after disease onset"
+          }
+        ]
+      },
+      {
+        "text": "Patients who choose tracheostomy live on average about 2 additional years, but up to 95% of US patients decline it.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "29990478",
+            "quote": "in which case, they may live, on average, 2 additional years"
+          },
+          {
+            "type": "pmid",
+            "id": "29990478",
+            "quote": "Up to 95% of patients with ALS in the United States choose not to undergo tracheostomy"
+          }
+        ]
+      },
+      {
+        "text": "In up to 50% of cases there are extra-motor features, and in 10-15% these meet criteria for frontotemporal dementia.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "32526057",
+            "quote": "In up to 50% of cases, there are extra-motor manifestations"
+          },
+          {
+            "type": "pmid",
+            "id": "32526057",
+            "quote": "In 10%-15% of patients, these problems are severe enough to meet the clinical criteria of frontotemporal dementia (FTD)."
+          }
+        ]
+      },
+      {
+        "text": "ALS and frontotemporal dementia form a clinical continuum with overlapping genetics and pathology.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38802173",
+            "quote": "ALS forms a clinical continuum with frontotemporal dementia"
+          }
+        ]
+      },
+      {
+        "text": "More than two-thirds of people with ALS develop dysphagia during the disease, whatever the site of onset.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39207520",
+            "quote": "Throughout the disease, more than two-thirds of ALS patients experience dysphagia, regardless of the region of onset."
+          }
+        ]
+      },
+      {
+        "text": "Disease heterogeneity is large; a multicentre clinic cohort showed an older age of onset and broader diagnostic categories than clinical trial datasets.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37461167",
+            "quote": "The ALS NHC includes ALS patients of older age of onset and a broader distribution of El Escorial categories, than the PRO-ACT database."
+          }
+        ]
+      },
+      {
+        "text": "Evidence of a presymptomatic phase is growing, and presymptomatic disease is not uniformly clinically silent, with mild motor, cognitive or behavioral impairment as a prodromal stage.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37382103",
+            "quote": "there is emerging evidence that presymptomatic disease is not uniformly clinically silent"
+          }
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "text": "ALS is a clinical diagnosis made by exclusion, requiring progressive upper and lower motor neuron signs with spread and an EMG compatible with lower motor neuron loss.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38802173",
+            "quote": "ALS is diagnosed by exclusion."
+          },
+          {
+            "type": "pmid",
+            "id": "38802173",
+            "quote": "an EMG that it is compatible with LMN loss"
+          }
+        ]
+      },
+      {
+        "text": "Diagnosis is based on clinical features and may be supported by electromyography.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42113599",
+            "quote": "Amyotrophic lateral sclerosis is diagnosed based on clinical features, which can be supported by results of electromyography."
+          }
+        ]
+      },
+      {
+        "text": "Diagnosis can be challenging because of heterogeneous presentation and overlap with other neurological disorders.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35334233",
+            "quote": "The diagnosis of amyotrophic lateral sclerosis can be challenging due to its heterogeneity in clinical presentation and overlap with other neurological disorders."
+          }
+        ]
+      },
+      {
+        "text": "The Gold Coast criteria have similar or greater sensitivity than revised El Escorial and Awaji criteria, particularly for atypical phenotypes.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39037015",
+            "quote": "The GCC has similar or greater sensitivity compared with the revised El Escorial (rEEC) and Awaji criteria (AC), particularly for atypical phenotypes"
+          }
+        ]
+      },
+      {
+        "text": "An individual-participant meta-analysis of 3007 people found Gold Coast criteria sensitivity of 0.96 versus 0.87 for El Escorial, with specificity imprecise (0.68 versus 0.73).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42618698",
+            "quote": "GCC demonstrated higher sensitivity than rEEC and Awaji criteria: 0.96 (95% confidence interval [CI] 0.93-0.98) versus 0.87"
+          },
+          {
+            "type": "pmid",
+            "id": "42618698",
+            "quote": "Specificity was numerically lower for GCC at 0.68 (95% CI 0.53-0.81) compared with rEEC at 0.73"
+          }
+        ]
+      },
+      {
+        "text": "Genetic testing access needs to improve because gene-silencing therapies for some subtypes are emerging, but there is no consensus on which genes to test.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38967083",
+            "quote": "Access to diagnostic gene testing for ALS has to improve"
+          },
+          {
+            "type": "pmid",
+            "id": "38967083",
+            "quote": "there is no consensus about which genes to test for"
+          }
+        ]
+      },
+      {
+        "text": "Baseline serum neurofilament light chain predicts survival and rate of functional decline, with NfL below 40 pg/mL and above 100 pg/mL corresponding to ALSFRS-R slopes of about 0.5 and 1.5 points per month.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39270623",
+            "quote": "Baseline serum NfL is a powerful prognostic biomarker, predicting survival and ALSFRS-R rate of decline."
+          },
+          {
+            "type": "pmid",
+            "id": "39270623",
+            "quote": "Serum NfL <40 pg/mL and >100 pg/mL correspond to future ALSFRS-R slopes of ∼0.5 and ∼1.5 points/month, respectively."
+          }
+        ]
+      }
+    ],
+    "unmet_need": [
+      {
+        "text": "Current management of ALS remains suboptimal from diagnosis to prognosis, and recent advances have largely yet to translate into patient benefit.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36116464",
+            "quote": "current management of amyotrophic lateral sclerosis remains suboptimal from diagnosis to prognosis"
+          },
+          {
+            "type": "pmid",
+            "id": "36116464",
+            "quote": "Although most recent advances have yet to translate into patient benefit"
+          }
+        ]
+      },
+      {
+        "text": "No curative therapy exists; riluzole and edaravone slow progression by up to 2 to 4 months.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42113599",
+            "quote": "Riluzole and edaravone are oral medications that slow ALS progression by up to 2 to 4 months"
+          },
+          {
+            "type": "pmid",
+            "id": "42113599",
+            "quote": "No curative therapies exist."
+          }
+        ]
+      },
+      {
+        "text": "Despite approved agents, survival and quality of life remain low and new treatments are urgently needed.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36774721",
+            "quote": "Despite the use of these four approved agents, the survival rate and quality of life of ALS patients are still low."
+          }
+        ]
+      },
+      {
+        "text": "Only about 40% of people with ALS are eligible for typical clinical trials, limiting generalizability of trial data.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37461167",
+            "quote": "only 40% of people living with ALS are eligible for typical clinical trials"
+          }
+        ]
+      },
+      {
+        "text": "Only SOD1-ALS (about 2% of cases) has an approved gene-targeted therapy.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41661214",
+            "quote": "is the first and only approved therapy for the treatment of ALS in adults who have a variant in the SOD1 gene"
+          }
+        ]
+      }
+    ]
+  },
+  "mechanisms": [
+    {
+      "name": "TDP-43 proteinopathy and nucleocytoplasmic mislocalization",
+      "evidence": "established",
+      "description": "Cytoplasmic TDP-43 inclusions are the pathological hallmark of nearly all ALS, including sporadic cases. TDP-43 normally acts as a DNA/RNA-modulating protein, and its mislocalization, misfolding and aggregation are thought to cause both loss of normal function and toxic gain of function. Whether aggregation is a driver or a late event remains debated.",
+      "claims": [
+        {
+          "text": "Cytoplasmic TDP-43 inclusions are the hallmark pathology of ALS and frontotemporal dementia.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35101542",
+              "quote": "cytoplasmic TAR DNA-binding protein 43 (TDP-43) inclusions as the hallmark pathology of these neurodegenerative diseases"
+            }
+          ]
+        },
+        {
+          "text": "TDP-43 pathology drives disease through both loss-of-function and gain-of-function mechanisms.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35101542",
+              "quote": "via both loss-of-function and gain-of-function mechanisms"
+            }
+          ]
+        },
+        {
+          "text": "TDP-43 pathology is tightly linked to its mislocalization from nucleus to cytoplasm, and targeting aggregation alone may be too late to give substantial benefit.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32799899",
+              "quote": "TDP-43 pathology appears to be tightly linked with its mislocalization from the nucleus to the cytoplasm"
+            },
+            {
+              "type": "pmid",
+              "id": "32799899",
+              "quote": "this step may be too late in disease development to have substantial therapeutic benefit"
+            }
+          ]
+        },
+        {
+          "text": "Cytoplasmic TDP-43 is a hallmark of both ALS and the ALS-FTD continuum.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38802173",
+              "quote": "cytoplasmatic misvocalization of TDP-43 as the hallmark"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SOD1 misfolding and toxic gain of function",
+      "evidence": "established",
+      "description": "Dominant SOD1 variants cause ALS mainly through a toxic gain of function of the misfolded protein. This rationale supports lowering SOD1 synthesis, now validated biochemically by tofersen, which reduces CSF SOD1 and plasma neurofilament.",
+      "claims": [
+        {
+          "text": "Tofersen is designed to reduce synthesis of SOD1 protein, targeting SOD1 mRNA for degradation.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32640130",
+              "quote": "Tofersen is an antisense oligonucleotide that mediates the degradation of superoxide dismutase 1 (SOD1) messenger RNA to reduce SOD1 protein synthesis."
+            }
+          ]
+        },
+        {
+          "text": "In the phase 3 VALOR trial, tofersen led to greater reductions in CSF SOD1 and plasma neurofilament light chains than placebo.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36129998",
+              "quote": "Tofersen led to greater reductions in concentrations of SOD1 in CSF and of neurofilament light chains in plasma than placebo."
+            }
+          ]
+        },
+        {
+          "text": "Protein misfolding, mitochondrial dysfunction, oxidative stress and axonal transport defects are proposed molecular mechanisms in ALS.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39337454",
+              "quote": "protein misfolding, mitochondrial dysfunction, oxidative stress, and axonal transport defects"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C9orf72 repeat expansion: RNA foci, dipeptide repeats and loss of function",
+      "evidence": "strong",
+      "description": "The GGGGCC expansion is bidirectionally transcribed; the repeat RNAs and dipeptide repeat proteins accumulate in the CNS, while reduced C9orf72 expression may add a loss-of-function component. TDP-43 pathology is also present at autopsy.",
+      "claims": [
+        {
+          "text": "The C9orf72 repeat is bidirectionally transcribed into repeat RNAs and translated into dipeptide repeat proteins that accumulate in cortex, cerebellum and spinal cord.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39986312",
+              "quote": "The repeat expansion is bidirectionally transcribed in the sense and antisense directions into repetitive RNAs and translated into dipeptide repeat proteins, and both accumulate in the cortex, cerebellum, and the spinal cord."
+            }
+          ]
+        },
+        {
+          "text": "Phosphorylated TDP-43 aggregates are observed in motor cortex and spinal cord of C9orf72 patients at autopsy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39986312",
+              "quote": "neuropathological aggregates of phosphorylated TDP-43 are observed in motor cortex and other cortical regions, and in the spinal cord of patients at autopsy"
+            }
+          ]
+        },
+        {
+          "text": "The GGGGCC repeat induces a complex interplay of loss-of-function and gain-of-function mechanisms, which may explain why targeting a single mechanism has failed so far.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39986312",
+              "quote": "The GGGGCC repeat induces a complex interplay of loss-of-function and gain-of-function pathological mechanisms."
+            },
+            {
+              "type": "pmid",
+              "id": "39986312",
+              "quote": "potentially because they only target a single gain-of-function mechanism"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RNA-binding protein dysfunction, condensates and prion-like spread (TDP-43, FUS)",
+      "evidence": "strong",
+      "description": "TDP-43 and FUS regulate RNA metabolism and assemble into transient biomolecular condensates. In ALS they mislocalize and aggregate, and aggregates may propagate between cells in a prion-like manner.",
+      "claims": [
+        {
+          "text": "TDP-43 and FUS normally regulate RNA metabolism by assembling into transient condensates, but undergo cytoplasmic mislocalization and aggregation in ALS and FTD.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40468389",
+              "quote": "These RBPs normally regulate various key aspects of RNA metabolism in the nervous system (by assembling into transient biomolecular condensates), but undergo cytoplasmic mislocalization and pathological aggregation in ALS and FTD."
+            }
+          ]
+        },
+        {
+          "text": "RBP-containing aggregates may propagate through the nervous system in a prion-like manner.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40468389",
+              "quote": "RBP-containing aggregates may propagate through the nervous system in a prion-like manner"
+            }
+          ]
+        },
+        {
+          "text": "ALS genetics also involves loss-of-function mechanisms that must be weighed when lowering gene products.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32931756",
+              "quote": "the need to consider both gain and loss of function to develop safe and effective therapeutic strategies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Neuroinflammation and glial dysfunction (RIPK1, cGAS/STING)",
+      "evidence": "strong",
+      "description": "Microglia and astrocytes show inflammatory state changes in ALS spinal cord. RIPK1-mediated signalling and TDP-43-triggered mitochondrial DNA release activating cGAS/STING are candidate drivers, though clinical RIPK1 inhibition has not shown benefit so far.",
+      "claims": [
+        {
+          "text": "Single-nucleus RNA sequencing of ALS spinal cord revealed altered glial states converging on RIPK1 and necroptosis pathways.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40132594",
+              "quote": "Many of these signals converged on the inflammation and cell death regulator receptor-interacting protein kinase 1 (RIPK1) and the necroptotic cell death pathway."
+            }
+          ]
+        },
+        {
+          "text": "Blocking RIPK1 kinase delayed symptom onset and motor impairment in SOD1 G93A mice.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40132594",
+              "quote": "blocking RIPK1 kinase activity delayed symptom onset and motor impairment"
+            }
+          ]
+        },
+        {
+          "text": "Cytoplasmic TDP-43 triggers mitochondrial DNA release that activates cGAS/STING and drives type I interferon inflammation in iPSC-derived motor neurons and TDP-43 mutant mice.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "33031745",
+              "quote": "this inflammation is driven by the cytoplasmic DNA sensor cyclic guanosine monophosphate (GMP)-AMP synthase (cGAS) when TDP-43 invades mitochondria and releases DNA via the permeability transition pore"
+            }
+          ]
+        },
+        {
+          "text": "Inflammation is not only a result of neurodegeneration but also a crucial player in the process.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37433768",
+              "quote": "inflammation is not only a result of neurodegeneration but also a crucial player in this process"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Proteostasis failure and impaired autophagy",
+      "evidence": "emerging",
+      "description": "Protein homeostasis systems such as the ubiquitin-proteasome system, autophagy-lysosome pathway, heat-shock response and chaperone-mediated autophagy are proposed to be overwhelmed by aggregation-prone proteins. This motivated trials of trehalose and arimoclomol, both negative.",
+      "claims": [
+        {
+          "text": "Proteostasis pathways (ubiquitin proteasome system, autophagy-lysosome pathway, heat-shock response, chaperone-mediated autophagy) counter TDP-43 aggregation.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35101542",
+              "quote": "namely the ubiquitin proteasome system, autophagy-lysosome pathway, heat-shock response, and chaperone-mediated autophagy"
+            }
+          ]
+        },
+        {
+          "text": "Trehalose was tested as an autophagy activator and arimoclomol as an HSP70 co-inducer, with neither showing clinical benefit.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40409314",
+              "quote": "Trehalose is a disaccharide that activates autophagy pathways in animal models of neurodegenerative diseases"
+            },
+            {
+              "type": "pmid",
+              "id": "38782015",
+              "quote": "Arimoclomol, a heat-shock protein-70 (HSP70) co-inducer, is neuroprotective in animal models of amyotrophic lateral sclerosis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Glutamate excitotoxicity",
+      "evidence": "emerging",
+      "description": "Glutamate-mediated excitotoxicity was the first mechanistic hypothesis translated into therapy (riluzole). Its relative contribution is unclear, and the modest riluzole effect suggests it is only one component.",
+      "claims": [
+        {
+          "text": "Glutamate may be involved in the pathogenesis of ALS, and riluzole is an antiglutamate agent.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "8302340",
+              "quote": "Some research suggests that the excitatory amino acid neurotransmitter glutamate may be involved in the pathogenesis."
+            }
+          ]
+        },
+        {
+          "text": "Oxidative stress, proteinopathies, glutamate-related excitotoxicity, microglial activation and neuroinflammation are all proposed contributors.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36774721",
+              "quote": "oxidative stress, proteinopathies, glutamate-related excitotoxicity, microglial activation, and neuroinflammation may be involved in the pathogenesis of ALS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Skeletal muscle and neuromuscular junction contribution",
+      "evidence": "hypothetical",
+      "description": "Muscle is traditionally viewed as secondary to motor neuron loss, but evidence suggests muscle and motor neurons form a single functional unit and muscle may contribute to disease and neuromuscular junction demise.",
+      "claims": [
+        {
+          "text": "Skeletal muscle dysfunction might contribute to progressive weakness and to the final demise of neuromuscular junctions and motor neurons.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37327376",
+              "quote": "skeletal muscle dysfunction might contribute to progressive muscle weakness, as well as to the final demise of neuromuscular junctions and motor neurons"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "current_treatments": [
+    {
+      "name": "Riluzole",
+      "category": "disease-modifying",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "approved",
+          "year": 1995
+        },
+        {
+          "agency": "EMA",
+          "status": "approved",
+          "year": 1996
+        }
+      ],
+      "summary": "Oral glutamate-pathway modulator, first drug approved for ALS. Prolongs survival by roughly two to three months in trials; real-world data suggest the benefit is concentrated in fast progressors.",
+      "claims": [
+        {
+          "text": "In the 1994 placebo-controlled trial of 155 outpatients, 1-year survival was 74% with riluzole versus 58% with placebo.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "8302340",
+              "quote": "45 of 78 patients (58 percent) in the placebo group were still alive, as compared with 57 of 77 patients (74 percent) in the riluzole group (P = 0.014)"
+            }
+          ]
+        },
+        {
+          "text": "The trial concluded riluzole appears to slow ALS progression and may improve survival in bulbar-onset disease.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "8302340",
+              "quote": "The antiglutamate agent riluzole appears to slow the progression of amyotrophic lateral sclerosis, and it may improve survival in patients with disease of bulbar onset."
+            }
+          ]
+        },
+        {
+          "text": "A Cochrane review concluded riluzole 100 mg daily is reasonably safe and probably prolongs median survival by about two to three months.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "22419278",
+              "quote": "Riluzole 100 mg daily is reasonably safe and probably prolongs median survival by about two to three months in patients with amyotrophic lateral sclerosis."
+            }
+          ]
+        },
+        {
+          "text": "In the PRECISION-ALS cohort (5842 patients), riluzole-treated patients had a 7-month longer median survival, evident only among fast progressors.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40326914",
+              "quote": "Patients treated with riluzole exhibited a 7 month longer median survival than those who did not receive riluzole"
+            },
+            {
+              "type": "pmid",
+              "id": "40326914",
+              "quote": "The extended survival related to riluzole use was only evident among fast-progressing patients."
+            }
+          ]
+        },
+        {
+          "text": "Riluzole was approved by the FDA in 1995.",
+          "sources": [
+            {
+              "type": "url",
+              "id": "https://www.fda.gov/",
+              "note": "FDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Edaravone (intravenous and oral)",
+      "category": "disease-modifying",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "approved",
+          "year": 2017
+        },
+        {
+          "agency": "PMDA",
+          "status": "approved",
+          "year": 2015
+        }
+      ],
+      "summary": "Free-radical scavenger approved in Japan, the USA and several countries. Benefit was shown in a selected early-stage subgroup; wider-population benefit and real-world effect remain uncertain.",
+      "claims": [
+        {
+          "text": "An earlier phase 3 study of edaravone did not show a significant ALSFRS-R difference versus placebo in the full population.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "28522181",
+              "quote": "In a previous phase 3 study in patients with amyotrophic lateral sclerosis (ALS), edaravone did not show a significant difference in the Revised ALS Functional Rating Scale (ALSFRS-R) score compared with placebo."
+            }
+          ]
+        },
+        {
+          "text": "In a follow-up phase 3 trial restricted to early-stage patients, edaravone slowed ALSFRS-R decline by about 2.5 points over 24 weeks.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "28522181",
+              "quote": "Edaravone showed efficacy in a small subset of people with ALS who met criteria identified in post-hoc analysis of a previous phase 3 study"
+            }
+          ]
+        },
+        {
+          "text": "There is no indication edaravone is effective in wider patient populations outside those criteria.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "28522181",
+              "quote": "There is no indication that edaravone might be effective in a wider population of patients with ALS who do not meet the criteria."
+            }
+          ]
+        },
+        {
+          "text": "A 2024 meta-analysis found slightly slower ALSFRS-R decline with edaravone in RCTs (not statistically significant), and no benefit in observational studies.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38347315",
+              "quote": "Edaravone was associated with slightly slower progression in the reduction of ALSFRS-R score at month 6 compared to placebo (mean difference 1.01, 95%CI -0.87 to 3.09, p = 0.293)"
+            },
+            {
+              "type": "pmid",
+              "id": "38347315",
+              "quote": "observational studies did not show any benefit of adding edaravone to routine practice"
+            }
+          ]
+        },
+        {
+          "text": "Edaravone was approved by the FDA in 2017.",
+          "sources": [
+            {
+              "type": "url",
+              "id": "https://www.fda.gov/",
+              "note": "FDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tofersen (Qalsody) for SOD1-ALS",
+      "category": "disease-modifying",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "approved",
+          "year": 2023
+        },
+        {
+          "agency": "EMA",
+          "status": "approved",
+          "year": 2024
+        }
+      ],
+      "summary": "Intrathecal antisense oligonucleotide against SOD1 mRNA, approved only for adults with SOD1 variants. Lowers CSF SOD1 and plasma NfL; clinical benefit emerged with longer follow-up and earlier start.",
+      "claims": [
+        {
+          "text": "Tofersen was approved in the USA on 25 April 2023 for adults with ALS with a SOD1 mutation.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37316681",
+              "quote": "On 25 April 2023, tofersen was approved in the USA for the treatment of ALS in adults who have a mutation in the superoxide dismutase 1 (SOD1) gene."
+            }
+          ]
+        },
+        {
+          "text": "Tofersen has received FDA and EMA approval for SOD1-related ALS.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39820998",
+              "quote": "Tofersen, an antisense oligonucleotide, has recently received FDA and EMA approval for treating amyotrophic lateral sclerosis (ALS) in adults with SOD1 gene mutations."
+            }
+          ]
+        },
+        {
+          "text": "In the phase 3 VALOR trial (n=108), tofersen did not meet its primary ALSFRS-R endpoint at week 28 in the faster-progression subgroup (primary analysis; difference 1.2 points, P=0.97) despite reducing CSF SOD1 and plasma NfL.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36129998",
+              "quote": "the change to week 28 in the ALSFRS-R score was -6.98 with tofersen and -8.14 with placebo (difference, 1.2 points; 95% confidence interval [CI], -3.2 to 5.5; P = 0.97)"
+            }
+          ]
+        },
+        {
+          "text": "At 52 weeks, ALSFRS-R change was -6.0 in the early-start cohort versus -9.5 in the delayed-start cohort (difference 3.5 points).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36129998",
+              "quote": "At 52 weeks, the change in the ALSFRS-R score was -6.0 in the early-start cohort and -9.5 in the delayed-start cohort (difference, 3.5 points; 95% CI, 0.4 to 6.7)"
+            }
+          ]
+        },
+        {
+          "text": "Lumbar puncture-related adverse events were common and neurologic serious adverse events occurred in 7% of tofersen recipients.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36129998",
+              "quote": "Lumbar puncture-related adverse events were common. Neurologic serious adverse events occurred in 7% of tofersen recipients."
+            }
+          ]
+        },
+        {
+          "text": "The final integrated VALOR and open-label extension analysis (up to 3.5 years or more) showed numerically less decline with early start (ALSFRS-R -9.9 vs -13.5 over 148 weeks) and prolonged survival relative to expected natural history.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41661214",
+              "quote": "Over 148 weeks, earlier initiation of tofersen (compared to later initiation) was associated with numerically less decline in measures of clinical function (Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised score, -9.9 vs -13.5 points)"
+            },
+            {
+              "type": "pmid",
+              "id": "41661214",
+              "quote": "Tofersen prolonged survival relative to the expected natural history of SOD1-ALS."
+            }
+          ]
+        },
+        {
+          "text": "A meta-analysis of two RCTs and observational data found significantly lower ALSFRS-R decline and reduced CSF SOD1 and plasma NfL with tofersen.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39820998",
+              "quote": "Tofersen demonstrated promising effects, notably reducing SOD1 levels in cerebrospinal fluid and neurofilament light chain (NfL) in plasma"
+            }
+          ]
+        },
+        {
+          "text": "Real-world series report stabilization in subsets of patients; in one multicentre series nine of seventeen patients stabilized or slightly improved, and CSF pleocytosis occurred in 60%, with two cases of motor radiculitis.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38829431",
+              "quote": "nine of the seventeen patients substantially stabilized or slightly improved"
+            },
+            {
+              "type": "pmid",
+              "id": "38829431",
+              "quote": "Increased levels of white blood cells and proteins in the CSF were found in 60% of patients."
+            }
+          ]
+        },
+        {
+          "text": "A single-centre series of seven patients showed mean serum NfL reductions of 57.9% and apparent stabilization of ALSFRS-R.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39783194",
+              "quote": "mean change serum NfL: -57.9%"
+            }
+          ]
+        },
+        {
+          "text": "Biomarkers underpinned the accelerated approval of therapies for ALS, as surrogate endpoints reasonably likely to predict clinical benefit.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40185982",
+              "quote": "biomarkers have been the basis for accelerated approval of new therapies for Alzheimer disease and amyotrophic lateral sclerosis as surrogate end points reasonably likely to predict clinical benefit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sodium phenylbutyrate-taurursodiol (AMX0035, Relyvrio)",
+      "category": "disease-modifying",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "withdrawn",
+          "year": 2022
+        }
+      ],
+      "summary": "Oral combination approved in 2022 on the basis of the phase 2 CENTAUR trial, then withdrawn in 2024 after the confirmatory phase 3 PHOENIX trial did not show benefit.",
+      "claims": [
+        {
+          "text": "In the phase 2 CENTAUR trial (n=137), ALSFRS-R decline was 1.24 versus 1.66 points per month (difference 0.42, P=0.03); secondary outcomes did not differ significantly.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32877582",
+              "quote": "the mean rate of change in the ALSFRS-R score was -1.24 points per month with the active drug and -1.66 points per month with placebo (difference, 0.42 points per month; 95% confidence interval, 0.03 to 0.81; P = 0.03)"
+            },
+            {
+              "type": "pmid",
+              "id": "32877582",
+              "quote": "Secondary outcomes did not differ significantly between the two groups."
+            }
+          ]
+        },
+        {
+          "text": "The CENTAUR authors stated that longer and larger trials were necessary.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32877582",
+              "quote": "Longer and larger trials are necessary to evaluate the efficacy and safety of sodium phenylbutyrate-taurursodiol in persons with ALS."
+            }
+          ]
+        },
+        {
+          "text": "By October 2022, FDA-approved ALS agents included riluzole, dextromethorphan/quinidine, edaravone and sodium phenylbutyrate with taurursodiol.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36774721",
+              "quote": "only Riluzole, Dextromethorphan Hydrobromide (DH) with Quinidine sulfate (Q), Edaravone, and Sodium phenylbutyrate with Taurursodiol (PB/TUDCO) have achieved FDA approval for ALS treatment"
+            }
+          ]
+        },
+        {
+          "text": "The phase 3 PHOENIX trial (NCT05021536) enrolled 664 participants with ALSFRS-R slope as primary endpoint.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05021536",
+              "quote": "Phase III Trial of AMX0035 for Amyotrophic Lateral Sclerosis Treatment"
+            }
+          ]
+        },
+        {
+          "text": "After PHOENIX did not meet its endpoints, the sponsor announced withdrawal of the product from the US and Canadian markets in 2024.",
+          "sources": [
+            {
+              "type": "url",
+              "id": "https://www.amylyx.com/",
+              "note": "Amylyx Pharmaceuticals company announcements"
+            },
+            {
+              "type": "url",
+              "id": "https://www.fda.gov/",
+              "note": "FDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dextromethorphan/quinidine for pseudobulbar affect and symptomatic drugs",
+      "category": "symptomatic",
+      "approvals": [
+        {
+          "agency": "FDA",
+          "status": "approved",
+          "year": 2010
+        }
+      ],
+      "summary": "Symptomatic treatments (pseudobulbar affect, cramps, spasticity, sialorrhea, pain) are covered in guidelines, with limited trial evidence for many.",
+      "claims": [
+        {
+          "text": "The 2024 EAN guideline gives recommendations on treatments for common ALS symptoms such as cramps, spasticity, pseudobulbar affect, thick mucus, sialorrhea and pain.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38470068",
+              "quote": "treatments for common ALS symptoms (e.g., muscle cramps, spasticity, pseudobulbar affect, thick mucus, sialorrhea, pain)"
+            }
+          ]
+        },
+        {
+          "text": "Evidence was scarce for many research questions in the EAN guideline.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38470068",
+              "quote": "The available evidence was scarce for many research questions."
+            }
+          ]
+        },
+        {
+          "text": "Sialorrhea and dysphagia require regular assessment and early discussion of high-calorie diets or gastrostomy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39207520",
+              "quote": "Regular assessment of dysphagia and sialorrhea during each patient visit is essential and should be a standard aspect of ALS care."
+            },
+            {
+              "type": "pmid",
+              "id": "39207520",
+              "quote": "Early discussion of potential treatments such as high-calorie diets or percutaneous endoscopic gastrostomy (PEG) is crucial."
+            }
+          ]
+        },
+        {
+          "text": "Dextromethorphan/quinidine is FDA-approved (for pseudobulbar affect).",
+          "sources": [
+            {
+              "type": "url",
+              "id": "https://www.fda.gov/",
+              "note": "FDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Multidisciplinary specialist care",
+      "category": "supportive",
+      "approvals": [],
+      "summary": "Care in specialized multidisciplinary clinics is associated with longer survival and better quality of life and is the backbone of ALS management.",
+      "claims": [
+        {
+          "text": "Specialized multidisciplinary teams are associated with improved survival (4-7 months) and quality of life.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42113599",
+              "quote": "Specialized multidisciplinary teams, comprising neurologists, nurses, therapists, dietitians, and social workers, are associated with improved survival (4-7 months) and quality of life."
+            }
+          ]
+        },
+        {
+          "text": "Evidence supports management by a multidisciplinary ALS specialty clinic, with palliative care principles applied throughout.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36599506",
+              "quote": "Evidence would support management of patients living with ALS by a multidisciplinary ALS specialty clinic."
+            }
+          ]
+        },
+        {
+          "text": "The EAN guideline covers multidisciplinary care, nutritional and respiratory support, communication aids, psychological support and end-of-life management.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38470068",
+              "quote": "Recommendations were made on currently available disease-modifying treatments, multidisciplinary care, nutritional and respiratory support, communication aids, psychological support"
+            }
+          ]
+        },
+        {
+          "text": "Physical therapy may improve global function in the short term, but confidence is limited by small, flawed studies.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39182937",
+              "quote": "Physical therapy intervention may improve the global function of individuals with ALS in the short term; however, clinically, it was inconclusive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Respiratory support (non-invasive ventilation, airway clearance)",
+      "category": "supportive",
+      "approvals": [],
+      "summary": "Non-invasive ventilation and cough assistance manage respiratory muscle weakness, the usual cause of death in ALS.",
+      "claims": [
+        {
+          "text": "Management of respiratory failure includes non-invasive ventilation, mechanical insufflation/exsufflation and attention to aspiration and gastrostomy timing.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "29990478",
+              "quote": "This article discusses noninvasive ventilation in the management of respiratory muscle weakness, mechanical insufflation/exsufflation devices for airway clearance"
+            }
+          ]
+        },
+        {
+          "text": "NIV favors survival over non-NIV management in bulbar-onset ALS, while evidence in other phenotypes is limited.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39768371",
+              "quote": "NIV favors survival compared to non-NIV in patients with bulbar onset ALS."
+            }
+          ]
+        },
+        {
+          "text": "Patients with ALS should be supported using the principles of palliative care.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36599506",
+              "quote": "Patients living with ALS should be supported using the principles of palliative care"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline": [
+    {
+      "approach": "SOD1-lowering antisense oligonucleotides",
+      "target": "SOD1 mRNA",
+      "modality": "ASO",
+      "candidates": [
+        {
+          "name": "Tofersen (BIIB067)",
+          "sponsor": "Biogen",
+          "stage": "approved"
+        }
+      ],
+      "rationale": "Toxic gain-of-function SOD1 variants cause familial ALS; lowering SOD1 synthesis reduces the toxic protein.",
+      "latest_result": "Approved 2023 (US) and 2024 (EU); final VALOR and extension data show numerically less decline with earlier start. The ATLAS prevention trial in presymptomatic carriers is ongoing.",
+      "claims": [
+        {
+          "text": "Tofersen is the first and only approved therapy for adults with SOD1-ALS.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41661214",
+              "quote": "is the first and only approved therapy for the treatment of ALS in adults who have a variant in the SOD1 gene"
+            }
+          ]
+        },
+        {
+          "text": "ATLAS (NCT04856982) is a phase 3 trial of tofersen in people with a SOD1 variant who have not yet developed ALS symptoms.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04856982",
+              "quote": "Tofersen (BIIB067) Can Delay ALS Symptoms and About Its Safety in Adults With a SOD1 Gene Mutation Who Have Not Yet Developed ALS Symptoms"
+            }
+          ]
+        },
+        {
+          "text": "ATLAS was designed after biomarker data from the Pre-fALS study showed that rising blood NfL precedes phenoconversion.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35585374",
+              "quote": "an elevation in blood neurofilament light chain (NfL) precedes phenoconversion to clinically manifest disease"
+            }
+          ]
+        },
+        {
+          "text": "A long-term safety study of tofersen in Chinese participants is ongoing (phase 4).",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07223723",
+              "quote": "Long-Term Safety of Tofersen (Qalsody) in Chinese Participants With SOD-1 Amyotrophic Lateral Sclerosis (ALS)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "FUS-targeted antisense",
+      "target": "FUS mRNA",
+      "modality": "ASO",
+      "candidates": [
+        {
+          "name": "Ulefnersen (ION363)",
+          "sponsor": "Ionis Pharmaceuticals",
+          "stage": "phase 3"
+        }
+      ],
+      "rationale": "FUS variants cause a severe, often juvenile-onset form of ALS through toxic gain of function, supporting allele-independent FUS lowering.",
+      "latest_result": "Phase 3 FUSION trial (n=89) in FUS-ALS is active and no longer recruiting as of the registry record.",
+      "claims": [
+        {
+          "text": "FUSION is a phase 3 trial evaluating ION363 in ALS participants with FUS mutations.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04768972",
+              "quote": "ION363 in Amyotrophic Lateral Sclerosis Participants With Fused in Sarcoma Mutations (FUS-ALS)"
+            }
+          ]
+        },
+        {
+          "text": "Ongoing early-phase trials target other rare genetic forms of ALS with antisense oligonucleotides.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40832750",
+              "quote": "Clinical trials targeting other, more rare genetic mutations associated with familial ALS are currently underway."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "C9orf72 repeat targeting",
+      "target": "C9orf72 repeat RNA/DNA, dipeptide repeats",
+      "modality": "ASO",
+      "candidates": [
+        {
+          "name": "BIIB078",
+          "sponsor": "Biogen",
+          "stage": "discontinued"
+        },
+        {
+          "name": "Apilimod dimesylate (PIKfyve inhibitor)",
+          "sponsor": "AI Therapeutics",
+          "stage": "phase 2"
+        }
+      ],
+      "rationale": "C9orf72 expansions are the most common genetic cause; reducing repeat-containing RNA or modulating downstream pathways could be disease-modifying.",
+      "latest_result": "The sense-strand ASO BIIB078 showed no benefit and was discontinued; apilimod met biomarker endpoints in a small phase 2a trial; novel approaches are in development.",
+      "claims": [
+        {
+          "text": "Antisense trials targeting C9orf72 repeat RNA have not been successful.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39986312",
+              "quote": "Clinical trials using antisense oligonucleotides to target the GGGGCC repeat RNA have not been successful"
+            }
+          ]
+        },
+        {
+          "text": "Apilimod lowered CSF poly(GP) dipeptide repeat protein by 73% in C9orf72 ALS in a 15-participant randomized phase 2a trial with biomarker endpoints.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38606777",
+              "quote": "lowered CSF poly(GP) protein levels by 73% (P < 0.001)"
+            }
+          ]
+        },
+        {
+          "text": "Novel strategies aim at the DNA repeat expansion, multiple repeat-derived RNA species or downstream targets of TDP-43 dysfunction.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39986312",
+              "quote": "Novel therapeutic approaches targeting the DNA repeat expansion, multiple repeat-derived RNA species, or downstream targets of TDP-43 dysfunction are, however, on the horizon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Multi-arm platform trials (HEALEY, MND-SMART)",
+      "target": "Multiple repurposed or novel agents",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "NUZ-001 (HEALEY Regimen I)",
+          "sponsor": "Neurizon",
+          "stage": "phase 2"
+        },
+        {
+          "name": "Memantine and trazodone (MND-SMART)",
+          "sponsor": "University of Edinburgh",
+          "stage": "phase 2"
+        }
+      ],
+      "rationale": "Shared infrastructure and shared placebo allow several drugs to be tested faster and more cheaply.",
+      "latest_result": "The HEALEY platform completed regimens for verdiperstat, CNM-Au8, pridopidine, zilucoplan, trehalose and DNL343 without a positive efficacy signal; more regimens are enrolling.",
+      "claims": [
+        {
+          "text": "HEALEY is a perpetual multi-centre, multi-regimen trial of investigational products for ALS.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04297683",
+              "quote": "perpetual multi-center, multi-regimen clinical trial"
+            }
+          ]
+        },
+        {
+          "text": "HEALEY launched in 2020 at 54 sites; results of the first four regimens were available within about 2 years.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40420561",
+              "quote": "Results of all regimens were available within approximately 2 years from the initial trial launch."
+            }
+          ]
+        },
+        {
+          "text": "Regimen I of HEALEY evaluates NUZ-001.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07410806",
+              "quote": "HEALEY ALS Platform Trial - Regimen I NUZ-001"
+            }
+          ]
+        },
+        {
+          "text": "MND-SMART, sponsored by the University of Edinburgh, is an adaptive multi-arm phase 2/3 trial with a planned enrollment of 1150.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04302870",
+              "quote": "Motor Neurone Disease - Systematic Multi-Arm Adaptive Randomised Trial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Anti-inflammatory and immunomodulatory agents",
+      "target": "Microglia, mast cells, PDE, RIPK1, NLRP3",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Masitinib",
+          "sponsor": "AB Science",
+          "stage": "phase 3"
+        },
+        {
+          "name": "Ibudilast (MN-166)",
+          "sponsor": "MediciNova",
+          "stage": "phase 3"
+        },
+        {
+          "name": "Usnoflast (ZYIL1)",
+          "sponsor": "Zydus",
+          "stage": "phase 2"
+        },
+        {
+          "name": "SAR443820 (RIPK1 inhibitor)",
+          "sponsor": "Sanofi",
+          "stage": "discontinued"
+        }
+      ],
+      "rationale": "Neuroinflammation is a prominent feature in ALS and a candidate driver of progression.",
+      "latest_result": "The RIPK1 inhibitor SAR443820 failed in phase 2; phase 3 trials of masitinib and ibudilast are ongoing.",
+      "claims": [
+        {
+          "text": "Masitinib is being tested versus placebo in ALS in a phase 3 trial (NCT03127267).",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT03127267",
+              "quote": "Efficacy and Safety of Masitinib Versus Placebo in the Treatment of ALS Patients"
+            }
+          ]
+        },
+        {
+          "text": "Ibudilast (MN-166) is in a phase 2b/3 trial with a 12-month placebo-controlled period and open-label extension.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04057898",
+              "quote": "Evaluation of MN-166 (Ibudilast) for 12 Months Followed by an Open-label Extension for 6 Months in Patients With ALS"
+            }
+          ]
+        },
+        {
+          "text": "The RIPK1 inhibitor SAR443820 showed no clinical benefit in the HIMALAYA phase 2 trial.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42716044",
+              "quote": "SAR443820 did not show clinical benefit and was associated with higher hepatic enzyme increase"
+            }
+          ]
+        },
+        {
+          "text": "A phase 2 proof-of-concept placebo-controlled trial of usnoflast (ZYIL1) in ALS has been published.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40511876",
+              "quote": "A phase 2, proof-of-concept, placebo-controlled, randomized, multicenter, double-blind study to evaluate the efficacy, safety, tolerability, pharmacokinetics, and pharmacodynamics of Usnoflast (ZYIL1) in patients with amyotrophic lateral sclerosis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Sigma-1 receptor agonists",
+      "target": "Sigma-1 receptor",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Pridopidine",
+          "sponsor": "Prilenia",
+          "stage": "phase 3"
+        }
+      ],
+      "rationale": "The sigma-1 receptor has been proposed as a target to protect motor neurons.",
+      "latest_result": "The HEALEY regimen showed no effect on the primary endpoint (DRR 0.99), but a confirmatory phase 3 trial is listed as recruiting.",
+      "claims": [
+        {
+          "text": "Pridopidine did not meet the primary endpoint in the HEALEY ALS Platform Trial (DRR 0.99).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40067755",
+              "quote": "there was no significant difference between pridopidine and placebo in the primary end point (DRR, 0.99 [95% credible interval, 0.80-1.21]"
+            }
+          ]
+        },
+        {
+          "text": "A phase 3 pridopidine ALS study (NCT07322003) is recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07322003",
+              "quote": "Pridopidine Phase 3 Study to Evaluate Efficacy and Safety in ALS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Cell therapy",
+      "target": "Neurotrophic support, immune modulation",
+      "modality": "cell therapy",
+      "candidates": [
+        {
+          "name": "MSC-NTF (NurOwn, debamestrocel)",
+          "sponsor": "Brainstorm Cell Therapeutics",
+          "stage": "phase 3"
+        },
+        {
+          "name": "RAPA-501",
+          "sponsor": "Rapa Therapeutics",
+          "stage": "phase 2"
+        },
+        {
+          "name": "Autologous adipose-derived MSCs",
+          "sponsor": "Mayo Clinic",
+          "stage": "phase 2"
+        }
+      ],
+      "rationale": "Autologous cells engineered to secrete neurotrophic factors or modulate immunity may protect motor neurons.",
+      "latest_result": "The first phase 3 trial of MSC-NTF missed its primary endpoint; a phase 3b trial (ENDURANCE) is registered.",
+      "claims": [
+        {
+          "text": "In a phase 3 trial of MSC-NTF, 33% versus 28% were responders at 28 weeks (P=.45), so the primary endpoint was not met.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34890069",
+              "quote": "Thirty-three percent of MSC-NTF and 28% of placebo participants met clinical response criteria at 28 wk (odds ratio [OR] = 1.33, P = .45); thus, the primary endpoint was not met."
+            }
+          ]
+        },
+        {
+          "text": "A phase 3b trial, ENDURANCE, of NurOwn in early symptomatic ALS is registered.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT06973629",
+              "quote": "Efficacy and Safety of MSC-NTF (NurOwn) in Participants With Early Symptomatic ALS and Moderate Disease Presentation in ALS (ENDURANCE STUDY)"
+            }
+          ]
+        },
+        {
+          "text": "RAPA-501 autologous T cell therapy is in a phase 2/3 trial.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04220190",
+              "quote": "RAPA-501 Therapy for ALS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "TDP-43-directed and splicing-correcting approaches",
+      "target": "TDP-43 pathology, cryptic exons",
+      "modality": "ASO",
+      "candidates": [
+        {
+          "name": "TDP-43 splicing ASOs",
+          "sponsor": "Academic groups",
+          "stage": "preclinical"
+        }
+      ],
+      "rationale": "Because TDP-43 loss of function causes cryptic splicing errors, correcting downstream targets could treat sporadic ALS.",
+      "latest_result": "Promising preclinical data in patient-derived cells and animal models; no clinical efficacy data yet.",
+      "claims": [
+        {
+          "text": "ASOs aimed at aberrant splicing in sporadic ALS show promising results in cellular and animal models, focused on alleviating and reversing TDP-43 pathology.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40832750",
+              "quote": "Other research assessing the use of ASOs to target aberrant splicing associated with sporadic forms of ALS has also produced promising results in preclinical models"
+            },
+            {
+              "type": "pmid",
+              "id": "40832750",
+              "quote": "These therapies are focussed largely on alleviating and reversing TDP-43 pathology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Repurposed or novel small molecules in phase 2/3",
+      "target": "Mitochondria, cortisol, sodium channels, kinases",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Dazucorilant",
+          "sponsor": "Corcept Therapeutics",
+          "stage": "phase 2"
+        },
+        {
+          "name": "COYA 302",
+          "sponsor": "Coya Therapeutics",
+          "stage": "phase 2"
+        },
+        {
+          "name": "PrimeC (ciprofloxacin/celecoxib)",
+          "sponsor": "NeuroSense",
+          "stage": "phase 2"
+        },
+        {
+          "name": "Colchicine",
+          "sponsor": "Academic",
+          "stage": "phase 2"
+        }
+      ],
+      "rationale": "Several mechanism-diverse small molecules are in mid-stage testing, many built from approved drugs.",
+      "latest_result": "PrimeC phase 2b was safe, with no significant 6-month ALSFRS-R difference and an exploratory 18-month difference; a confirmatory trial is supported.",
+      "claims": [
+        {
+          "text": "In the PARADIGM phase 2b trial, PrimeC was well tolerated and the 6-month ALSFRS-R difference was not significant (2.23 points, P=.12).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41837970",
+              "quote": "At month 6, the mean ALSFRS-R difference was 2.23 points between PrimeC and placebo (95% CI, -0.61 to 5.07; P = .12)."
+            }
+          ]
+        },
+        {
+          "text": "Dazucorilant is being tested in a phase 2 trial.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05407324",
+              "quote": "Dazucorilant in Patients With Amyotrophic Lateral Sclerosis"
+            }
+          ]
+        },
+        {
+          "text": "COYA 302 is in a phase 2/3 trial.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07161999",
+              "quote": "Study of COYA 302 for the Treatment of ALS"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "clinical_trials": {
+    "query": "Amyotrophic Lateral Sclerosis",
+    "total_active_interventional": 196,
+    "by_phase": {
+      "N/A": 91,
+      "Phase 2/Phase 3": 12,
+      "Phase 3": 6,
+      "Early phase 1": 10,
+      "Phase 1/Phase 2": 22,
+      "Phase 1": 30,
+      "Phase 2": 23,
+      "Phase 4": 2
+    },
+    "source": "ClinicalTrials.gov API v2",
+    "trials": [
+      {
+        "registry_id": "NCT05923905",
+        "registry": "ClinicalTrials.gov",
+        "title": "Clinical Study to Evaluate the Efficacy and Safety of FB1006 in the Treatment of ALS Patients",
+        "phase": "Phase 4",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "FB1006",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Peking University Third Hospital",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 64,
+        "primary_endpoint": "ROADS (Rasch-Built Overall Amyotrophic Lateral Sclerosis Disability Scale) Score",
+        "start_date": "2023-01-18",
+        "primary_completion": "2027-09-30",
+        "url": "https://clinicaltrials.gov/study/NCT05923905"
+      },
+      {
+        "registry_id": "NCT07223723",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study to Learn More About the Long-Term Safety of Tofersen (Qalsody) in Chinese Participants With SOD-1 Amyotrophic Lateral Sclerosis (ALS)",
+        "phase": "Phase 4",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Tofersen",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Biogen",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 12,
+        "primary_endpoint": "Number of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+        "start_date": "2025-12-11",
+        "primary_completion": "2027-05-26",
+        "url": "https://clinicaltrials.gov/study/NCT07223723"
+      },
+      {
+        "registry_id": "NCT04297683",
+        "registry": "ClinicalTrials.gov",
+        "title": "HEALEY ALS Platform Trial - Master Protocol",
+        "phase": "Phase 2/Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Zilucoplan",
+            "type": "DRUG"
+          },
+          {
+            "name": "Verdiperstat",
+            "type": "DRUG"
+          },
+          {
+            "name": "CNM-Au8",
+            "type": "DRUG"
+          },
+          {
+            "name": "Pridopidine",
+            "type": "DRUG"
+          },
+          {
+            "name": "SLS-005 Trehalose",
+            "type": "DRUG"
+          },
+          {
+            "name": "ABBV-CLS-7262",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Merit E. Cudkowicz, MD",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 1500,
+        "primary_endpoint": "Disease Progression",
+        "start_date": "2020-06-14",
+        "primary_completion": "2027-07",
+        "url": "https://clinicaltrials.gov/study/NCT04297683"
+      },
+      {
+        "registry_id": "NCT04302870",
+        "registry": "ClinicalTrials.gov",
+        "title": "Motor Neurone Disease - Systematic Multi-Arm Adaptive Randomised Trial",
+        "phase": "Phase 2/Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Memantine Hydrochloride Oral Solution",
+            "type": "DRUG"
+          },
+          {
+            "name": "Trazodone Hydrochloride oral solution",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo oral solution",
+            "type": "DRUG"
+          },
+          {
+            "name": "Amantadine Hydrochloride Oral Solution",
+            "type": "DRUG"
+          },
+          {
+            "name": "Tacrolimus 1Mg Cap",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo capsule",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "University of Edinburgh",
+        "countries": [
+          "United Kingdom"
+        ],
+        "enrollment": 1150,
+        "primary_endpoint": "Change in decline of ALS-FRS(R) over 18months",
+        "start_date": "2020-02-27",
+        "primary_completion": "2030-12",
+        "url": "https://clinicaltrials.gov/study/NCT04302870"
+      },
+      {
+        "registry_id": "NCT07322003",
+        "registry": "ClinicalTrials.gov",
+        "title": "Pridopidine Phase 3 Study to Evaluate Efficacy and Safety in ALS",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Pridopidine",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Prilenia",
+        "countries": [
+          "Belgium",
+          "Canada",
+          "France",
+          "Germany",
+          "Ireland",
+          "Israel",
+          "Italy",
+          "Netherlands",
+          "Poland",
+          "Spain",
+          "Sweden",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 500,
+        "primary_endpoint": "Change from baseline through Week 26 and Week 48 in the Revised ALS Functional Rating Scale (ALSFRS-R) total score adjusted for mortality",
+        "start_date": "2026-02-01",
+        "primary_completion": "2028-03",
+        "url": "https://clinicaltrials.gov/study/NCT07322003"
+      },
+      {
+        "registry_id": "NCT03127267",
+        "registry": "ClinicalTrials.gov",
+        "title": "Efficacy and Safety of Masitinib Versus Placebo in the Treatment of ALS Patients",
+        "phase": "Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Masitinib (6.0)",
+            "type": "DRUG"
+          },
+          {
+            "name": "Riluzole",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          },
+          {
+            "name": "Masitinib (4.5)",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "AB Science",
+        "countries": [
+          "Belgium",
+          "Denmark",
+          "France",
+          "Germany",
+          "Greece",
+          "Israel",
+          "Italy",
+          "Norway",
+          "Poland",
+          "Portugal",
+          "Russia",
+          "Serbia",
+          "Slovenia",
+          "Spain",
+          "Sweden",
+          "Ukraine",
+          "United States"
+        ],
+        "enrollment": 495,
+        "primary_endpoint": "ALSFRS-R",
+        "start_date": "2021-02-02",
+        "primary_completion": "2027-12",
+        "url": "https://clinicaltrials.gov/study/NCT03127267"
+      },
+      {
+        "registry_id": "NCT07325591",
+        "registry": "ClinicalTrials.gov",
+        "title": "Efficacy and Safety of Tazbentetol in ALS Participants",
+        "phase": "Phase 2/Phase 3",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Tazbentetol",
+            "type": "DRUG"
+          },
+          {
+            "name": "placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Spinogenix",
+        "countries": [],
+        "enrollment": 430,
+        "primary_endpoint": "Phase 2: Absolute change from baseline in Amyotrophic Lateral Sclerosis Functional Rating Scale-revised (ALSFRS-R) total score",
+        "start_date": "2026-10-01",
+        "primary_completion": "2027-12-31",
+        "url": "https://clinicaltrials.gov/study/NCT07325591"
+      },
+      {
+        "registry_id": "NCT07174492",
+        "registry": "ClinicalTrials.gov",
+        "title": "Efficacy and Safety of Masitinib in Combination With SoC Versus Placebo in the Treatment of ALS Patients",
+        "phase": "Phase 3",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Masitinib 4.5 mg/kg/day",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          },
+          {
+            "name": "Riluzole (100 mg)",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "AB Science",
+        "countries": [
+          "Greece"
+        ],
+        "enrollment": 412,
+        "primary_endpoint": "ALSFRS-R",
+        "start_date": "2026-01-01",
+        "primary_completion": "2028-12-31",
+        "url": "https://clinicaltrials.gov/study/NCT07174492"
+      },
+      {
+        "registry_id": "NCT06126315",
+        "registry": "ClinicalTrials.gov",
+        "title": "Trial on the Biological and Clinical Effects of Acetyl-L-carnitine in ALS",
+        "phase": "Phase 2/Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Acetyl-l-carnitine",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Mario Negri Institute for Pharmacological Research",
+        "countries": [
+          "Australia",
+          "Italy"
+        ],
+        "enrollment": 246,
+        "primary_endpoint": "self-sufficient",
+        "start_date": "2025-03-26",
+        "primary_completion": "2027-04",
+        "url": "https://clinicaltrials.gov/study/NCT06126315"
+      },
+      {
+        "registry_id": "NCT07082192",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study to Evaluate the Efficacy and Safety of Different Doses of CB03-154 in Adult Patients With Amyotrophic Lateral Sclerosis (ALS)",
+        "phase": "Phase 2/Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Test drug CB03-154 5mg group",
+            "type": "DRUG"
+          },
+          {
+            "name": "Test drug CB03-154 10mg group",
+            "type": "DRUG"
+          },
+          {
+            "name": "Test drug CB03-154 15mg group",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo Group",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Shanghai Zhimeng Biopharma, Inc.",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 240,
+        "primary_endpoint": "Changes from Baseline to Week 39 in ALS Functional Rating Scale-Revised (ALSFRS-R).(Part A) Changes from Baseline to Week 78 in ALS Functional Rating Scale-Revised (ALSFRS-R).(Part B)",
+        "start_date": "2025-10-30",
+        "primary_completion": "2027-09-30",
+        "url": "https://clinicaltrials.gov/study/NCT07082192"
+      },
+      {
+        "registry_id": "NCT07410806",
+        "registry": "ClinicalTrials.gov",
+        "title": "HEALEY ALS Platform Trial - Regimen I NUZ-001",
+        "phase": "Phase 2/Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "NUZ-001",
+            "type": "DRUG"
+          },
+          {
+            "name": "Matching placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Merit E. Cudkowicz, MD",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 240,
+        "primary_endpoint": "Disease Progression",
+        "start_date": "2026-02-25",
+        "primary_completion": "2027-07-01",
+        "url": "https://clinicaltrials.gov/study/NCT07410806"
+      },
+      {
+        "registry_id": "NCT04057898",
+        "registry": "ClinicalTrials.gov",
+        "title": "Evaluation of MN-166 (Ibudilast) for 12 Months Followed by an Open-label Extension for 6 Months in Patients With ALS",
+        "phase": "Phase 2/Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "MN-166",
+            "type": "DRUG"
+          },
+          {
+            "name": "placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "MediciNova",
+        "countries": [
+          "Canada",
+          "United States"
+        ],
+        "enrollment": 234,
+        "primary_endpoint": "Change from baseline in ALSFRS-R score at Month 12 (or last measurement before death in case of censoring) and survival time.",
+        "start_date": "2020-05-28",
+        "primary_completion": "2027-04",
+        "url": "https://clinicaltrials.gov/study/NCT04057898"
+      },
+      {
+        "registry_id": "NCT06973629",
+        "registry": "ClinicalTrials.gov",
+        "title": "Efficacy and Safety of MSC-NTF (NurOwn) in Participants With Early Symptomatic ALS and Moderate Disease Presentation in ALS (ENDURANCE STUDY)",
+        "phase": "Phase 3",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Debamestrocel - MSC-NTF (NurOwn)",
+            "type": "BIOLOGICAL"
+          },
+          {
+            "name": "Placebo",
+            "type": "BIOLOGICAL"
+          }
+        ],
+        "sponsor": "Brainstorm-Cell Therapeutics",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 200,
+        "primary_endpoint": "Change in the ALSFRS-R total score from baseline to Week 24",
+        "start_date": "2025-06-30",
+        "primary_completion": "2028-11-01",
+        "url": "https://clinicaltrials.gov/study/NCT06973629"
+      },
+      {
+        "registry_id": "NCT04856982",
+        "registry": "ClinicalTrials.gov",
+        "title": "Study to Learn If Tofersen (BIIB067) Can Delay ALS Symptoms and About Its Safety in Adults With a SOD1 Gene Mutation Who Have Not Yet Developed ALS Symptoms",
+        "phase": "Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Tofersen",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Biogen",
+        "countries": [
+          "Australia",
+          "Belgium",
+          "Brazil",
+          "Canada",
+          "France",
+          "Germany",
+          "Italy",
+          "Japan",
+          "Poland",
+          "South Korea",
+          "Spain",
+          "Sweden",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 158,
+        "primary_endpoint": "Part B: Time to Emergence of Clinically Manifest ALS",
+        "start_date": "2021-05-17",
+        "primary_completion": "2027-08-07",
+        "url": "https://clinicaltrials.gov/study/NCT04856982"
+      },
+      {
+        "registry_id": "NCT07161999",
+        "registry": "ClinicalTrials.gov",
+        "title": "Study of COYA 302 for the Treatment of ALS",
+        "phase": "Phase 2/Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "COYA 302",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Coya Therapeutics",
+        "countries": [
+          "Canada",
+          "United States"
+        ],
+        "enrollment": 120,
+        "primary_endpoint": "The change in disease progression as measured by the Revised ALS Functional Rating Scale (ALSFRS-R)",
+        "start_date": "2025-10-01",
+        "primary_completion": "2027-04",
+        "url": "https://clinicaltrials.gov/study/NCT07161999"
+      },
+      {
+        "registry_id": "NCT04768972",
+        "registry": "ClinicalTrials.gov",
+        "title": "FUSION: A Study to Evaluate the Efficacy, Safety, Pharmacokinetics and Pharmacodynamics of ION363 in Amyotrophic Lateral Sclerosis Participants With Fused in Sarcoma Mutations (FUS-ALS)",
+        "phase": "Phase 3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "ION363",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Ionis Pharmaceuticals, Inc.",
+        "countries": [
+          "Belgium",
+          "Brazil",
+          "Canada",
+          "Germany",
+          "Ireland",
+          "Italy",
+          "Japan",
+          "Netherlands",
+          "Poland",
+          "South Korea",
+          "Spain",
+          "Sweden",
+          "Switzerland",
+          "Taiwan",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 89,
+        "primary_endpoint": "Change from Baseline (Day 1) through Study Day 505 in Part 1 in functional impairment",
+        "start_date": "2021-06-14",
+        "primary_completion": "2026-06-17",
+        "url": "https://clinicaltrials.gov/study/NCT04768972"
+      },
+      {
+        "registry_id": "NCT06719947",
+        "registry": "ClinicalTrials.gov",
+        "title": "HD-tDCS in Amyotrophic Lateral Sclerosis: A Multicenter Randomized Controlled Trial",
+        "phase": "Phase 2/Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Active HD-tDCS",
+            "type": "DEVICE"
+          },
+          {
+            "name": "Simulated HD-tDCS",
+            "type": "DEVICE"
+          }
+        ],
+        "sponsor": "Universidade Federal do Rio Grande do Norte",
+        "countries": [
+          "Brazil",
+          "Chile"
+        ],
+        "enrollment": 80,
+        "primary_endpoint": "Cortical excitability assessed via TMS",
+        "start_date": "2025-11-28",
+        "primary_completion": "2027-12",
+        "url": "https://clinicaltrials.gov/study/NCT06719947"
+      },
+      {
+        "registry_id": "NCT07321860",
+        "registry": "ClinicalTrials.gov",
+        "title": "This Study Evaluates the Safety, Target Engagement, and Preliminary Efficacy of Galunisertib (TGF-βR1/ALK5 Inhibitor)Combined With Nerandomilast (PDE4 Inhibitor) in GREM2-positive ALS, a Biomarker-defined Subgroup Hypothesized to Reflect Heightened TGF-β/SMAD-driven Astrocytic and Fibrotic Signaling",
+        "phase": "Phase 2/Phase 3",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Galunisertib + Nerandomilast Combination",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Gipfel Life Sciences GmbH",
+        "countries": [],
+        "enrollment": 60,
+        "primary_endpoint": "Pharmacodynamic Biomarkers - Change from Baseline in GREM2 and TGF-β Pathway Marker Levels",
+        "start_date": "2026-06-30",
+        "primary_completion": "2027-06-30",
+        "url": "https://clinicaltrials.gov/study/NCT07321860"
+      },
+      {
+        "registry_id": "NCT06391645",
+        "registry": "ClinicalTrials.gov",
+        "title": "Nerve Growth Factor Encapsulated With 2-methacryloyloxyethyl Phosphorylcholine Nanocapsules in the Treatment of Amyotrophic Lateral Sclerosis",
+        "phase": "Phase 2/Phase 3",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Nerve Growth Factor",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Beijing Tiantan Hospital",
+        "countries": [],
+        "enrollment": 60,
+        "primary_endpoint": "Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised (ALSFRS-R)",
+        "start_date": "2024-05",
+        "primary_completion": "2025-12",
+        "url": "https://clinicaltrials.gov/study/NCT06391645"
+      },
+      {
+        "registry_id": "NCT04220190",
+        "registry": "ClinicalTrials.gov",
+        "title": "RAPA-501 Therapy for ALS",
+        "phase": "Phase 2/Phase 3",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "RAPA-501 Autologous T stem cells",
+            "type": "BIOLOGICAL"
+          }
+        ],
+        "sponsor": "Rapa Therapeutics LLC",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 41,
+        "primary_endpoint": "In the expansion cohort enrolling standard-risk pwALS, determine the feasibility and safety of the highest established safe dose of RAPA-501 (80 x 10^6 cells per infusion).",
+        "start_date": "2025-01-02",
+        "primary_completion": "2027-07-01",
+        "url": "https://clinicaltrials.gov/study/NCT04220190"
+      },
+      {
+        "registry_id": "NCT05407324",
+        "registry": "ClinicalTrials.gov",
+        "title": "Dazucorilant in Patients With Amyotrophic Lateral Sclerosis",
+        "phase": "Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Dazucorilant 300 mg",
+            "type": "DRUG"
+          },
+          {
+            "name": "Dazucorilant 150 mg",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "OTHER"
+          },
+          {
+            "name": "Dazucorilant",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Corcept Therapeutics",
+        "countries": [
+          "Belgium",
+          "Canada",
+          "France",
+          "Germany",
+          "Ireland",
+          "Netherlands",
+          "Poland",
+          "Spain",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 279,
+        "primary_endpoint": "Change from Baseline to Week 24 in the ALS Functional Rating Scale-Revised (ALSFRS-R) total score.",
+        "start_date": "2022-11-15",
+        "primary_completion": "2026-12-08",
+        "url": "https://clinicaltrials.gov/study/NCT05407324"
+      },
+      {
+        "registry_id": "NCT06643481",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Clinical Trial to Learn About the Effects of VHB937 in People With Amyotrophic Lateral Sclerosis (ALS)",
+        "phase": "Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "VHB937",
+            "type": "BIOLOGICAL"
+          },
+          {
+            "name": "Placebo",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor": "Novartis Pharmaceuticals",
+        "countries": [
+          "Australia",
+          "Belgium",
+          "Canada",
+          "China",
+          "Denmark",
+          "France",
+          "Germany",
+          "Ireland",
+          "Italy",
+          "Netherlands",
+          "Poland",
+          "South Korea",
+          "Spain",
+          "Sweden",
+          "Switzerland",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 251,
+        "primary_endpoint": "The composite of PAV-free survival and change in ALSFRS-R. Analysis method: Combined Assessment of Function and Survival (CAFS)",
+        "start_date": "2024-10-17",
+        "primary_completion": "2026-06-23",
+        "url": "https://clinicaltrials.gov/study/NCT06643481"
+      },
+      {
+        "registry_id": "NCT07023835",
+        "registry": "ClinicalTrials.gov",
+        "title": "Usnoflast Neuromuscular Investigation for Treatment Efficacy in Amyotrophic Lateral Sclerosis",
+        "phase": "Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "50 mg Usnoflast",
+            "type": "DRUG"
+          },
+          {
+            "name": "75 mg Usnoflast",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Zydus Therapeutics Inc.",
+        "countries": [
+          "Australia",
+          "Belgium",
+          "Canada",
+          "France",
+          "Germany",
+          "Ireland",
+          "Italy",
+          "Netherlands",
+          "Poland",
+          "Spain",
+          "Sweden",
+          "United States"
+        ],
+        "enrollment": 240,
+        "primary_endpoint": "Efficacy of Usnoflast versus placebo assessed using the revised ALSFRS-R total score",
+        "start_date": "2025-09-17",
+        "primary_completion": "2028-03",
+        "url": "https://clinicaltrials.gov/study/NCT07023835"
+      },
+      {
+        "registry_id": "NCT07138014",
+        "registry": "ClinicalTrials.gov",
+        "title": "FHND1002 for ALS Treatment: Phase 2",
+        "phase": "Phase 2",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "FHND1002 100mg",
+            "type": "DRUG"
+          },
+          {
+            "name": "FHND1002 200mg",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Jiangsu Chia Tai Fenghai Pharmaceutical Co., Ltd.",
+        "countries": [],
+        "enrollment": 180,
+        "primary_endpoint": "Change from Baseline in Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised (ALSFRS-R) Total Score at Week 48",
+        "start_date": "2025-10-01",
+        "primary_completion": "2027-12-31",
+        "url": "https://clinicaltrials.gov/study/NCT07138014"
+      },
+      {
+        "registry_id": "NCT06513546",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study to Evaluate the Safety, Efficacy, and Pharmacodynamics of PLL001 in ALS Patients",
+        "phase": "Phase 1/Phase 2",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "PLL001 or placebo daily subcutaneous injections",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "PLL TX AUSTRALIA PTY LTD",
+        "countries": [],
+        "enrollment": 153,
+        "primary_endpoint": "Part 1: safety",
+        "start_date": "2026-04-08",
+        "primary_completion": "2026-12-15",
+        "url": "https://clinicaltrials.gov/study/NCT06513546"
+      },
+      {
+        "registry_id": "NCT07833618",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Phase II Study of ALT001 in Patients With Amyotrophic Lateral Sclerosis (ALS)",
+        "phase": "Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "ALT001 1.0 μg/kg",
+            "type": "DRUG"
+          },
+          {
+            "name": "ALT001 2.0 μg/kg",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Darwin Origin (Hubei) Biopharmaceutical Co., Ltd.",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 150,
+        "primary_endpoint": "Change from baseline in Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised (ALSFRS-R) total score",
+        "start_date": "2026-09-15",
+        "primary_completion": "2028-01-01",
+        "url": "https://clinicaltrials.gov/study/NCT07833618"
+      },
+      {
+        "registry_id": "NCT06782724",
+        "registry": "ClinicalTrials.gov",
+        "title": "Psilocybin Therapy for Psychological Distress in Palliative Patients",
+        "phase": "Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Psilocybin therapy",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "University Medical Center Groningen",
+        "countries": [
+          "Czechia",
+          "Denmark",
+          "Netherlands",
+          "Portugal"
+        ],
+        "enrollment": 108,
+        "primary_endpoint": "Depressive symptoms (MADRS)",
+        "start_date": "2025-07-01",
+        "primary_completion": "2027-01-01",
+        "url": "https://clinicaltrials.gov/study/NCT06782724"
+      },
+      {
+        "registry_id": "NCT07142291",
+        "registry": "ClinicalTrials.gov",
+        "title": "PHENOGENE-1A (Cromolyn) Treatment in Patients With Mild to Moderate ALS",
+        "phase": "Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Cromolyn Sodium (34.2 mg BID)",
+            "type": "DRUG"
+          },
+          {
+            "name": "Cromolyn Sodium (17.1 mg BID)",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          },
+          {
+            "name": "Riluzole (100 mg)",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "PhenoNet, Inc.",
+        "countries": [
+          "Czechia",
+          "Germany",
+          "Poland",
+          "Serbia",
+          "Spain",
+          "United States"
+        ],
+        "enrollment": 105,
+        "primary_endpoint": "Absolute change in ALSFRS-R total score from baseline to Week 24",
+        "start_date": "2025-11-25",
+        "primary_completion": "2027-03",
+        "url": "https://clinicaltrials.gov/study/NCT07142291"
+      },
+      {
+        "registry_id": "NCT07002034",
+        "registry": "ClinicalTrials.gov",
+        "title": "RE104 Safety and Efficacy Study in Adjustment Disorder in Cancer and Other Medical Illnesses",
+        "phase": "Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "RE104 for Injection",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Reunion Neuroscience Inc",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 100,
+        "primary_endpoint": "RE104 30 mg versus RE104 1.5 mg change from baseline in MADRS total score",
+        "start_date": "2025-07-30",
+        "primary_completion": "2027-04",
+        "url": "https://clinicaltrials.gov/study/NCT07002034"
+      },
+      {
+        "registry_id": "NCT05105958",
+        "registry": "ClinicalTrials.gov",
+        "title": "Tideglusib for the Treatment of Amyotrophic Lateral Sclerosis",
+        "phase": "Phase 2",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Tideglusib",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "University of Zurich",
+        "countries": [
+          "Switzerland"
+        ],
+        "enrollment": 98,
+        "primary_endpoint": "Increase in Alanine Aminotransferase",
+        "start_date": "2025-12-01",
+        "primary_completion": "2025-12-01",
+        "url": "https://clinicaltrials.gov/study/NCT05105958"
+      },
+      {
+        "registry_id": "NCT07414212",
+        "registry": "ClinicalTrials.gov",
+        "title": "Evaluation of the Combined Therapy of EH-301 and N-acetylcysteine Together With Riluzole in Amyotrophic Lateral Sclerosis (ALS)",
+        "phase": "Phase 1/Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Acetylcysteine",
+            "type": "DRUG"
+          },
+          {
+            "name": "EH301",
+            "type": "DIETARY_SUPPLEMENT"
+          },
+          {
+            "name": "Riluzole",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Biogipuzkoa Health Research Institute",
+        "countries": [
+          "Spain"
+        ],
+        "enrollment": 90,
+        "primary_endpoint": "ALSFRS-R scale",
+        "start_date": "2025-11-25",
+        "primary_completion": "2026-11-25",
+        "url": "https://clinicaltrials.gov/study/NCT07414212"
+      },
+      {
+        "registry_id": "NCT07813858",
+        "registry": "ClinicalTrials.gov",
+        "title": "Colchicine Effect on Amyotrophic Lateral Sclerosis Patients",
+        "phase": "Phase 2",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Colchicine 0.5 MG Oral Tablet",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo Oral Tablet",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Azienda Ospedaliero-Universitaria di Modena",
+        "countries": [
+          "Italy"
+        ],
+        "enrollment": 87,
+        "primary_endpoint": "Changes in ALS disease progression as measured by ALS Functional rating Scale Revised (ALSFRS-R)",
+        "start_date": "2026-10",
+        "primary_completion": "2028-05",
+        "url": "https://clinicaltrials.gov/study/NCT07813858"
+      },
+      {
+        "registry_id": "NCT07467746",
+        "registry": "ClinicalTrials.gov",
+        "title": "Research of Traditional Chinese Medicine Oral Preparation of C. Cicadae in the Treatment of ALS Patients With Elevated Plasma Sphingolipids",
+        "phase": "Phase 2",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "C. cicadae",
+            "type": "DRUG"
+          },
+          {
+            "name": "Control",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "The Third Xiangya Hospital of Central South University",
+        "countries": [],
+        "enrollment": 84,
+        "primary_endpoint": "sphingolipid (SLs) levels",
+        "start_date": "2026-04",
+        "primary_completion": "2027-04",
+        "url": "https://clinicaltrials.gov/study/NCT07467746"
+      },
+      {
+        "registry_id": "NCT07369076",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Clinical Trial to Evaluate NB-4746 in Participants With Amyotrophic Lateral Sclerosis.",
+        "phase": "Phase 1/Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "NB-4746 High dose",
+            "type": "DRUG"
+          },
+          {
+            "name": "NB-4746 Low dose",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          },
+          {
+            "name": "NB-4746 (Dose TBD)",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Nura Bio",
+        "countries": [
+          "Australia",
+          "Canada",
+          "Netherlands",
+          "Poland"
+        ],
+        "enrollment": 80,
+        "primary_endpoint": "Ph 1b - Number of TEAEs and SAEs",
+        "start_date": "2026-03-04",
+        "primary_completion": "2027-04",
+        "url": "https://clinicaltrials.gov/study/NCT07369076"
+      },
+      {
+        "registry_id": "NCT03268603",
+        "registry": "ClinicalTrials.gov",
+        "title": "Intrathecal Autologous Adipose-derived Mesenchymal Stromal Cells for Amyotrophic Lateral Sclerosis (ALS)",
+        "phase": "Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Autologous Adipose-derived Mesenchymal Stromal Cells",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Mayo Clinic",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 75,
+        "primary_endpoint": "Adverse Events",
+        "start_date": "2017-10-10",
+        "primary_completion": "2024-01-31",
+        "url": "https://clinicaltrials.gov/study/NCT03268603"
+      },
+      {
+        "registry_id": "NCT06527222",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study of Ranolazine in ALS",
+        "phase": "Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "Ranolazine",
+            "type": "DRUG"
+          },
+          {
+            "name": "Ranolazine",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Swathy Chandrashekhar, MBBS",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 72,
+        "primary_endpoint": "Frequency of Treatment-Emergent Adverse Events",
+        "start_date": "2025-04-29",
+        "primary_completion": "2028-07",
+        "url": "https://clinicaltrials.gov/study/NCT06527222"
+      },
+      {
+        "registry_id": "NCT07855211",
+        "registry": "ClinicalTrials.gov",
+        "title": "A Study to Learn About the Safety of BIIB147 and Its Effects in Adults With Amyotrophic Lateral Sclerosis (ALS)",
+        "phase": "Phase 1/Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "BIIB147",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Biogen",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 69,
+        "primary_endpoint": "MAD, OLE, Integrated MAD and OLE Periods: Number of Participants With Treatment Emergent Adverse Events (TEAEs) and Serious Adverse Events (SAEs)",
+        "start_date": "2026-10-07",
+        "primary_completion": "2034-01-23",
+        "url": "https://clinicaltrials.gov/study/NCT07855211"
+      },
+      {
+        "registry_id": "NCT05395624",
+        "registry": "ClinicalTrials.gov",
+        "title": "Safety, PK and Biodistribution of 18F-OP-801 in Patients With ALS, AD, MS, PD and Healthy Volunteers",
+        "phase": "Phase 1/Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "18F-OP-801",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Ashvattha Therapeutics, Inc.",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 65,
+        "primary_endpoint": "The number of participants with treatment emergent adverse events (Safety and Tolerability)",
+        "start_date": "2023-02-02",
+        "primary_completion": "2026-01-01",
+        "url": "https://clinicaltrials.gov/study/NCT05395624"
+      },
+      {
+        "registry_id": "NCT06726577",
+        "registry": "ClinicalTrials.gov",
+        "title": "TP04HN106 in the Treatment of Patients With Amyotrophic Lateral Sclerosis",
+        "phase": "Phase 1/Phase 2",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "TP04HN106",
+            "type": "DRUG"
+          },
+          {
+            "name": "Saline",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Talengen Institute of Life Sciences, Shenzhen, P.R. China.",
+        "countries": [
+          "China"
+        ],
+        "enrollment": 60,
+        "primary_endpoint": "Amyotrophic Lateral Sclerosis Rating Scale (ALSFRS-R)",
+        "start_date": "2026-06-04",
+        "primary_completion": "2027-01",
+        "url": "https://clinicaltrials.gov/study/NCT06726577"
+      },
+      {
+        "registry_id": "NCT07834450",
+        "registry": "ClinicalTrials.gov",
+        "title": "Efficacy and Safety of Cyclophosphamide in Amyotrophic Lateral Sclerosis",
+        "phase": "Phase 2",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Cyclophosphamide",
+            "type": "DRUG"
+          },
+          {
+            "name": "Riluzole",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Huashan Hospital",
+        "countries": [],
+        "enrollment": 60,
+        "primary_endpoint": "Change From Baseline in Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised (ALSFRS-R) Total Score at Week 48",
+        "start_date": "2026-10-01",
+        "primary_completion": "2028-10-30",
+        "url": "https://clinicaltrials.gov/study/NCT07834450"
+      }
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "failures": [
+    {
+      "intervention": "Sodium phenylbutyrate-taurursodiol (AMX0035)",
+      "target": "ER stress / mitochondrial dysfunction",
+      "phase": "phase 3",
+      "year": 2024,
+      "outcome": "Phase 3 PHOENIX confirmatory trial did not show benefit; product withdrawn from the US and Canadian markets after earlier approval based on phase 2.",
+      "lesson": "A modest, secondary-outcome-poor phase 2 signal (P=0.03) did not replicate, underscoring the risk of approving on small phase 2 trials.",
+      "claims": [
+        {
+          "text": "The phase 2 CENTAUR result was modest (P=0.03) with non-significant secondary outcomes.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32877582",
+              "quote": "Secondary outcomes did not differ significantly between the two groups."
+            }
+          ]
+        },
+        {
+          "text": "PHOENIX was a randomized phase 3 trial of AMX0035 in 664 participants.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT05021536",
+              "quote": "Phase III Trial of AMX0035 for Amyotrophic Lateral Sclerosis Treatment"
+            }
+          ]
+        },
+        {
+          "text": "The sponsor withdrew the product from the US and Canadian markets in 2024.",
+          "sources": [
+            {
+              "type": "url",
+              "id": "https://www.amylyx.com/",
+              "note": "Amylyx Pharmaceuticals company announcements"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Verdiperstat",
+      "target": "Myeloperoxidase",
+      "phase": "phase 2/3",
+      "year": 2022,
+      "outcome": "No effect on the primary endpoint in HEALEY (DRR 0.98).",
+      "lesson": "Targeting myeloperoxidase-driven oxidative stress and inflammation did not slow disease in an unselected population.",
+      "claims": [
+        {
+          "text": "Verdiperstat was unlikely to alter disease progression in ALS.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40067754",
+              "quote": "Results demonstrate that treatment with verdiperstat was unlikely to alter disease progression in ALS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "CNM-Au8 (gold nanocrystals)",
+      "target": "Cellular bioenergetics (NAD+/ATP)",
+      "phase": "phase 2/3",
+      "year": 2022,
+      "outcome": "No benefit or harm in HEALEY (DRR 0.97).",
+      "lesson": "Bioenergetic failure as a target was not validated by this agent at 24 weeks; survival analyses beyond 24 weeks were not part of the primary design.",
+      "claims": [
+        {
+          "text": "No benefit of CNM-Au8 on ALS disease progression was observed at 24 weeks.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40067821",
+              "quote": "No benefit of CNM-Au8 on ALS disease progression was observed at 24 weeks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Pridopidine",
+      "target": "Sigma-1 receptor",
+      "phase": "phase 2/3",
+      "year": 2022,
+      "outcome": "No effect on primary or secondary endpoints in HEALEY.",
+      "lesson": "Sigma-1 agonism did not impact progression in this 24-week trial, though subgroup analyses have been published and a confirmatory phase 3 is planned.",
+      "claims": [
+        {
+          "text": "In a 24-week study, pridopidine did not impact the progression of ALS.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40067755",
+              "quote": "In this 24-week study, pridopidine did not impact the progression of ALS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Trehalose",
+      "target": "Autophagy activation",
+      "phase": "phase 2/3",
+      "year": 2023,
+      "outcome": "No evidence of difference versus placebo (DRR 0.87); more discontinuations and serious adverse events with trehalose.",
+      "lesson": "Autophagy activation by IV trehalose at this dose is unlikely to be efficacious and had tolerability issues.",
+      "claims": [
+        {
+          "text": "Trehalose was well tolerated but there was no evidence of a difference in disease progression.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40409314",
+              "quote": "Trehalose was well tolerated but there was no evidence to suggest a difference in ALS disease progression compared with placebo in this study."
+            }
+          ]
+        },
+        {
+          "text": "Premature discontinuations were 12% versus 2% with trehalose versus placebo.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40409314",
+              "quote": "leading to premature discontinuations in 14 (12%) versus one (2%), respectively"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "DNL343",
+      "target": "eIF2B activation / integrated stress response",
+      "phase": "phase 2/3",
+      "year": 2025,
+      "outcome": "No slowing of progression in HEALEY (DRR 1.04).",
+      "lesson": "Proof of mechanism and target engagement in phase 1b did not translate into clinical benefit.",
+      "claims": [
+        {
+          "text": "200 mg/day DNL343 did not show evidence of slowing disease progression despite proof of mechanism in a prior phase 1B trial.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42771346",
+              "quote": "200-mg/d DNL343 did not show evidence of slowing disease progression in ALS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Arimoclomol",
+      "target": "HSP70 co-induction",
+      "phase": "phase 3",
+      "year": 2024,
+      "outcome": "ORARIALS-01 (n=245) did not improve CAFS over 76 weeks.",
+      "lesson": "Higher doses were unlikely to be tolerated; heat-shock-response strategies need better biomarkers.",
+      "claims": [
+        {
+          "text": "Arimoclomol did not improve efficacy outcomes versus placebo, and a higher dose would likely not have been tolerated.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38782015",
+              "quote": "Arimoclomol did not improve efficacy outcomes compared with placebo."
+            }
+          ]
+        },
+        {
+          "text": "Adverse events leading to treatment discontinuation occurred in 16% with arimoclomol versus 5% with placebo.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38782015",
+              "quote": "more often led to treatment discontinuation in the arimoclomol group (26 [16%]) than in the placebo group (four [5%])"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Reldesemtiv",
+      "target": "Fast skeletal troponin activator",
+      "phase": "phase 3",
+      "year": 2023,
+      "outcome": "COURAGE-ALS stopped for futility; ALSFRS-R difference favored placebo (-1.1).",
+      "lesson": "A phase 2 signal in muscle function did not translate into phase 3 benefit.",
+      "claims": [
+        {
+          "text": "The trial failed to demonstrate efficacy of reldesemtiv in slowing functional decline.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40126464",
+              "quote": "This randomized clinical trial failed to demonstrate efficacy for reldesemtiv in slowing functional decline in ALS."
+            }
+          ]
+        },
+        {
+          "text": "The data monitoring committee recommended ending the trial because of futility.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40126464",
+              "quote": "The data monitoring committee recommended that the trial should end due to futility, and the sponsor agreed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "BIIB078 (C9orf72 antisense)",
+      "target": "C9orf72 sense repeat RNA",
+      "phase": "phase 1",
+      "year": 2021,
+      "outcome": "No reduction in neurofilament and no clinical benefit; development discontinued.",
+      "lesson": "Targeting only the sense strand may be insufficient given the multiple pathomechanisms of C9orf72.",
+      "claims": [
+        {
+          "text": "BIIB078 showed no reduction in neurofilament and no benefit on clinical outcomes, and development was discontinued.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39059407",
+              "quote": "no reduction in neurofilament levels and no benefit on clinical outcomes relative to the placebo cohort, BIIB078 clinical development has been discontinued"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "MSC-NTF (NurOwn), first phase 3",
+      "target": "Neurotrophic factor-secreting cells",
+      "phase": "phase 3",
+      "year": 2022,
+      "outcome": "Primary responder endpoint not met (33% vs 28%).",
+      "lesson": "Prespecified subgroup of less advanced disease suggests earlier treatment may matter, motivating a second phase 3 trial.",
+      "claims": [
+        {
+          "text": "The study did not reach statistical significance, though a prespecified subgroup suggests less severe disease retained more function.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34890069",
+              "quote": "The study did not reach statistical significance on the primary endpoint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "SAR443820 (DNL788)",
+      "target": "RIPK1 kinase",
+      "phase": "phase 2",
+      "year": 2023,
+      "outcome": "No clinical benefit in HIMALAYA and higher hepatic enzymes; further development not warranted.",
+      "lesson": "RIPK1 inhibition, despite strong preclinical rationale in glial inflammation, did not slow ALS in humans at this dose.",
+      "claims": [
+        {
+          "text": "The ALSFRS-R change was -6.73 with SAR443820 versus -6.32 with placebo, with no significant difference.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42716044",
+              "quote": "There was no statistically significant difference between the study groups (least squares mean difference -0.41 [95% CI -1.71 to 0.88])."
+            }
+          ]
+        },
+        {
+          "text": "Higher incidence of treatment discontinuations occurred with SAR443820 (14% vs 5%).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42716044",
+              "quote": "treatment discontinuations (28 [14%] of 202 vs placebo five [5%] of 102)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Edaravone in the broader ALS population (first phase 3)",
+      "target": "Oxidative stress",
+      "phase": "phase 3",
+      "year": 2014,
+      "outcome": "The first phase 3 trial did not show a significant ALSFRS-R difference; the drug was approved on the basis of a post-hoc defined subgroup confirmed in a second trial.",
+      "lesson": "Post-hoc enrichment of early-stage patients can rescue a drug, but benefit is limited to that population.",
+      "claims": [
+        {
+          "text": "In a previous phase 3 study, edaravone did not show a significant ALSFRS-R difference versus placebo.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "28522181",
+              "quote": "In a previous phase 3 study in patients with amyotrophic lateral sclerosis (ALS), edaravone did not show a significant difference in the Revised ALS Functional Rating Scale (ALSFRS-R) score compared with placebo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repurposing": [
+    {
+      "drug": "Fasudil",
+      "approved_for": "Subarachnoid haemorrhage (Japan, China)",
+      "rationale": "ROCK inhibitor attenuating neurodegeneration, neuroinflammation and fostering axonal regeneration in preclinical models.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "Fasudil, approved for subarachnoid haemorrhage, was well tolerated and safe in a phase 2 trial (ROCK-ALS); efficacy needs larger longer trials.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39424560",
+              "quote": "Fasudil was well tolerated and safe in people with amyotrophic lateral sclerosis."
+            }
+          ]
+        },
+        {
+          "text": "Preclinical studies showed fasudil attenuates neurodegeneration and modulates neuroinflammation.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39424560",
+              "quote": "fasudil has been shown to attenuate neurodegeneration, modulate neuroinflammation, and foster axonal regeneration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Acamprosate",
+      "approved_for": "Alcohol dependence",
+      "rationale": "Genomics-based screen identified acamprosate as a candidate for C9orf72 carriers, with neuroprotection in cell models comparable to riluzole.",
+      "evidence_stage": "preclinical",
+      "claims": [
+        {
+          "text": "A genomics-driven repurposing screen identified acamprosate as a potentially repurposable treatment for C9orf72 ALS/FTD and showed neuroprotection in cell models.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39437787",
+              "quote": "identified acamprosate, a γ-aminobutyric acid analog, as a potentially repurposable treatment for patients carrying C9orf72 repeat expansions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Statins, PDE5 inhibitors, alpha-adrenergic antagonists",
+      "approved_for": "Hyperlipidemia, erectile dysfunction, benign prostatic hyperplasia",
+      "rationale": "Associated with reduced hazard of death among 11,003 US veterans with ALS in propensity-matched EHR analysis; hypothesis-generating only.",
+      "evidence_stage": "observational",
+      "claims": [
+        {
+          "text": "In a VHA cohort of 11,003 people with ALS, 18 of 162 drugs were associated with reduced hazard of death, including statins, PDE5 inhibitors and tamsulosin or terazosin.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41813498",
+              "quote": "Drugs associated with reduced HR included HMG-CoA reductase inhibitors (simvastatin, pravastatin, lovastatin, and atorvastatin), PDE5 inhibitors (vardenafil and sildenafil), and α-adrenergic antagonists (tamsulosin and terazosin)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Ciprofloxacin plus celecoxib (PrimeC)",
+      "approved_for": "Bacterial infection (ciprofloxacin); arthritis and pain (celecoxib)",
+      "rationale": "Fixed-dose combination aimed at neuroinflammation, iron homeostasis and microRNA dysregulation.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "A fixed-dose ciprofloxacin/celecoxib co-formulation was safe in a 15-patient open-label phase 2a study with biomarker changes in exosomal TDP-43 and LC3.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36106817",
+              "quote": "This study supports the safety and tolerability of PrimeC in ALS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Methylcobalamin (ultrahigh dose)",
+      "approved_for": "Vitamin B12 deficiency / peripheral neuropathy (Japan)",
+      "rationale": "Initial studies suggested promise at very high intramuscular dose.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "In a Japanese phase 3 trial of 130 early-stage patients, ultrahigh-dose methylcobalamin slowed ALSFRS-R decline by 1.97 points over 16 weeks.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35532908",
+              "quote": "The least square means difference in ALSFRS-R total score at week 16 of the randomized period was 1.97 points greater with methylcobalamin than placebo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Colchicine",
+      "approved_for": "Gout, familial Mediterranean fever",
+      "rationale": "Anti-inflammatory agent tested in a registered phase 2 trial for ALS.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "A phase 2 trial of colchicine versus placebo in ALS is registered.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07813858",
+              "quote": "Colchicine Effect on Amyotrophic Lateral Sclerosis Patients"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Computational and network-based candidates",
+      "approved_for": "Various",
+      "rationale": "Signature-based and network approaches prioritize approved drugs for ALS testing.",
+      "evidence_stage": "in silico",
+      "claims": [
+        {
+          "text": "Drug repurposing offers an alternative strategy but needs stringent preclinical research and experimental medicine to bridge the translational gap.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40029669",
+              "quote": "Despite remaining challenges, drug repurposing offers the opportunity to improve therapeutic options for ALS patients."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "research_landscape": {
+    "biomarkers": [
+      {
+        "text": "Serum NfL adds prognostic value beyond the ENCALS predictor and should be incorporated into trial analysis plans.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39270623",
+            "quote": "only blood NfL adds value to the ENCALS prediction model and should be incorporated into analysis plans for all ongoing and future ALS trials"
+          }
+        ]
+      },
+      {
+        "text": "Adjusting for NfL yields about 25% sample size saving in functional decline models.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39270623",
+            "quote": "the addition of NfL yields ∼25% sample size saving above those achieved by inclusion of either clinical predictors or ENCALS score alone"
+          }
+        ]
+      },
+      {
+        "text": "Plasma proteomics with machine learning diagnosed ALS with an AUC of 98.3% and detected disease processes years before symptoms.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40830661",
+            "quote": "We then applied machine learning to create a model that diagnosed ALS with high accuracy (area under the curve, 98.3%)."
+          }
+        ]
+      },
+      {
+        "text": "In CENTAUR, plasma YKL-40 fell by about 20% and CRP by 30% with active treatment and correlated with ALSFRS-R.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38050066",
+            "quote": "By week 24, geometric least squares mean YKL-40 plasma concentration decreased by approximately 20% (p=0.008) and CRP by 30% (p=0.048)"
+          }
+        ]
+      },
+      {
+        "text": "CSF poly(GP) was reduced 73% by apilimod in C9orf72 ALS, a target-engagement biomarker.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38606777",
+            "quote": "lowered CSF poly(GP) protein levels by 73% (P < 0.001)"
+          }
+        ]
+      },
+      {
+        "text": "Fluid biomarkers are under evaluation for diagnosis, prognosis, risk and response.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38267984",
+            "quote": "review of the efforts made towards identifying diagnostic, prognostic, susceptibility/risk, and response fluid biomarkers"
+          }
+        ]
+      },
+      {
+        "text": "In presymptomatic familial ALS mutation carriers (Pre-fALS study), elevated blood NfL precedes phenoconversion to clinically manifest disease.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35585374",
+            "quote": "an elevation in blood neurofilament light chain (NfL) precedes phenoconversion to clinically manifest disease"
+          }
+        ]
+      }
+    ],
+    "models": [
+      {
+        "text": "SOD1 G93A mice recapitulate key ALS features.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31020811",
+            "quote": "SOD1)-G93A mice that recapitulate key ALS features"
+          }
+        ]
+      },
+      {
+        "text": "Answer ALS generated over 1,000 iPSC lines from ALS and control participants, with motor neurons differentiated from 341 ALS and 92 control participants.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36764301",
+            "quote": "summarizes cell marker and gene expression in motor neuron cultures derived from 92 healthy control and 341 ALS participants"
+          }
+        ]
+      },
+      {
+        "text": "iPSC-derived motor neuron, astrocyte and microglia tri-cultures are used to identify RIPK1-related biomarkers.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40132594",
+            "quote": "We used human induced pluripotent stem cell (iPSC)-derived motor neuron, astrocyte, and microglia tri-cultures"
+          }
+        ]
+      },
+      {
+        "text": "TDP-43 mutant mice and iPSC-derived motor neurons were used to show cGAS/STING-driven inflammation.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "33031745",
+            "quote": "iPSC)-derived motor neurons and in TDP-43 mutant mice"
+          }
+        ]
+      }
+    ],
+    "cohorts_registries": [
+      {
+        "text": "The ALS Natural History Consortium collected data on 1925 patients across nine clinics, more heterogeneous than the PRO-ACT trial database.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37461167",
+            "quote": "Data on 1925 ALS patients were submitted as of 9 December 2022."
+          }
+        ]
+      },
+      {
+        "text": "The multi-centre Phenotype-Genotype-Biomarker study (NCT02327845) defined trial-like patients and validated NfL as a prognostic marker.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39270623",
+            "quote": "multi-center Phenotype-Genotype-Biomarker study"
+          }
+        ]
+      },
+      {
+        "text": "PRECISION-ALS holds data on more than 5800 patients with riluzole information.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40326914",
+            "quote": "Out of the 5842 patients with available riluzole data"
+          }
+        ]
+      },
+      {
+        "text": "The Pre-fALS study follows presymptomatic familial ALS carriers.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35585374",
+            "quote": "Pre-Symptomatic Familial ALS (Pre-fALS) study"
+          }
+        ]
+      },
+      {
+        "text": "Registries are an important tool to quantify disease burden, but such resources are not available everywhere.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37308302",
+            "quote": "registries are an important and powerful tool to quantify disease burden, such resources are not available everywhere"
+          }
+        ]
+      }
+    ],
+    "consortia_funders": [
+      {
+        "text": "The Northeast ALS Consortium (NEALS) selected 54 sites for the HEALEY platform; the trehalose regimen was funded by organisations including the ALS Association, Tambourine ALS Collaborative and AMG Charitable Foundation.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40420561",
+            "quote": "Fifty-four geographically diverse sites from the Northeast ALS Consortium (NEALS)"
+          },
+          {
+            "type": "pmid",
+            "id": "40409314",
+            "quote": "FUNDING: AMG Charitable Foundation, Tackle ALS, the ALS Association, ALS Finding a Cure, the Muscular Dystrophy Association, ALS ONE, the Arthur M Blank Family Foundation, I AM ALS, Tambourine ALS Collaborative, and other community fundraising initiatives and donors"
+          }
+        ]
+      },
+      {
+        "text": "The EAN guideline was prepared with ERN EURO-NMD, ENCALS and EUpALS.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38470068",
+            "quote": "prepared in collaboration with the European Reference Network for Neuromuscular Diseases (ERN EURO-NMD) and the support of the European Network for the Cure ALS (ENCALS) and the European Organization for Professionals and Patients with ALS (EUpALS)"
+          }
+        ]
+      },
+      {
+        "text": "A retrospective EHR repurposing study was funded by the Congressionally Directed Medical Research Programs, US Department of Defense.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41813498",
+            "quote": "FUNDING: Congressionally Directed Medical Research Programs, US Department of Defense."
+          }
+        ]
+      }
+    ]
+  },
+  "open_questions": [
+    {
+      "question": "Why have most neuroprotective trials failed, and how should trial design change?",
+      "why_it_matters": "More than 10 phase 2/3 trials have been negative, suggesting biological heterogeneity or poor target selection.",
+      "claims": [
+        {
+          "text": "Most recent advances have yet to translate into patient benefit.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36116464",
+              "quote": "Although most recent advances have yet to translate into patient benefit"
+            }
+          ]
+        },
+        {
+          "text": "Only about 40% of people with ALS are eligible for typical trials.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37461167",
+              "quote": "only 40% of people living with ALS are eligible for typical clinical trials"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Can C9orf72 ALS be effectively treated?",
+      "why_it_matters": "C9orf72 is the most common genetic cause and the first ASO trials failed.",
+      "claims": [
+        {
+          "text": "ASOs against C9orf72 repeat RNA have not been successful, perhaps because they hit only one gain-of-function mechanism.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39986312",
+              "quote": "Clinical trials using antisense oligonucleotides to target the GGGGCC repeat RNA have not been successful, potentially because they only target a single gain-of-function mechanism."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Can ALS be prevented or delayed in presymptomatic carriers?",
+      "why_it_matters": "Neuronal damage precedes symptoms, so earlier intervention may preserve function.",
+      "claims": [
+        {
+          "text": "NfL rises before symptoms and has enabled the first prevention trial in SOD1-ALS.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37382103",
+              "quote": "has empowered the first-ever prevention trial in SOD1 -ALS"
+            }
+          ]
+        },
+        {
+          "text": "The ATLAS prevention trial of tofersen is ongoing.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT04856982"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Can TDP-43 pathology be therapeutically targeted in sporadic ALS?",
+      "why_it_matters": "TDP-43 pathology is present in nearly all ALS, so a TDP-43 therapy would apply to most patients.",
+      "claims": [
+        {
+          "text": "Targeting aggregation may be too late in disease development to have substantial therapeutic benefit; earlier events such as mislocalization merit focus.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "32799899",
+              "quote": "this step may be too late in disease development to have substantial therapeutic benefit"
+            }
+          ]
+        },
+        {
+          "text": "TDP-43 splicing ASOs are promising preclinically.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40832750",
+              "quote": "These therapies are focussed largely on alleviating and reversing TDP-43 pathology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Which biomarkers can serve as surrogate endpoints for regulatory decisions?",
+      "why_it_matters": "Surrogates like NfL speed trials but their link to clinical benefit must be shown.",
+      "claims": [
+        {
+          "text": "Biomarkers underpin accelerated approvals as surrogate endpoints reasonably likely to predict benefit.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40185982",
+              "quote": "as surrogate end points reasonably likely to predict clinical benefit"
+            }
+          ]
+        },
+        {
+          "text": "Only blood NfL adds value among prognostic biomarkers tested.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39270623",
+              "quote": "Among the multitude of biomarkers considered, only blood NfL adds value to the ENCALS prediction model"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Who should be genetically tested, and for which genes?",
+      "why_it_matters": "Gene testing identifies patients eligible for gene-targeted therapies but guidelines are lacking.",
+      "claims": [
+        {
+          "text": "There is no consensus about which genes to test for.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38967083",
+              "quote": "there is no consensus about which genes to test for"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "How do ALS and frontotemporal dementia fit a single biological continuum?",
+      "why_it_matters": "Understanding the phenotypic and biological overlap could reshape staging and trial eligibility.",
+      "claims": [
+        {
+          "text": "The Miami Framework integrates phenotype and biology across ALS, FTD and related disorders, including a presymptomatic stage.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38769202",
+              "quote": "the need to adapt ingrained notions of these clinical syndromes to include both the full phenotypic continuum"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "for_patients": {
+    "plain_summary": "Amyotrophic lateral sclerosis, or ALS, is a disease in which the nerve cells that control muscles slowly die. This causes weakness that spreads over time and makes it hard to move, speak, swallow and finally breathe. Most people live about 3 to 5 years after diagnosis, although some live much longer. Doctors do not yet fully know what causes ALS; in a small number of families it runs in the genes. Today there are a few medicines such as riluzole and edaravone that can slow the disease a little, and one medicine, tofersen, for people with a specific gene change called SOD1. Teams of doctors, nurses, therapists and dietitians, breathing support and feeding support can help people live better and longer. Researchers are testing many new ideas, including gene-targeted drugs and platform trials that test several drugs at once. This page summarizes research and is not medical advice.",
+    "organizations": [
+      {
+        "name": "International Alliance of ALS/MND Associations",
+        "scope": "International network of ALS/MND patient organizations",
+        "url": "https://www.als-mnd.org/"
+      },
+      {
+        "name": "ALS Association",
+        "scope": "United States",
+        "url": "https://www.als.org/"
+      },
+      {
+        "name": "MND Association",
+        "scope": "United Kingdom",
+        "url": "https://www.mndassociation.org/"
+      },
+      {
+        "name": "ALS Canada",
+        "scope": "Canada",
+        "url": "https://www.als.ca/"
+      },
+      {
+        "name": "ARSLA (Association pour la Recherche sur la SLA)",
+        "scope": "France",
+        "url": "https://www.arsla.org/"
+      },
+      {
+        "name": "AISLA",
+        "scope": "Italy",
+        "url": "https://www.aisla.it/"
+      },
+      {
+        "name": "Target ALS",
+        "scope": "Research funding, United States",
+        "url": "https://www.targetals.org/"
+      }
+    ],
+    "care_networks": [
+      "European Reference Network for Neuromuscular Diseases (ERN EURO-NMD): https://ern-euro-nmd.eu/",
+      "Northeast ALS Consortium (NEALS) centers in the United States: https://www.neals.org/",
+      "National multidisciplinary ALS clinics and expert centers in each country (ask the treating neurologist)"
+    ],
+    "finding_trials": "Search ClinicalTrials.gov (https://clinicaltrials.gov/) for the condition 'Amyotrophic Lateral Sclerosis', filter by status 'Recruiting' and by country; the EU Clinical Trials Register (https://www.clinicaltrialsregister.eu/) and WHO ICTRP (https://trialsearch.who.int/) cover other regions. Trial eligibility depends on factors such as time since onset, lung function and genotype, so discuss options with an ALS specialist. This page summarizes research and is not medical advice."
+  },
+  "quality": {
+    "literature_searched_until": "2026-11-30",
+    "queries": [
+      "\"amyotrophic lateral sclerosis\" --reviews --since 2022",
+      "\"amyotrophic lateral sclerosis\" AND (therapy OR treatment OR clinical trial) --reviews --since 2022",
+      "\"amyotrophic lateral sclerosis\" AND (pathogenesis OR mechanism OR pathophysiology) --reviews --since 2022",
+      "\"amyotrophic lateral sclerosis\" AND (prevalence OR incidence OR epidemiology) --since 2019",
+      "\"amyotrophic lateral sclerosis\" AND (phase 2 OR phase 3) AND (randomized) AND (placebo)",
+      "\"amyotrophic lateral sclerosis\" AND biomarker --since 2021",
+      "\"amyotrophic lateral sclerosis\" AND (repurposing OR repositioning OR drug screen)",
+      "tofersen SOD1 ALS",
+      "edaravone amyotrophic lateral sclerosis",
+      "riluzole amyotrophic lateral sclerosis survival",
+      "AMX0035 sodium phenylbutyrate taurursodiol ALS PHOENIX",
+      "HEALEY ALS platform trial",
+      "TDP-43 ALS pathology cytoplasmic aggregates",
+      "FUS TARDBP ALS genetics --reviews",
+      "ALS ATLAS tofersen presymptomatic",
+      "ALS natural history registry cohort --since 2020",
+      "ALS Gold Coast criteria diagnosis",
+      "ALS NIV non-invasive ventilation survival",
+      "ClinicalTrials.gov active interventional: Amyotrophic Lateral Sclerosis"
+    ],
+    "known_gaps": [
+      "Zilucoplan, WVE-004 and other HEALEY or C9orf72 programs were not individually sourced from PubMed abstracts in this pass.",
+      "Regulatory approval years (riluzole 1995/1996, edaravone 2015/2017, AMX0035 2022 and 2024 withdrawal, dextromethorphan/quinidine 2010) rest on regulator or company URLs that are not machine-verified.",
+      "PHOENIX phase 3 results were not found as a PubMed abstract; withdrawal is sourced to company announcements only.",
+      "Environmental and lifestyle risk factors, sex differences and pediatric/juvenile ALS were not covered in depth.",
+      "Pipeline candidate sponsors and stages for some early programs reflect ClinicalTrials.gov records and may lag current status.",
+      "Active trial list is capped at 40 of 196 registered active interventional trials."
+    ],
+    "confidence": "medium"
+  }
+}

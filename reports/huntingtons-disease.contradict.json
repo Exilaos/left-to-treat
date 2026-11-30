@@ -1,0 +1,2038 @@
+{
+ "id": "huntingtons-disease",
+ "verdicts": {
+  "05389b6da8ca": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Enrollment 43 and sham control are in the record, but the record gives no country; 'US' is not stated.",
+   "suggested_fix": "Drop 'US'.",
+   "path": "$.pipeline[2].claims[4]",
+   "claim": "The US sham-controlled AMT-130 phase 1/2 study enrolled 43 participants.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "a56e036ac30b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[2].claims[0]",
+   "claim": "A phase 2 trial compares moderate and high doses of thiamine and biotin in HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "4354623eab91": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[10].claims[2]",
+   "claim": "A phase 2/3 study of deutetrabenazine on functional speech and gait in HD is active.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "d2f44d9736ef": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[4].claims[0]",
+   "claim": "A phase 2/3 study evaluates deutetrabenazine effects on functional speech and gait dynamics in HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "469637010bb2": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Early manifest adults and AMT-130 are supported, but the record states no European location.",
+   "suggested_fix": "Drop 'European'.",
+   "path": "$.pipeline[2].claims[5]",
+   "claim": "AMT-130 is also being studied in European adults with early manifest HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "60220196a7d5": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Phase 2 RCT, premanifest, recruiting supported; 'Australia' is not stated (only sponsor Western Sydney LHD).",
+   "suggested_fix": "Drop 'in Australia' or say sponsored by Western Sydney Local Health District.",
+   "path": "$.repurposing[0].claims[0]",
+   "claim": "A phase 2 RCT of NAC in premanifest HD is recruiting in Australia.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "efc23f6b8169": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Phase 1/2 dose-finding supported; 'in France' is not stated, only that the sponsor is AskBio France SAS.",
+   "suggested_fix": "Say sponsored by AskBio France.",
+   "path": "$.pipeline[2].claims[6]",
+   "claim": "AB-1001 striatal gene therapy is in a phase 1/2 dose-finding study in France.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "e86deebb7bf5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[2]",
+   "claim": "VO659 is in a first-in-human phase 1/2 safety trial in SCA1, SCA3 and HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "a497aa51b92a": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope",
+    "date_or_status"
+   ],
+   "note": "Follow-up study of grafted patients is supported but 'in France' is inferred from the AP-HP sponsor; status is not yet recruiting.",
+   "suggested_fix": "Say sponsored by AP-HP, not yet recruiting.",
+   "path": "$.pipeline[8].claims[3]",
+   "claim": "Long-term follow-up of grafted HD patients is registered in France.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "6e242ff38a28": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[4]",
+   "claim": "The votoplam phase 2 extension study is active, not recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "2d1814903541": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[10].claims[1]",
+   "claim": "A long-term valbenazine safety study in HD is enrolling by invitation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "fd2cd391a2e8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[1]",
+   "claim": "ALN-HTT02 phase 1 trial is recruiting adults with HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "16012c292f2e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[8]",
+   "claim": "SV2A PET and MRI are being used longitudinally in premanifest HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "c37ffd70e7df": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[7]",
+   "claim": "A mutant huntingtin PET radioligand is in first-in-human evaluation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "7805e2618640": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source shows CHDI sponsors one first-in-human PET radioligand study, not a general programme of imaging and biomarker studies.",
+   "suggested_fix": "Rewrite to the single PET study.",
+   "path": "$.research_landscape.consortia_funders[0]",
+   "claim": "CHDI Foundation sponsors translational HD imaging and biomarker studies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "60c244371661": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[7]",
+   "claim": "Roche is running a randomised, sham-surgery-controlled phase 1/2 study of SPK-10001 gene therapy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "8e682311dde4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[1].claims[0]",
+   "claim": "The NAD-HD phase 2 study of nicotinamide riboside is recruiting at Oslo University Hospital.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "b9913f5c2620": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[3]",
+   "claim": "RG6496 phase 1 trial is registered as active, not recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "79e5624ac62d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[3]",
+   "claim": "INVEST-HD, a phase 3 trial of votoplam on cUHDRS change, is recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "ed9f12da9345": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "cUHDRS is the primary endpoint only of NCT07378644; NCT06873334 lists mHTT, brain volume and UHDRS changes, and the extension lists safety.",
+   "suggested_fix": "Restrict the cUHDRS statement to the larger phase 2/3 trial.",
+   "path": "$.pipeline[3].claims[5]",
+   "claim": "SKY-0515 has a phase 2/3 efficacy trial, a related phase 2/3 study and an extension, with cUHDRS as primary endpoint.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "f3f95ae98e94": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[2]",
+   "claim": "A phase 1/2 safety study of human neural stem cells (hNSC-01) is recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "b0b1b05cd507": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[2]",
+   "claim": "SRP-1005 is in a first-in-human phase 1 study in HD participants.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "0000ae62fd6f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[6].claims[2]",
+   "claim": "A new pridopidine phase 3 study is recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "120a0472fb36": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[5].claims[0]",
+   "claim": "A trial of creatine plus HMB supplementation with home-based exercise in HD is registered.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "d5558167204b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[0]",
+   "claim": "In a 12-week randomised trial of 84 patients, tetrabenazine reduced UHDRS chorea by 5.0 units versus 1.5 with placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "8625bfc70563": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[1]",
+   "claim": "Serious adverse events in tetrabenazine-treated patients included drowning suicide and suicidal ideation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "27c9c78120e3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[7].claims[0]",
+   "claim": "Neither PBT2 100 mg nor 250 mg significantly improved the main composite cognition Z score at 26 weeks.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "05b5be7f94b3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[6]",
+   "claim": "Early GWAS identified a chromosome 15 locus that shifts onset by 6.1 years earlier or 1.4 years later, with MLH1 association implicating DNA repair.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "eb9e2c512882": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[4]",
+   "claim": "Prevalence is higher than previously thought, geographically variable and increasing (2015 Primer).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "e3042cdc5280": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[1]",
+   "claim": "The First-HD randomised trial enrolled 90 ambulatory adults at 34 Huntington Study Group sites.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "03039dfceed2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[3]",
+   "claim": "Deuteration attenuates CYP2D6 metabolism and increases active metabolite half-lives.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "b48453819b58": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[2]",
+   "claim": "TRACK-HD and European REGISTRY data underpinned a GWAS of HD progression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "94044cf16fad": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source says mRNA and protein were reduced in all brain regions transduced by the vector, not across the whole brain.",
+   "suggested_fix": "Say reduced in all transduced brain regions.",
+   "path": "$.pipeline[2].claims[8]",
+   "claim": "AAV5-miHTT lowered human mutant huntingtin mRNA and protein across the brain in a transgenic minipig model.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "f816cf8bef4e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[3]",
+   "claim": "The transgenic HD minipig is used to test brain distribution of gene therapy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "9fa5b7642028": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[5].claims[0]",
+   "claim": "Self-propagating amyloidogenic mHTT aggregates may drive HD progression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "df3a9a74a1c6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[5]",
+   "claim": "The FRASE assay quantifies mHTT seeding activity and tracks disease progression in models.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "97eadca3306c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[4].claims[0]",
+   "claim": "Pridopidine did not significantly change UHDRS-TMS at 26 weeks at any dose in PRIDE-HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "94fd0e312dfe": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[0]",
+   "claim": "Intrathecal HTTRx (tominersen) produced dose-dependent CSF mHTT reduction of up to about 42% without serious adverse events in a phase 1-2a trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "f12c4d844515": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Dose-dependent CSF mHTT reduction is reported (exploratory endpoint), but the abstract does not describe it as a validated pharmacodynamic biomarker.",
+   "suggested_fix": "Say CSF mHTT fell dose-dependently with HTTRx.",
+   "path": "$.research_landscape.biomarkers[0]",
+   "claim": "CSF mutant huntingtin falls dose-dependently with HTT-lowering ASO treatment, serving as a pharmacodynamic biomarker.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "ca4b15bd268a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[4]",
+   "claim": "Glutamine-encoding CAA interruptions show that a property of the uninterrupted CAG repeat sequence, rather than polyglutamine length, dictates the pace of disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "6f027e607eb7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[0]",
+   "claim": "mHTT disrupts transcription and interferes with immune and mitochondrial function.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "0c6894ac377f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[1]",
+   "claim": "In animal models nucleocytoplasmic transport is disrupted and restoring it is neuroprotective.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "4c88bb172ad8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[4]",
+   "claim": "Novel CSF and plasma biomarkers are among the earliest detectable changes in premanifest HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "c6d75d705681": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[5]",
+   "claim": "Loss of a CAA interruption is associated with early onset, notably in carriers of reduced-penetrance alleles (CAG 36-39).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "45fc550ef44e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[5].claims[1]",
+   "claim": "Seeding-competent mHTT in patient CSF is elevated at disease onset and with neuropathological grade.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "5fc843a3fb40": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[9].claims[1]",
+   "claim": "Reviews discuss prime editing as a potential application for targeting HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "a1739b0aed97": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[4].claims[0]",
+   "claim": "Wild-type huntingtin is essential and involved in vesicle transport, transcription regulation and autophagy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "49ac58646195": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[0]",
+   "claim": "HD is characterised by neuropsychiatric symptoms, a movement disorder (most commonly choreiform) and progressive cognitive impairment.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "3841df889f3a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[0]",
+   "claim": "Diagnosis is usually confirmed by identifying an increased CAG repeat length in HTT in a patient with clinical features.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "1537ac2604f3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[1]",
+   "claim": "HD mimics, including rare genetic causes, must be considered after a negative HD genetic test.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "4bf54bfe2b89": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[3]",
+   "claim": "Specialist multidisciplinary clinics are the recommended setting for management and genetic testing.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "254b181547f3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[0]",
+   "claim": "Current treatments are symptomatic, directed at chorea and neurobehavioural problems, with limited supporting trial evidence.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "b7297fd9fb31": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[1]",
+   "claim": "Treatment targets chorea and neurobehavioural problems, but the supporting trial evidence is often limited.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "9556134ecf4e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[5].claims[0]",
+   "claim": "Specialist multidisciplinary clinics are the best setting for management, including before genetic testing.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "1fa5a5154f8d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[0]",
+   "claim": "Enroll-HD is a worldwide observational study and platform operating in 21 countries at 159 sites with almost 25,000 participants.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "cf39067a6233": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[1]",
+   "claim": "Enroll-HD data and biosamples are accessible to any researcher at a verifiable research organisation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "e4207b052ca4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.for_patients.care_networks[0]",
+   "claim": "Enroll-HD operates at 159 clinical sites in 21 countries across four continents.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "c854d411a1b9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[2]",
+   "claim": "Tetrabenazine and deutetrabenazine are FDA-approved to treat chorea associated with HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "2d4b642b4e15": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "The study analysed insurance claims data (Symphony Health) for adherence, but the abstract does not say the data are US; the quoted sentence ('adherence data are limited') does not support the claim.",
+   "suggested_fix": "Drop 'US' and cite the Methods sentence on claims data.",
+   "path": "$.current_treatments[3].claims[3]",
+   "claim": "Real-world adherence to tetrabenazine and deutetrabenazine has been analysed in US claims data.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "e0024f20cd4e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[6].claims[0]",
+   "claim": "Repurposing is described as a cost- and time-saving strategy for rare neurodegenerative disorders, with a focus on HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "5eca18c8e416": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "population",
+    "overstatement"
+   ],
+   "note": "Elevation in JOHD and premanifest children is stated, but the NfL association with caudate/putamen volume is reported only in carriers within 20 years of predicted onset and JOHD patients.",
+   "suggested_fix": "Restrict the volume correlation to children within 20 years of predicted onset and JOHD.",
+   "path": "$.research_landscape.biomarkers[3]",
+   "claim": "Plasma NfL is elevated in juvenile-onset and premanifest children and correlates with caudate and putamen volume.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "2eb14957120e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[3]",
+   "claim": "Kids-HD and Kids-JHD studies provide pediatric samples and data.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "986cabf2c102": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[6]",
+   "claim": "The HD Integrated Staging System defines Stage 0 (mutation without detectable change), Stage 1 (pathophysiology markers), Stage 2 (clinical phenotype) and Stage 3 (functional decline).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "aad126e3a1f6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[7].claims[0]",
+   "claim": "HD-ISS could facilitate trials targeting populations before clinical motor diagnosis.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "1b487a7ae942": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[0]",
+   "claim": "No disease-modifying intervention was available for people with Huntington's disease as of the 2022 Lancet Neurology review.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "b5265ac51d18": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[5]",
+   "claim": "HD is the most frequent autosomal dominant neurodegenerative disorder.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "ccc0f43877cb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[0]",
+   "claim": "Toxicity arises from full-length expanded huntingtin and N-terminal fragments that are prone to misfolding.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "274e5df0fa45": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[1]",
+   "claim": "Aberrant intron-1 splicing is one of the three recognised sources of toxicity.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "420d97fca610": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[0].claims[0]",
+   "claim": "The early termination of tominersen trials prompted the field to reflect on lessons learned.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "4f3432769fe4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[3]",
+   "claim": "Tominersen increased resting-state EEG theta/alpha activity versus placebo in early-manifest HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "0d1b8d586d04": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[7].claims[0]",
+   "claim": "Pepinemab, a SEMA4D-blocking antibody, was tested in a 265-participant phase 2 trial in early manifest and late prodromal HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "5cc50ba12dcb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[6].claims[0]",
+   "claim": "Because no significant effect was seen on CGIC, SIGNAL did not meet its prespecified primary outcomes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "8eea58fcb651": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[3]",
+   "claim": "CAG length accounts for over half of the variance in age at onset; the rest is influenced by other genetic factors, mostly DNA maintenance genes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "497125210069": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[8]",
+   "claim": "A TCERG1 hexamer repeat modifies age at motor onset, each added hexamer lowering onset by about one year.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "c68ff0c668fd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[0]",
+   "claim": "A 2022 meta-analysis of 33 studies published 2010-2022 estimated pooled HD prevalence at 4.88 per 100,000 (95% CI 3.38-7.06).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "6100e911b32e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[1]",
+   "claim": "Pooled HD incidence was estimated at 0.48 cases per 100,000 person-years.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "def250377b85": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[2]",
+   "claim": "Incidence is significantly higher in Europe and North America than in Asia.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "6d51de6c0f2e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[3]",
+   "claim": "The apparent rise in prevalence may reflect broader molecular testing, earlier diagnosis, longer life expectancy and de novo mutations.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "e9e012fbd61f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[2]",
+   "claim": "C9orf72 and IgLON5 disorders are recognised HD mimics.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "941f9fe2e86a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[0]",
+   "claim": "Deutetrabenazine is approved in the USA, China, Australia, Israel, Brazil and South Korea for HD chorea.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "8439588e9b8f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[2]",
+   "claim": "In the open-label extension, 84% of patients completed at least one year of deutetrabenazine treatment.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "cc285622666c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[9].claims[0]",
+   "claim": "CRISPR/Cas9 can correct HD-iPSC lines, with isogenic controls recovering phenotypic abnormalities.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "ec5f8c0f1509": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[2]",
+   "claim": "Di-valent siRNA against Msh3 blocked CAG expansion in the striatum of two HD mouse models.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "597dd709e4a6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[0]",
+   "claim": "In the phase 3 KINECT-HD trial, valbenazine reduced Total Maximal Chorea versus placebo (least-squares mean difference -3.2).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "bc8e13c7c617": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[1]",
+   "claim": "Somnolence was the most common adverse event in KINECT-HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "b12923e1d280": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[2]",
+   "claim": "OVT73 transgenic sheep offer larger brains and abundant biofluids for monitoring therapies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "1b837e394aec": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[6]",
+   "claim": "Tau has been proposed as a biomarker of HD cognition.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "9a585c64b1bf": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[5].claims[0]",
+   "claim": "Laquinimod did not show a significant effect on motor symptoms but significantly reduced caudate volume loss.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "255da963fa54": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[1]",
+   "claim": "CAG expansions arise in striatal medium spiny neurons and cholinergic interneurons and are associated with higher MSH2 and MSH3 levels.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "607968341294": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[4]",
+   "claim": "CAG expansions appear necessary but may not be sufficient for cell death.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "ebf410c22ae2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[4]",
+   "claim": "Unlike other mismatch repair genes, MSH3 nullizygosity does not cause malignancies of mismatch repair deficiency.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "8f608755a180": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "The abstract presents the >40 CAG brain threshold as a consequence of the hypothesis that somatic expansion is required for pathogenesis, and the same abstract's own mouse data conclude somatic expansion is not required; the claim drops this hedge.",
+   "suggested_fix": "State that the threshold follows from the somatic-expansion hypothesis, which the authors' data question.",
+   "path": "$.open_questions[2].claims[0]",
+   "claim": "The pathogenic repeat threshold in brain is longer than 40 CAGs and currently unknown.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "4d3c7b9bf2a8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[0]",
+   "claim": "HD is caused by abnormal expansion of CAG repeats in the huntingtin gene (HTT), producing mutant huntingtin (mHTT) with a polyglutamine stretch.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "e1b598ddfff6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[1]",
+   "claim": "mHTT forms aggregates that accumulate in neuronal nuclei and processes and disrupt multiple cellular functions.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "37132875f04a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[9]",
+   "claim": "Juvenile-onset HD usually involves repeats above 55, by anticipation, usually through paternal transmission.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "fe9c0cbb957b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[4]",
+   "claim": "Juvenile HD progresses faster and has a shorter duration than adult-onset HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "a6c35175eebb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[5]",
+   "claim": "Juvenile HD has specific features including epilepsy, ataxia, spasticity and pain, and can be mistaken for autism spectrum disorder or ADHD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "3604a143a504": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[3]",
+   "claim": "There is no pharmacological or multidisciplinary guideline for treating juvenile HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "7d2f9df71c3e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[0]",
+   "claim": "Accumulating evidence suggests the immune system plays an integral role in HD pathology and progression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "2e05436e3c67": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[1]",
+   "claim": "Trials targeting immune aspects of HD have been limited in number.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "6e1851334d34": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[7].claims[1]",
+   "claim": "Many immune-modulating drugs already exist, and inflammation can be measured in blood, CSF and by PET.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "db8f68c05b4b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[1]",
+   "claim": "The only interventions with an approved indication target chorea (as of 2024).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "62f744c30cd4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[1]",
+   "claim": "HD is inherited in an autosomal dominant manner through a CAG repeat expansion in exon 1 of HTT.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "6b8cc5a1b76c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[1]",
+   "claim": "No treatment slows progression: no disease-modifying therapy exists.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "627ad337d1b9": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "drug_or_target"
+   ],
+   "note": "Initial negative results for WVE-120101/WVE-120102 are stated, but the source does not call them allele-selective.",
+   "suggested_fix": "Drop 'allele-selective'.",
+   "path": "$.pipeline[1].claims[1]",
+   "claim": "The allele-selective ASOs WVE-120101 and WVE-120102 gave initial negative results.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "af88a7d3554f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[2].claims[0]",
+   "claim": "WVE-120101 and WVE-120102 gave initial negative results.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "5c4566fe33bb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[0]",
+   "claim": "The exon 1 HTT protein translated from the aberrantly spliced HTT1a transcript is prone to aggregate and may contribute to pathology.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "44cbd38f8f6d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[0]",
+   "claim": "PTC518 (votoplam) is an oral, centrally and peripherally distributed HTT pre-mRNA splicing modifier.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "ea1d9fcb2671": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[1]",
+   "claim": "In healthy volunteers PTC518 reduced HTT mRNA by up to about 60% and HTT protein by up to 35%.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "0c58b0d27680": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[6].claims[0]",
+   "claim": "HD mice show diminished CSF clearance efficiency before phenotypic onset, worsening with progression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "50c6c7f72066": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[6].claims[1]",
+   "claim": "Aquaporin-4 is reduced in both HD mouse brain and human HD brain.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "41d5e8c92d7a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[1]",
+   "claim": "Neurofilament light (NfL) rises in CSF and blood with HD progression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "fbe515abbe07": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[1]",
+   "claim": "YAC128 transgenic mice are used to test HTT ASO effects on NfL.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "6273e37b9b97": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[8].claims[0]",
+   "claim": "There was no difference in caudate boundary shift integral at 6 months between triheptanoin and placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "0ac8e17cdb51": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[8].claims[1]",
+   "claim": "Ten of fourteen withdrawals were due to gastrointestinal effects.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "4c3a306ddaea": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[3].claims[0]",
+   "claim": "Triheptanoin targets the Krebs cycle and can restore a normal brain energetic profile in HD, but a phase 2 RCT showed no effect on caudate atrophy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "391c82ffdbcb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[3]",
+   "claim": "Premanifest carriers about 23 years before predicted motor diagnosis show elevated CSF neurofilament light and caudate and putamen atrophy without clinical decline.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "56262ff95f97": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[3]",
+   "claim": "Blood somatic expansion ratio predicts subsequent caudate and putamen atrophy in HD gene carriers.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "8c9f1e04edf8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[2]",
+   "claim": "CSF proenkephalin is reduced and NfL elevated in carriers decades before predicted motor diagnosis.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "636c94c536b3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[5]",
+   "claim": "In vivo CRISPR screening in knock-in mice is identifying new modifiers of somatic CAG instability.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "ceab86a9f40c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[0]",
+   "claim": "An MSH3-targeting ASO reduced MSH3 and stalled CAG repeat expansion in HD iPSC-derived striatal neurons.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "e568ef593a8f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[1]",
+   "claim": "MSH3 is relatively tolerant of loss-of-function variation in humans, making it a potential target.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "9e0dcbd86e83": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[4]",
+   "claim": "Patient-derived iPSC striatal neurons carrying 125 CAG repeats model somatic expansion.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "e3f9218bf929": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[2]",
+   "claim": "In Q140 mice, Msh3 or Pms1 deficiency prevents mHtt aggregation by keeping somatic CAG length in medium spiny neurons below 150.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "916dfbac1b7b": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Both models show somatic expansion, aggregation/inclusions and transcriptional dysregulation, but neither source describes Q140 or Q111 as knock-in mice.",
+   "suggested_fix": "Drop 'knock-in'.",
+   "path": "$.research_landscape.models[0]",
+   "claim": "Q140 and Q111 knock-in mice reproduce somatic expansion, mHTT aggregation and transcriptional dysregulation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "c6e45421e8ff": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[0]",
+   "claim": "ALN-HTT02 is in an ongoing phase 1 clinical trial (March 2025 update).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "717313ceff61": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[9].claims[0]",
+   "claim": "The dalzanemdor open-label phase III PURVIEW study was terminated.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "6f5ed7ca281b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[3]",
+   "claim": "Most experimental studies show increased oxidative stress markers, decreased antioxidants, or both.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "983bbe1787f4": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source says most experimental-model studies showed raised oxidative stress markers, reduced antioxidants, or both; raised markers alone are not shown for most models. Patient data were inconclusive.",
+   "suggested_fix": "Say most experimental studies show raised oxidative stress markers, lowered antioxidants, or both.",
+   "path": "$.repurposing[0].claims[1]",
+   "claim": "Oxidative stress markers are raised in most HD experimental models.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "820867f3c448": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[0].claims[2]",
+   "claim": "In GENERATION HD1 placebo, motor and cognitive scores improved after baseline, indicating placebo and practice effects.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "e7351b22d6f6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[9]",
+   "claim": "The cUHDRS is influenced by placebo and practice effects.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "1cf71b38d003": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[4]",
+   "claim": "Enroll-HD natural history data (8,071 participants) were used to model progression for trial design.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "35c9e8313a7c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[3].claims[0]",
+   "claim": "Clinical scores in HD trials are susceptible to long-term placebo responses.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "6c0a575f7b61": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[5]",
+   "claim": "iPSC-derived neurons and cerebral organoids serve as disease models in neurodegeneration.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "e33a7a4eb4f2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[3].claims[2]",
+   "claim": "Branaplam activates p53 and induces nucleolar stress in iPSC-derived motor neurons, increasing neurotoxic BBC3 expression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "30d40c529bcf": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[5].claims[0]",
+   "claim": "Splicing modulators show a small therapeutic window between lowering huntingtin and neuropathy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "cb8bbf256678": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[7]",
+   "claim": "Genetic modifiers of somatic expansion include the DNA repair genes MSH3, PMS2 and FAN1.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "f6d3ee626aec": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[4]",
+   "claim": "The definition of HD has shifted toward pathological rather than clinical markers because of genetic testing and imaging biomarkers.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "5526ce51e189": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[2]",
+   "claim": "Valbenazine became the third VMAT2 inhibitor available for HD chorea.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "ffad2cde619d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[1]",
+   "claim": "Functional decline progresses over approximately 20 years.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "ebd8af11f351": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[1]",
+   "claim": "In a 35-patient phase 2 trial, NestaCell improved UHDRS-TMS versus placebo (p = 0.005).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "5426d875b256": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[1]",
+   "claim": "VMAT2 inhibitors are therapeutically effective in hyperkinetic disorders including HD, and CYP enzyme variation influences their metabolism.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "56c578eee721": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[6].claims[0]",
+   "claim": "Challenges persist in long-term assessment, delivery strategy and off-target effects.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "db07b415a3e9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[6].claims[0]",
+   "claim": "PROOF-HD did not meet its TFC and cUHDRS endpoints in the overall population.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "f89429346376": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[6].claims[1]",
+   "claim": "A subgroup never treated with antidopaminergic medications showed a consistent pattern favouring pridopidine.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "33b2149e2250": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[4].claims[1]",
+   "claim": "PROOF-HD TFC difference was -0.18 (P = 0.26).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "576574117321": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[0]",
+   "claim": "A 2025 meta-analysis of seven randomised trials found VMAT2 inhibitors improved UHDRS TMS (MD -3.80) and TMC (MD -3.05) versus placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "db5b7a2d0191": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[0]",
+   "claim": "Early fetal tissue studies were limited by heterogeneity; recent trials use mesenchymal stem cells and human pluripotent stem cell products are emerging.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "93465ef25837": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[2]",
+   "claim": "Symptoms result mainly from loss of medium spiny neurons in the striatum.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "5187002ccd11": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[0]",
+   "claim": "GWAS-identified DNA repair modifiers point to somatic CAG expansion in affected tissues as a key pathological mechanism.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "18c37690dfa9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[1].claims[0]",
+   "claim": "The optimal point for intervention and the way to show phenotypic improvement remain challenges.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "76db3c9e0c2e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[2]",
+   "claim": "Alleles with more than 35 CAG repeats are pathogenic.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "d377e2220916": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[5]",
+   "claim": "Presymptomatic testing is a personal choice, since no therapeutic prevention exists, and fewer than 20% of at-risk individuals choose it.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "533177dad0ea": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[4]",
+   "claim": "Predictive testing leaves carriers in a prolonged waiting state, so psychological support is essential.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "079b9048a278": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[5].claims[1]",
+   "claim": "Presymptomatic testing requires an interdisciplinary approach with genetic counselling and psychological support.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "8e4093242d6d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.for_patients.care_networks[2]",
+   "claim": "In France, presymptomatic testing has been available since 1992 within interdisciplinary centres.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "6eaf7d2bf210": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[2]",
+   "claim": "PK/PD modelling of 915 participants suggests lower tominersen CSF exposure may offer a better benefit-risk profile.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "f18bad645b10": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[0].claims[1]",
+   "claim": "The highest tominersen exposure quartile reached 54% mHTT reduction with transient elevations in neuroinjury and inflammation biomarkers.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "349160be2a2c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[0].claims[1]",
+   "claim": "Exposure-response data suggest lower tominersen exposure may be more favourable.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "1a5c68f18be0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[2]",
+   "claim": "Positive topline 36-month phase 1/2 data from AMT-130 were reported in 2025.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "6589c4a03cb3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[2]",
+   "claim": "Votoplam can be taken with or without food.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "6b38a71f86f9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[2]",
+   "claim": "Post-translational modifications affect toxicity, location and aggregation of mHTT.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "87155f5833f9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[2]",
+   "claim": "Neuronal survival depends on autophagy, vesicle trafficking, transcriptional control and mitochondrial function, all disrupted by mHTT.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "ded6fd7d0734": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[3].claims[0]",
+   "claim": "Of 21 participants in the initial VIBRANT-HD cohort, 18 (85.7%) showed at least one sign or symptom of peripheral neuropathy, triggering early termination.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "6d5883034327": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[3].claims[1]",
+   "claim": "Branaplam was the first splicing modulator to lower CSF mutant HTT in people with HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "c37a3f068394": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[0]",
+   "claim": "AMT-130 is a one-time AAV5-miHTT gene therapy delivered to the caudate and putamen by stereotactic infusion.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "08385079024c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[1]",
+   "claim": "Early phase 1/2 AMT-130 data indicate a favourable safety profile, lower neurofilament light and stabilisation of decline in high-dose cohorts.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "94ae3310c041": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[2]",
+   "claim": "Huntingtin-lowering strategies have not yet shown meaningful clinical benefit despite multiple clinical trials (as of 2026).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "378d61d83f6a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[3]",
+   "claim": "Combined MSH3 and HTT silencing synergistically eliminated inclusions and restored transcriptomic profiles in Q111 mice.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "1b18285d77a2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[0].claims[0]",
+   "claim": "HTT-lowering strategies have yet to show meaningful clinical benefit.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "e4953a32dc59": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[10].claims[0]",
+   "claim": "SOM3355 is a beta1-blocker and VMAT1/2 inhibitor developed for HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "207e72327b19": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[10].claims[0]",
+   "claim": "The SOMCT03 primary efficacy outcome was not met (TMC difference -1.0, p = 0.0961).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "b18b94973a3f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[3]",
+   "claim": "In 2026 the HD trials literature reported the launch of two phase 3 efficacy trials, INVEST-HD (votoplam) and PRECISE-HD (pridopidine).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "f92c5df7f00a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[1].claims[0]",
+   "claim": "Roche discontinued the phase 2 GENERATION HD2 study of tominersen.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "cb822994f814": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[0]",
+   "claim": "RG6496 is an allele-selective ASO designed to lower mutant huntingtin while largely preserving wild-type expression; POINT-HD was launched and subsequently discontinued.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "1c05e0e1bd5e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[3]",
+   "claim": "uniQure announced that three-year data may support a Biologics License Application for accelerated approval.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "b0a9f9f223d2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[6]",
+   "claim": "Interim 12-month clinical results from SKY-0515 were reported in 2026.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "bcd121945621": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[3]",
+   "claim": "Preclinical updates for SRP-1005 and HRN001 were reported in 2026.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "4390600047fc": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[11].claims[0]",
+   "claim": "POINT-HD, the first-in-human study of RG6496, was launched and subsequently discontinued.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "bf6155fd400d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[2]",
+   "claim": "The HD Clinical Trials Update series (J Huntingtons Dis) lists all registered ongoing HD trials.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "8b28eb51196e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[4].claims[1]",
+   "claim": "An allele-selective ASO program (RG6496) was discontinued after launch.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "eaae93c17d42": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[2]",
+   "claim": "Antidopaminergic medications widely used for HD symptoms were associated with faster decline in a post hoc analysis of the PROOF-HD placebo arm, although residual confounding cannot be excluded.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "02345cce765d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[2]",
+   "claim": "In the PROOF-HD placebo arm, VMAT2-inhibitor-only use was associated with greater decline in cUHDRS and TFC than no antidopaminergic use.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "d07d9d61223b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[0]",
+   "claim": "Antidopaminergic medications, including antipsychotics, are widely used to manage motor and psychiatric symptoms in HD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "2efeb079a1c1": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[3].claims[1]",
+   "claim": "Antidopaminergic exposure, class and dose should be considered in trial design.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:47:03Z"
+  },
+  "e0876181ba10": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[4]",
+   "claim": "The sham-controlled AMT-130 phase 1/2 study enrolled 43 participants.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "25a7b7a51f7c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[5]",
+   "claim": "AMT-130 is also being studied in adults with early manifest HD.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "3f74d4275b8a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[0].claims[0]",
+   "claim": "A phase 2 RCT of NAC in premanifest HD is recruiting, sponsored by Western Sydney Local Health District.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "28bc948584fa": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[6]",
+   "claim": "AB-1001 striatal gene therapy is in a phase 1/2 dose-finding study sponsored by AskBio France SAS.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "6c6d4add6956": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[3]",
+   "claim": "A long-term follow-up study of grafted HD patients, sponsored by AP-HP, is registered (not yet recruiting).",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "ee104e066f83": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[0]",
+   "claim": "CHDI Foundation sponsors a first-in-human PET radioligand study of mutant huntingtin.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "fba541a93f08": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[5]",
+   "claim": "SKY-0515 has a phase 2/3 efficacy trial with cUHDRS as primary endpoint, a related phase 2/3 study and an extension study.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "c7ca52075463": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[8]",
+   "claim": "AAV5-miHTT lowered human mutant huntingtin mRNA and protein in all brain regions transduced by the vector in a transgenic minipig model.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "843690af5639": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[0]",
+   "claim": "CSF mutant huntingtin fell dose-dependently with HTTRx treatment.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "01adc443f4b5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[3]",
+   "claim": "Real-world adherence to tetrabenazine and deutetrabenazine has been analysed retrospectively in insurance claims data from the Symphony Health Solutions Integrated Dataverse (05/2017-05/2019).",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "5812817e730f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[3]",
+   "claim": "Plasma NfL is elevated in juvenile-onset and premanifest children; it was associated with caudate and putamen volumes in carriers within 20 years of predicted onset and in juvenile-onset patients.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "d2eefd1fd064": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[2].claims[0]",
+   "claim": "Under the hypothesis that somatic CAG expansion is required for pathogenesis, the pathogenic repeat threshold in brain would be longer than 40 CAGs and is currently unknown; the same authors' mouse data question that requirement.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "d7f14a654bb5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[1]",
+   "claim": "The ASOs WVE-120101 and WVE-120102 gave initial negative results.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "4f0f20d9e3f6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[0]",
+   "claim": "Q140 and Q111 HD mice reproduce somatic expansion, mHTT aggregation or inclusions, and transcriptional dysregulation.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "078065fbbb9b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[0].claims[1]",
+   "claim": "Most experimental-model studies of HD show increased oxidative stress markers, decreased antioxidant substances, or both.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  }
+ },
+ "updated_at": "2026-11-30T09:50:28Z"
+}

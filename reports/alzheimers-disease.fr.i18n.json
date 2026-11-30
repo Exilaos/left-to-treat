@@ -1,0 +1,32 @@
+{
+ "id": "alzheimers-disease",
+ "lang": "fr",
+ "checked_at": "2026-11-30T09:50:38Z",
+ "strings": 452,
+ "translated": 452,
+ "stale": 0,
+ "coverage": 1.0,
+ "issues": {
+  "$.identity.genetics[5].text": [
+   "numbers differ: EN ['4'] vs ['21', '4']"
+  ],
+  "$.identity.genetics[6].text": [
+   "tokens missing: APOE4-driven"
+  ],
+  "$.pipeline[10].claims[1].text": [
+   "tokens missing: APOE4-driven"
+  ],
+  "$.failures[0].lesson": [
+   "tokens missing: e4-linked"
+  ],
+  "$.repurposing[6].rationale": [
+   "numbers differ: EN [] vs ['21']"
+  ],
+  "$.repurposing[6].claims[0].text": [
+   "numbers differ: EN ['120', '3'] vs ['120', '21', '3']"
+  ],
+  "$.research_landscape.models[1].text": [
+   "tokens missing: APOE4-related"
+  ]
+ }
+}

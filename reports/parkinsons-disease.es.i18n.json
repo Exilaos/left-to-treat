@@ -1,0 +1,26 @@
+{
+ "id": "parkinsons-disease",
+ "lang": "es",
+ "checked_at": "2026-11-30T09:50:38Z",
+ "strings": 381,
+ "translated": 381,
+ "stale": 0,
+ "coverage": 1.0,
+ "issues": {
+  "$.pipeline[3].latest_result": [
+   "tokens missing: GBA1-PD"
+  ],
+  "$.failures[2].target": [
+   "tokens missing: GBA1-PD"
+  ],
+  "$.failures[2].lesson": [
+   "tokens missing: GBA1-PD"
+  ],
+  "$.failures[2].claims[1].text": [
+   "tokens missing: GBA1-PD"
+  ],
+  "$.quality.known_gaps[0]": [
+   "tokens missing: PD-1-excluding"
+  ]
+ }
+}

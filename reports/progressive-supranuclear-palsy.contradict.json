@@ -1,0 +1,1555 @@
+{
+ "id": "progressive-supranuclear-palsy",
+ "verdicts": {
+  "7ce29fefeacf": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[6]",
+   "claim": "Tau PET tracers are being evaluated in PSP, including a Mayo Clinic molecular imaging analysis with F-18 AV-1451 and a phase 2 study of a novel tau PET marker.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "6831bf34e9c7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[9].claims[0]",
+   "claim": "The Neurologic Stem Cell Treatment Study is a registered recruiting study of intravenous and intranasal bone marrow stem cells.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "cf6d54aaf9a4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[3]",
+   "claim": "The Swedish BioFINDER 2 study is an ongoing registered cohort including parkinsonian syndromes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "7846e386421c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[7].claims[0]",
+   "claim": "A registered trial studies repetitive TMS in PSP.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "8a653081933a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[2]",
+   "claim": "A long-term extension safety study of UCB0107 (bepranemab) in PSP is registered as active, not recruiting (phase 1).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "7041243d4dc9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[0]",
+   "claim": "The NADAPT trial is a phase 2 randomized double-blind trial of NAD replenishment in PSP and related disorders.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "aa55af2d96d2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[3].claims[0]",
+   "claim": "NADAPT randomizes NAD replenishment in PSP.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "51e82cc1200c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[0]",
+   "claim": "The PSP Clinical Trial Platform is a multi-center, multi-regimen trial evaluating safety and efficacy of investigational products in PSP.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "477ddac5e6e1": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[1]",
+   "claim": "Regimen A of the platform tests AADvac1 versus matching placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "395dc2b2c23f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[2]",
+   "claim": "ARO-MAPT-SC is being tested in healthy volunteers, early Alzheimer's disease and primary tauopathies including MAPT-FTD and PSP-Richardson syndrome (phase 1/2).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "6465b93d84fc": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[2]",
+   "claim": "Regimen B of the platform tests LM11A-31 versus matching placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "e4e8672fbc5b": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "number"
+   ],
+   "note": "Source is a single registered tDCS trial (NCT07291687), not multiple trials; it also includes CBD and Parkinson's disease.",
+   "suggested_fix": "Say 'A registered trial studies tDCS for motor function in PSP'.",
+   "path": "$.pipeline[7].claims[1]",
+   "claim": "Trials of tDCS in PSP motor function are registered.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "5fbc989e73d8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[2]",
+   "claim": "A phase 3 trial of NIO752 is registered as recruiting in 2026.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "71c90ad99426": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[0]",
+   "claim": "A phase 3 study of NIO752 versus placebo in PSP is recruiting, with change in mPSPRS-10 as primary endpoint and planned enrollment of 300.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "5802db5bb4ae": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[1]",
+   "claim": "A registered trial studies exercise and peer support (Wellness in PSP and CBD).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "e6816e23dcde": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[1]",
+   "claim": "Tributyrin for PSP is registered as a virtual phase 1/2 trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "17a959d6f6a7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[1]",
+   "claim": "A phase 2 study of NIO752 in primary tauopathies, with an open-label extension, is registered as not yet recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "b57ac1cd95cf": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[6].claims[1]",
+   "claim": "Immunochemical and pharmacologic data suggested the cholinergic system may play a role in cognitive and motor features of PSP.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "d3578f669da4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[0]",
+   "claim": "In a 21-patient crossover trial donepezil improved memory-test scores but worsened ADL/mobility, and was not recommended.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "d7b56378b73b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[5].claims[0]",
+   "claim": "Donepezil has at best selective, modest effects on cognition in PSP and deleterious effects on ADL/mobility.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "39036dc2490b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[1].claims[1]",
+   "claim": "In an MRI substudy (n=37), tideglusib reduced brain atrophy progression despite no clinical effect.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "7ac388c2faf3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[1].claims[0]",
+   "claim": "Tideglusib 600 or 800 mg showed no clinical efficacy on the PSP rating scale or secondary endpoints.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "9b0fcd889285": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[0].claims[0]",
+   "claim": "Davunetide did not differ from placebo in change in PSPRS (median 11.8 vs 11.8, p=0.41) or SEADL.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "9189c23a3bb7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[0].claims[1]",
+   "claim": "The investigators concluded davunetide is not an effective treatment for PSP and that disease-modifying trials are feasible.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "bb8a213da3f8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[4]",
+   "claim": "The NNIPPS cohort supplied the criteria used in the davunetide trial, and the TAUROS and davunetide trial data were reused for longitudinal MRI analysis in 99 placebo-treated patients.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "89510c8d8f1f": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "population",
+    "scope"
+   ],
+   "note": "Cochrane states there were no results for PSP patients; the GI side-effect finding is pooled across all conditions, not PSP-specific.",
+   "suggested_fix": "Say efficacy in PSP is unclear (no PSP data); GI side effects were seen across the included conditions.",
+   "path": "$.current_treatments[2].claims[1]",
+   "claim": "A Cochrane review found efficacy of cholinesterase inhibitors on cognition and activities of daily living in PSP unclear, with more gastrointestinal side effects.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "ee97f8389c74": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "population",
+    "scope"
+   ],
+   "note": "Rasagiline and rifampicin trials were in MSA, only tideglusib and davunetide in PSP; claim does not say so.",
+   "suggested_fix": "Specify that two of the four trials were in MSA and two (tideglusib, davunetide) in PSP.",
+   "path": "$.failures[6].claims[0]",
+   "claim": "Four large randomized disease-modification trials (rasagiline, rifampicin, tideglusib, davunetide) failed to demonstrate efficacy on primary outcomes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "c17e5aa5df0f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[0]",
+   "claim": "PSP is generally recognized as a sporadic disorder, although a small number of familial cases have been reported.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "66eb2c36ff9c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[1]",
+   "claim": "The MAPT H1 haplotype is a risk haplotype for PSP, and the H1c sub-haplotype is associated with disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "6c034c07e930": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[2]",
+   "claim": "A genome-wide association study of autopsy-proven PSP revealed additional risk alleles in STX6 and EIF2AK3.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "83790690289d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[5]",
+   "claim": "Atlas-based MRI volumetry shows highest effect sizes for midbrain, frontal lobes and third ventricle; these structures need fewer patients per arm (n=32-43) than the PSPRS (n=58) to detect a 50% progression change.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "5872a4de6c77": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[0]",
+   "claim": "The 2017 MDS criteria define four functional domains (ocular motor dysfunction, postural instability, akinesia, cognitive dysfunction) as clinical predictors of PSP.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "1efdb5b07087": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[1]",
+   "claim": "The MDS criteria stratify diagnosis into three degrees of certainty: probable PSP, possible PSP and suggestive of PSP.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "f5141b6038bf": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[2]",
+   "claim": "The MDS criteria were developed because the earlier NINDS/SPSP criteria had excellent specificity but limited sensitivity for variant PSP syndromes other than Richardson's syndrome.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "daa15cbc599a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[0]",
+   "claim": "PSP is now recognised as a range of motor and behavioural syndromes associated with a characteristic 4-repeat tau neuropathology.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "87168edf45e9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[3]",
+   "claim": "The MDS criteria include syndromes with few or mild symptoms that are suggestive of underlying PSP pathology and could allow earlier therapeutic intervention in the future.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "c46ec4c63af3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[2].claims[0]",
+   "claim": "Criteria that include mild early syndromes could provide an opportunity for earlier therapeutic intervention.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "0a0baf7ba358": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[1].claims[0]",
+   "claim": "Cilostazol enhanced proteasome function and attenuated tauopathy and cognitive decline in a tauopathy mouse model, suggesting repurposing potential.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "930f73e5908e": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "extrapolation",
+    "scope"
+   ],
+   "note": "Source shows one study (cilostazol) in rTg4510 mice; it does not say the model is generally used to test repurposed drugs, nor that it models PSP specifically.",
+   "suggested_fix": "Say cilostazol was tested in rTg4510 tauopathy mice.",
+   "path": "$.research_landscape.models[2]",
+   "claim": "rTg4510 tauopathy mice are used to test repurposed drugs.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "b7e69c5f5fdc": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[6]",
+   "claim": "Higher serum neurofilament light chain levels in PSP were associated with worse function and shorter survival.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "7a0a657c24ca": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[0]",
+   "claim": "Serum NfL in PSP is about twice that of controls and correlates with severity and survival (131 patients).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "4f099548b161": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source says BIIB092 'appears to be well tolerated' in a small 12-week phase 1b; claim drops the hedge.",
+   "suggested_fix": "Use 'appeared well tolerated'.",
+   "path": "$.failures[3].claims[1]",
+   "claim": "Phase 1b of BIIB092 (n=48) showed it was well tolerated up to 2100 mg, informing the PASSPORT phase 2.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "3cdf71ee1525": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[0]",
+   "claim": "Four-repeat tauopathies, including PSP, are defined by cytoplasmic inclusions predominantly composed of tau isoforms with four microtubule-binding domains.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "902e322932cc": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[4].claims[0]",
+   "claim": "In 4R tauopathies TPI-287 caused more falls (11 vs 3) and dose-related worsening of dementia symptoms versus placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "7da479863165": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[4].claims[1]",
+   "claim": "The authors conclude basket trials are valuable for early tau therapeutic development.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "3a679c7034a5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[1]",
+   "claim": "PSP is a 4R-tauopathy predominated by subcortical pathology in neurons, astrocytes and oligodendroglia.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "fb3f410af799": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[2]",
+   "claim": "Tau pathology uniformly predominates in neurons of the pallido-nigro-luysian axis across clinical subtypes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "4077e76c0532": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[1]",
+   "claim": "Six sequential stages of tau pathology involvement are described for Richardson syndrome in 81 autopsied cases.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "e632ac137f42": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[5]",
+   "claim": "Definitive diagnosis of PSP can only be confirmed at autopsy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "4599644c40e6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[2]",
+   "claim": "Current standard of care is multidisciplinary, supportive and symptomatic.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "9107b903c65d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[0]",
+   "claim": "PSP currently has no disease-modifying or disease-modulating therapy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "9a15f375bb7d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[2].claims[0]",
+   "claim": "The tilavonemab study was terminated after prespecified futility criteria were met at the second interim analysis.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "3e77349b0325": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[2].claims[1]",
+   "claim": "PSPRS change at 52 weeks did not differ from placebo (2000 mg: 0.0; 4000 mg: 1.0).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "529fd9a339b7": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope",
+    "other"
+   ],
+   "note": "Cited sources only show AbbVie and Biogen/BMS funding; UCB, Novartis and academic groups are not in them.",
+   "suggested_fix": "Limit to AbbVie and Biogen/BMS, or cite sources for UCB/Novartis/academic funding.",
+   "path": "$.research_landscape.consortia_funders[0]",
+   "claim": "Large PSP trials have been funded by industry sponsors (AbbVie, Biogen/BMS, UCB, Novartis) and academic groups.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "bfdbceeb76da": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[0]",
+   "claim": "Data from multiple laboratories suggest tau acts as a prion, propagating strains that create defined neuropathological patterns in mouse models.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "16ced8aef046": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[0]",
+   "claim": "Best-practice PSP care is patient-centred and delivered as part of a multidisciplinary team using pharmacological and non-pharmacological strategies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "82bbac6e16e8": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope",
+    "other"
+   ],
+   "note": "Cited sources show gosuranemab and tilavonemab phase 2 trials without efficacy, but neither states that no disease-modifying therapy is approved.",
+   "suggested_fix": "Cite a source for 'no approved DMT' (e.g. PMID 32487421) or drop it.",
+   "path": "$.overview.claims[1]",
+   "claim": "No disease-modifying therapy is approved; phase 2 tau-antibody trials of gosuranemab and tilavonemab were negative.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "28b2ca064526": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[0]",
+   "claim": "Gosuranemab lowered unbound N-terminal CSF tau by 98% but did not improve PSPRS at week 52 versus placebo (10.4 vs 10.6, P = 0.85).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "2473ca18cd62": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[3].claims[0]",
+   "claim": "This well-powered study suggests N-terminal tau neutralization does not translate into clinical efficacy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "bfa673d51c30": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[0].claims[0]",
+   "claim": "N-terminal tau neutralization did not translate into clinical efficacy despite strong CSF target engagement.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "0b2d90ae7fca": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[0]",
+   "claim": "Tau filaments from PSP define a new three-layered fold, and globular glial tauopathy filaments are similar.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "0630ce1aaee3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[1]",
+   "claim": "Filament folds allow a hierarchical classification of tauopathies that complements clinical diagnosis and neuropathology.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "d06261c4bc17": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[0]",
+   "claim": "A phase 2b protocol of sodium selenate (15 mg three times daily) in PSP uses an MRI volume composite as the primary outcome.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "336c645fff18": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[1]",
+   "claim": "The rationale is that protein phosphatase 2 activity is upregulated by sodium selenate, enhancing dephosphorylation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "112f82eaf659": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[5].claims[2]",
+   "claim": "TMEM106B fibrils were resolved from PSP brain tissue (n = 2) among other neurodegenerative diseases, indicating a shared fibrillization pathway.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "482c9e1a0b64": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[3]",
+   "claim": "Among atypical parkinsonian syndromes, PSP, MSA and CBD have prevalence estimates mostly below 10 per 100,000 and incidence around 1 per 100,000 person-years, stable over past decades.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "a7f3b67659cc": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[4]",
+   "claim": "Age at onset in PSP is typically in the late 60s, and the gender difference across atypical parkinsonian syndromes is not significant.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "81e29515aad9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[5]",
+   "claim": "The phenotype-pathology discrepancy in atypical parkinsonism makes epidemiological studies of PSP challenging.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "6cbad3710a13": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[5]",
+   "claim": "Survival after symptom onset in atypical parkinsonian syndromes is generally within 10 years, and respiratory infection is the major cause of death.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "7cb092ea66ee": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[5]",
+   "claim": "Genetic studies point to multifactorial causation involving myelin integrity, the endoplasmic reticulum unfolded protein response, microglia, vesicle trafficking and the ubiquitin-proteasome system.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "414d915fc0cf": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[6]",
+   "claim": "MAPT mutations cause rare familial forms of primary tauopathy, whereas in sporadic PSP and CBD MAPT H1 and H1c haplotypes strongly predominate.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "5c0ed4840181": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[0]",
+   "claim": "Genome-wide association studies identify MAPT as the strongest risk locus and several other loci robustly associated with PSP.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "2d3ea7f415c2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[2].claims[0]",
+   "claim": "Patients with PSP had decreased CoQ10 levels in cerebrospinal fluid, and results of CoQ10 treatment in PSP should be considered preliminary.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "678537579493": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[7]",
+   "claim": "Autonomic symptoms are frequent in PSP; dysphagia and constipation are the most common gastrointestinal symptoms, although objective testing does not always show actual autonomic impairment.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "15d77902a14f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[6]",
+   "claim": "Early accurate diagnosis remains a challenge because of heterogeneous presentations and frequent coexisting pathologies, especially Alzheimer disease and vascular disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "15c02e84c14d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[1]",
+   "claim": "PSP and CBS currently lack disease-modifying therapies, so care is limited to symptomatic therapies and support.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "d462065100a9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[1]",
+   "claim": "Patients benefit from timely diagnosis because of available symptomatic therapies, support groups and a growing number of clinical trials.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "a6bb027b105e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[3].claims[1]",
+   "claim": "Co-existing pathologies are frequent.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "f83c046da3f6": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "population",
+    "number"
+   ],
+   "note": "AUC 0.886 refers to distinguishing CBD from 'other FTLD-tau, such as PSP' (a group), not CBD vs PSP specifically.",
+   "suggested_fix": "Say CBD is distinguished from other FTLD-tau (e.g. PSP) with AUC 0.886.",
+   "path": "$.research_landscape.biomarkers[3]",
+   "claim": "CSF MTBR-tau275 and MTBR-tau282 may be the first affirmative biomarkers to aid diagnosis of primary tauopathies, and can distinguish CBD from PSP (AUC 0.886).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "d2838874064b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[4]",
+   "claim": "In a Canadian specialist centre cohort the most common onset symptoms were postural instability and falls (45%), cognitive-behavioral changes (22%) and parkinsonism (9%), and Richardson syndrome was the predominant phenotype (82%).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "ef414e29bee0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[0]",
+   "claim": "In a specialist-centre cohort, levodopa and amantadine produced partial and short-lasting benefit.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "0e73025e2a74": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[1]",
+   "claim": "The Rossy PSP Centre (Canada) collects longitudinal data every 6 months, biobanks biofluids and brain donations.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "cf2c1a3b1417": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.for_patients.claims[0]",
+   "claim": "The Rossy PSP Centre aims to advance PSP and related tauopathy research and fast-track patients into trials.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "f94498f0fd40": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[2]",
+   "claim": "A single-centre phase 2 FMT trial in 68 PSP-RS patients reported a PSPRS treatment benefit of 4.3 points at week 16.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "667973ea2347": {
+   "verdict": "UNSUPPORTED",
+   "issues": [
+    "other",
+    "scope"
+   ],
+   "note": "Funding statement lists the National Natural Science Foundation of China plus Henan provincial programs; no European funder appears.",
+   "suggested_fix": "Say the trial was funded by the National Natural Science Foundation of China and Henan provincial programs.",
+   "path": "$.research_landscape.consortia_funders[1]",
+   "claim": "European and Chinese national science foundations funded the FMT trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "316600459b99": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[1]",
+   "claim": "A 2023 meta-analysis of studies with similar methodologies estimated pooled PSP prevalence at 6.92 per 100,000 (95% CI 4.33-11.06), with very high heterogeneity.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "cdafd2357022": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[2]",
+   "claim": "Published PSP incidence estimates range from 0.16 to 2.6 per 100,000 person-years, and the authors call for studies using rigorous phenotyping and recent diagnostic criteria.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "0a44a01b9f86": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[0]",
+   "claim": "AZP2006 is a synthetic compound that targets tauopathies by stabilizing progranulin levels and reducing tau aggregation and neuroinflammation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "1685fac7bd76": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[5].claims[0]",
+   "claim": "A CRISPRi screen in human iPSC 4R-tau neurons identified over 500 genetic modifiers of seeding-induced tau propagation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "c86149070b0a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[5].claims[1]",
+   "claim": "The UFMylation cascade is altered in neurofibrillary-tangle-bearing neurons in PSP and Alzheimer's disease brains, and inhibiting it suppressed tau propagation in vitro and in vivo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "bf56461e1245": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[0]",
+   "claim": "Human iPSC-derived neurons expressing 4R tau with P301S mutation recapitulate progressive tau inclusions upon seeding.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "2fe3ed7922cf": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[4]",
+   "claim": "Unbiased CSF SOMAmer proteomics in PSP-Richardson cohorts identified differentially expressed targets as candidate fluid biomarkers to support therapeutic development.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "bc8fbcae0611": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "Source says participants were recruited through UCSF and the 4-Repeat Neuroimaging Initiative as separate channels; it does not say the initiative recruits at UCSF or that it is a fluid biomarker program.",
+   "suggested_fix": "Say participants in the CSF proteomics study were recruited through UCSF and 4RNI.",
+   "path": "$.research_landscape.cohorts_registries[2]",
+   "claim": "The 4-Repeat Neuroimaging Initiative recruits participants at UCSF for fluid biomarker research.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "2ce54377298c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[3]",
+   "claim": "A 2024 whole-genome sequencing study (1,718 cases, 2,944 controls) confirmed loci at MAPT, MOBP, STX6, SLCO1A2, DUSP10 and SP1 and uncovered novel signals including APOE, FCHO1/MAP1S, KIF13A, TRIM24, TNXB and ELOVL1.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "f30d4b19ca66": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[4]",
+   "claim": "In contrast to Alzheimer's disease, the APOE epsilon-2 allele, not epsilon-4, was the risk allele in PSP in the whole-genome sequencing study.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "18214fd2542e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[1]",
+   "claim": "MAPT, MOBP, STX6 and other loci are confirmed in a large whole-genome sequencing study, which also reports a burden of rare deletions and duplications in the H1/H2 region.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "484b22d3a794": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[8]",
+   "claim": "A 2024 consensus statement provides a practical algorithm so general neurologists can make an early provisional diagnosis of atypical parkinsonian disorders including PSP.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "4c2c8506c359": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[0]",
+   "claim": "RING-Bait removed tau aggregates seeded from Alzheimer's disease and PSP brain extracts.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "d9b73e038ad0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[1]",
+   "claim": "AAV-delivered RING-Bait reduced tau pathology and improved motor function in P301S tau transgenic mice.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "f3897384760c": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "extrapolation",
+    "scope"
+   ],
+   "note": "Source shows one study treating P301S mice with RING-Bait; it does not state the model is generally used for tau-degrading therapies or that it models PSP.",
+   "suggested_fix": "Say RING-Bait was tested in P301S tau transgenic mice.",
+   "path": "$.research_landscape.models[1]",
+   "claim": "P301S tau transgenic mice are used to test tau-degrading therapies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "a6b7271ea474": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "phase_or_stage"
+   ],
+   "note": "Source says recent trials lasted 12 months, which 'may be insufficient'; it does not say they were phase 2.",
+   "suggested_fix": "Drop 'Phase 2'.",
+   "path": "$.identity.unmet_need[4]",
+   "claim": "Phase 2 trials of 12 months may be insufficient in PSP because of non-random missingness due to death, complicating efficacy readouts.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "347d47162543": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[1].claims[0]",
+   "claim": "A simulated phase 3 design proposes a combined function-survival endpoint (CAFS) with N=384 to give >80% power.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "3cd3da3cd70d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[10]",
+   "claim": "A prospective multicenter study tested automated diffusion-MRI machine learning (AIDP) to differentiate PD, MSA and PSP, positioning MRI-based classification as a candidate diagnostic workup tool.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "7ed4ce40472c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[8]",
+   "claim": "Cognitive and behavioural manifestations of PSP can overlap with frontotemporal dementia, including non-fluent aphasia, apathy and impulsivity.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "2927fda3a705": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[7]",
+   "claim": "Clinical criteria have limited sensitivity: pathologically confirmed PSP often presented initially with a syndrome other than PSP-Richardson's syndrome.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "2eabb994cb3c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[9]",
+   "claim": "Cognitive screening profiles (bedside tools) differ across PSP, CBS, MSA and PD and can help diagnosis in the PROSPECT-M-UK and Oxford Discovery cohorts (1,138 people).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "a2670ba72999": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[0]",
+   "claim": "PROSPECT-M-UK and Oxford Discovery harmonized cohorts include 1,138 people with PSP, CBS, MSA and PD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "66e75b6b8f56": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[9]",
+   "claim": "Apathy and impulsivity are very common in PSP and negatively predict survival.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "729952957134": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement",
+    "extrapolation"
+   ],
+   "note": "Source says apathy/impulsivity are associated with noradrenergic deficits 'in preclinical models and other diseases', with deficits that can be severe in PSP; the association itself is not shown in PSP.",
+   "suggested_fix": "Say noradrenergic deficits can be severe in PSP and are linked to apathy/impulsivity in preclinical models and other diseases.",
+   "path": "$.mechanisms[6].claims[0]",
+   "claim": "Apathy and impulsivity in PSP are associated with noradrenergic deficits that can be severe.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "50688afddab4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[6].claims[0]",
+   "claim": "NORAPS is a randomised, double-blind, placebo-controlled crossover phase IIb trial of oral atomoxetine 40 mg daily versus placebo, 8 weeks each, for cognitive and behavioural changes in PSP syndromes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "7f6a678ff928": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement",
+    "extrapolation"
+   ],
+   "note": "The association with apathy/impulsivity is stated for preclinical models and other diseases, not demonstrated in PSP; 'motivating NORAPS' is the dossier's inference.",
+   "suggested_fix": "Add 'in preclinical models and other diseases'.",
+   "path": "$.repurposing[0].claims[0]",
+   "claim": "Apathy and impulsivity are associated with noradrenergic deficits in PSP, motivating the NORAPS atomoxetine trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "1579b015f314": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[0]",
+   "claim": "PSP is a rare and severe neurodegenerative tauopathy with diverse clinical phenotypes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "5b256ef0dd82": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[0]",
+   "claim": "As of 2026, a PRISMA-based global review reports PSP prevalence of 5-6.4 per 100,000, depending on diagnostic criteria and healthcare infrastructure.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "fd6f0010a13c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[1]",
+   "claim": "Clinical phenotypes include Richardson's syndrome (PSP-RS), PSP-parkinsonism (PSP-P), PSP-progressive gait freezing (PSP-PGF) and PSP-corticobasal syndrome (PSP-CBS).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "e7c22652345f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[2]",
+   "claim": "Common manifestations include supranuclear gaze palsy, frequent falls, cognitive impairment and motor dysfunction.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "59695834d6cd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[3]",
+   "claim": "A global review reports shorter survival in PSP-RS (5-7 years) than in the milder PSP-P phenotype (8-12 years).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "39a6472a321a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[4]",
+   "claim": "Diagnostic accuracy has improved with adoption of the MDS-PSP criteria, which facilitate recognition of diverse phenotypes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "24cbb2e897aa": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[1]",
+   "claim": "In a phase 2a PSP trial (36 randomized) AZP2006 had acceptable safety, blood-brain barrier crossing and trends favouring slower progression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "93df273468f2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[0]",
+   "claim": "In a 19-patient crossover trial of deep TMS in PSP, patients and caregivers appreciated gait improvements but only for about a week.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "4fa27879ae56": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[2]",
+   "claim": "A 2026 study measured plasma pTau217, pTau181, pTau231, NfL and GFAP to differentiate PSP from Parkinson disease, as a noninvasive alternative to tau PET.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "e4667ce5c2dc": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement",
+    "other"
+   ],
+   "note": "Source says the potential of plasma pTau to differentiate PSP from PD 'remains unclear'; it does not say 'validation is incomplete' and the study reports an independent validation cohort (AUC 0.825, with MRI).",
+   "suggested_fix": "Say the ability of plasma pTau217/NfL to separate PSP from PD remains unclear (with MRI combination reaching AUC 0.825 in validation).",
+   "path": "$.open_questions[4].claims[0]",
+   "claim": "Plasma pTau217 and NfL are being tested to separate PSP from PD, but validation is incomplete.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "e208f2229371": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[0]",
+   "claim": "PSP is characterized by atrophy and neuroinflammation of the brainstem, basal ganglia and, to a lesser degree, the cortex.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "ea728c97f584": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[1]",
+   "claim": "Higher subcortical inflammation on [11C]-PK11195 PET was associated with shorter survival in a small PSP cohort.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "426317f131c2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[1]",
+   "claim": "Plasma NfL and subcortical neuroinflammation (PK11195 PET) were associated with shorter survival, whereas PSPRS was not a significant predictor in a small cohort.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "d1dd66ab8483": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[2]",
+   "claim": "Distinct high-molecular-weight tau assemblies differ in abundance and seeding activity across PSP brains, suggesting molecular subtypes.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "389d86932e42": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[2]",
+   "claim": "Cases with high tau seeding activity display molecular signatures of altered immune and metabolic pathways.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "b6249b5997b7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[7]",
+   "claim": "4R-tau seeding activity measured by seed amplification assays may help stratify patients.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "109d0c336745": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[3].claims[0]",
+   "claim": "The reasons for clinical heterogeneity in PSP are unknown.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "b0c42596ea52": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[0]",
+   "claim": "As of 2026, no disease-modifying therapy has been approved for PSP, and PSP is described as a rare, fatal tauopathy with no approved treatments.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "581f41d467e2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[1]",
+   "claim": "Bepranemab, a mid-region tau antibody, was well tolerated in a phase 1b PSP trial (n=25) with an 80.41% reduction in mean free CSF tau.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "dcd64e524f2d": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "drug_or_target",
+    "phase_or_stage",
+    "other"
+   ],
+   "note": "Source supports high target occupancy for bepranemab. Neither the abstract nor the NIO752 record says bepranemab is 'in extension' or that NIO752 is a MAPT-lowering therapy.",
+   "suggested_fix": "Keep 'high target occupancy'; cite the bepranemab OLE record and a source describing NIO752 as MAPT-lowering, or drop those parts.",
+   "path": "$.open_questions[0].claims[1]",
+   "claim": "Mid-region bepranemab showed high target occupancy and is in extension; MAPT-lowering therapies are in phase 3.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "abad6729d2e7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[1].claims[1]",
+   "claim": "Promising improvements include PSPRS-15 and -10, MRI volumetry, wearables, platform and adaptive designs.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "a8a3c58e3a44": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[3]",
+   "claim": "Across parkinsonian disorders, clinical development has focused mainly on Parkinson's disease with limited progress in other disorders such as PSP.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "2e4178c48a25": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[1]",
+   "claim": "A systematic review through May 2025 found no disease-modifying therapy approved for any parkinsonian disorder, including PSP.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:46:44Z"
+  },
+  "90af896f62bd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[7].claims[1]",
+   "claim": "A registered trial studies tDCS for motor function in PSP.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "8da1b88498b4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[1]",
+   "claim": "A Cochrane review found the efficacy of cholinesterase inhibitors on cognition and activities of daily living unclear in people with HD, CADASIL, MS, PSP or FTD; it reported no PSP-specific results, and gastrointestinal side effects were seen across the included conditions.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "26f0e41c3b25": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[6].claims[0]",
+   "claim": "Four large randomized disease-modification trials failed to demonstrate efficacy on primary outcomes: rasagiline and rifampicin in MSA, and tideglusib and davunetide in PSP.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "c15f404b3020": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[2]",
+   "claim": "Cilostazol was tested in rTg4510 tauopathy mice.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "03d3a1ca4a12": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[3].claims[1]",
+   "claim": "Phase 1b of BIIB092 (n=48) found repeated doses of up to 2100 mg appeared well tolerated, informing the PASSPORT phase 2.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "4ec8786b54fe": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[1]",
+   "claim": "PSP has no current cure or disease-modulating therapies; phase 2 trials of the tau antibodies gosuranemab and tilavonemab showed no efficacy.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "0eda7782029d": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "The BIIB092 source is a 48-participant phase 1b trial, not a large trial; 'Large' is not supported for both sources.",
+   "suggested_fix": "Replace 'Large PSP trials' with 'PSP trials'.",
+   "path": "$.research_landscape.consortia_funders[0]",
+   "claim": "Large PSP trials have been funded by industry sponsors, including AbbVie and Biogen/Bristol-Myers Squibb.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "1e157908d8a2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[3]",
+   "claim": "CSF MTBR-tau275 and MTBR-tau282 may be the first affirmative biomarkers to aid diagnosis of primary tauopathies, and distinguish CBD from other FTLD-tau such as PSP (AUC 0.886).",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "0b7bcc07954b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[1]",
+   "claim": "The FMT trial was funded by the National Natural Science Foundation of China and Henan provincial programs.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "88863dd01b6a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[2]",
+   "claim": "Participants in a CSF proteomics study were recruited through UCSF and the 4-Repeat Neuroimaging Initiative.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "cce039348f5f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[1]",
+   "claim": "RING-Bait AAV treatment was tested in P301S tau transgenic mice, reducing tau pathology and improving motor function.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "ecd896756389": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[4]",
+   "claim": "Trials of 12 months may be insufficient in PSP because of non-random missingness due to death, complicating efficacy readouts.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "11a8c695087d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[6].claims[0]",
+   "claim": "Noradrenergic deficits can be severe in PSP and are associated with apathy and impulsivity in preclinical models and other diseases.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "cde18d9bfccc": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "drug_or_target"
+   ],
+   "note": "Abstract does not say atomoxetine acts on noradrenergic deficits or that NORAPS targets apathy/impulsivity; it states the trial evaluates atomoxetine for cognitive and behavioural changes (primary: challenging behaviours subscale).",
+   "suggested_fix": "Rewrite the second clause: 'the NORAPS trial evaluates atomoxetine for cognitive and behavioural changes in PSP.'",
+   "path": "$.repurposing[0].claims[0]",
+   "claim": "In preclinical models and other diseases, apathy and impulsivity are associated with noradrenergic deficits, which can be severe in PSP; the NORAPS atomoxetine trial targets this.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "06c8c369f45e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[4].claims[0]",
+   "claim": "The ability of plasma pTau to separate PSP from PD remains unclear.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "c2caef8c736f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[0].claims[1]",
+   "claim": "Mid-region bepranemab showed high target occupancy.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:28Z"
+  }
+ },
+ "updated_at": "2026-11-30T09:50:28Z"
+}

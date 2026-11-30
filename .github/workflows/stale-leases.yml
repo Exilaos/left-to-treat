@@ -1,0 +1,24 @@
+name: release stale leases
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const DAYS = 21;
+            const issues = await github.paginate(github.rest.issues.listForRepo, {
+              owner: context.repo.owner, repo: context.repo.repo, state: "open", labels: "lease", per_page: 100 });
+            const now = Date.now();
+            for (const i of issues) {
+              if ((now - new Date(i.updated_at).getTime()) / 86400000 < DAYS) continue;
+              await github.rest.issues.createComment({ owner: context.repo.owner, repo: context.repo.repo, issue_number: i.number,
+                body: `No activity for ${DAYS} days: this lease is released and the disease is free again. Reopen or open a new lease to continue.` });
+              await github.rest.issues.update({ owner: context.repo.owner, repo: context.repo.repo, issue_number: i.number, state: "closed", state_reason: "not_planned" });
+            }

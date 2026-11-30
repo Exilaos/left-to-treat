@@ -1,0 +1,16 @@
+{
+  "version": "0.1",
+  "note": "Prototype catalog of 10 diseases. The full catalog will be built from Orphanet (rare diseases without an approved disease-modifying therapy) plus a curated list of common diseases with high unmet need.",
+  "entries": [
+    {"id": "alzheimers-disease", "name": "Alzheimer's disease", "category": "common", "area": "Neurology", "ctgov_condition": "Alzheimer Disease", "status": "prototype"},
+    {"id": "parkinsons-disease", "name": "Parkinson's disease", "category": "common", "area": "Neurology", "ctgov_condition": "Parkinson Disease", "status": "prototype"},
+    {"id": "amyotrophic-lateral-sclerosis", "name": "Amyotrophic lateral sclerosis", "category": "rare", "area": "Neurology", "ctgov_condition": "Amyotrophic Lateral Sclerosis", "status": "prototype"},
+    {"id": "huntingtons-disease", "name": "Huntington's disease", "category": "rare", "area": "Neurology", "ctgov_condition": "Huntington Disease", "status": "prototype"},
+    {"id": "glioblastoma", "name": "Glioblastoma", "category": "rare", "area": "Oncology", "ctgov_condition": "Glioblastoma", "status": "prototype"},
+    {"id": "progressive-supranuclear-palsy", "name": "Progressive supranuclear palsy", "category": "rare", "area": "Neurology", "ctgov_condition": "Progressive Supranuclear Palsy", "status": "prototype"},
+    {"id": "multiple-system-atrophy", "name": "Multiple system atrophy", "category": "rare", "area": "Neurology", "ctgov_condition": "Multiple System Atrophy", "status": "prototype"},
+    {"id": "sanfilippo-syndrome-type-a", "name": "Sanfilippo syndrome type A (MPS IIIA)", "category": "rare", "area": "Metabolic / Pediatrics", "ctgov_condition": "Mucopolysaccharidosis Type IIIA", "status": "prototype"},
+    {"id": "angelman-syndrome", "name": "Angelman syndrome", "category": "rare", "area": "Neurodevelopment / Genetics", "ctgov_condition": "Angelman Syndrome", "status": "prototype"},
+    {"id": "cln3-disease", "name": "CLN3 disease (juvenile Batten disease)", "category": "rare", "area": "Neurology / Pediatrics", "ctgov_condition": "CLN3 Disease", "status": "prototype"}
+  ]
+}

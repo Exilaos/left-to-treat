@@ -1,0 +1,2495 @@
+{
+ "id": "alzheimers-disease",
+ "verdicts": {
+  "0c2059d5a612": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[2]",
+   "claim": "The Clarity AD study record includes a subcutaneous lecanemab arm alongside intravenous lecanemab and placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "21ba4792f436": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[9].claims[2]",
+   "claim": "Metformin in Alzheimer's dementia prevention (MAP, phase 2/3, 326 participants) uses FCSRT as primary endpoint and is active.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "2b88984f31a8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[1].claims[0]",
+   "claim": "The MAP trial (phase 2/3, 326 participants) is testing extended-release metformin for AD prevention.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "8aac60778ff6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[1]",
+   "claim": "AHEAD 3-45 (1400 participants) is active, with the A45 trial primary endpoint PACC5 change.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "bb607de427be": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[11].claims[2]",
+   "claim": "Cannabinoids (nabilone) are tested for agitation in AD in a blinded phase 3 trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "db3a5117e0ce": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[2]",
+   "claim": "TRAILBLAZER-ALZ 3 tests donanemab in preclinical AD with time to clinical progression on a CDR composite as primary endpoint.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "b854bebda53d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[7].claims[3]",
+   "claim": "A subcutaneous GV1001 phase 3 trial in moderate to severe AD (primary endpoint Severe Impairment Battery) is registered.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "9c0ea02e994f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[3]",
+   "claim": "AR1001 (AriBio) is in a phase 3 trial with CDR-SB as the primary endpoint (1535 participants).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "b5b9e92a4bb8": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "population"
+   ],
+   "note": "Sources describe asymptomatic (at risk) DIAD mutation carriers; 'early-symptomatic' carriers is not stated.",
+   "suggested_fix": "Drop 'and early-symptomatic'.",
+   "path": "$.pipeline[3].claims[1]",
+   "claim": "DIAN-TU is testing remternetug (stage 1 amyloid accumulation endpoints) in at-risk and early-symptomatic carriers.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "9508fb1cac0f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[7].claims[2]",
+   "claim": "A confirmatory phase 3 of masitinib in mild AD (primary endpoint iADRS change at week 24) is registered but not yet recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "255624c43d14": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "phase_or_stage"
+   ],
+   "note": "Record lists PHASE3; 'phase 3b' is not stated.",
+   "suggested_fix": "Say 'phase 3'.",
+   "path": "$.pipeline[1].claims[1]",
+   "claim": "TRAILBLAZER-ALZ 6 (NCT05738486) enrolled participants in a phase 3b study with ARIA-E frequency as the primary outcome.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "6d4c16d07a9e": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "Name 'ALTER-AD' and 'ketogenic approach' are not in the record (tricaprilin, phase 3, not yet recruiting are).",
+   "suggested_fix": "Remove acronym/ketogenic wording or cite a source.",
+   "path": "$.pipeline[9].claims[3]",
+   "claim": "The ALTER-AD phase 3 trial of tricaprilin (ketogenic approach) is registered but not yet recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "96f9b68fe614": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "'Pivotal' is not stated in the record (it says Phase 3); other details match.",
+   "suggested_fix": "Drop 'pivotal'.",
+   "path": "$.pipeline[12].claims[2]",
+   "claim": "A pivotal phase 3 trial of LIPUS-Brain in early AD (ADAS-J-cog-14 at week 72) is active.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "3f6b38d496a6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[4]",
+   "claim": "Xanamem 10 mg is in a phase 2/3 trial in AD dementia; T3D-959 in a phase 2b/3 trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "a3db826098a4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[11].claims[0]",
+   "claim": "Phase 3 programmes of KarXT in AD psychosis and agitation are recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "8acc1a8a558e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[11].claims[1]",
+   "claim": "ACP-204 is in a phase 2/3 trial in Alzheimer's disease psychosis (1074 participants).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "c4b3c4d8076d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[2]",
+   "claim": "The DIAN-TU Amyloid Removal Trial gives lecanemab to carriers and is active.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "4196e6cd0ff9": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "Trial name 'TRAILRUNNER-ALZ 3' is not in the record; phase 3, early AD and CDR primary endpoint match.",
+   "suggested_fix": "Drop the acronym or cite it.",
+   "path": "$.pipeline[0].claims[0]",
+   "claim": "Remternetug is being tested in a phase 3 trial (TRAILRUNNER-ALZ 3) in early AD with time to clinically meaningful progression on CDR as the primary endpoint.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "b2b81cea733b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[3]",
+   "claim": "A phase 2/3 trial is testing donanemab, RG6289 or their combination in PSEN1 E280A carriers.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "a23d765cb7cb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[1]",
+   "claim": "Roche is running two phase 3 trials of trontinemab in early symptomatic AD, with change in CDR-SB at week 72 as the primary endpoint.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "cc3fd72754b7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[6].claims[0]",
+   "claim": "A phase 3 trial (n=120) evaluates levetiracetam to prevent seizures in symptomatic AD in adults with Down syndrome.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "98ad5fdcea12": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[13].claims[0]",
+   "claim": "A randomized phase 4 trial (n=33,609, Finland) is testing whether recombinant zoster vaccine reduces new dementia diagnoses, with completion expected in 2030.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "d89102507ba6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[3]",
+   "claim": "Roche has started a phase 3 trial of trontinemab in cognitively unimpaired individuals at risk of progression to symptomatic AD (recruiting).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "6ec3d26eed67": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[1].claims[1]",
+   "claim": "A UK phase 3 trial is evaluating atomoxetine and metformin for sustained clinical response over 18 months in symptomatic AD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "08fcfb625e07": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[7].claims[0]",
+   "claim": "The Alzheimer's Risk Intervention Trial with Estradiol (phase 2/3, 400 participants) is registered, not yet recruiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "04d30f7f4e26": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[12].claims[0]",
+   "claim": "Ginkgo biloba 120 mg twice daily did not reduce overall dementia incidence or AD incidence in elderly individuals with normal cognition or MCI.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "b7df592492bb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[7]",
+   "claim": "Advanced dementia is associated with frequent pneumonia, febrile episodes and eating problems and high 6-month mortality; dementia is a leading cause of death but underrecognized as a terminal illness.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "f9b1fc3c344d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[6].claims[0]",
+   "claim": "Pneumonia, febrile episodes and eating problems are frequent complications of advanced dementia and are associated with high 6-month mortality; patients with proxies who understand prognosis receive less aggressive end-of-life care.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "9154a20c7993": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Abstract supports heterozygous rare TREM2 variants (R47H) raising AD risk, but does not mention microglia; 'linking microglial biology' is interpretation.",
+   "suggested_fix": "Drop the microglia clause or cite a source.",
+   "path": "$.identity.genetics[4]",
+   "claim": "Heterozygous rare variants in TREM2 (for example R47H) are associated with a significant increase in Alzheimer's disease risk, linking microglial biology to genetic risk.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "deca945330b8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[6].claims[0]",
+   "claim": "Semagacestat did not improve cognitive status, high dose worsened functional ability, and it caused more skin cancers and infections.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "1ffeacbb06ee": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[1].claims[0]",
+   "claim": "EXPEDITION 1 and 2 showed solanezumab failed to improve cognition or functional ability in mild-to-moderate AD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "613f9207e8ba": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[0].claims[0]",
+   "claim": "Bapineuzumab did not improve clinical outcomes in mild-to-moderate AD despite biomarker differences in APOE e4 carriers.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "f2dda472cfa6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[3]",
+   "claim": "Abeta is upstream of tau and triggers conversion of tau to a toxic state, but toxic tau can also enhance Abeta toxicity through a feedback loop.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "7bc257c7cac8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[1]",
+   "claim": "Soluble toxic aggregates of both Abeta and tau can self-propagate and spread through the brain by prion-like mechanisms.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "e53e367ab8db": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "FINGER design is described accurately, but 'a model later applied in US POINTER' is not in the source.",
+   "suggested_fix": "Remove the US POINTER clause or cite it.",
+   "path": "$.pipeline[13].claims[1]",
+   "claim": "FINGER was a 2-year multidomain intervention trial (diet, exercise, cognitive training, vascular risk monitoring) in at-risk older adults, a model later applied in US POINTER.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "10076b367f45": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[2]",
+   "claim": "Complement and microglia mediate early synapse loss in Alzheimer mouse models.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "be5cf75bccc6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[3]",
+   "claim": "Mouse models show complement- and microglia-mediated synapse loss induced by soluble Abeta oligomers.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "cf0c987656e2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[10]",
+   "claim": "The 2018 NIA-AA Research Framework proposed defining AD as a biological construct based on biomarkers to allow more precise interventional trials.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "9c619778911f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[2]",
+   "claim": "Symptomatic drugs only give small benefits: in Cochrane analyses donepezil produced small benefits on cognition, daily living and global state, and clinical heterogeneity makes it unlikely that any single drug will have a large effect.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "c1ea5011beec": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[0]",
+   "claim": "Cochrane review: donepezil in mild, moderate or severe AD gives small benefits in cognition, activities of daily living and clinician-rated global state over 12 to 24 weeks.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "ae0d93bf84e0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[3].claims[1]",
+   "claim": "Donepezil 23 mg/day was no more beneficial than 10 mg/day, while withdrawal and adverse events rose with dose.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "6f36ce7a08e5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[7].claims[0]",
+   "claim": "Idalopirdine is not effective for AD and increases liver enzymes and vomiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "5c075bce438f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[5].claims[2]",
+   "claim": "In SPRINT-MIND, intensive blood-pressure lowering reduced the combined rate of mild cognitive impairment or probable dementia (HR 0.85) even though the dementia-only endpoint was not significantly reduced.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "a9467598f15a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[6].claims[0]",
+   "claim": "Intensive blood pressure control did not significantly reduce probable dementia in SPRINT MIND, which may have been underpowered.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "b0dd4b5189b0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[0]",
+   "claim": "Memantine is licensed for moderate and severe AD and is widely used off-label in mild AD in the USA, but the Cochrane review found the evidence is against benefit in mild AD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "efad6c5b96ca": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[5].claims[0]",
+   "claim": "Verubecestat did not improve clinical ratings in prodromal AD and some measures suggested worse cognition and function than placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "5c0dd9397801": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[5].claims[2]",
+   "claim": "Verubecestat increased falls and injuries, suicidal ideation, weight loss, sleep disturbance, rash and hair color change.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "67af41ea9d96": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[6].claims[2]",
+   "claim": "Sodium oligomannate (GV-971) was proposed to act by remodelling gut microbiota and suppressing gut-bacteria-derived neuroinflammation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "ee17345521ec": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[12].claims[1]",
+   "claim": "Focused ultrasound can safely, noninvasively, transiently and reproducibly open the blood-brain barrier in the human hippocampus.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "acd62e083647": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[9].claims[4]",
+   "claim": "Intranasal insulin gave no cognitive or functional benefit over 12 months in the primary cohort of a multi-site trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "f8fe22ad40b2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[12].claims[1]",
+   "claim": "Intranasal insulin showed no benefit on ADAS-cog-12 at 12 months.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "bd4f6321b892": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[5].claims[1]",
+   "claim": "Both verubecestat and lanabecestat failed to slow decline and many cognitive measures showed treatment-associated worsening.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "390572a76f55": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[3]",
+   "claim": "APOE4 exacerbated synapse loss and neurodegeneration in iPSC-derived cerebral organoids from AD patients.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "bae0b34e3d69": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[1]",
+   "claim": "Human iPSC-derived cerebral organoids from APOE e4/e4 patients recapitulate APOE4-related synapse loss and neurodegeneration.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "b20f0e5d9049": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[1]",
+   "claim": "APOE-directed approaches (modulating levels, lipidation, blocking apoE-Abeta interaction, switching isoform) worked in APOE-humanized mouse models, but translation to human trials has proven challenging and no APOE-directed therapy was available as of 2021.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "d2505a97e4c3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[4]",
+   "claim": "APOE-humanized mouse models were used to test APOE-directed approaches but translation to human trials has been difficult.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "e36200079d61": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "36-week phase 3 cognitive improvement and a recruiting phase 4 record are supported, but 'this result has been debated' and a separate 'long-term trial' are not in the sources.",
+   "suggested_fix": "Drop 'debated' and the long-term trial clause, or cite sources.",
+   "path": "$.pipeline[8].claims[5]",
+   "claim": "A phase 3 trial of sodium oligomannate (GV-971) in China reported cognitive improvement over 36 weeks, but this result has been debated and a phase 4 and a long-term trial are ongoing.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "0f7403ccb1eb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[11].claims[3]",
+   "claim": "Low-dose lithium was not efficacious for agitation in AD but was safe and linked to global improvement in a four-site trial.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "4ee8ef6d60bb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[4].claims[0]",
+   "claim": "Low-dose lithium was not efficacious for agitation in AD but was safe, with global clinical improvement.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "be5cb1dc6943": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[12]",
+   "claim": "Neuropathology (plaques and tangles) remains central to the postmortem diagnosis of AD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "e9ca56b6ff0d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[2]",
+   "claim": "ARIA-E occurred in 35.2% of patients on aducanumab 10 mg/kg with at least one post-baseline MRI, 26.0% of them symptomatic.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "a160db0906a4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[5].claims[0]",
+   "claim": "A meta-analysis of observational studies found no neurocognitive risk from statin treatment and a potential favourable role, calling for randomized trials.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "7c4ded536ab1": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[1]",
+   "claim": "Alzheimer's disease is a progressive, irreversible and fatal disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "7235df51eb48": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[1]",
+   "claim": "EMERGE met its primary endpoint (high dose CDR-SB difference -0.39) but ENGAGE did not (difference +0.03), after both trials had been halted for futility on a pooled interim analysis.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "c305e0f08cb8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[4].claims[0]",
+   "claim": "EMERGE and ENGAGE gave discordant results after futility-based halting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "df4ac14a0a31": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[0]",
+   "claim": "As of 2023, an estimated 32 million people worldwide had Alzheimer's disease dementia, 69 million had prodromal AD and 315 million had preclinical AD, together about 416 million people or 22% of all persons aged 50 and above; the authors flag that estimates for the predementia stages are uncertain.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "768b73348403": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[8].claims[0]",
+   "claim": "Semorinemab did not slow clinical AD progression over 73 weeks but was well tolerated.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "4652cba4bb2c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[2]",
+   "claim": "There is a long preclinical stage in which amyloid-beta accumulates for more than a decade before widespread cortical tauopathy, neurodegeneration and symptoms appear.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "f8ea3ee061f0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[0]",
+   "claim": "AHEAD 3-45 is the first secondary prevention trial to use plasma biomarkers to accelerate screening and tests whether lecanemab can slow tau accumulation and prevent decline in preclinical AD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "9bdb2f295455": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[2]",
+   "claim": "In TRAILBLAZER-ALZ, donanemab-induced slowing of tau accumulation was more pronounced in participants with complete amyloid clearance and in regions affected later in the pathological sequence.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "d64c2e9e40c1": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[2].claims[0]",
+   "claim": "Crenezumab was well tolerated but did not reduce clinical decline in early AD, and both phase 3 trials were discontinued after interim analysis.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "c84d08ce4c3d": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Source is a DIAN-TU-001 ARIA paper: confirms a trial in DIAD mutation carriers, but not that DIAN follows families or that DIAN-TU runs platform trials.",
+   "suggested_fix": "Narrow to DIAN-TU-001 being a trial in dominantly inherited AD carriers, or cite DIAN/platform sources.",
+   "path": "$.research_landscape.cohorts_registries[2]",
+   "claim": "DIAN and DIAN-TU follow families with dominantly inherited AD and run platform trials in mutation carriers.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "5dcb078c955a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[1]",
+   "claim": "Alzheimer's disease is the most common cause of dementia worldwide and its prevalence is rising with longer lifespans.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "a7ee3a647537": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[1]",
+   "claim": "APOE is the strongest and most prevalent genetic risk factor and is estimated to impact more than half of all AD cases.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "9fbc51a3421d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[0]",
+   "claim": "ApoE seeds amyloid plaques, with apoE4 driving earlier and more abundant amyloid, and acts through multiple Abeta-dependent and Abeta-independent pathways.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "eac8d192fb68": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "date_or_status",
+    "overstatement"
+   ],
+   "note": "Cited abstracts show moderate slowing of decline and ARIA, but neither states that lecanemab and donanemab are approved, nor that ARIA is the principal risk.",
+   "suggested_fix": "Cite approval sources (e.g. 37357276, 39179297) or drop 'approved' and 'principal'.",
+   "path": "$.overview.claims[0]",
+   "claim": "Lecanemab and donanemab are approved anti-amyloid antibodies that modestly slow decline in early symptomatic AD, with ARIA as a principal risk.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "e450e6283f94": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[4]",
+   "claim": "Clinical stages used in trials are mild cognitive impairment due to AD and mild AD dementia ('early Alzheimer's disease'), confirmed by amyloid PET or cerebrospinal fluid testing.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "c4b39321d38c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[0]",
+   "claim": "Amyloid-beta aggregation may initiate or potentiate the pathologic processes of AD, and lecanemab binds soluble Abeta protofibrils.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "c5f05773b6d3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[0]",
+   "claim": "Clarity AD (1795 participants, 18 months): CDR-SB change was 1.21 with lecanemab versus 1.66 with placebo (difference -0.45, 95% CI -0.67 to -0.23), with a brain amyloid reduction of 59.1 centiloids greater than placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "7429e0957ca2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[1]",
+   "claim": "In Clarity AD, infusion-related reactions occurred in 26.4% and ARIA with edema or effusions in 12.6% of lecanemab-treated participants.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "911b7a4215e7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[0]",
+   "claim": "Amyloid PET (centiloids) is used as a pharmacodynamic endpoint: lecanemab reduced amyloid by 59.1 centiloids more than placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "9a17f4521180": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[1]",
+   "claim": "Clarity AD was funded by Eisai and Biogen, and the bepranemab phase 2 trial by UCB.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "e4a9ecce850b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[0]",
+   "claim": "AD results in brain atrophy caused by neuronal loss and synapse degeneration, and understanding synaptic degeneration is considered essential for new interventions.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "8f14a04b46a8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[4].claims[1]",
+   "claim": "One hypothesis is that glia excessively ingest synapses and modulate trans-synaptic spread of pathology.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "f612bf28813d": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source says risks 'can potentially be mitigated' by monitoring and early withdrawal 'when clinically possible'; 'are advised' is slightly stronger.",
+   "suggested_fix": "Say 'monitoring and early withdrawal when clinically possible may mitigate risks'.",
+   "path": "$.current_treatments[5].claims[1]",
+   "claim": "Antipsychotic use in dementia is associated with adverse outcomes including increased risk of reliance on long-term care and institutionalisation; monitoring and early withdrawal are advised.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "5bf21b598aea": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[2]",
+   "claim": "Buntanetap was well tolerated up to 80 mg once daily in AD and Parkinson's patients in an early trial, and a phase 3 trial in early AD (ADAS-Cog13) is active.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "6e3959ebff4b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[8].claims[2]",
+   "claim": "Tilavonemab was well tolerated but did not demonstrate efficacy in early AD, and further investigation was judged not warranted.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "a1f7c0bfdae0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[7].claims[1]",
+   "claim": "A phase 3 trial of masitinib, which targets mast cells and microglia, showed possible benefit at 4.5 mg/kg/day in mild-to-moderate AD and a confirmatory study was initiated.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "fd160f5adbf4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[3].claims[0]",
+   "claim": "Suvorexant acutely decreased tau phosphorylation and amyloid-beta concentrations in the human CNS; chronic-treatment studies are needed.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "7d896b13b0b4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[2]",
+   "claim": "A critical review argues that clinical trials of anti-amyloid antibodies indicate no or uncertain clinical effect and that Abeta plays a minor aetiological role, favouring multi-factor disease models.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "d1d3e214550b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[5].claims[0]",
+   "claim": "Critics argue evolving multi-factor disease models will better underpin the search for more effective strategies.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "a9f0d3726508": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[8]",
+   "claim": "Anti-amyloid therapy requires confirmed amyloid pathology and safety MRI monitoring for amyloid-related imaging abnormalities (ARIA); neuroradiology societies have published imaging protocols for ARIA surveillance.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "99d08b72d6f8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[6]",
+   "claim": "Appropriate use recommendations restrict lecanemab to early AD (MCI or mild dementia) with confirmed amyloid pathology and require clinician and institutional preparedness for serious events.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "da563e99f3d0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[2].claims[4]",
+   "claim": "In the A4 study, solanezumab did not slow cognitive decline over 240 weeks in preclinical AD (PACC difference -0.30, P=0.26).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "0242e12cf501": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[1].claims[1]",
+   "claim": "In A4, 1169 preclinical participants showed no significant difference in PACC at 240 weeks.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "981ad46dcc78": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[0]",
+   "claim": "The A4 study was funded by the US National Institute on Aging and others, and DIAN-TU by the National Institute on Aging, the Alzheimer's Association, the GHR Foundation and Roche/Genentech.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "1e41645d2191": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "ARIA-E 24.0% (donanemab) and 12.6% (lecanemab) are supported, but the cited abstracts do not say safety monitoring is mandatory.",
+   "suggested_fix": "Cite the appropriate use recommendations for the monitoring requirement.",
+   "path": "$.identity.unmet_need[3]",
+   "claim": "Anti-amyloid antibodies carry a mandatory safety-monitoring burden because ARIA is common: for example 24.0% ARIA-E with donanemab and 12.6% with lecanemab in the pivotal trials.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "9dc5809f194a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[0]",
+   "claim": "TRAILBLAZER-ALZ 2 (1736 participants) met its primary outcome: donanemab slowed clinical progression at 76 weeks in the low/medium tau and the combined populations, with a CDR-SB difference of about -0.7 points.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "c625fa2f8353": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[1]",
+   "claim": "Participants on donanemab were switched to blinded placebo when amyloid-clearance dose-completion criteria were met.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "e0cc54f9fd6c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[2]",
+   "claim": "In TRAILBLAZER-ALZ 2, ARIA with edema or effusion occurred in 24.0% on donanemab (52 symptomatic participants) versus 2.1% on placebo, and three donanemab-group deaths were considered treatment related.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "3197b67609c4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[13].claims[2]",
+   "claim": "The ACHIEVE trial of hearing intervention did not reduce 3-year cognitive decline in the total cohort, but the effect differed between the two study populations with higher-risk participants possibly benefiting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "a63a1e9aba98": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source hedges: findings 'suggest' a hearing intervention 'might' reduce cognitive change in higher-risk populations (from a prespecified sensitivity/interaction analysis); the claim states it as established.",
+   "suggested_fix": "Say 'suggested a possible benefit only in higher-risk participants'.",
+   "path": "$.open_questions[6].claims[1]",
+   "claim": "Hearing intervention reduced cognitive change only in higher-risk participants in ACHIEVE.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "cad7af76f109": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[8].claims[1]",
+   "claim": "The Lauriet trial of semorinemab in mild-to-moderate AD was negative on its prespecified co-primary endpoints.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "44f1c75e431b": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Abstract describes modest clinical benefit of Abeta-immunotherapy trials; it does not say 'approved' antibodies.",
+   "suggested_fix": "Drop 'Approved' or cite an approval source.",
+   "path": "$.identity.unmet_need[0]",
+   "claim": "Approved anti-amyloid antibodies give only a modest slowing of decline: the authors of a Cell review describe the clinical benefit as modest and call for deeper mechanistic understanding and earlier intervention.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "59f763050cfd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[1]",
+   "claim": "Recent Abeta-immunotherapy trials gave the first clear evidence that removing aggregated Abeta from the brains of symptomatic patients can slow progression of Alzheimer's disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "929ecf0406de": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[0].claims[0]",
+   "claim": "Immunotherapy reviewers argue that intervening early in the pathogenic cascade is required and that timing of intervention must be optimised.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "6db72eeec777": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[2]",
+   "claim": "Organoids from patients with PSEN1 or PSEN2 mutations develop AD-specific markers but show tissue patterning defects and altered development.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "fe0303104373": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Cited sources support only failed/discontinued anti-tau drugs and oral semaglutide (evoke) failing; BACE/gamma-secretase inhibition, simufilam and TREM2 agonism are not in the cited texts.",
+   "suggested_fix": "Cite sources for the other mechanisms or remove them.",
+   "path": "$.overview.claims[1]",
+   "claim": "Many mechanisms beyond amyloid have been tested and failed in phase 2 or 3: BACE and gamma-secretase inhibition, anti-tau antibodies, GLP-1 agonist, simufilam and TREM2 agonism.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "43ceed8b1639": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[0]",
+   "claim": "AD is characterised pathologically by amyloid-beta plaques and tau neurofibrillary tangles with loss of synapses and neurons, which eventually results in dementia.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "6221e3763930": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Source supports discontinuation of many tau drugs for toxicity/lack of efficacy, but not the statement that no therapy targeting tau, neuroinflammation or synaptic loss has proven benefit.",
+   "suggested_fix": "Limit to the anti-tau discontinuation claim.",
+   "path": "$.identity.unmet_need[5]",
+   "claim": "No therapy yet targets tau, neuroinflammation or synaptic loss with proven clinical benefit; trials of many anti-tau drugs were discontinued for toxicity or lack of efficacy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "cdc2e7fe6147": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "causal_language"
+   ],
+   "note": "Source says lack of efficacy of Abeta treatments led to the shift to tau; the tau-symptom correlation is given as reason tau targeting is more likely to work, not as the motivation for the shift.",
+   "suggested_fix": "Attribute the shift to lack of efficacy of Abeta-targeting treatments.",
+   "path": "$.mechanisms[1].claims[0]",
+   "claim": "Tau shows a stronger correlation with symptom severity than Abeta, which motivated a shift of therapeutic strategy towards tau.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "f9ac0f062b8c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[0]",
+   "claim": "In a randomized placebo-controlled phase 1b study in mild AD, BIIB080 reduced CSF t-tau, CSF p-tau181 and tau PET.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "3e45dbaa9f23": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "BIIB080 tau PET reduced accumulation vs placebo (n=13) is supported; use of tau PET as endpoint in bepranemab is not in the cited source.",
+   "suggested_fix": "Cite the bepranemab paper or remove the example.",
+   "path": "$.research_landscape.biomarkers[2]",
+   "claim": "Tau PET shows reduction with tau-lowering ASO therapy and is used as a trial endpoint (for example bepranemab).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "bfac1abe1f2f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[5].claims[0]",
+   "claim": "In a 12-week randomized trial, brexpiprazole 2 or 3 mg improved agitation in Alzheimer dementia versus placebo and was generally well tolerated.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "d3feda7d485c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[0]",
+   "claim": "APOE epsilon-2 and epsilon-4 are, respectively, the strongest protective and the strongest risk-increasing common genetic variants for late-onset Alzheimer disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "ca7bc10bc1da": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[3]",
+   "claim": "The APOE-related risk differs by age, sex and ancestry; for example a higher risk for women carrying APOE epsilon-3/4 was reproduced at ages 60 to 70 years.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "9b685e438ad8": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Rescue was shown for the homozygous R136S mutation; heterozygous R136S only partially protected and did not protect against Tau pathology. Claim omits this.",
+   "suggested_fix": "Specify 'homozygous'.",
+   "path": "$.identity.genetics[6]",
+   "claim": "A rare protective APOE variant (APOE3-R136S, Christchurch) rescued APOE4-driven tau pathology, neurodegeneration and neuroinflammation in mouse and human iPSC-derived neuron models, pointing to a therapeutic target.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "c48af60a0d3b": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Rescue of tau pathology applies to homozygous R136S; heterozygous did not protect against Tau pathology. Claim omits this.",
+   "suggested_fix": "Specify 'homozygous'.",
+   "path": "$.pipeline[10].claims[1]",
+   "claim": "The APOE3-R136S Christchurch variant rescued APOE4-driven tau pathology and neuroinflammation in models, suggesting a target for therapy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "548198e05453": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[3].claims[0]",
+   "claim": "GRADUATE I and II: CDR-SB difference at week 116 was -0.31 (P=0.10) and -0.19 (P=0.30) with lower plaque burden but no slower clinical decline.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "a75f6c802626": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[7].claims[0]",
+   "claim": "Gantenerumab lowered amyloid (about 56 to 66 centiloids) and altered CSF p-tau181 but did not significantly slow clinical decline.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "3278c266311d": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "date_or_status"
+   ],
+   "note": "Accelerated approval on 22 January 2023 is supported; the later conversion to traditional approval is not in the source.",
+   "suggested_fix": "Remove 'later converted to traditional approval' or cite it.",
+   "path": "$.current_treatments[0].claims[2]",
+   "claim": "The FDA granted accelerated approval to lecanemab on 22 January 2023, and later converted it to traditional approval.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "3b52c15c2364": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[0]",
+   "claim": "The FDA granted accelerated approval to aducanumab on 21 June 2021.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "f25cb413e4c6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[12].claims[0]",
+   "claim": "Focused ultrasound applied with six monthly aducanumab infusions temporarily opened the blood-brain barrier, and amyloid reduction was numerically greater in treated regions.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "3e1b56792002": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[7]",
+   "claim": "A commercially available plasma p-tau217 immunoassay identified biological AD with accuracy comparable to CSF biomarkers and detected longitudinal change including at the preclinical stage.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "6f9b3e197670": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[3]",
+   "claim": "Plasma p-tau217 increased annually only in amyloid-positive individuals, with the greatest increase in those with tau positivity, linking amyloid to tau progression in vivo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "e4c45ec6ebf3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[4]",
+   "claim": "Network meta-analysis found aducanumab, lecanemab and donanemab did not differ in effectiveness on cognitive function, and donanemab and lecanemab were less acceptable and tolerable than placebo.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "a0ae1289e337": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[4].claims[1]",
+   "claim": "A network meta-analysis suggested low-dose lithium may be safer than aducanumab, lecanemab or donanemab, though comparative efficacy is undetermined.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "a608ba1cbc37": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "Meta-analysis conclusion (benefits far below MCID, clinically meaningful harms) is supported; '(this interpretation is debated)' is not in the source.",
+   "suggested_fix": "Remove the parenthetical or cite a source for the debate.",
+   "path": "$.identity.unmet_need[1]",
+   "claim": "A 2024 meta-analysis judged that the cognitive and functional improvements from amyloid-targeting antibodies are below the minimal clinically important difference and come with clinically meaningful harms (this interpretation is debated).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "efe01330a7ac": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[2].claims[0]",
+   "claim": "A meta-analysis found improvements below minimal clinically important differences with clinically meaningful harms.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "f1d756bb2bc2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.models[0]",
+   "claim": "Mouse models of familial AD (5xFAD, APPswe/PSEN1dE9) develop tau hyperphosphorylation, but the effects of ageing differ by model, so model choice should match disease stage.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "f414a70f3089": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source says higher risk in women 'may serve as a clue' and that sex hormones/chromosomes interact with inflammation, metabolism and autophagy; claim states it as fact and phrases it as 'genetics and sex interact'.",
+   "suggested_fix": "Keep the hedge: 'may serve as a clue to mechanisms involving inflammation, metabolism and autophagy'.",
+   "path": "$.identity.genetics[7]",
+   "claim": "Genetics and sex interact: the higher risk of AD in women is a clue to disease mechanisms involving inflammation, metabolism and autophagy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "225b99c1ebe0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[7].claims[1]",
+   "claim": "The higher AD risk in women may serve as a clue to the mechanisms of the disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "1c7e87c74159": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "Cost-effectiveness vs standard of care and the 19.8% discontinuation are supported, but 'at its list price' and 'access is limited by cost and infrastructure' are not stated (model says cost-effective if priced below $5,100/yr).",
+   "suggested_fix": "Drop 'list price' and the access generalisation.",
+   "path": "$.identity.unmet_need[4]",
+   "claim": "Access is limited by cost and infrastructure: a 2024 US model found lecanemab not cost-effective at its list price, and in a real-world cohort 19.8% of patients discontinued treatment due to ARIA, financial barriers, comorbidities or preference.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "3f9312c710b4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[2]",
+   "claim": "In dominantly inherited AD, gantenerumab-driven fibrillar amyloid reduction affected CSF and plasma markers of neuroinflammation and neurodegeneration.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "f7d2f8d9f772": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[4]",
+   "claim": "In dominantly inherited AD, CSF and plasma markers of synaptic dysfunction, neuroinflammation and neurodegeneration change with fibrillar amyloid removal.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "d5d5bb76743b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[3]",
+   "claim": "In the United States, total 2024 payments for health care, long-term care and hospice for people aged 65 and older with dementia were estimated at $360 billion.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "dee63b0b6192": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[6].claims[1]",
+   "claim": "The US 'Facts and Figures' report documents the burden on family caregivers, the dementia workforce and society, and examines care navigation.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "e020720e71f2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[2]",
+   "claim": "A 2024 analysis of National Alzheimer's Coordinating Center and five biomarker cohorts proposed that APOE4 homozygotes represent a distinct genetic form of AD, with near-full penetrance of AD biology (by age 65 nearly all had abnormal CSF amyloid and 75% had positive amyloid scans) and a mean symptom onset around age 65.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "a3a4d7f015bb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[5]",
+   "claim": "Dominantly inherited Alzheimer disease (DIAD) is studied through the DIAN-TU platform, and the biomarker sequence in APOE4 homozygotes mirrors that of autosomal dominant AD and Down syndrome.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "5221f3c959ee": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[1]",
+   "claim": "The National Alzheimer's Coordinating Center database and five large biomarker cohorts were combined to study 3297 individuals pathologically and 10,039 clinically for APOE4.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "000514338d13": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[3].claims[1]",
+   "claim": "APOE4 homozygosity has been proposed to represent a genetic form of AD, suggesting the need for individualized prevention strategies and trials.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "468b0f35d669": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[5]",
+   "claim": "In the Core plus OLE safety dataset, ARIA-E was most common in APOE e4 homozygous participants (34.5%) and generally occurred within 3 to 6 months of treatment.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "ab24d063ba40": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[3].claims[0]",
+   "claim": "ARIA-E was most common in APOE e4 homozygous lecanemab participants (34.5%).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "6f5256b3199e": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source hedges ('may significantly improve ... in many patients'); trial was a small phase 2 (n=51) with wait-list control and ADAS-Cog only borderline (p=0.053).",
+   "suggested_fix": "Say 'may improve' and note it was small and unblinded.",
+   "path": "$.current_treatments[6].claims[4]",
+   "claim": "An intensive lifestyle programme improved cognition and function after 20 weeks in a small randomized trial in MCI or early dementia due to AD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "9b48622cfc6b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[9]",
+   "claim": "The 2024 Alzheimer's Association revised criteria state that an abnormal Core 1 biomarker result is sufficient to establish a diagnosis of AD, with later-changing Core 2 biomarkers (biofluid and tau PET) adding prognostic information, and propose an integrated biological and clinical staging scheme.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "9d6525160bc8": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[3].claims[2]",
+   "claim": "APOE4 neutrophil-microglia interactions mediated by IL-17F were linked to sex-dependent cognitive impairment in mouse models, suggesting an immune route for APOE4 risk in women.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "1182484c8b4e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[6]",
+   "claim": "Neocortical tau PET is the strongest predictor of cognitive decline among cognitively unimpaired older people with tau imaging, suggesting tau deposition is most closely linked to clinical decline.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "a9efc20ce2cf": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[0]",
+   "claim": "The A4 and LEARN studies followed amyloid-positive and amyloid-negative cognitively unimpaired older people longitudinally and provide natural-history data on amyloid, tau and decline.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "798d4e967b5f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[2]",
+   "claim": "In a prospective primary and secondary care study (1213 patients), a plasma p-tau217 based test had high diagnostic accuracy for AD using predefined cutoffs, and dementia specialists were 73% accurate without the test versus 91% with it.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "f3aa8ef30612": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[5].claims[2]",
+   "claim": "In a network meta-analysis of second-generation antipsychotics for behavioural symptoms of dementia, olanzapine had the worst tolerability and aripiprazole the highest acceptability.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "f9a0f4d785ea": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[4]",
+   "claim": "Head-to-head comparison of leading commercial blood tests found plasma p-tau217 measures most accurately classified amyloid and tau status, whereas plasma Abeta42/Abeta40 had relatively low accuracy.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "a3119653fd2c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[1]",
+   "claim": "Plasma p-tau217 is the best-performing blood biomarker for amyloid and tau status; plasma p-tau217 measures correlated more with cortical thickness than neurofilament light.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "263b993750f0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[5]",
+   "claim": "The International Working Group argues that most biomarker-positive cognitively normal individuals will not become symptomatic along a proximate timeline, and should be considered at risk rather than labelled as having AD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "38076a585103": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[0]",
+   "claim": "The International Working Group (2024) recommends defining AD as a clinical-biological construct, in contrast to the Alzheimer's Association revised criteria that allow a purely biological definition.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "4b25d4f64e84": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[4].claims[0]",
+   "claim": "The International Working Group recommends against labelling most biomarker-positive cognitively normal individuals as having AD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "c7646df8487a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[3].claims[1]",
+   "claim": "ARIA-E and ARIA-hemosiderin occurred in 24.9% and 22.9% of gantenerumab-treated participants across GRADUATE trials and extensions.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "f5003b262b42": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[0]",
+   "claim": "Evidence from experimental, epidemiological, neuropathological and genetic studies points to a pivotal role of immune processes in AD pathogenesis.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "8dc1bac8ee65": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Higher accuracy in cognitively impaired is supported and the review calls p-tau217 an enhanced diagnostic biomarker, but it also says plasma p-tau217 'can be an efficient screening tool'; the diagnostic-versus-screening contrast is not stated.",
+   "suggested_fix": "Drop the 'than as a screening biomarker' contrast.",
+   "path": "$.identity.diagnosis[5]",
+   "claim": "Plasma p-tau217 is more accurate in cognitively impaired than in cognitively unimpaired individuals, which suggests more utility as a diagnostic than as a screening biomarker.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "3477112cb358": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[1]",
+   "claim": "The sponsor of blarcamesine reported in a phase 2b/3 trial that treatment slowed clinical progression by 49.8% on ADAS-Cog13 at 48 weeks in the SIGMAR1 wild-type subgroup (sponsor-reported subgroup analysis).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "2432f8866aac": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[0].claims[4]",
+   "claim": "The failure of earlier anti-amyloid antibodies and the later successes of lecanemab, donanemab and remternetug are interpreted by some authors as supporting a role for Abeta in AD pathogenesis.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "db6d22ad8872": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[7].claims[1]",
+   "claim": "A 2025 review suggests CSF Abeta1-42 increases and downstream biomarkers should be considered to understand efficacy of future trials.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "d1527181c6e9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[5].claims[3]",
+   "claim": "BACE1 inhibitors faced limited efficacy and significant adverse effects; CNS-specific inhibitors are proposed.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "8e5db33ec805": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[3]",
+   "claim": "Risk factors for donanemab ARIA-E include APOE e4 allele number, microhemorrhages, cortical superficial siderosis, higher amyloid plaque and higher blood pressure; antihypertensive use lowered risk.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "8357ece1c260": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[0]",
+   "claim": "In the DIAN-TU open-label extension, partial or short-term amyloid removal showed no significant clinical effect, but long-term full amyloid removal potentially delayed symptom onset and dementia progression; the design (external controls) limits the conclusion.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "b6866c89ca25": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[5]",
+   "claim": "Donanemab is approved in the United States for early symptomatic AD, with surveillance MRIs before the 2nd, 3rd, 4th and 7th infusions and consideration of stopping once amyloid clearance is shown on PET.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "5ef9122c6ccd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[11]",
+   "claim": "Plasma p-tau217/Abeta42 ratio performance was equivalent to CSF tests in clinical and community cohorts.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "c9728ea720a5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[4]",
+   "claim": "A gradual up-titration schedule in TRAILBLAZER-ALZ 6 cut ARIA-E at 24 weeks from 23.7% (standard) to 13.7% with similar amyloid lowering.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "63d63d714647": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Cited source (Nature, Wales) supports herpesviruses possibly implicated and a Wales natural experiment showing reduced dementia; the Australian experiment is not in this source (and measured eligibility effect).",
+   "suggested_fix": "Cite the Australian paper (40267506) for the Australia clause.",
+   "path": "$.mechanisms[6].claims[0]",
+   "claim": "Neurotropic herpesviruses may be implicated in dementia, and natural experiments in Wales and Australia found that live-attenuated zoster vaccination reduced dementia diagnoses.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "53a19d23d1ea": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[2].claims[0]",
+   "claim": "A natural experiment in Wales (and confirmed in England and Wales) found a dementia-preventing or delaying effect of zoster vaccination less vulnerable to confounding than associational data.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "64fd019d5eb6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[5].claims[1]",
+   "claim": "In a meta-analysis of randomized trials of cardioprotective glucose-lowering drugs, GLP-1 receptor agonists (not SGLT2 inhibitors) were associated with a significant reduction in all-cause dementia (odds ratio 0.55).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "507663838659": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[0].claims[0]",
+   "claim": "A meta-analysis of randomized trials found GLP-1 receptor agonists associated with significant reduction in all-cause dementia.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "ab76fd1ddb25": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[6].claims[1]",
+   "claim": "An Australian quasi-experiment found zoster vaccination eligibility reduced dementia occurrence by 1.8 percentage points over 7.4 years.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "50e25c563910": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[2].claims[1]",
+   "claim": "An Australian quasi-experiment found a reduction in dementia of 1.8 percentage points over 7.4 years among those eligible for vaccination.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "09cb0305f7c6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[6].claims[3]",
+   "claim": "In EXERT, 12 months of supervised exercise did not differ from stretching on cognition in amnestic MCI, though cognition remained stable in both groups.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "d528d749ce9a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[2]",
+   "claim": "Global age-standardised incidence of Alzheimer disease and other dementias has been roughly stable, but absolute case numbers keep rising because of population ageing, most visibly in middle- and high-income regions (Global Burden of Disease 2021 analysis).",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "456d552bd313": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[7]",
+   "claim": "A real-world tertiary-centre cohort reported feasibility and safety of lecanemab but 19.8% of patients discontinued.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "92d4e7b6181b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[3]",
+   "claim": "Pathology is thought to take at least 20 years to accumulate, which creates a long window for prediction and prevention.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "14c454f9c127": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[3]",
+   "claim": "Antibodies cross the blood-brain barrier poorly, and trontinemab is a monovalent anti-transferrin-receptor bispecific antibody designed for brain delivery, whose human plasma and CSF pharmacokinetics were well predicted by a transferrin-receptor model.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "cc1a810a3ccb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[6]",
+   "claim": "The plasma pTau217/Abeta1-42 ratio (Lumipulse) was described in 2025 as the first FDA-cleared blood biomarker test for the diagnosis of Alzheimer's disease.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "1df44e0799d4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[0]",
+   "claim": "At 76 weeks in TRAILBLAZER-ALZ 6, ARIA-E frequency was 15.6% with modified titration versus 24.2% with standard dosing, with lower radiographic severity.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "52052083e98f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[6].claims[2]",
+   "claim": "A structured multidomain lifestyle intervention had a statistically significant greater effect on global cognition than a self-guided one in the US POINTER trial of at-risk older adults.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "cc6a91a98ae2": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Cited guideline says blood tests meeting >=90% sensitivity and specificity can substitute for PET/CSF in specialized care and that many commercial tests do not meet the thresholds; 'transforming diagnosis' and 'especially plasma p-tau217' are not stated in it.",
+   "suggested_fix": "Rephrase to the guideline's conditional recommendation, or cite a source for 'transforming'.",
+   "path": "$.overview.claims[2]",
+   "claim": "Blood-based biomarkers, especially plasma p-tau217, are transforming diagnosis.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "0d86e064f0b9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[1]",
+   "claim": "The Alzheimer's Association 2025 clinical practice guideline states that blood tests with at least 90% sensitivity and at least 75% specificity can triage, and tests with at least 90% sensitivity and specificity can substitute for amyloid PET or CSF testing in specialized memory care, while noting that many commercial tests do not meet these thresholds.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "c2336c20603f": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[3]",
+   "claim": "A 2025 Lancet Neurology meta-analysis concluded that plasma p-tau217 is a highly sensitive and specific biomarker for AD pathology, while about 90% of studies were at high risk of bias for not using predefined thresholds.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "d4eecb00fd3a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[4].claims[1]",
+   "claim": "Most plasma p-tau studies used non-predefined thresholds; prospective real-world implementation studies are needed.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "346374073c0d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[0]",
+   "claim": "In the phase 3 APOLLOE4 trial of valiltramiprosate in APOE4/4 homozygotes, early AD did not show significant clinical efficacy at 78 weeks but showed significant brain atrophy slowing.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "7959e255b38b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[1]",
+   "claim": "TREM2 variants increase the risk of late-onset AD and TREM2 is predominantly expressed on microglia; soluble TREM2 is an emerging biomarker of clinical progression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "38d6ca9bdf33": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Source says sTREM2 is an emerging candidate biomarker for clinical progression; 'in CSF' and 'marker of microglial activation' are not stated.",
+   "suggested_fix": "Drop 'in CSF' and the microglial-activation clause.",
+   "path": "$.research_landscape.biomarkers[3]",
+   "claim": "Soluble TREM2 in CSF is an emerging marker of microglial activation and clinical progression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "18f3f534307d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[10].claims[0]",
+   "claim": "APOE-targeted therapeutic strategies under development include structure correctors, agents enhancing lipidation and receptor-mediated lipid transport, anti-inflammatory modulation and gene therapies for isoform switching or allele silencing.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "8150fe9eb889": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[9].claims[1]",
+   "claim": "In the ELAD phase 2b trial, liraglutide was generally safe in non-diabetic patients with mild-to-moderate AD but showed no significant differences on ADCS-ADL or CDR-SB.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "dac0edd70361": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[4]",
+   "claim": "Open-label extension data (36 months) showed continued benefit and no new safety signals; after the first 6 months ARIA rates were low and similar to placebo with no association between ARIA and accelerated progression.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "816747a53dcb": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[0].claims[1]",
+   "claim": "Open-label data suggest benefit continues to accrue to 36 months and that long-term full amyloid removal may delay onset in DIAD, but these are uncontrolled or externally controlled.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "009bfce4b00b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[3]",
+   "claim": "A 2025 Cell perspective highlights tau-targeting approaches with PET-based slowing of tau accumulation and early signs of cognitive benefit.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "ebaa8b72b525": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[6]",
+   "claim": "Two phase 3 trials of simufilam in mild-to-moderate AD did not meet co-primary or secondary endpoints.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "2da961a011bf": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[9].claims[0]",
+   "claim": "Simufilam did not meet co-primary or secondary endpoints in two phase 3 trials.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "a17a1dbc8242": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[6].claims[0]",
+   "claim": "In the phase 3 trial, HMTM 16 mg/day arrested progression of neurodegeneration and reduced grey matter atrophy at 52 weeks but symptomatic activity in the control arm precluded separation on the primary clinical endpoints.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "2363737f953b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[5].claims[1]",
+   "claim": "Exploratory clinical analyses showed a consistent trend of slowed decline on cognitive, functional and global measures in the high-dose groups.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "b681f13f224a": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source says this was the first trial of a TREM2 agonistic antibody in early AD; 'first test of this mechanism in people' is broader than stated.",
+   "suggested_fix": "Say 'first trial in early AD'.",
+   "path": "$.mechanisms[2].claims[3]",
+   "claim": "A TREM2 agonistic antibody (AL002) was negative in a 381-participant phase 2 trial in early AD, the first test of this mechanism in people.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "87c732a4bb16": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[7].claims[0]",
+   "claim": "AL002, a TREM2 agonist antibody, did not change CDR-SB versus placebo at week 96 in 381 participants with early AD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "c19e4e121643": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[11].claims[0]",
+   "claim": "The most frequent AL002 adverse events were MRI changes resembling ARIA.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "ccb3d30fcd7a": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "overstatement"
+   ],
+   "note": "Source says this was the first TREM2 agonistic antibody trial in early AD and it was negative; 'showing the difficulty of microglial targeting' is an interpretation not stated in the source.",
+   "suggested_fix": "Drop the interpretive clause or attribute it as opinion.",
+   "path": "$.open_questions[5].claims[1]",
+   "claim": "The first TREM2 agonist trial was negative, showing the difficulty of microglial targeting.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "b729b26e0e87": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[5].claims[0]",
+   "claim": "Evidence from animal, clinical and real-world studies suggested reduced dementia and AD risk after GLP-1 receptor agonist exposure, which motivated the evoke and evoke+ trials.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "e875cce5f8a4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[9].claims[0]",
+   "claim": "Oral semaglutide did not slow clinical progression in early AD in the two phase 3 evoke trials.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "6b0c360ad249": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[10].claims[0]",
+   "claim": "Oral semaglutide was not efficacious in slowing clinical progression in early AD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "7ea88f0b2ea7": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.repurposing[0].claims[1]",
+   "claim": "Oral semaglutide failed in early symptomatic AD.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "9176b5e571f6": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[7]",
+   "claim": "Analyses of clinical meaningfulness in TRAILBLAZER-ALZ 2 were reported to support clinically meaningful donanemab effects on cognition and function.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "574c290e8c04": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[2].claims[1]",
+   "claim": "An alternative analysis reported clinically meaningful donanemab effects on cognition and function in TRAILBLAZER-ALZ 2.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "580b4116042e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[2]",
+   "claim": "Active tau vaccines (AADvac1, ACI-35, AV-1980R) show selective reduction of pathological tau with promising preclinical and early clinical results.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "33ab92064770": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[0]",
+   "claim": "The phase 2 bepranemab trial in prodromal-to-mild AD did not meet its primary endpoint, with hypothesis-generating differences favouring bepranemab on tau PET and ADAS-Cog14.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "8b237cc30767": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[4].claims[1]",
+   "claim": "Tau antibodies tested earlier (primarily N-terminal epitopes) failed to slow tau progression or cognitive decline.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "9b5103949e37": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[1].claims[0]",
+   "claim": "The bepranemab phase 2 missed its primary endpoint but suggested effects on tau PET and cognition that should be tested in trials stratified by baseline tau burden and APOE e4 status.",
+   "reviewer": "claude-sonnet-5-5",
+   "reviewed_at": "2026-11-30T09:48:08Z"
+  },
+  "40943ef3b1f4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[1]",
+   "claim": "DIAN-TU is testing remternetug (stage 1 amyloid accumulation endpoints) in at-risk (asymptomatic) carriers of dominantly inherited AD mutations.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "aa21c0e379e0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[1].claims[1]",
+   "claim": "TRAILBLAZER-ALZ 6 (NCT05738486) is a phase 3 study with ARIA-E frequency as the primary outcome.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "a68a4ea3248d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[9].claims[3]",
+   "claim": "A phase 3 trial of tricaprilin is registered but not yet recruiting.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "74fcd86c294c": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[12].claims[2]",
+   "claim": "A phase 3 trial of LIPUS-Brain in early AD (ADAS-J-cog-14 at week 72) is active.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "84eafa842674": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[0]",
+   "claim": "Remternetug is being tested in a phase 3 trial in early AD with time to clinically meaningful progression on CDR as the primary endpoint.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "935bec145aaa": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[4]",
+   "claim": "Heterozygous rare variants in TREM2 (for example R47H) are associated with a significant increase in Alzheimer's disease risk.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "716b1acd4d03": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[13].claims[1]",
+   "claim": "FINGER was a 2-year multidomain intervention trial (diet, exercise, cognitive training, vascular risk monitoring) versus control in at-risk older adults.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "c475ea0f1ba2": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[8].claims[5]",
+   "claim": "A phase 3 trial of sodium oligomannate (GV-971) in China reported cognitive improvement over 36 weeks, and a phase 4 trial is recruiting.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "a40c13db2de9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[2]",
+   "claim": "DIAN-TU-001 was a trial of gantenerumab and solanezumab in carriers of dominantly inherited Alzheimer disease mutations.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "9f1316467e47": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[0]",
+   "claim": "Lecanemab and donanemab are anti-amyloid antibodies that moderately slow decline in early symptomatic AD, with amyloid-related imaging abnormalities (ARIA) among the adverse events.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "394ab41ec140": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[5].claims[1]",
+   "claim": "Antipsychotic use in dementia is associated with adverse outcomes including increased risk of reliance on long-term care and institutionalisation; monitoring and early withdrawal when clinically possible may mitigate these risks.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "ec71a8e92d2e": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[3]",
+   "claim": "Anti-amyloid antibodies carry a frequent risk of ARIA: for example 24.0% ARIA-E with donanemab and 12.6% with lecanemab in the pivotal trials.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "0555fb4007ee": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[6].claims[1]",
+   "claim": "In ACHIEVE, findings suggested a hearing intervention might reduce cognitive change only in participants at increased risk for cognitive decline, not in those at decreased risk.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "e96e88d2e4aa": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[0]",
+   "claim": "Anti-amyloid immunotherapy trials have shown only modest clinical benefit: the authors of a Cell review call for a deeper understanding of disease mechanisms and for intervening early in the pathogenic cascade.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "ef22de2b242d": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Oral semaglutide failure and anti-tau trial discontinuations are supported, but 'many mechanisms beyond amyloid have been tested' is not stated in either source (only tau and GLP-1 are covered).",
+   "suggested_fix": "Reword to 'Anti-tau trials of many potential drugs were discontinued...; oral semaglutide was not efficacious...'.",
+   "path": "$.overview.claims[1]",
+   "claim": "Many mechanisms beyond amyloid have been tested, and trials of many potential anti-tau drugs were discontinued because of toxicity and/or lack of efficacy; oral semaglutide (a GLP-1 agonist) was not efficacious in slowing clinical progression in early AD.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "0754b18154ed": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[5]",
+   "claim": "Trials of many anti-tau drugs were discontinued because of toxicity and/or lack of efficacy.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "c1fbf991d796": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[1].claims[0]",
+   "claim": "Tau shows a stronger correlation with symptom severity than Abeta, so targeting tau is considered more likely to be efficacious once cognitive decline begins; the lack of efficacy of Abeta-targeting treatments led to a shift towards tau.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "4757e63d5bcc": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[2]",
+   "claim": "Tau PET showed reduced tau accumulation versus placebo at week 25 (n = 13) with the tau-lowering antisense oligonucleotide BIIB080.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "aa5278aa3082": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[6]",
+   "claim": "A rare protective APOE variant (APOE3-R136S, Christchurch), in its homozygous form, rescued APOE4-driven tau pathology, neurodegeneration and neuroinflammation in mouse and human iPSC-derived neuron models, providing a target for therapeutic development.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "b554ab34ceda": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[10].claims[1]",
+   "claim": "The homozygous APOE3-R136S Christchurch variant rescued APOE4-driven tau pathology and neuroinflammation in models, providing a target for therapeutic development.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "5642b905a2cf": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[0].claims[2]",
+   "claim": "The FDA granted accelerated approval to lecanemab on 22 January 2023.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "b54c54c1c078": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[1]",
+   "claim": "A 2024 meta-analysis judged that the cognitive and functional improvements from amyloid-targeting antibodies are far below the minimal clinically important difference and are accompanied by clinically meaningful harms.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "fe8052548b13": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "The quote refers to 'these complicated processes' (AD etiology and progression); the abstract lists inflammation, metabolism and autophagy as mechanisms through which sex hormones/chromosomes interact, not as what the sex-risk clue would help explain.",
+   "suggested_fix": "Say the higher AD risk in women may serve as a clue to better understand the complex processes of AD etiology and progression.",
+   "path": "$.identity.genetics[7]",
+   "claim": "The higher risk of AD in women may serve as a clue to better understand mechanisms involving inflammation, metabolism and autophagy.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "8a210a47385a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[4]",
+   "claim": "A 2024 US model found that neither targeted lecanemab treatment nor treatment unrestricted by APOE e4 genotype was cost-effective versus standard of care alone in MCI or mild dementia due to AD, and in a real-world cohort 19.8% of patients discontinued treatment due to ARIA, financial barriers, comorbidities or personal preference.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "782aa55e3881": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "'Unblinded' is not stated in the abstract (wait-list usual-care control only); 'small' is a judgement (n=51). Rest (20 weeks, phase 2, wait-list, may improve) is supported.",
+   "suggested_fix": "Remove 'unblinded' or cite a source stating it; say 'phase 2 randomized trial of 51 patients'.",
+   "path": "$.current_treatments[6].claims[4]",
+   "claim": "An intensive lifestyle programme may improve cognition and function after 20 weeks in some patients with MCI or early dementia due to AD, according to a small, unblinded randomized trial with a wait-list control.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "e46c0545fff4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[5]",
+   "claim": "Plasma p-tau217 demonstrates higher predictive accuracy for AD pathology in cognitively impaired than in cognitively unimpaired individuals.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "260fd49285bd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[6].claims[0]",
+   "claim": "Neurotropic herpesviruses may be implicated in the development of dementia, and a natural experiment in Wales found that live-attenuated zoster vaccination reduced dementia diagnoses.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "cd49f041c5f0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.overview.claims[2]",
+   "claim": "A clinical practice guideline states that blood-based biomarker tests with at least 90% sensitivity and specificity can substitute for amyloid PET or CSF biomarker testing in patients with cognitive impairment presenting to specialised memory care.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "9adb6b9db167": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[3]",
+   "claim": "Soluble TREM2 (sTREM2) is emerging as a promising candidate biomarker for clinical progression of AD.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "92969c8fc5f0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[3]",
+   "claim": "A TREM2 agonistic antibody (AL002) was negative in a 381-participant phase 2 trial in early AD, the first trial of a TREM2 agonistic antibody in early AD.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "12d888cdab70": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.open_questions[5].claims[1]",
+   "claim": "The first trial of a TREM2 agonistic antibody in early AD was negative.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T09:50:39Z"
+  }
+ },
+ "updated_at": "2026-11-30T09:50:39Z"
+}

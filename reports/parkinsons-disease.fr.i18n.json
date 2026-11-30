@@ -1,0 +1,14 @@
+{
+ "id": "parkinsons-disease",
+ "lang": "fr",
+ "checked_at": "2026-11-30T09:50:38Z",
+ "strings": 381,
+ "translated": 381,
+ "stale": 0,
+ "coverage": 1.0,
+ "issues": {
+  "$.quality.known_gaps[0]": [
+   "tokens missing: PD-1-excluding"
+  ]
+ }
+}

@@ -1,0 +1,1897 @@
+{
+  "schema_version": "0.1",
+  "id": "cln3-disease",
+  "name": "CLN3 disease (juvenile Batten disease)",
+  "synonyms": [
+    "Juvenile neuronal ceroid lipofuscinosis",
+    "JNCL",
+    "Juvenile Batten disease",
+    "Batten disease (CLN3)",
+    "Spielmeyer-Vogt-Sjogren-Batten disease",
+    "Neuronal ceroid lipofuscinosis type 3"
+  ],
+  "category": "rare",
+  "therapeutic_area": "Neurology / Pediatrics",
+  "last_updated": "2026-11-30",
+  "contributors": [
+    {
+      "agent": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "date": "2026-11-30"
+    }
+  ],
+  "overview": {
+    "summary": "CLN3 disease is an ultra-rare neurodegenerative lysosomal storage disorder caused by biallelic variants in CLN3, most often a common deletion removing exons 7 and 8. It typically begins with rapidly progressive vision loss around age 5 to 7, followed by cognitive decline, behavioural and psychiatric problems, seizures, motor decline and death in early adulthood. CLN3 encodes a lysosomal transmembrane protein implicated in lysosomal chloride efflux, glycerophosphodiester clearance and lysosomal trafficking. As of 2026 no disease-modifying therapy is approved. Candidate approaches include miglustat (a Phase 3 trial is registered), intrathecal AAV9 gene therapy (CLN-301, Phase 1/2) and splice-switching antisense oligonucleotides (preclinical). The related disease CLN2 has an approved enzyme replacement therapy, cerliponase alfa, which does not apply to CLN3.",
+    "status_line": "As of 2026-11-30: no approved disease-modifying treatment; 4 active interventional trials registered for CLN3 (one multi-disease), most advanced avenue is a not-yet-recruiting Phase 3 miglustat study.",
+    "claims": [
+      {
+        "text": "No approved disease-modifying therapy exists for CLN3 disease, as stated in a 2026 report.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40966007",
+            "quote": "no approved disease-modifying therapy"
+          }
+        ]
+      },
+      {
+        "text": "CLN3 disease is a rare, life-limiting pediatric neurodegenerative disorder.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40966007",
+            "quote": "rare, life-limiting pediatric neurodegenerative disorder"
+          }
+        ]
+      },
+      {
+        "text": "The loss of CLN3 causes a lethal neurodegenerative lysosomal storage disorder in children with a defect in glycerophospholipid metabolism.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36131016",
+            "quote": "Our results show that CLN3 is required for the lysosomal clearance of GPDs and reveal Batten disease as a neurodegenerative LSD with a defect in glycerophospholipid metabolism"
+          }
+        ]
+      }
+    ]
+  },
+  "identity": {
+    "codes": {
+      "orpha": "228346",
+      "omim": [
+        "204200"
+      ],
+      "icd11": "5C56.1",
+      "mondo": "MONDO:0008767"
+    },
+    "epidemiology": [
+      {
+        "text": "CLN3 disease is described as an ultra-rare neurodegenerative lysosomal storage disorder generally affecting individuals during the first decade of life.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41808212",
+            "quote": "CLN3 disease, also called Juvenile Neuronal Ceroid Lipofuscinosis (JNCL), or Batten disease, is an ultra‑rare, neurodegenerative lysosomal storage disorder generally affecting individuals during the first decade of life"
+          }
+        ]
+      },
+      {
+        "text": "Estimates of incidence for all neuronal ceroid lipofuscinoses combined range from 0.6 to 14 per 100,000 live births, depending on population and on clinical versus genetic classification; no CLN3-specific incidence figure is established in this dossier.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "27553520",
+            "quote": "Estimates of NCL incidence range from 0.6 to 14 per 100,000 live births but vary widely between populations"
+          }
+        ]
+      },
+      {
+        "text": "In an analysis of about 61,000 exomes, the carrier frequency of pathogenic CLN3 alleles was estimated at about 1 in 500 in the US population, among the highest of the NCL genes together with PPT1 and TPP1.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "27553520",
+            "quote": "PPT1, TPP1 and CLN3 carrier frequencies were found to be the highest of the NCLs, each at ~1/500"
+          }
+        ]
+      },
+      {
+        "text": "CLN3 disease is described as the most prevalent of the neuronal ceroid lipofuscinoses in a Swedish paediatric series, and CLN2, CLN6 and CLN3 are the most frequent NCLs in the South American-Caribbean region.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35716526",
+            "quote": "CLN3 disease (MIM# 204200), the most prevalent of the neuronal ceroid lipofuscinoses (NCL)"
+          },
+          {
+            "type": "pmid",
+            "id": "36034292",
+            "quote": "The CLN2, CLN6, and CLN3 disorders are the most frequent in the region."
+          }
+        ]
+      }
+    ],
+    "genetics": [
+      {
+        "text": "CLN3 disease is caused by biallelic mutations in the CLN3 gene.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37035740",
+            "quote": "caused by biallelic mutations in the CLN3 gene"
+          }
+        ]
+      },
+      {
+        "text": "A 966-bp deletion (c.461-280_677+382del966), known as the common 1-kb CLN3 deletion, has been reported; dating analysis suggests it arose approximately 1500 years ago.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37039534",
+            "quote": "c.461-280_677 + 382del966, the \"common 1-kb\" CLN3 deletion"
+          },
+          {
+            "type": "pmid",
+            "id": "37039534",
+            "quote": "Dating analysis suggested the deletion arose approximately 1500 years ago"
+          }
+        ]
+      },
+      {
+        "text": "The CLN3 exon 7-8 deletion (CLN3 delta7-8) is estimated to affect up to 85% of patients.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39535788",
+            "quote": "CLN3Δ7-8/Δ7-8 mutation (which affects ≤85% of patients)"
+          }
+        ]
+      },
+      {
+        "text": "The 1-kb deletion is typically associated with classic CLN3 disease, but homozygosity for it was also found in patients with a protracted phenotype, suggesting that genetic modifiers influence severity.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37039534",
+            "quote": "The common 1-kb deletion has been typically associated with classic CLN3 disease"
+          },
+          {
+            "type": "pmid",
+            "id": "37039534",
+            "quote": "This suggests that modifying genetic factors may be important in determining this somewhat milder phenotype"
+          }
+        ]
+      },
+      {
+        "text": "Long-read RNA sequencing has revealed unexpected transcript complexity at the CLN3 locus.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39367445",
+            "quote": "CLN3 transcript complexity revealed by long-read RNA sequencing analysis"
+          }
+        ]
+      },
+      {
+        "text": "CLN3 is one of at least a dozen genes whose mutations cause neuronal ceroid lipofuscinoses; the NCLs are genetically distinct but clinically similar.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "27553520",
+            "quote": "While clinically similar, they are genetically distinct and result from mutations in at least twelve different genes"
+          }
+        ]
+      }
+    ],
+    "clinical_course": [
+      {
+        "text": "A 2026 synthesis of nine natural history studies (423 patients) gave weighted mean ages at onset of 6.1 years for vision loss, 8.5 for behavioural changes, 9.3 for cognitive decline, 10.2 for seizures, 11.0 for motor decline, 11.4 for complete blindness and 22.4 for death.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41501856",
+            "quote": "vision loss (6.1 ± 1.6, N = 254), behavioural changes (8.5 ± 3.9, N = 194), cognitive decline (9.3 ± 3.1, N = 219), seizures (10.2 ± 3.0, N = 243)"
+          },
+          {
+            "type": "pmid",
+            "id": "41501856",
+            "quote": "complete blindness (11.4 ± 3.6, N = 171)"
+          }
+        ]
+      },
+      {
+        "text": "In the same synthesis, mean age at death was 22.4 years (SD 4.4, N = 95), with loss of independent walking at about 19.5 years and enteral tube feeding at about 22.0 years.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41501856",
+            "quote": "loss of independent walking (19.5 ± 3.2, N = 70), feeding difficulties requiring enteral feeding tube (22.0 ± 1.6, N = 35), and death (22.4 ± 4.4, N = 95)"
+          }
+        ]
+      },
+      {
+        "text": "Vision loss is typically the first symptom: onset at 5 to 9 years in a protracted-CLN3 cohort, and a mean of 5.3 years in a case series of eight children.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37039534",
+            "quote": "Visual impairment was the initial symptom, with onset at 5-9 years, similar to classic CLN3 disease"
+          },
+          {
+            "type": "pmid",
+            "id": "31926949",
+            "quote": "Age of onset ranged from 3 to 7 years (mean, 5.3 years)"
+          }
+        ]
+      },
+      {
+        "text": "In a literature and referral-centre analysis, cognitive decline began at a mean age of 6.8 years, in parallel with visual decline (6.4 years), and cognitive dysfunction was present around diagnosis in classical CLN3 disease.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "29392585",
+            "quote": "Onset of cognitive decline at a mean age of 6.8 years (range 2-13 years, n = 19) paralleled onset of visual deterioration at a mean age of 6.4 years"
+          },
+          {
+            "type": "pmid",
+            "id": "29392585",
+            "quote": "Cognitive dysfunction is universally present around diagnosis in classical CLN3 disease."
+          }
+        ]
+      },
+      {
+        "text": "A protracted CLN3 phenotype exists, with visual loss followed by seizures a mean of 12 years later and deaths at ages 31, 31 and 52 years in a small cohort.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37039534",
+            "quote": "Mean time from onset of visual impairment to seizures was 12 years (range = 6-41 years)"
+          },
+          {
+            "type": "pmid",
+            "id": "37039534",
+            "quote": "Age at death for the three deceased patients was 31, 31, and 52 years"
+          }
+        ]
+      },
+      {
+        "text": "Emotional and behavioural problems are frequent: in a national sample of 20 individuals aged 7-29, affected individuals scored in the borderline clinical range on ASEBA total problems, and quality of life was severely reduced for both patients and parents.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42277918",
+            "quote": "individuals with CLN3 disease scored in the borderline clinical range for the ASEBA total problem scores"
+          },
+          {
+            "type": "pmid",
+            "id": "42277918",
+            "quote": "A severely reduced quality of life was reported for both affected individuals and their parents"
+          }
+        ]
+      },
+      {
+        "text": "Recurrent non-epileptic episodes of frightened facial and body expression occur in more than half of post-adolescent patients.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37771451",
+            "quote": "occur in more than half of post-adolescent patients with juvenile neuronal ceroid lipofuscinosis"
+          }
+        ]
+      },
+      {
+        "text": "Patients with CLN3 disease appear vulnerable to severe drug-induced hyperthermia with rhabdomyolysis when given antipsychotic or antidepressant drugs; in a Swedish series, three of four patients died.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35716526",
+            "quote": "Our study points to a vulnerability to drug-induced hyperthermia in patients with CLN3 disease"
+          },
+          {
+            "type": "pmid",
+            "id": "35716526",
+            "quote": "resulted in the death of three of the patients"
+          }
+        ]
+      },
+      {
+        "text": "Psychiatric manifestations are a core, developmentally modulated component of NCLs; management remains largely empirical and palliative.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42298645",
+            "quote": "Psychiatric manifestations represent a core and developmentally modulated component of NCLs"
+          },
+          {
+            "type": "pmid",
+            "id": "42298645",
+            "quote": "management remains largely empirical and palliative"
+          }
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "text": "Diagnosis is delayed or mistaken because the most common presenting symptom, visual loss, is attributed to more common eye conditions.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41808212",
+            "quote": "There can be a delay in diagnosis or misdiagnosis due to a lack of awareness, and when the most common presenting symptom of visual loss is attributed to more common conditions affecting vision"
+          }
+        ]
+      },
+      {
+        "text": "In eight children, age at diagnosis averaged 8.3 years, about three years after mean symptom onset (5.3 years); bilateral bull's-eye maculopathy was seen in seven.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31926949",
+            "quote": "The age at diagnosis of JNCL ranged from 7 to 10 years (mean, 8.3 years)"
+          },
+          {
+            "type": "pmid",
+            "id": "31926949",
+            "quote": "Seven patients had bilateral bull's-eye maculopathy at presentation"
+          }
+        ]
+      },
+      {
+        "text": "Blood film microscopy for vacuolated lymphocytes was proposed as a rapid, accessible screening test in a young child with rapidly progressive vision loss and macular disturbance, with electron microscopy showing lysosomal fingerprint inclusions.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31926949",
+            "quote": "blood film microscopy to detect vacuolated lymphocytes is a rapid, readily accessible, and sensitive screening test for JNCL"
+          },
+          {
+            "type": "pmid",
+            "id": "31926949",
+            "quote": "electron microscopy showed lysosomal (fingerprint) inclusions in all 8 patients"
+          }
+        ]
+      },
+      {
+        "text": "Early maculopathy with an electronegative ERG and variable cognitive and motor decline should prompt neuropaediatric evaluation and genetic assessment for CLN3 disease.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36964447",
+            "quote": "Early onset maculopathy with an electronegative ERG and variable cognitive and motor decline should prompt further investigations including neuropaediatric evaluation and genetic assessment for CLN3 disease"
+          }
+        ]
+      },
+      {
+        "text": "A hierarchical diagnostic confidence scheme classifies suspected cases as Definite, Probable or Possible CLN3 disease; of 134 individuals, 100 were Definite, 21 Probable and 7 Possible.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34453334",
+            "quote": "we developed a hierarchical diagnostic confidence scheme with three major classes: Definite, Probable, or Possible CLN3 disease"
+          },
+          {
+            "type": "pmid",
+            "id": "34453334",
+            "quote": "100 as Definite, 21 as Probable, and 7 as Possible"
+          }
+        ]
+      },
+      {
+        "text": "A 2026 international Delphi consensus produced 53 recommendation statements in eleven domains for diagnosis and management of CLN3 disease.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41808212",
+            "quote": "Fifty‑three recommendation statements were developed covering eleven domains"
+          }
+        ]
+      }
+    ],
+    "unmet_need": [
+      {
+        "text": "No disease-modifying treatment is currently available for CLN3 disease.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39775944",
+            "quote": "incurable pediatric neurodegenerative diseases"
+          },
+          {
+            "type": "pmid",
+            "id": "40924969",
+            "quote": "No disease-modifying treatments are currently available."
+          }
+        ]
+      },
+      {
+        "text": "Before the 2026 Delphi consensus there were no comprehensive clinical recommendations for CLN3 disease.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41808212",
+            "quote": "Currently, there are no comprehensive clinical recommendations for CLN3 disease."
+          }
+        ]
+      },
+      {
+        "text": "Trial design is hampered by the protracted and asynchronous disease presentation, so biomarkers acting as surrogates are needed.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37338096",
+            "quote": "The protracted and asynchronous disease presentation complicates the evaluation of potential therapies using clinical disease progression parameters"
+          }
+        ]
+      },
+      {
+        "text": "Most therapeutic developments have focused on the brain and may not protect against vision loss, which greatly affects quality of life.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "41189054",
+            "quote": "Most therapeutic developments have focused on treating the brain and may not protect against vision loss, which greatly affects quality of life."
+          }
+        ]
+      }
+    ]
+  },
+  "mechanisms": [
+    {
+      "name": "Lysosomal glycerophosphodiester (GPD) accumulation and impaired phospholipid catabolism",
+      "description": "CLN3 is required for lysosomal egress of glycerophosphodiesters, the end products of glycerophospholipid breakdown. Without it, GPDs accumulate and competitively inhibit lysosomal phospholipases PLA2G15 and PLBD2, leading to toxic lysophospholipid build-up. This links CLN3 loss to a specific metabolic defect and to candidate biomarkers.",
+      "evidence": "strong",
+      "claims": [
+        {
+          "text": "Untargeted metabolite profiling of lysosomes from CLN3-deficient mouse brain revealed massive accumulation of glycerophosphodiesters, and CLN3 is required for their lysosomal egress.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36131016",
+              "quote": "revealed a massive accumulation of glycerophosphodiesters (GPDs)"
+            },
+            {
+              "type": "pmid",
+              "id": "36131016",
+              "quote": "we show that CLN3 is required for their lysosomal egress"
+            }
+          ]
+        },
+        {
+          "text": "GPDs bind and competitively inhibit the lysosomal phospholipases PLA2G15 and PLBD2, and CLN3-deficient lysosomes accumulate toxic lysophospholipids.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38447580",
+              "quote": "GPDs bind and competitively inhibit the lysosomal phospholipases PLA2G15 and PLBD2"
+            },
+            {
+              "type": "pmid",
+              "id": "38447580",
+              "quote": "lysosomes of CLN3-deficient cells and tissues accumulate toxic lysophospholipids"
+            }
+          ]
+        },
+        {
+          "text": "GPDs accumulate very early in life in zebrafish and human iPSC-derived cerebral organoids lacking functional CLN3.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38195117",
+              "quote": "GPDs accumulate at very early stages of life in the absence of functional CLN3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lysosomal chloride efflux and ion homeostasis",
+      "description": "CLN3 has been proposed to facilitate chloride efflux from lysosomes, affecting luminal chloride, pH and cathepsin activity. Reviews note that no single chloride-first or storage-first cascade is established, and that several CLN3-dependent modules may interact in a cell-type-specific order.",
+      "evidence": "emerging",
+      "claims": [
+        {
+          "text": "CLN3 was identified as an evolutionarily conserved protein that facilitates lysosomal chloride efflux.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41558486",
+              "quote": "we identified CLN3 (ceroid lipofuscinosis, neuronal 3), an endolysosomal protein that is linked to Batten disease, as an evolutionarily conserved protein that facilitates lysosomal chloride efflux"
+            }
+          ]
+        },
+        {
+          "text": "Current evidence does not establish a universal chloride-first or storage-first cascade in CLN3 disease.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42946142",
+              "quote": "Current evidence does not establish a universal chloride-first or storage-first cascade"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Defective endolysosomal trafficking and autophagic lysosomal reformation",
+      "description": "CLN3 interacts with vesicle trafficking proteins linking the Golgi and lysosome. Its loss mis-traffics the cation-independent mannose 6-phosphate receptor, mis-sorts lysosomal enzymes and impairs autophagic lysosomal reformation, which may explain global lysosomal dysfunction.",
+      "evidence": "strong",
+      "claims": [
+        {
+          "text": "CLN3 depletion causes mis-trafficking of CI-M6PR, mis-sorting of lysosomal enzymes and defective autophagic lysosomal reformation.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37400440",
+              "quote": "CLN3 depletion results in mis-trafficking of CI-M6PR, mis-sorting of lysosomal enzymes, and defective autophagic lysosomal reformation"
+            }
+          ]
+        },
+        {
+          "text": "CLN3 and the other transmembrane Batten disease proteins interact with a shared network of vesicle sorting proteins.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35692423",
+              "quote": "Transmembrane Batten Disease Proteins Interact With a Shared Network of Vesicle Sorting Proteins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Neuronal and synaptic dysfunction independent of storage",
+      "description": "Restoring CLN3 in neurons alone normalized network dysfunction in mice despite persistent storage material, and synaptic deficits arise early and are reversible by gene re-expression. This suggests CLN3 loss of function in neurons, rather than storage per se, drives circuit dysfunction, and that storage clearance may be an unreliable endpoint.",
+      "evidence": "emerging",
+      "claims": [
+        {
+          "text": "In a Cln3 mouse model, neuronal rescue normalized network dysfunction despite residual histopathology, implying storage clearance may be an inappropriate therapeutic target and ineffectual biomarker.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35395398",
+              "quote": "loss of CLN3 function in neurons, not storage accumulation, underlies neurologic dysfunction in CLN3 disease"
+            },
+            {
+              "type": "pmid",
+              "id": "35395398",
+              "quote": "storage clearance may be an inappropriate target for therapy development and an ineffectual biomarker"
+            }
+          ]
+        },
+        {
+          "text": "Early synaptic deficits in Cln3 delta7/8 mice were corrected by AAV9-mediated CLN3 re-expression at early disease stages.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42163273",
+              "quote": "AAV9-mediated gene rescue at early disease stages corrected preexisting synaptic defects and restored function"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Retinal pigment epithelium dysfunction and photoreceptor loss",
+      "description": "Vision loss is the first symptom. CLN3-mutant retinal pigment epithelium shows decreased phagocytosis of photoreceptor outer segments, and outer segments from mutant photoreceptors are themselves poorly phagocytosed, leading to photoreceptor loss in a minipig model.",
+      "evidence": "strong",
+      "claims": [
+        {
+          "text": "CLN3 delta7-8 RPE displayed decreased photoreceptor outer segment binding and uptake, with almost complete photoreceptor loss at 48 months in mutant miniswine.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39535788",
+              "quote": "CLN3Δ7-8/Δ7-8 RPE (CLN3 RPE) displayed decreased POS binding and consequently decreased uptake of POS compared with isogenic control RPE cells"
+            },
+            {
+              "type": "pmid",
+              "id": "39535788",
+              "quote": "followed by almost complete loss of photoreceptors at 48 months of age"
+            }
+          ]
+        },
+        {
+          "text": "OCT in patients shows near-complete loss of outer retinal layers and atrophy of the nerve fibre and ganglion cell layers at the central macula.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31926949",
+              "quote": "OCT imaging revealed near complete loss of outer retinal layers and marked atrophy of the nerve fiber and ganglion cell layers at the central macula"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Neuroinflammation and autoimmunity",
+      "description": "Autoantibodies to brain proteins occur in patients and in Cln3 knockout mice, with glial activation and IgG deposition. Immunosuppression improved motor performance and reduced neuroinflammation in mice, which motivated a human mycophenolate trial.",
+      "evidence": "emerging",
+      "claims": [
+        {
+          "text": "Autoantibodies to brain proteins are present in juvenile Batten disease patients and in Cln3-/- mice, suggesting an autoimmune component.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "20937531",
+              "quote": "Autoantibodies to brain proteins are present in Juvenile Neuronal Ceroid Lipofuscinosis (Batten disease) patients and in the Cln3-/- mouse model of this disease, suggesting an autoimmune component to pathogenesis"
+            }
+          ]
+        },
+        {
+          "text": "The neuroimmune response includes IgG entry and deposition in the brain.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "17070688",
+              "quote": "IgG entry and deposition are components of the neuroimmune response in Batten disease"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Peripheral and non-neuronal involvement",
+      "description": "CLN3 disease affects tissues beyond neurons, including skeletal muscle, neuromuscular junctions, astrocytes, and the enteric nervous system. These findings suggest that effective treatment may need to address peripheral manifestations as well as the brain.",
+      "evidence": "emerging",
+      "claims": [
+        {
+          "text": "Cln3 delta7/8 mice show terminal Schwann cell loss, NMJ denervation and myofiber atrophy, and similar myopathic changes were seen in a muscle biopsy from an 8-year-old CLN3 patient.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40702562",
+              "quote": "a marked reduction of terminal Schwann cells (tSCs) at lower limb neuromuscular junctions (NMJs)"
+            },
+            {
+              "type": "pmid",
+              "id": "40702562",
+              "quote": "Similar myopathic alterations were present in a muscle biopsy from an 8-year-old human CLN3 patient shortly after diagnosis"
+            }
+          ]
+        },
+        {
+          "text": "Modelling CLN3 disease in astrocytes reveals alterations in mitochondrial homeostasis, fatty acid metabolism and oxidative stress response.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42129767",
+              "quote": "Modeling CLN3 Batten disease in astrocytes reveals alterations in mitochondria homeostasis, fatty acid metabolism and oxidative stress response"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "current_treatments": [
+    {
+      "name": "No approved disease-modifying therapy",
+      "category": "disease-modifying",
+      "approvals": [],
+      "summary": "As of 2026-11-30 no regulator has approved a disease-modifying treatment for CLN3 disease. Miglustat is used off-label in some centres on the basis of small uncontrolled studies.",
+      "claims": [
+        {
+          "text": "CLN3 disease has no approved disease-modifying therapy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40966007",
+              "quote": "no approved disease-modifying therapy"
+            }
+          ]
+        },
+        {
+          "text": "Miglustat was used off-label in the absence of a therapeutic alternative in a published two-sibling case report.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40966007",
+              "quote": "Miglustat was supplied as off-label use in the absence of a therapeutic alternative for this severe neurodegenerative disorder"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Multidisciplinary supportive and symptomatic care (ocular, epilepsy, nutrition, respiratory, sleep, psychiatric, end-of-life)",
+      "category": "supportive",
+      "approvals": [],
+      "summary": "Care follows consensus recommendations across eleven domains covering diagnostics, ocular management, epilepsy, nutrition, respiratory health, sleep and end-of-life care. It addresses symptoms but does not alter disease course.",
+      "claims": [
+        {
+          "text": "The 2026 Delphi consensus covers domains including ocular management, epilepsy/seizures, nutrition, respiratory health, sleep and rest, and end-of-life care.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41808212",
+              "quote": "Ocular Management, Epilepsy/Seizures, Nutrition, Respiratory Health, Sleep and Rest, and End-of-Life Care"
+            }
+          ]
+        },
+        {
+          "text": "Psychiatric management relies on psychotropic medications and supportive interventions with limited evidence and frequent adverse effects.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42298645",
+              "quote": "relying on psychotropic medications and supportive interventions with limited evidence and frequent adverse effects"
+            }
+          ]
+        },
+        {
+          "text": "A Swedish case series suggests a vulnerability to drug-induced hyperthermia in CLN3 disease, with possibly provoking drugs including risperidone, clozapine, olanzapine, haloperidol, quetiapine and sertraline.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35716526",
+              "quote": "Possibly provoking drugs were risperidone, clozapine, olanzapine, haloperidol, quetiapine, and sertraline"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Contrast: cerliponase alfa (approved for CLN2 disease only)",
+      "category": "disease-modifying",
+      "approvals": [],
+      "summary": "Cerliponase alfa is intracerebroventricular recombinant tripeptidyl peptidase 1 enzyme replacement for CLN2 disease. CLN3 disease is caused by a different gene and protein (a lysosomal transmembrane protein, not a soluble enzyme), so this therapy is not applicable to CLN3. Listed here only to prevent confusion; approvals are empty because none apply to CLN3.",
+      "claims": [
+        {
+          "text": "Cerliponase alfa is recombinant human tripeptidyl peptidase 1 enzyme replacement therapy for CLN2 disease, not CLN3.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31884868",
+              "quote": "Cerliponase alfa is recombinant human tripeptidyl peptidase 1 enzyme replacement therapy"
+            }
+          ]
+        },
+        {
+          "text": "Cerliponase alfa slowed decline of motor and language function in CLN2 compared with natural history controls.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31884868",
+              "quote": "Treatment with intracerebroventricular cerliponase alfa resulted in slower decline of motor and language functions compared with natural history controls"
+            }
+          ]
+        },
+        {
+          "text": "CLN3 encodes a lysosomal transmembrane protein.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "38447580",
+              "quote": "mutations in the CLN3 gene, which encodes a lysosomal transmembrane protein"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline": [
+    {
+      "approach": "Substrate reduction (miglustat)",
+      "target": "Glucosylceramide synthase / glycosphingolipid synthesis",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Miglustat oral liquid (Batten-1)",
+          "sponsor": "Beyond Batten Disease Foundation",
+          "stage": "phase 3"
+        }
+      ],
+      "rationale": "Miglustat is an oral iminosugar that crosses the blood-brain barrier and reduces glycosphingolipid synthesis; it showed preclinical efficacy in CLN3 models.",
+      "latest_result": "As of 2025, a single-centre open-label study of 6 patients reported mean annual UBDRS physical change of +1.96 points per year and good tolerability, versus historical controls; a Phase 3 trial (NCT07882290) is registered, not yet recruiting.",
+      "claims": [
+        {
+          "text": "Miglustat is an orally administered iminosugar that crosses the blood-brain barrier and inhibits glucosylceramide synthase.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42794762",
+              "quote": "orally administered iminosugar that crosses the blood-brain barrier and reduces glycosphingolipid synthesis through inhibition of glucosylceramide synthase"
+            }
+          ]
+        },
+        {
+          "text": "In a long-term open-label study of six patients, mean annual change in UBDRS physical score was +1.96 points per year and miglustat was well tolerated with mild gastrointestinal effects.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40924969",
+              "quote": "The mean annual change in the UBDRS physical score was +1.96 points per year (SD ± 0.80)"
+            },
+            {
+              "type": "pmid",
+              "id": "40924969",
+              "quote": "Miglustat was well tolerated, with only mild, self-limiting gastrointestinal side effects observed"
+            }
+          ]
+        },
+        {
+          "text": "A review concludes evidence for miglustat in CLN3 disease is encouraging but limited to preclinical studies, small uncontrolled series or individual reports.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42794762",
+              "quote": "Evidence in GM1 gangliosidosis, Sandhoff disease, mucolipidosis type IV, and CLN3 disease is encouraging but limited to preclinical studies, small uncontrolled series, or individual reports"
+            }
+          ]
+        },
+        {
+          "text": "A Phase 3 study of an oral liquid miglustat formulation in CLN3 disease is registered with BCVA as primary endpoint.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07882290",
+              "quote": "Study With Batten-1 (Miglustat Liquid Formulation) to Treat Ceroid Lipofuscinosis Neuronal 3 (CLN3) Disease"
+            }
+          ]
+        },
+        {
+          "text": "The Phase 3 trial is sponsored by the Beyond Batten Disease Foundation and, as of 2026-11-30, had not yet begun recruiting.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07882290",
+              "quote": "Beyond Batten Disease Foundation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "AAV9 gene replacement (CLN3)",
+      "target": "CLN3 gene",
+      "modality": "gene therapy",
+      "candidates": [
+        {
+          "name": "CLN-301 (scAAV9.P546.CLN3; previously developed as AT-GTX-502)",
+          "sponsor": "Neela Therapeutics (originated at Nationwide Children's Hospital)",
+          "stage": "phase 2"
+        }
+      ],
+      "rationale": "Intrathecal AAV9 delivering CLN3 restores expression across the CNS in mouse models and rescued disease hallmarks safely.",
+      "latest_result": "As of 2026-11-30 the Phase 1/2 trial NCT03770572 is active, not recruiting, enrolment 7; no clinical efficacy results were located in this sweep.",
+      "claims": [
+        {
+          "text": "CSF-delivered AAV9 gene therapy in a CLN3 mouse model gave robust CNS expression for 24 months and consistently rescued disease hallmarks while being safe, prompting a first-in-human trial.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37035740",
+              "quote": "postnatal day one administration of the gene therapy virus resulted in robust expression of human CLN3 throughout the CNS over the 24-month duration of the study"
+            },
+            {
+              "type": "pmid",
+              "id": "37035740",
+              "quote": "prompting the launch of a first-in-human clinical trial (NCT03770572)"
+            }
+          ]
+        },
+        {
+          "text": "NCT03770572 is a Phase 1/2 open-label, single-dose, dose-escalation trial of CLN-301 delivered intrathecally in CLN3 Batten disease.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT03770572",
+              "quote": "This is a phase 1/2, open-label, single dose, dose-escalation clinical trial"
+            }
+          ]
+        },
+        {
+          "text": "The trial's registered status is active, not recruiting, with 7 participants and primary completion estimated in 2029.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT03770572",
+              "quote": "Gene Therapy for Children With CLN3 Batten Disease"
+            }
+          ]
+        },
+        {
+          "text": "Intravenous AAV9.hCLN3 in neonatal mice prevented neuromuscular junction abnormalities and muscle atrophy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40702562",
+              "quote": "entirely prevented tSC loss and NMJ abnormalities, while also averting skeletal muscle atrophy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Splice-switching antisense oligonucleotides (exon skipping)",
+      "target": "CLN3 pre-mRNA (restore reading frame in the exon 7-8 deletion)",
+      "modality": "ASO",
+      "candidates": [
+        {
+          "name": "Exon-skipping CLN3 ASOs (academic)",
+          "sponsor": "Academic groups",
+          "stage": "preclinical"
+        }
+      ],
+      "rationale": "ASO-induced exon skipping can restore the open reading frame in disrupted CLN3 transcripts, producing a milder protein.",
+      "latest_result": "Intravitreal ASO induced exon skipping for up to 12 months and improved ERG amplitudes in a CLN3 pig model (2025).",
+      "claims": [
+        {
+          "text": "A single intravitreal ASO injection induced robust retinal exon skipping for up to 12 months and produced higher ERG amplitudes in a pig model of CLN3 disease.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41189054",
+              "quote": "A single intravitreal injection of ASO induces robust exon skipping in the retina for up to 12 months"
+            },
+            {
+              "type": "pmid",
+              "id": "41189054",
+              "quote": "The ASO treatment resulted in higher amplitudes on electroretinograms"
+            }
+          ]
+        },
+        {
+          "text": "Mice constitutively expressing the ASO-induced Cln3 isoform have a less severe phenotype than the disease model, supporting the exon-skipping approach.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37359347",
+              "quote": "Behavioral and pathological analyses of these mice demonstrate a less severe phenotype compared with the CLN3 disease mouse model"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Autophagy/TFEB activation (trehalose, sortilin inhibition, curcumin analog)",
+      "target": "TFEB / lysosomal biogenesis",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Oral trehalose",
+          "sponsor": "Academic",
+          "stage": "phase 1"
+        },
+        {
+          "name": "AF38469 (sortilin inhibitor)",
+          "sponsor": "Academic",
+          "stage": "preclinical"
+        },
+        {
+          "name": "Curcumin analog C1",
+          "sponsor": "Academic",
+          "stage": "preclinical"
+        }
+      ],
+      "rationale": "Activating TFEB may enhance lysosomal function and clearance of storage material.",
+      "latest_result": "Oral trehalose was safe in a 17-patient mixed-NCL pilot but showed no change on clinical scales or biomarkers; sortilin inhibition prevented storage and neuroinflammation in CLN3 mice.",
+      "claims": [
+        {
+          "text": "In an open-label pilot of oral trehalose in 17 NCL patients, treatment was well tolerated over 6 months but was not associated with improvement or worsening on clinical scales.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39775944",
+              "quote": "Oral trehalose is associated with subjective benefits reported by caregivers, but not with improvement or worsening on clinical scales"
+            }
+          ]
+        },
+        {
+          "text": "The sortilin inhibitor AF38469 prevented accumulation of lysosomal storage material and neuroinflammation in CLN2 and CLN3 mouse models (preprint).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37790379",
+              "quote": "treatment with AF38469 prevents the accumulation of lysosomal storage material and the development of neuroinflammation"
+            }
+          ]
+        },
+        {
+          "text": "The curcumin analog C1, a TFEB activator, could enhance CLN3 activity and improve lysosomal function.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "41558486",
+              "quote": "the curcumin analog C1, which is a TFEB (transcription factor EB) activator-could enhance CLN3 activity and improve lysosomal function"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Immunomodulation (mycophenolate)",
+      "target": "Neuroinflammation / autoimmunity",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Mycophenolate mofetil",
+          "sponsor": "University of Rochester (investigator-led)",
+          "stage": "phase 2"
+        }
+      ],
+      "rationale": "Autoimmune and neuroinflammatory components in Cln3 mice responded to immunosuppression.",
+      "latest_result": "A 19-participant crossover study (NCT01399047) showed good short-term tolerability and no definite clinical effect over 8 weeks.",
+      "claims": [
+        {
+          "text": "In a randomized, double-blind, placebo-controlled crossover study in 19 ambulatory individuals, mycophenolate was well tolerated; no definite effects on measured autoimmunity or clinical outcomes were seen in short-term administration.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "29923092",
+              "quote": "Mycophenolate was well tolerated"
+            },
+            {
+              "type": "pmid",
+              "id": "29923092",
+              "quote": "There were no definite effects on measured autoimmunity or clinical outcomes in the setting of short-term administration"
+            }
+          ]
+        },
+        {
+          "text": "Immunosuppression in Cln3-/- mice decreased neuroinflammation, protected vulnerable neurons and improved motor performance.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "20937531",
+              "quote": "immune suppression results in a significant improvement in motor performance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Multi-disease lysosomal storage study (PLX-200, gemfibrozil-class)",
+      "target": "PPARalpha / TFEB (proposed)",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "PLX-200",
+          "sponsor": "Polaryx Therapeutics",
+          "stage": "phase 2"
+        }
+      ],
+      "rationale": "PPARalpha activation increased TFEB and reduced storage and glial activation in Cln3 mice.",
+      "latest_result": "As of 2026-11-30 a Phase 2 study (NCT07740512) listing CLN3 among conditions is not yet recruiting.",
+      "claims": [
+        {
+          "text": "Oral gemfibrozil, a PPARalpha activator, reduced glial activation, restored TFEB, decreased storage material and improved locomotion in Cln3 delta ex7/8 mice.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36697260",
+              "quote": "Oral gemfibrozil treatment reduced microglial and astroglial activation, attenuated neuroinflammation, restored the level of transcription factor EB"
+            }
+          ]
+        },
+        {
+          "text": "NCT07740512 is a Phase 2 study of PLX-200 in pediatric patients with lysosomal storage disorders and lists CLN3 among its conditions.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT07740512",
+              "quote": "Safety, Tolerability, Pharmacokinetics, and Preliminary Efficacy of PLX-200 in Pediatric Patients (Master Protocol)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Cell therapy (cord blood-derived oligodendrocyte-like cells)",
+      "target": "Demyelination / CNS support in inborn errors of metabolism",
+      "modality": "cell therapy",
+      "candidates": [
+        {
+          "name": "DUOC-01",
+          "sponsor": "Joanne Kurtzberg, MD (Duke)",
+          "stage": "phase 1"
+        }
+      ],
+      "rationale": "Intrathecal cord-blood-derived cells aim to support CNS repair in patients with early demyelination undergoing cord blood transplantation.",
+      "latest_result": "Phase 1 safety study (NCT02254863) is recruiting a mixed population that includes Batten disease; no CLN3-specific results.",
+      "claims": [
+        {
+          "text": "NCT02254863 evaluates intrathecal DUOC-01 with umbilical cord blood transplant in inborn errors of metabolism with early demyelinating disease, and lists Batten disease among conditions.",
+          "sources": [
+            {
+              "type": "nct",
+              "id": "NCT02254863",
+              "quote": "UCB Transplant of Inherited Metabolic Diseases With Administration of Intrathecal UCB Derived Oligodendrocyte-Like Cells"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "approach": "Repurposed small molecules for lysosomal/autophagic function",
+      "target": "TFEB, cAMP signalling, Gb3 accumulation",
+      "modality": "small molecule",
+      "candidates": [
+        {
+          "name": "Tamoxifen",
+          "sponsor": "Academic",
+          "stage": "preclinical"
+        },
+        {
+          "name": "PDE4 inhibitors (rolipram, roflumilast, PF-06266047)",
+          "sponsor": "Academic",
+          "stage": "preclinical"
+        }
+      ],
+      "rationale": "Screening and mechanism-based studies identified approved drugs that improve pathology in Cln3 or Cln7 models.",
+      "latest_result": "All preclinical (2016 to 2021).",
+      "claims": [
+        {
+          "text": "Tamoxifen reduced lysosomal accumulation of Gb3 in CLN3 and CLN7 cell models via TFEB activation.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34411438",
+              "quote": "tamoxifen reduced the lysosomal accumulation of Gb3 in CLN3 and CLN7 cell models"
+            }
+          ]
+        },
+        {
+          "text": "PDE4 inhibitors improved motor function and attenuated glial activation in Cln3 delta ex7/8 mice.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "27804148",
+              "quote": "PDE4 inhibitors significantly improved motor function in Cln3Δex7/8 mice, attenuated glial activation and lysosomal pathology"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "clinical_trials": {
+    "query": "CLN3 Disease",
+    "total_active_interventional": 4,
+    "by_phase": {
+      "Phase 3": 1,
+      "Phase 2": 1,
+      "Phase 1/Phase 2": 1,
+      "Phase 1": 1
+    },
+    "source": "ClinicalTrials.gov API v2",
+    "trials": [
+      {
+        "registry_id": "NCT07882290",
+        "registry": "ClinicalTrials.gov",
+        "title": "Study With Batten-1 (Miglustat Liquid Formulation) to Treat Ceroid Lipofuscinosis Neuronal 3 (CLN3) Disease",
+        "phase": "Phase 3",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "Miglustat oral liquid formulation (250 mg/mL)",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Beyond Batten Disease Foundation",
+        "countries": [
+          "Denmark",
+          "France",
+          "Germany",
+          "Italy",
+          "Netherlands",
+          "Sweden",
+          "United Kingdom",
+          "United States"
+        ],
+        "enrollment": 27,
+        "primary_endpoint": "Best Corrected Visual Acuity (BCVA)",
+        "start_date": "2026-12",
+        "primary_completion": "2028-06",
+        "url": "https://clinicaltrials.gov/study/NCT07882290"
+      },
+      {
+        "registry_id": "NCT07740512",
+        "registry": "ClinicalTrials.gov",
+        "title": "Safety, Tolerability, Pharmacokinetics, and Preliminary Efficacy of PLX-200 in Pediatric Patients (Master Protocol)",
+        "phase": "Phase 2",
+        "status": "NOT_YET_RECRUITING",
+        "interventions": [
+          {
+            "name": "PLX-200",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor": "Polaryx Therapeutics, Inc.",
+        "countries": [],
+        "enrollment": 24,
+        "primary_endpoint": "To evaluate the safety and tolerability of PLX-200 in study participants 2 to 15 years old1 with LSDs2 during the treatment period.",
+        "start_date": "2026-12-01",
+        "primary_completion": "2028-12-31",
+        "url": "https://clinicaltrials.gov/study/NCT07740512"
+      },
+      {
+        "registry_id": "NCT03770572",
+        "registry": "ClinicalTrials.gov",
+        "title": "Gene Therapy for Children With CLN3 Batten Disease",
+        "phase": "Phase 1/Phase 2",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "interventions": [
+          {
+            "name": "Low dose CLN-301",
+            "type": "GENETIC"
+          },
+          {
+            "name": "High dose CLN-301",
+            "type": "GENETIC"
+          }
+        ],
+        "sponsor": "Neela Therapeutics",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 7,
+        "primary_endpoint": "Safety evaluation based on the development of dose-limiting toxicity (DLT).",
+        "start_date": "2018-11-13",
+        "primary_completion": "2029-09-30",
+        "url": "https://clinicaltrials.gov/study/NCT03770572"
+      },
+      {
+        "registry_id": "NCT02254863",
+        "registry": "ClinicalTrials.gov",
+        "title": "UCB Transplant of Inherited Metabolic Diseases With Administration of Intrathecal UCB Derived Oligodendrocyte-Like Cells",
+        "phase": "Phase 1",
+        "status": "RECRUITING",
+        "interventions": [
+          {
+            "name": "DUOC-01",
+            "type": "BIOLOGICAL"
+          }
+        ],
+        "sponsor": "Joanne Kurtzberg, MD",
+        "countries": [
+          "United States"
+        ],
+        "enrollment": 40,
+        "primary_endpoint": "Evaluate for Infusional Toxicity",
+        "start_date": "2014-09",
+        "primary_completion": "2027-10",
+        "url": "https://clinicaltrials.gov/study/NCT02254863"
+      }
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "failures": [
+    {
+      "intervention": "Oral mycophenolate mofetil (short-term, crossover)",
+      "target": "Autoimmunity / neuroinflammation",
+      "phase": "Phase 2 (short-term tolerability)",
+      "year": 2019,
+      "outcome": "Well tolerated but no definite effect on autoimmunity markers or clinical outcomes in two 8-week periods; the study was designed for tolerability, not efficacy.",
+      "lesson": "Tolerability was established and the hub-and-spoke design worked, but long-term exposure is required to test impact on disease trajectory; no efficacy trial results were located.",
+      "claims": [
+        {
+          "text": "The crossover study with two 8-week treatment periods found no definite effects on measured autoimmunity or clinical outcomes.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "29923092",
+              "quote": "There were no definite effects on measured autoimmunity or clinical outcomes in the setting of short-term administration"
+            }
+          ]
+        },
+        {
+          "text": "A hub-and-spoke design enabled 19 participants to enrol with 18 local spoke sites, and all but one completed all visits.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31184505",
+              "quote": "A total of 18 spoke sites were established for 19 enrolled study participants"
+            },
+            {
+              "type": "pmid",
+              "id": "31184505",
+              "quote": "All but one participant completed all study visits"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Oral trehalose (autophagy inducer), 6 months plus washout",
+      "target": "Autophagy / lysosomal storage",
+      "phase": "Open-label pilot",
+      "year": 2025,
+      "outcome": "Well tolerated; subjective caregiver-reported benefits but no improvement or worsening on UBDRS or Hamburg scale; biomarkers unchanged; 11 of 17 completed.",
+      "lesson": "Heterogeneous NCL population and small open-label design limit conclusions; larger randomized placebo-controlled studies and better clinical tools are needed.",
+      "claims": [
+        {
+          "text": "Of 17 enrolled NCL patients, 11 completed the 12-month trehalose study, and biomarkers showed no modification over time.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "39775944",
+              "quote": "Of the 17 patients enrolled, 11 completed the study"
+            },
+            {
+              "type": "pmid",
+              "id": "39775944",
+              "quote": "we observed no modifications over time, or correlations with clinical scales and treatment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Miglustat in other neuronopathic LSDs (context for CLN3 expectations)",
+      "target": "Glucosylceramide synthase",
+      "phase": "Phase 2/3 (other diseases)",
+      "year": 2026,
+      "outcome": "Randomized trial in Gaucher disease type 3 did not show neurological efficacy; controlled studies in late-onset Tay-Sachs and MPS III were negative, whereas NPC showed benefit.",
+      "lesson": "CNS penetration and target engagement do not equal clinical disease modification; disease-specific justification, biomarkers and early intervention are needed.",
+      "claims": [
+        {
+          "text": "Controlled miglustat studies in late-onset Tay-Sachs disease and MPS III were negative, and Gaucher type 3 did not show neurological efficacy.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42794762",
+              "quote": "a randomized trial in Gaucher disease type 3 did not demonstrate neurological efficacy"
+            },
+            {
+              "type": "pmid",
+              "id": "42794762",
+              "quote": "controlled studies in late-onset Tay-Sachs disease and mucopolysaccharidosis type III were negative"
+            }
+          ]
+        },
+        {
+          "text": "Central nervous system penetration and biochemical target engagement cannot be equated with clinical disease modification.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42794762",
+              "quote": "Central nervous system penetration and biochemical target engagement therefore cannot be equated with clinical disease modification"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "intervention": "Immunosuppressive treatment case report (retinal outcome)",
+      "target": "Retinal degeneration",
+      "phase": "Case report",
+      "year": 2015,
+      "outcome": "A single patient on immunosuppression had visual function followed over two years; longer-term and retinal effects were previously unstudied.",
+      "lesson": "Case-level data cannot establish efficacy; immunosuppression effects on vision remain untested in controlled trials.",
+      "claims": [
+        {
+          "text": "The report stated that longer-term effects of mycophenolate and whether immunosuppression modulates vision loss had not been studied.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "24547931",
+              "quote": "however longer term effects, and whether immunosuppression modulates vision loss, have not been studied"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repurposing": [
+    {
+      "drug": "Miglustat",
+      "approved_for": "Gaucher disease type 1 and Niemann-Pick disease type C (in several jurisdictions)",
+      "rationale": "Oral BBB-penetrant glucosylceramide synthase inhibitor with preclinical efficacy in CLN3 models; small open-label human data.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "Miglustat has established clinical benefit in Niemann-Pick disease type C.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42794762",
+              "quote": "Miglustat has established clinical benefit in Niemann-Pick disease type C"
+            }
+          ]
+        },
+        {
+          "text": "Two siblings homozygous for the common 1-kb deletion treated 18 months with miglustat showed improved visual acuity and UBDRS stabilization (hypothesis-generating).",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40966007",
+              "quote": "both patients demonstrated improvement in visual acuity and clinical stabilization on the Unified Batten Disease Rating Scale"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Gemfibrozil",
+      "approved_for": "Hyperlipidaemia",
+      "rationale": "PPARalpha activation upregulates Tfeb and improved pathology and locomotion in Cln3 mice.",
+      "evidence_stage": "preclinical",
+      "claims": [
+        {
+          "text": "Gemfibrozil is proposed as repurposable for JNCL based on mouse data.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "36697260",
+              "quote": "gemfibrozil may be repurposed for the treatment of this incurable disease"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Tamoxifen",
+      "approved_for": "Breast cancer",
+      "rationale": "Reduces Gb3 accumulation through TFEB activation in CLN3 and CLN7 cell models.",
+      "evidence_stage": "preclinical",
+      "claims": [
+        {
+          "text": "Tamoxifen acts through activation of TFEB in Batten disease cell models; in vivo benefit was shown in a CLN7 mouse model.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "34411438",
+              "quote": "tamoxifen exerts its action through a mechanism that involves activation of the transcription factor EB (TFEB)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Mycophenolate mofetil",
+      "approved_for": "Transplant rejection prophylaxis",
+      "rationale": "Immunosuppression improved motor performance and neuroinflammation in Cln3 mice.",
+      "evidence_stage": "clinical trial",
+      "claims": [
+        {
+          "text": "Mycophenolate is commonly used off-label for autoimmune neurological conditions and was tested in CLN3 disease.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "29923092",
+              "quote": "Mycophenolate, an immunosuppressant, is commonly used off-label for autoimmune neurological conditions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "PDE4 inhibitors (roflumilast, rolipram)",
+      "approved_for": "COPD (roflumilast)",
+      "rationale": "Restored cAMP and glutamate transporter expression in Cln3 mice.",
+      "evidence_stage": "preclinical",
+      "claims": [
+        {
+          "text": "cAMP was reduced in the Cln3 delta ex7/8 brain and restored by PF-06266047.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "27804148",
+              "quote": "cAMP levels were significantly reduced in the Cln3Δex7/8 brain, and were restored by PF-06266047"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "drug": "Computational proteomic repurposing candidates",
+      "approved_for": "Various",
+      "rationale": "In silico screening of proteomic expression profile for CLN3.",
+      "evidence_stage": "in silico",
+      "claims": [
+        {
+          "text": "A 2024 conference paper used CLN3 proteomics expression profiles to rank drug repurposing candidates.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40959766",
+              "quote": "Identifying Drug Repurposing Candidates for CLN3 Targeting Proteomics Expression Profile"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "research_landscape": {
+    "biomarkers": [
+      {
+        "text": "Glycerophosphoinositol is elevated in plasma of people with CLN3 disease (AUC 0.9848) and in pig and mouse models.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36212622",
+            "quote": "Glycerophosphoinositol demonstrated excellent sensitivity and specificity as a biomarker, with a receiver operating characteristic area under the curve of 0.9848"
+          }
+        ]
+      },
+      {
+        "text": "CSF proteomics of 28 CLN3 and 32 non-CLN3 individuals identified 25 candidate biomarkers by two methods, including CHIT1, NELL1 and ISLR2.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "37338096",
+            "quote": "Both methods identified 25 candidate biomarkers, including CHIT1, NELL1, and ISLR2"
+          }
+        ]
+      },
+      {
+        "text": "Brain parenchymal volume declines about 1.32% per year in syndromic CLN3 disease and, with gray matter volume, was among the most precise and responsive MRI metrics (preprint).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42856707",
+            "quote": "BPV showed an overall intra-individual decline with age of -1.32%/year"
+          }
+        ]
+      },
+      {
+        "text": "Glycerophosphoinositol and BMP are promising candidate biomarkers for pre-symptomatic CLN3 disease.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38195117",
+            "quote": "highlight glycerophosphoinositol and BMP as promising biomarker candidates for pre-symptomatic CLN3 disease"
+          }
+        ]
+      },
+      {
+        "text": "Glucosylsphingosine is a potential fluid-based biomarker of lysosomal dysfunction in Cln3 delta ex7/8 mice.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40639691",
+            "quote": "Glucosylsphingosine is a potential fluid-based biomarker of lysosomal dysfunction in Cln3Δex7/8 mice"
+          }
+        ]
+      },
+      {
+        "text": "Electronegative ERG and bull's-eye maculopathy on multimodal imaging are ocular biomarkers for early recognition and monitoring.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36964447",
+            "quote": "Electronegative ERGs were identified in all patients. Bull's eye maculopathies found in all patients."
+          }
+        ]
+      }
+    ],
+    "models": [
+      {
+        "text": "Cln3 delta ex7/8 mice (Cln3-delta-JNCL) are used as a mouse model of juvenile neuronal ceroid lipofuscinosis in therapeutic studies.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "36697260",
+            "quote": "Cln3Δex7/8 (Cln3ΔJNCL) mice"
+          }
+        ]
+      },
+      {
+        "text": "A CLN3 delta7-8 Yucatan miniswine model reproduces retinal degeneration with photoreceptor loss.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39535788",
+            "quote": "A transgenic CLN3Δ7-8/Δ7-8 (CLN3) Yucatan miniswine was also used"
+          }
+        ]
+      },
+      {
+        "text": "Zebrafish cln3 mutants and iPSC-derived cerebral organoids model early GPD accumulation.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "38195117",
+            "quote": "we generated cln3 morphants and stable mutant lines in zebrafish"
+          }
+        ]
+      },
+      {
+        "text": "Six iPSC lines from individuals with CLN3-related conditions have been generated as participant-derived models.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39317061",
+            "quote": "Six induced pluripotent stem cell lines from fibroblasts of individuals with CLN3-related conditions"
+          }
+        ]
+      },
+      {
+        "text": "Patient-derived iPSC-RPE shows defective phagocytosis of photoreceptor outer segments.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "39535788",
+            "quote": "Patient-derived CLN3 disease induced pluripotent stem cell-RPE cells show defective phagocytosis of photoreceptor outer segment (POS)"
+          }
+        ]
+      }
+    ],
+    "cohorts_registries": [
+      {
+        "text": "The Unified Batten Disease Rating Scale (UBDRS) assesses physical, behaviour, seizures and functional capability domains.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35427884",
+            "quote": "developed to assess disease severity in 4 domains: physical, behavior, seizures, and functional capability"
+          }
+        ]
+      },
+      {
+        "text": "An independent sample at Hamburg showed UBDRS physical subscale inter-rater ICC of 0.92 and a slope of 3.06 points/year, comparable to a North American cohort slope of 2.86 points per year.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "35427884",
+            "quote": "The ICC among the 5 independent raters was 0.92"
+          },
+          {
+            "type": "pmid",
+            "id": "35427884",
+            "quote": "a slope of 2.86 points per year with a 95% CI of 2.27-3.45 (N = 82)"
+          }
+        ]
+      },
+      {
+        "text": "A longitudinal observational natural history study (NCT03307304) included 44 CLN3 individuals and evaluated MRI volumetry, Vineland and UBDRS (preprint).",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42856707",
+            "quote": "This longitudinal observational study (NCT03307304) included 44 individuals with CLN3-related disease"
+          }
+        ]
+      },
+      {
+        "text": "The UBDRS Clinical Global Impression score increased 1.26 units per year and was the most responsive clinical outcome assessment in that study.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "42856707",
+            "quote": "the UBDRS Clinical Global Impression (CGI) score was the most precise and responsive with an overall intra-individual increase of 1.26 units/year"
+          }
+        ]
+      },
+      {
+        "text": "A natural-history-derived cohort of 134 individuals underpins the diagnostic confidence scheme.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "34453334",
+            "quote": "A total of 134 individuals with suspected CLN3 disease were classified"
+          }
+        ]
+      }
+    ],
+    "consortia_funders": [
+      {
+        "text": "The Beyond Batten Disease Foundation compiled the CLN3 gene and protein state of the science and sponsors the Phase 3 miglustat trial.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31568712",
+            "quote": "One of the most important steps taken by Beyond Batten Disease Foundation in our quest to cure juvenile Batten (CLN3) disease is to understand the State of the Science"
+          },
+          {
+            "type": "nct",
+            "id": "NCT07882290",
+            "quote": "Beyond Batten Disease Foundation"
+          }
+        ]
+      },
+      {
+        "text": "A 2025 Lancet Neurology letter is titled 'Research priorities for the neuronal ceroid lipofuscinoses'.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "40975092",
+            "quote": "Research priorities for the neuronal ceroid lipofuscinoses."
+          }
+        ]
+      },
+      {
+        "text": "A hybrid single- and multi-site hub-and-spoke trial design was tested for CLN3 participants; no visits were missed due to travel.",
+        "sources": [
+          {
+            "type": "pmid",
+            "id": "31184505",
+            "quote": "We sought to test a novel, hybrid, single- and multi-site clinical trial design"
+          }
+        ]
+      }
+    ]
+  },
+  "open_questions": [
+    {
+      "question": "Does miglustat slow CLN3 disease in a controlled trial?",
+      "why_it_matters": "Current data are small, uncontrolled and compared with historical controls; a Phase 3 trial is pending.",
+      "claims": [
+        {
+          "text": "Evidence for miglustat in CLN3 disease is limited to preclinical studies, small uncontrolled series, or individual reports.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42794762",
+              "quote": "encouraging but limited to preclinical studies, small uncontrolled series, or individual reports"
+            }
+          ]
+        },
+        {
+          "text": "The 6-patient open-label study listed limitations including small sample size, genetic heterogeneity and open-label design.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "40924969",
+              "quote": "Limitations include small sample size, genetic heterogeneity, and open-label design."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What is the causal order of lysosomal chloride, GPD and trafficking defects, and which drives neuronal vulnerability?",
+      "why_it_matters": "Mechanism-matched therapies and target-engagement biomarkers depend on the primary defect.",
+      "claims": [
+        {
+          "text": "Current evidence supports interacting CLN3-dependent modules whose causal ordering may vary by cell type, model and disease stage.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42946142",
+              "quote": "it supports interacting CLN3-dependent modules whose causal ordering may vary by cell type, model, and disease stage"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Is storage clearance a valid therapeutic target or biomarker?",
+      "why_it_matters": "If neuronal CLN3 function rather than storage drives dysfunction, trials relying on storage endpoints may mislead.",
+      "claims": [
+        {
+          "text": "Neuronal rescue normalized network dynamics despite persistent storage accumulation in mice.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "35395398",
+              "quote": "despite the presence of substantial residual histopathology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What genetic modifiers explain the protracted versus classic phenotype in patients with the same 1-kb deletion?",
+      "why_it_matters": "Modifiers may reveal therapeutic targets and aid prognosis for trial stratification.",
+      "claims": [
+        {
+          "text": "Modifying genetic factors may determine the milder protracted phenotype and identification of these factors should be the subject of future research.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37039534",
+              "quote": "identification of these factors should be the subject of future research"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Can validated biomarkers and sensitive outcome measures be established for a protracted, asynchronous disease?",
+      "why_it_matters": "Regulatory acceptance of endpoints is a precondition for trials of slowly progressive neurodegeneration.",
+      "claims": [
+        {
+          "text": "Biomarkers and clinical outcome assessments need to show reliability by being reproducible and responsive to change to be accepted as endpoints.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42856707",
+              "quote": "biomarkers and clinical outcome assessment (COA) measures should show reliability by being reproducible (precise) and responsive to change"
+            }
+          ]
+        },
+        {
+          "text": "Fluid biomarkers were identified but surrogates measuring progression and treatment effect are still needed.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "37338096",
+              "quote": "Biomarkers as surrogates to measure the progression and effect of potential therapeutics are needed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Can gene therapy or ASOs preserve vision as well as brain function, and how early must treatment start?",
+      "why_it_matters": "Vision loss is the first and most quality-of-life-limiting symptom and the neurological therapeutic window may close early.",
+      "claims": [
+        {
+          "text": "Realistic expectations are that successful intervention will be most effective when initiated at the earliest stage of disease.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "31926949",
+              "quote": "successful intervention will be most effective when initiated at the earliest stage of disease"
+            }
+          ]
+        },
+        {
+          "text": "AAV9 re-expression at early disease stages reversed synaptic defects in mice, raising the question of how wide the human therapeutic window is.",
+          "sources": [
+            {
+              "type": "pmid",
+              "id": "42163273",
+              "quote": "the therapeutic window may extend to stages already characterized by functional impairments"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "for_patients": {
+    "plain_summary": "CLN3 disease, also called juvenile Batten disease, is a rare inherited condition that damages the brain and eyes. A change in a gene called CLN3 stops cells from clearing waste in tiny recycling units called lysosomes. Most children first lose their sight between ages 5 and 7, and then slowly have trouble with thinking, behaviour, seizures and movement. Today there is no approved medicine that stops the disease, so care focuses on comfort, learning support, eyesight aids, seizure control and family support. A different form of Batten disease, CLN2, does have an approved treatment, but it does not work for CLN3. Researchers are testing medicines such as miglustat and a gene therapy, and are studying other ideas in the lab. Families can talk with their care team about research studies. This page summarizes research and is not medical advice.",
+    "organizations": [
+      {
+        "name": "Beyond Batten Disease Foundation",
+        "scope": "International; CLN3 research funding and family support",
+        "url": "https://beyondbatten.org"
+      },
+      {
+        "name": "Batten Disease Support and Research Association (BDSRA)",
+        "scope": "USA-based, international family support",
+        "url": "https://www.bdsra.org"
+      },
+      {
+        "name": "Batten Disease Family Association (BDFA)",
+        "scope": "UK and international family support",
+        "url": "https://www.bdfa-uk.org.uk"
+      },
+      {
+        "name": "NCL-Stiftung",
+        "scope": "Germany; NCL research and family support",
+        "url": "https://www.ncl-stiftung.de"
+      },
+      {
+        "name": "Orphanet",
+        "scope": "International rare disease information portal",
+        "url": "https://www.orpha.net"
+      }
+    ],
+    "care_networks": [
+      "European Reference Network for Rare Neurological Diseases (ERN-RND)",
+      "MetabERN (European Reference Network for Hereditary Metabolic Disorders)",
+      "ERN-EYE (European Reference Network for Rare Eye Diseases)",
+      "Specialist NCL / lysosomal disease centres (e.g. Bambino Gesu Children's Hospital, Rome, which ran a miglustat open-label study)"
+    ],
+    "finding_trials": "Search ClinicalTrials.gov (https://clinicaltrials.gov) for the conditions 'CLN3 Disease', 'Juvenile Neuronal Ceroid Lipofuscinosis' or 'Batten Disease', and the EU Clinical Trials Register (https://www.clinicaltrialsregister.eu). Patient organizations such as Beyond Batten Disease Foundation also list studies. This page summarizes research and is not medical advice."
+  },
+  "quality": {
+    "literature_searched_until": "2026-11-30",
+    "queries": [
+      "\"CLN3 disease\" OR \"juvenile neuronal ceroid lipofuscinosis\" OR \"juvenile Batten disease\" --reviews --since 2022",
+      "\"CLN3\" AND (therapy OR treatment OR \"clinical trial\") --since 2019",
+      "\"CLN3\" AND (pathogenesis OR mechanism OR pathophysiology OR lysosom) --since 2020",
+      "\"CLN3\" AND (prevalence OR incidence OR epidemiology)",
+      "\"CLN3\" AND (natural history OR UBDRS OR survival)",
+      "\"CLN3\" AND biomarker",
+      "\"CLN3\" AND (repurposing OR drug screen OR miglustat OR mycophenolate)",
+      "\"Batten disease\" AND (phase 2 OR phase 3 OR randomized OR placebo)",
+      "\"CLN3\" AND \"gene therapy\"",
+      "\"CLN3\" AND (antisense OR exon skipping OR cerebrospinal fluid)",
+      "miglustat AND (Cln3 OR juvenile Batten OR CLN3 disease)",
+      "\"CLN3\" AND (seizure OR epilepsy OR sleep OR psychiatric) --since 2021",
+      "ClinicalTrials.gov: CLN3 Disease; Batten Disease; Juvenile Neuronal Ceroid Lipofuscinosis"
+    ],
+    "known_gaps": [
+      "ORPHA, ICD-11 and MONDO codes left null (not verified from a tool output); OMIM 204200 is from PubMed text.",
+      "No CLN3-specific prevalence or incidence figure was found; only pan-NCL incidence and carrier frequency.",
+      "The history of AT-GTX-502 (Amicus) to CLN-301 (Neela) and any halting/discontinuation by the original sponsor could not be sourced from PubMed or the registry record, so is not asserted; no clinical results of the gene therapy trial were found.",
+      "The ClinicalTrials.gov query 'CLN3 Disease' also returned trials in CLN2, CLN5, CLN6 and CLN7; these were excluded as out of scope, leaving 4 CLN3-relevant trials (two are multi-disease studies).",
+      "Phase 3 miglustat trial (NCT07882290) not yet recruiting; no results. Two Neurology 2025 items (PMID 40924968) have no abstract and were not used.",
+      "Several recent items are preprints (medRxiv/bioRxiv) and were treated as preliminary.",
+      "Mycophenolate long-term efficacy trial results and the UBDRS complete literature were not exhaustively reviewed."
+    ],
+    "confidence": "medium"
+  }
+}

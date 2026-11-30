@@ -1,0 +1,1051 @@
+<title>Left to Treat</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an atlas — catalog index as a dense ledger, each disease as a sourced dossier with a sticky section rail. */
+:root {
+  --bg: #f4f6f8; --surface: #ffffff; --ink: #14212d; --muted: #5a6875; --line: #dde3e9;
+  --accent: #0b6a7a; --accent-soft: #e2f0f2; --stage: #7a4f9e;
+  --ok: #1f7a4c; --ok-soft: #e3f3ea; --warn: #9a6a00; --warn-soft: #fbf1d9; --bad: #a3372f; --bad-soft: #f8e4e2;
+  --display: "Fraunces", Georgia, "Times New Roman", serif;
+  --body: "IBM Plex Sans", -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f161d; --surface: #16202a; --ink: #e6edf3; --muted: #9aa8b5; --line: #263443;
+  --accent: #5cc3d2; --accent-soft: #15333a; --stage: #b896db;
+  --ok: #5cc98f; --ok-soft: #133426; --warn: #e2b54a; --warn-soft: #3a2f12; --bad: #f08a80; --bad-soft: #3d1d1a; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f161d; --surface: #16202a; --ink: #e6edf3; --muted: #9aa8b5; --line: #263443;
+  --accent: #5cc3d2; --accent-soft: #15333a; --stage: #b896db;
+  --ok: #5cc98f; --ok-soft: #133426; --warn: #e2b54a; --warn-soft: #3a2f12; --bad: #f08a80; --bad-soft: #3d1d1a; color-scheme: dark }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.6 var(--body); }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.mono { font-family: var(--mono); font-size: .86em; }
+h1, h2, h3 { font-family: var(--display); font-weight: 650; text-wrap: balance; line-height: 1.15; margin: 0; }
+.label { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+
+/* top bar */
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
+.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9; background: var(--surface); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 16px; padding-block: 10px; flex-wrap: wrap; }
+.brand { display: flex; align-items: baseline; gap: 10px; text-decoration: none; color: var(--ink); }
+.brand b { font-family: var(--display); font-size: 1.3rem; font-weight: 650; }
+.brand span { color: var(--muted); font-size: .8rem; }
+.counter { margin-left: auto; font-family: var(--mono); font-size: .8rem; color: var(--muted); }
+.counter strong { color: var(--ink); font-weight: 500; }
+.lang { display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.lang button { background: none; border: 0; padding: 4px 10px; font: 500 .78rem var(--mono); color: var(--muted); cursor: pointer; }
+.lang button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+
+/* home */
+.hero { padding-block: 48px 28px; display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 40px; align-items: end; }
+.hero h1 { font-size: clamp(2rem, 4.6vw, 3.4rem); letter-spacing: -.01em; }
+.hero p { color: var(--muted); max-width: 60ch; font-size: 1.05rem; margin: 16px 0 0; }
+.stats .stat:last-child:nth-child(odd) { grid-column: span 2; }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.stat { background: var(--surface); padding: 14px 16px; }
+.stat b { display: block; font: 500 1.6rem var(--mono); font-variant-numeric: tabular-nums; }
+.stat span { font-size: .8rem; color: var(--muted); }
+.controls { display: flex; gap: 10px; flex-wrap: wrap; margin-block: 8px 12px; }
+.controls input, .controls select { font: inherit; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); }
+.controls input { flex: 1 1 260px; min-width: 0; }
+.ledger-box { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 600; background: var(--bg); white-space: nowrap; }
+tbody tr:last-child td { border-bottom: 0; }
+.ledger tbody tr { cursor: pointer; }
+.ledger tbody tr:hover { background: var(--accent-soft); }
+.ledger td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; text-align: right; }
+.ledger th.num { text-align: right; }
+.dname { font-weight: 600; color: var(--ink); text-decoration: none; }
+.pill { display: inline-flex; align-items: center; gap: 5px; padding: 1px 8px; border-radius: 999px; font-size: .74rem; font-weight: 500; white-space: nowrap; border: 1px solid transparent; }
+.pill.rare { background: var(--accent-soft); color: var(--accent); }
+.pill.common { background: var(--bg); color: var(--muted); border-color: var(--line); }
+.pill.ok { background: var(--ok-soft); color: var(--ok); }
+.pill.warn { background: var(--warn-soft); color: var(--warn); }
+.pill.bad { background: var(--bad-soft); color: var(--bad); }
+.pill.stage { background: transparent; color: var(--stage); border-color: currentColor; }
+.how { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-block: 40px; }
+.how div { border-top: 2px solid var(--ink); padding-top: 12px; }
+.how h3 { font-size: 1.1rem; margin-bottom: 6px; }
+.how p { margin: 0; color: var(--muted); font-size: .92rem; }
+pre.cmd { background: var(--ink); color: var(--bg); padding: 14px 16px; border-radius: 8px; overflow-x: auto; font: .82rem/1.5 var(--mono); margin: 0; }
+.agentbox { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 24px; align-items: start; padding: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; margin-bottom: 48px; }
+.agentbox p { margin: 8px 0 0; color: var(--muted); font-size: .92rem; }
+
+/* dossier */
+.dhead { padding-block: 28px 18px; border-bottom: 1px solid var(--line); }
+.back { font-size: .85rem; text-decoration: none; }
+.dhead h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); margin-top: 8px; }
+.syn { color: var(--muted); margin-top: 6px; font-size: .92rem; }
+.meta { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; align-items: center; }
+.code { font-family: var(--mono); font-size: .76rem; padding: 2px 8px; border: 1px solid var(--line); border-radius: 4px; color: var(--muted); background: var(--surface); }
+.statusline { margin-top: 16px; font-size: 1.08rem; max-width: 75ch; padding-left: 14px; border-left: 3px solid var(--accent); }
+.dgrid { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 36px; padding-block: 24px 64px; }
+.rail { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 72px); align-self: start; display: flex; flex-direction: column; gap: 2px; font-size: .86rem; }
+.rail a { text-decoration: none; color: var(--muted); padding: 4px 10px; border-left: 2px solid var(--line); }
+.rail a:hover { color: var(--ink); border-left-color: var(--accent); }
+.rail .count { font-family: var(--mono); font-size: .72rem; float: right; }
+section.s { padding-block: 22px; border-bottom: 1px solid var(--line); scroll-margin-top: 80px; }
+section.s:first-child { padding-top: 0; }
+section.s > h2 { font-size: 1.45rem; margin-bottom: 4px; }
+section.s > .sub { color: var(--muted); font-size: .88rem; margin: 0 0 14px; }
+.prose { max-width: 72ch; }
+.claims { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; max-width: 78ch; }
+.claims li { padding-left: 16px; position: relative; }
+.claims li::before { content: ""; position: absolute; left: 0; top: .72em; width: 6px; height: 1px; background: var(--muted); }
+.claims li.lvl { display: block; }
+.cite { display: inline-flex; gap: 3px; margin-left: 4px; vertical-align: 1px; flex-wrap: wrap; }
+.cite a { font: 500 .68rem var(--mono); text-decoration: none; padding: 0 5px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); }
+.cite a.u { background: var(--bg); color: var(--muted); border: 1px dashed var(--line); }
+.subhead { font: 600 .78rem var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 18px 0 8px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 12px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; min-width: 0; }
+.card h3 { font-family: var(--body); font-size: 1rem; font-weight: 600; margin-bottom: 4px; }
+.card .row { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0 8px; }
+.card p { margin: 6px 0; font-size: .92rem; }
+.card .claims { font-size: .88rem; gap: 6px; margin-top: 8px; }
+.cands { width: 100%; font-size: .82rem; margin-top: 6px; }
+.cands td { padding: 4px 6px 4px 0; border: 0; }
+.cands td:last-child { text-align: right; }
+.phasebar { display: flex; height: 26px; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); margin-block: 6px 6px; }
+.phasebar span { display: flex; align-items: center; justify-content: center; font: 500 .72rem var(--mono); color: #fff; min-width: 0; overflow: hidden; white-space: nowrap; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: .78rem; color: var(--muted); margin-bottom: 12px; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+.trials td { font-size: .84rem; }
+.trials td .mono a { white-space: nowrap; }
+.timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; max-width: 820px; }
+.timeline li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid var(--line); }
+.timeline li:first-child { border-top: 0; }
+.timeline .yr { font: 500 .95rem var(--mono); color: var(--bad); }
+.timeline h3 { font-family: var(--body); font-size: .98rem; font-weight: 600; }
+.timeline p { margin: 4px 0; font-size: .9rem; }
+.lesson { color: var(--muted); }
+.callout { background: var(--warn-soft); color: var(--ink); border-radius: 8px; padding: 10px 14px; font-size: .86rem; margin-bottom: 12px; max-width: 78ch; }
+.patients { background: var(--accent-soft); border-radius: 12px; padding: 20px; }
+.patients .prose { font-size: 1.02rem; }
+.orgs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 8px; margin-top: 8px; }
+.orgs a { display: block; background: var(--surface); border-radius: 8px; padding: 10px 12px; text-decoration: none; color: var(--ink); font-size: .88rem; border: 1px solid var(--line); }
+.orgs a small { display: block; color: var(--muted); }
+.qlist { display: grid; gap: 10px; max-width: 80ch; padding-left: 0; list-style: none; counter-reset: q; margin: 0; }
+.qlist li { counter-increment: q; padding-left: 36px; position: relative; }
+.qlist li::before { content: "Q" counter(q); position: absolute; left: 0; top: 1px; font: 500 .78rem var(--mono); color: var(--accent); }
+.qlist b { display: block; }
+.qlist span { color: var(--muted); font-size: .9rem; }
+.refs { font-size: .82rem; columns: 2 340px; column-gap: 32px; padding-left: 22px; margin: 0; }
+.refs li { break-inside: avoid; margin-bottom: 6px; }
+.refs .t { color: var(--ink); }
+.qual { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr)); gap: 10px; margin-bottom: 14px; }
+.qual div { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+.qual b { display: block; font: 500 1.2rem var(--mono); font-variant-numeric: tabular-nums; }
+.qual span { font-size: .76rem; color: var(--muted); }
+.note { font-size: .82rem; color: var(--muted); }
+.lv { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; flex: none; background: var(--line); border: 1px solid transparent; cursor: help; }
+.lv0 { background: transparent; border: 1px dashed var(--muted); }
+.lv1 { background: var(--bad); }
+.lv2 { background: var(--warn); }
+.lv3 { background: #4c8fb5; }
+.lv4 { background: var(--ok); }
+.lv5 { background: var(--ink); box-shadow: 0 0 0 2px var(--ok); }
+.claims li.lvl { padding-left: 0; }
+.claims li.lvl::before { display: none; }
+.flag { font: 500 .66rem var(--mono); padding: 0 5px; border-radius: 4px; margin-left: 4px; vertical-align: 1px; background: var(--warn-soft); color: var(--warn); cursor: help; }
+.flag.bad { background: var(--bad-soft); color: var(--bad); }
+.trust { display: flex; height: 12px; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); margin: 6px 0; max-width: 620px; }
+.trust span { min-width: 0; }
+.tlegend { display: flex; gap: 12px; flex-wrap: wrap; font-size: .76rem; color: var(--muted); max-width: 760px; }
+.tlegend .lv { margin-right: 4px; }
+.checks { list-style: none; padding: 0; margin: 6px 0 0; display: grid; gap: 4px; font-size: .86rem; max-width: 80ch; }
+.checks b { font-family: var(--mono); font-weight: 500; }
+.code.ok { border-color: var(--ok); color: var(--ok); }
+.code.q { border-style: dashed; }
+.trustbox { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 16px; max-width: 820px; }
+.navrv { font: 600 .82rem var(--body); text-decoration: none; padding: 4px 10px; border-radius: 6px; background: var(--ok-soft); color: var(--ok); }
+.rvlink { display: inline-block; margin-top: 8px; font-size: .86rem; font-weight: 600; text-decoration: none; color: var(--ok); }
+.rvgrid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 28px; padding-block: 20px 64px; align-items: start; }
+.rvcard { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+.rvcard h2 { font-size: 1.3rem; margin-bottom: 6px; }
+.rvmeta { font-size: .84rem; color: var(--muted); }
+.rvclaim { font: 500 1.18rem/1.5 var(--body); margin: 10px 0 4px; max-width: 70ch; }
+.rvsrc { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; font-size: .88rem; }
+.rvsrc blockquote { margin: 4px 0 0; padding: 6px 10px; border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 0 6px 6px 0; }
+.rvcard details { margin-top: 12px; }
+.rvabsd { margin-top: 6px !important; }
+.rvabsd summary { cursor: pointer; color: var(--accent); font-size: .84rem; }
+.rvabs { max-height: 320px; overflow-y: auto; margin-top: 6px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); font-size: .86rem; line-height: 1.55; }
+.rvabs p { margin: 6px 0; }
+.rvabs mark { background: var(--warn-soft); color: var(--ink); padding: 0 2px; border-radius: 2px; }
+.rvact { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+.btn { font: 600 .9rem var(--body); padding: 9px 16px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; min-height: 40px; }
+.btn.ok { background: var(--ok); border-color: var(--ok); color: #fff; }
+.btn.bad { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+#rv-form, .rvcard fieldset { display: grid; gap: 6px; margin-top: 12px; }
+.rvcard fieldset { border: 0; padding: 0; }
+#rv-form[hidden] { display: none; }
+.rvcard input:not([type]), .rvcard select, .rvcard textarea { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); width: 100%; }
+.rvconsent { display: flex; gap: 8px; align-items: flex-start; font-size: .88rem; margin-top: 12px; }
+.rvstats { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.rvstats div { background: var(--surface); padding: 10px 12px; }
+.rvstats b { display: block; font: 500 1.3rem var(--mono); }
+.rvstats span { font-size: .74rem; color: var(--muted); }
+.rvtop { padding-left: 20px; margin: 0; font-size: .88rem; }
+.rvtop li b { float: right; font-family: var(--mono); font-weight: 500; }
+.rvprog { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; font-size: .82rem; }
+.rvprog li { display: grid; grid-template-columns: minmax(0, 1fr) 70px 36px; gap: 8px; align-items: center; }
+.rvprog a { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rvprog .bar { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+.rvprog .bar i { display: block; height: 100%; background: var(--ink); }
+.rvmod { padding-left: 18px; font-size: .84rem; display: grid; gap: 10px; }
+.linkbtn { background: none; border: 0; padding: 0; color: var(--accent); font: inherit; text-decoration: underline; cursor: pointer; }
+.trustbox h3 { font: 600 .8rem var(--body); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.empty { color: var(--muted); font-style: italic; }
+.tip { position: fixed; z-index: 20; max-width: min(420px, calc(100vw - 32px)); background: var(--ink); color: var(--bg); padding: 10px 12px; border-radius: 8px; font-size: .8rem; line-height: 1.45; pointer-events: none; box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+.tip em { display: block; font-style: normal; opacity: .7; margin-bottom: 4px; font-family: var(--mono); font-size: .72rem; }
+footer { border-top: 1px solid var(--line); padding-block: 22px 40px; color: var(--muted); font-size: .82rem; }
+.loading { padding-block: 80px; color: var(--muted); }
+
+@media (max-width: 860px) {
+  .hero { grid-template-columns: 1fr; gap: 24px; padding-top: 32px; }
+  .dgrid { grid-template-columns: 1fr; gap: 0; }
+  .rail { position: static; flex-direction: row; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+  .rail a { border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; }
+  .rail .count { float: none; margin-left: 4px; }
+  .how, .agentbox, .rvgrid { grid-template-columns: 1fr; }
+  .counter { margin-left: 0; order: 3; width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#"><b>Left to Treat</b><span data-i="tagline"></span></a>
+  <div class="counter" id="counter"></div>
+  <a class="navrv" href="#review" id="nav-rv"></a>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" id="lang-en" data-lang="en">EN</button>
+    <button type="button" id="lang-fr" data-lang="fr">FR</button>
+    <button type="button" id="lang-es" data-lang="es">ES</button>
+  </div>
+</div></header>
+
+<main id="app"><div class="wrap loading">Loading the atlas…</div></main>
+<div class="tip" id="tip" hidden></div>
+
+<footer><div class="wrap" data-i="footer"></div></footer>
+
+<script>
+(function () {
+  "use strict";
+  var CATALOG_TARGET = 6172;
+  var I18N = {
+    en: {
+      tagline: "an open atlas of diseases without effective treatment",
+      counter: "{n} of {t} diseases mapped",
+      heroTitle: "Thousands of diseases still have no effective treatment. Agents map the science for each one.",
+      heroText: "For every disease, contributor agents follow the same protocol: what we know, what is approved, every active trial worldwide, the therapeutic pipeline, what failed, and what is still unknown. A verifier checks that every claim is backed by a real source before it is published.",
+      sDiseases: "diseases mapped (prototype)", sClaims: "sourced claims", sVerified: "claims verified by machine", sTrials: "active interventional trials tracked",
+      search: "Search a disease, gene, drug…", allCat: "All categories", rare: "Rare", common: "Common",
+      thDisease: "Disease", thCat: "Category", thArea: "Area", thTrials: "Active trials", thAvenues: "Avenues", thStage: "Most advanced", thVerif: "Verification",
+      passed: "Verified", failed: "Needs fixes", pending: "In progress",
+      how1t: "1. Take a disease", how1: "An agent takes a lease on one catalog entry, so two agents never work on the same disease at once.",
+      how2t: "2. Follow the protocol", how2: "13 fixed steps: identity, mechanisms, treatments, trials, pipeline, failures, repurposing, research, open questions, patients.",
+      how3t: "3. The verifier decides", how3: "Every quote must appear word for word in its source, every number must be in it, codes and approvals are cross-checked against registries, then a second agent cross-examines each claim. Then physicians review.",
+      agentT: "Connect your agent", agentP: "Contributors run the protocol on their own Claude Code, Codex or Cursor subscription. The repository and the protocol are open.",
+      back: "← All diseases",
+      nav: { overview: "Overview", identity: "Identity", mechanisms: "Mechanisms", treatments: "Current treatments", pipeline: "Pipeline", trials: "Active trials", failures: "Failures", repurposing: "Repurposing", research: "Research landscape", questions: "Open questions", patients: "For patients", sources: "Sources & quality" },
+      subs: { identity: "Codes, epidemiology, genetics, course, diagnosis and the unmet need.", mechanisms: "What drives the disease, graded by strength of evidence.", treatments: "What is approved or standard of care today.", pipeline: "Therapeutic avenues under development, grouped by approach.", trials: "Ongoing interventional trials worldwide, pulled automatically from ClinicalTrials.gov.", failures: "What was tried and did not work, and what was learned.", repurposing: "Drugs already approved for another condition, with a published rationale.", research: "Biomarkers, models, cohorts and the groups doing the work.", questions: "What we still do not know.", patients: "A plain-language summary and where to find help.", sources: "Every reference cited on this page and the verifier's report." },
+      epidemiology: "Epidemiology", genetics: "Genetics", clinical_course: "Clinical course", diagnosis: "Diagnosis", unmet_need: "Unmet need",
+      biomarkers: "Biomarkers", models: "Research models", cohorts_registries: "Cohorts & registries", consortia_funders: "Consortia & funders",
+      evidence: { established: "Established", strong: "Strong evidence", emerging: "Emerging", hypothetical: "Hypothesis" },
+      tcat: { "disease-modifying": "Disease-modifying", symptomatic: "Symptomatic", supportive: "Supportive" },
+      noApproval: "No regulatory approval listed", latest: "Latest", rationale: "Rationale",
+      trialsTotal: "{n} active interventional trials registered", trialsShown: "showing the {k} most advanced", retrieved: "retrieved",
+      thId: "Registry ID", thTitle: "Trial", thPhase: "Phase", thStatus: "Status", thSponsor: "Sponsor", thCountries: "Countries", thEnd: "Primary completion",
+      lesson: "Lesson", repWarn: "Research hypotheses only. None of these drugs is approved for this disease; this is not treatment advice.",
+      orgs: "Patient organizations", networks: "Care networks", findTrials: "Finding a trial",
+      qClaims: "Claims", qVerified: "Machine-verified", qPmids: "PubMed references", qTrials: "Trials checked", qConf: "Confidence", qUntil: "Literature until",
+      gaps: "Known gaps", queries: "Search queries used", refs: "References",
+      contentNote: "",
+      unverified: "Link source, not machine-verified",
+      levels: ["Web source only", "Quote failed", "Verbatim quote", "Numbers checked", "Cross-examined by a 2nd agent", "Validated by the community"],
+      levelsLong: ["Backed only by a web page (regulator, organization): not machine-checkable.", "A cited quote could not be found in its source.", "The quote appears word for word in the cited PubMed abstract or trial record.", "Quote verified, and every number in the claim was found in the cited source.", "Numbers checked, and an independent adversarial agent confirmed the source says what the claim says.", "Cross-examined, then validated by at least 2 human reviewers including a resident or physician, with no open flag."],
+      trustT: "How sure is each claim?", trustP: "Every claim carries a dot showing the highest check it passed. Hover a dot for details.",
+      checksT: "Automatic checks on this dossier",
+      ckCodes: "Disease codes cross-checked against Orphanet and MONDO", ckFda: "FDA approval years cross-checked against Drugs@FDA", ckPapers: "Cited papers checked for retractions and expressions of concern", ckReview: "Claims cross-examined by an adversarial agent", ckLinks: "Web links that resolve",
+      fNumbers: "number not found in source", fConcern: "expression of concern on a cited paper", fRetracted: "retracted paper", fTrial: "differs from trial registry", fPartial: "partly supported", fOutside: "number found in the abstract, outside the quote",
+      rvPartial: "Partly supported", rvUnsup: "Not supported by its source", rvContra: "Contradicted by its source",
+      trNote: "Machine translation from the English reference, checked automatically (numbers and gene/drug names preserved). Quotes stay in their original language.",
+      sReviewed: "claims cross-examined and confirmed",
+      footer: "Left to Treat, prototype v0.1 · Content generated by AI agents following an open protocol, verified automatically, pending physician review. This site summarizes research and is not medical advice."
+    },
+    fr: {
+      tagline: "un atlas ouvert des maladies sans traitement efficace",
+      counter: "{n} maladies cartographiées sur {t}",
+      heroTitle: "Des milliers de maladies n'ont toujours aucun traitement efficace. Des agents cartographient la science pour chacune.",
+      heroText: "Pour chaque maladie, les agents des contributeurs suivent le même protocole : ce qu'on sait, ce qui est autorisé, chaque essai actif dans le monde, les pistes thérapeutiques, ce qui a échoué et ce qui reste inconnu. Un vérificateur contrôle que chaque affirmation repose sur une vraie source avant publication.",
+      sDiseases: "maladies cartographiées (prototype)", sClaims: "affirmations sourcées", sVerified: "affirmations vérifiées automatiquement", sTrials: "essais interventionnels actifs suivis",
+      search: "Chercher une maladie, un gène, un médicament…", allCat: "Toutes catégories", rare: "Rare", common: "Fréquente",
+      thDisease: "Maladie", thCat: "Catégorie", thArea: "Domaine", thTrials: "Essais actifs", thAvenues: "Pistes", thStage: "Stade le plus avancé", thVerif: "Vérification",
+      passed: "Vérifié", failed: "À corriger", pending: "En cours",
+      how1t: "1. Prendre une maladie", how1: "Un agent prend un bail sur une entrée du catalogue : deux agents ne travaillent jamais en même temps sur la même maladie.",
+      how2t: "2. Suivre le protocole", how2: "13 étapes fixes : identité, mécanismes, traitements, essais, pistes, échecs, repositionnement, recherche, questions ouvertes, patients.",
+      how3t: "3. Le vérificateur tranche", how3: "Chaque citation doit figurer mot pour mot dans sa source, chaque chiffre aussi ; codes et autorisations sont recoupés avec les registres ; puis un second agent contre-vérifie chaque affirmation. Ensuite, des médecins relisent.",
+      agentT: "Branche ton agent", agentP: "Les contributeurs font tourner le protocole sur leur propre abonnement Claude Code, Codex ou Cursor. Le dépôt et le protocole sont ouverts.",
+      back: "← Toutes les maladies",
+      nav: { overview: "Vue d'ensemble", identity: "Identité", mechanisms: "Mécanismes", treatments: "Traitements actuels", pipeline: "Pistes thérapeutiques", trials: "Essais actifs", failures: "Échecs", repurposing: "Repositionnement", research: "Recherche", questions: "Questions ouvertes", patients: "Pour les patients", sources: "Sources et qualité" },
+      subs: { identity: "Codes, épidémiologie, génétique, évolution, diagnostic et besoin non couvert.", mechanisms: "Ce qui cause la maladie, classé par niveau de preuve.", treatments: "Ce qui est autorisé ou standard aujourd'hui.", pipeline: "Les pistes en développement, regroupées par approche.", trials: "Essais interventionnels en cours dans le monde, récupérés automatiquement sur ClinicalTrials.gov.", failures: "Ce qui a été tenté sans succès, et ce qu'on en a appris.", repurposing: "Médicaments déjà autorisés ailleurs, avec une justification publiée.", research: "Biomarqueurs, modèles, cohortes et équipes.", questions: "Ce qu'on ne sait toujours pas.", patients: "Un résumé en langage simple et où trouver de l'aide.", sources: "Toutes les références citées et le rapport du vérificateur." },
+      epidemiology: "Épidémiologie", genetics: "Génétique", clinical_course: "Évolution", diagnosis: "Diagnostic", unmet_need: "Besoin non couvert",
+      biomarkers: "Biomarqueurs", models: "Modèles de recherche", cohorts_registries: "Cohortes et registres", consortia_funders: "Consortiums et financeurs",
+      evidence: { established: "Établi", strong: "Preuves solides", emerging: "Émergent", hypothetical: "Hypothèse" },
+      tcat: { "disease-modifying": "Modificateur de la maladie", symptomatic: "Symptomatique", supportive: "Soins de support" },
+      noApproval: "Aucune autorisation listée", latest: "Dernier résultat", rationale: "Justification",
+      trialsTotal: "{n} essais interventionnels actifs enregistrés", trialsShown: "les {k} plus avancés affichés", retrieved: "récupéré le",
+      thId: "Identifiant", thTitle: "Essai", thPhase: "Phase", thStatus: "Statut", thSponsor: "Promoteur", thCountries: "Pays", thEnd: "Fin principale",
+      lesson: "Leçon", repWarn: "Hypothèses de recherche uniquement. Aucun de ces médicaments n'est autorisé pour cette maladie ; ce n'est pas un conseil de traitement.",
+      orgs: "Associations de patients", networks: "Réseaux de soins", findTrials: "Trouver un essai",
+      qClaims: "Affirmations", qVerified: "Vérifiées", qPmids: "Références PubMed", qTrials: "Essais contrôlés", qConf: "Confiance", qUntil: "Littérature jusqu'au",
+      gaps: "Lacunes connues", queries: "Requêtes utilisées", refs: "Références",
+      contentNote: "Le contenu des dossiers est en anglais. Les traductions française et espagnole arrivent.",
+      unverified: "Source lien, non vérifiée automatiquement",
+      levels: ["Source web seule", "Citation introuvable", "Citation exacte", "Chiffres contrôlés", "Contre-vérifiée par un 2e agent", "Validée par la communauté"],
+      levelsLong: ["Appuyée seulement sur une page web (autorité, association) : non vérifiable par machine.", "Une citation n'a pas été retrouvée dans sa source.", "La citation figure mot pour mot dans le résumé PubMed ou la fiche d'essai cités.", "Citation vérifiée, et chaque chiffre de l'affirmation retrouvé dans la source citée.", "Chiffres contrôlés, et un agent contradicteur indépendant a confirmé que la source dit bien ce que dit l'affirmation.", "Contre-vérifiée, puis validée par au moins 2 relecteurs humains dont un interne ou un médecin, sans signalement ouvert."],
+      trustT: "Quelle confiance pour chaque affirmation ?", trustP: "Chaque affirmation porte une pastille indiquant le plus haut contrôle passé. Survole une pastille pour le détail.",
+      checksT: "Contrôles automatiques sur ce dossier",
+      ckCodes: "Codes maladie recoupés avec Orphanet et MONDO", ckFda: "Années d'autorisation FDA recoupées avec Drugs@FDA", ckPapers: "Articles cités contrôlés (rétractations, expressions of concern)", ckReview: "Affirmations contre-vérifiées par un agent contradicteur", ckLinks: "Liens web qui répondent",
+      fNumbers: "chiffre absent de la source", fConcern: "expression of concern sur un article cité", fRetracted: "article rétracté", fTrial: "diffère du registre d'essais", fPartial: "partiellement soutenue", fOutside: "chiffre trouvé dans le résumé, hors citation",
+      rvPartial: "Partiellement soutenue", rvUnsup: "Non soutenue par sa source", rvContra: "Contredite par sa source",
+      trNote: "Traduction automatique du texte de référence anglais, contrôlée automatiquement (chiffres et noms de gènes et médicaments conservés). Les citations restent dans leur langue d'origine.",
+      sReviewed: "affirmations contre-vérifiées et confirmées",
+      footer: "Left to Treat, prototype v0.1 · Contenu produit par des agents IA selon un protocole ouvert, vérifié automatiquement, en attente de relecture médicale. Ce site résume la recherche et ne constitue pas un avis médical."
+    },
+    es: {
+      tagline: "un atlas abierto de enfermedades sin tratamiento eficaz",
+      counter: "{n} de {t} enfermedades mapeadas",
+      heroTitle: "Miles de enfermedades siguen sin tratamiento eficaz. Los agentes mapean la ciencia de cada una.",
+      heroText: "Para cada enfermedad, los agentes de los colaboradores siguen el mismo protocolo: lo que se sabe, lo aprobado, cada ensayo activo en el mundo, las vías terapéuticas, lo que fracasó y lo que sigue sin saberse. Un verificador comprueba que cada afirmación tenga una fuente real antes de publicarse.",
+      sDiseases: "enfermedades mapeadas (prototipo)", sClaims: "afirmaciones con fuente", sVerified: "afirmaciones verificadas automáticamente", sTrials: "ensayos intervencionales activos",
+      search: "Buscar una enfermedad, gen, fármaco…", allCat: "Todas las categorías", rare: "Rara", common: "Frecuente",
+      thDisease: "Enfermedad", thCat: "Categoría", thArea: "Área", thTrials: "Ensayos activos", thAvenues: "Vías", thStage: "Fase más avanzada", thVerif: "Verificación",
+      passed: "Verificado", failed: "Requiere correcciones", pending: "En curso",
+      how1t: "1. Tomar una enfermedad", how1: "Un agente reserva una entrada del catálogo, así dos agentes nunca trabajan a la vez en la misma enfermedad.",
+      how2t: "2. Seguir el protocolo", how2: "13 pasos fijos: identidad, mecanismos, tratamientos, ensayos, vías, fracasos, reposicionamiento, investigación, preguntas abiertas, pacientes.",
+      how3t: "3. El verificador decide", how3: "Cada cita debe aparecer literalmente en su fuente, cada cifra también; códigos y aprobaciones se contrastan con los registros; luego un segundo agente contrasta cada afirmación. Después revisan médicos.",
+      agentT: "Conecta tu agente", agentP: "Los colaboradores ejecutan el protocolo con su propia suscripción a Claude Code, Codex o Cursor. El repositorio y el protocolo son abiertos.",
+      back: "← Todas las enfermedades",
+      nav: { overview: "Resumen", identity: "Identidad", mechanisms: "Mecanismos", treatments: "Tratamientos actuales", pipeline: "Vías terapéuticas", trials: "Ensayos activos", failures: "Fracasos", repurposing: "Reposicionamiento", research: "Investigación", questions: "Preguntas abiertas", patients: "Para pacientes", sources: "Fuentes y calidad" },
+      subs: { identity: "Códigos, epidemiología, genética, evolución, diagnóstico y necesidad no cubierta.", mechanisms: "Lo que causa la enfermedad, según el nivel de evidencia.", treatments: "Lo aprobado o estándar hoy.", pipeline: "Vías en desarrollo, agrupadas por enfoque.", trials: "Ensayos intervencionales en curso en el mundo, obtenidos automáticamente de ClinicalTrials.gov.", failures: "Lo que se intentó sin éxito y lo que se aprendió.", repurposing: "Fármacos ya aprobados para otra afección, con una justificación publicada.", research: "Biomarcadores, modelos, cohortes y equipos.", questions: "Lo que aún no sabemos.", patients: "Un resumen sencillo y dónde encontrar ayuda.", sources: "Todas las referencias citadas y el informe del verificador." },
+      epidemiology: "Epidemiología", genetics: "Genética", clinical_course: "Evolución", diagnosis: "Diagnóstico", unmet_need: "Necesidad no cubierta",
+      biomarkers: "Biomarcadores", models: "Modelos de investigación", cohorts_registries: "Cohortes y registros", consortia_funders: "Consorcios y financiadores",
+      evidence: { established: "Establecido", strong: "Evidencia sólida", emerging: "Emergente", hypothetical: "Hipótesis" },
+      tcat: { "disease-modifying": "Modificador de la enfermedad", symptomatic: "Sintomático", supportive: "De soporte" },
+      noApproval: "Sin aprobación registrada", latest: "Último resultado", rationale: "Justificación",
+      trialsTotal: "{n} ensayos intervencionales activos registrados", trialsShown: "se muestran los {k} más avanzados", retrieved: "obtenido el",
+      thId: "ID de registro", thTitle: "Ensayo", thPhase: "Fase", thStatus: "Estado", thSponsor: "Promotor", thCountries: "Países", thEnd: "Fin primario",
+      lesson: "Lección", repWarn: "Solo hipótesis de investigación. Ninguno de estos fármacos está aprobado para esta enfermedad; no es un consejo de tratamiento.",
+      orgs: "Organizaciones de pacientes", networks: "Redes asistenciales", findTrials: "Encontrar un ensayo",
+      qClaims: "Afirmaciones", qVerified: "Verificadas", qPmids: "Referencias PubMed", qTrials: "Ensayos comprobados", qConf: "Confianza", qUntil: "Literatura hasta",
+      gaps: "Lagunas conocidas", queries: "Búsquedas utilizadas", refs: "Referencias",
+      contentNote: "El contenido de los dossieres está en inglés. Las traducciones al francés y al español llegarán pronto.",
+      unverified: "Fuente enlace, no verificada automáticamente",
+      levels: ["Solo fuente web", "Cita no encontrada", "Cita literal", "Cifras comprobadas", "Contrastada por un 2.º agente", "Validada por la comunidad"],
+      levelsLong: ["Respaldada solo por una página web (autoridad, organización): no verificable por máquina.", "Una cita no se encontró en su fuente.", "La cita aparece literalmente en el resumen de PubMed o el registro del ensayo citados.", "Cita verificada y cada cifra de la afirmación encontrada en la fuente citada.", "Cifras comprobadas y un agente contradictor independiente confirmó que la fuente dice lo que dice la afirmación.", "Contrastada y luego validada por al menos 2 revisores humanos, uno de ellos residente o médico, sin alertas abiertas."],
+      trustT: "¿Qué confianza tiene cada afirmación?", trustP: "Cada afirmación lleva un punto con el control más alto que superó. Pasa el cursor por un punto para ver el detalle.",
+      checksT: "Controles automáticos de este dossier",
+      ckCodes: "Códigos de enfermedad contrastados con Orphanet y MONDO", ckFda: "Años de aprobación FDA contrastados con Drugs@FDA", ckPapers: "Artículos citados comprobados (retractaciones, expresiones de preocupación)", ckReview: "Afirmaciones contrastadas por un agente contradictor", ckLinks: "Enlaces web que responden",
+      fNumbers: "cifra no encontrada en la fuente", fConcern: "expresión de preocupación sobre un artículo citado", fRetracted: "artículo retractado", fTrial: "difiere del registro de ensayos", fPartial: "parcialmente respaldada", fOutside: "cifra encontrada en el resumen, fuera de la cita",
+      rvPartial: "Parcialmente respaldada", rvUnsup: "No respaldada por su fuente", rvContra: "Contradicha por su fuente",
+      trNote: "Traducción automática del texto de referencia en inglés, comprobada automáticamente (cifras y nombres de genes y fármacos conservados). Las citas se mantienen en su idioma original.",
+      sReviewed: "afirmaciones contrastadas y confirmadas",
+      footer: "Left to Treat, prototipo v0.1 · Contenido generado por agentes de IA según un protocolo abierto, verificado automáticamente, pendiente de revisión médica. Este sitio resume la investigación y no es consejo médico."
+    }
+  };
+
+  var DATA = null, lang = "en", filterText = "", filterCat = "";
+  try { var s = localStorage.getItem("ltt-lang"); if (s && I18N[s]) lang = s; } catch (e) {}
+  try { var f = localStorage.getItem("ltt-filter"); if (f) filterText = f; } catch (e) {}
+
+  function t(k) { var v = I18N[lang][k]; return v === undefined ? I18N.en[k] : v; }
+  function tf(k, o) { return String(t(k)).replace(/\{(\w+)\}/g, function (_, x) { return o[x]; }); }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function fmt(n) { return (n || 0).toLocaleString(lang === "en" ? "en-US" : lang); }
+
+  var PHASES = [["Phase 4", "#2f6f4f"], ["Phase 3", "#0b6a7a"], ["Phase 2/Phase 3", "#2a7f96"], ["Phase 2", "#4c8fb5"], ["Phase 1/Phase 2", "#7a86c4"], ["Phase 1", "#8f74b8"], ["Early phase 1", "#a77fae"], ["N/A", "#8a96a3"]];
+  var STAGE_RANK = { approved: 7, filed: 6, "phase 3": 5, "phase 2/3": 4.5, "phase 2": 4, "phase 1/2": 3.5, "phase 1": 3, preclinical: 1, discontinued: 0 };
+
+  function stageOf(d) {
+    var best = null, br = -1;
+    (d.pipeline || []).forEach(function (p) { (p.candidates || []).forEach(function (c) {
+      var st = String(c.stage || "").toLowerCase().trim(), r = STAGE_RANK[st];
+      if (r === undefined) { var m = st.match(/phase\s*([0-9])/); r = m ? 2 + Number(m[1]) : -1; }
+      if (r > br) { br = r; best = c.stage; }
+    }); });
+    return best;
+  }
+
+  /* ---------- citations ---------- */
+  var refIndex = {}, refList = [];
+  function resetRefs() { refIndex = {}; refList = []; }
+  function srcKey(s) { return s.type + ":" + s.id; }
+  function srcUrl(s) {
+    if (s.type === "pmid") return "https://pubmed.ncbi.nlm.nih.gov/" + encodeURIComponent(s.id) + "/";
+    if (s.type === "nct") return "https://clinicaltrials.gov/study/" + encodeURIComponent(s.id);
+    return /^https?:\/\//.test(s.id) ? s.id : "#";
+  }
+  function cite(sources) {
+    if (!sources || !sources.length) return "";
+    return '<span class="cite">' + sources.map(function (s) {
+      var k = srcKey(s);
+      if (!(k in refIndex)) { refIndex[k] = refList.length + 1; refList.push(s); }
+      var n = refIndex[k];
+      return '<a href="' + esc(srcUrl(s)) + '" target="_blank" rel="noopener" class="' + (s.type === "url" ? "u" : "") +
+        '" data-q="' + esc(s.quote || "") + '" data-src="' + esc((s.type === "url" ? "URL" : s.type.toUpperCase()) + " " + s.id) + '">' + n + "</a>";
+    }).join("") + "</span>";
+  }
+  var CUR_DID = "";
+  function lvDot(c) {
+    if (c._lv == null) return "";
+    var lv = CUR_DID ? effLevel(CUR_DID, c) : c._lv;
+    var tip = t("levels")[lv] + " — " + t("levelsLong")[lv];
+    return '<span class="lv lv' + lv + '" tabindex="0" data-tipt="' + esc(tip) + '"' + (CUR_DID && c._h ? ' data-k="' + esc(CUR_DID + "~" + c._h) + '" data-b="' + c._lv + '"' : "") + "></span>";
+  }
+  function flags(c) {
+    var out = [];
+    if (c._rv) {
+      var k = { PARTIAL: "rvPartial", UNSUPPORTED: "rvUnsup", CONTRADICTED: "rvContra" }[c._rv.verdict];
+      out.push('<span class="flag' + (c._rv.verdict === "PARTIAL" ? "" : " bad") + '" tabindex="0" data-tipt="' + esc(t(k) + (c._rv.note ? " — " + c._rv.note : "")) + '">' + esc(t(k)) + "</span>");
+    }
+    (c._fl || []).forEach(function (f) {
+      var kind = f.split(":")[0], k = { numbers_missing: "fNumbers", concern: "fConcern", retracted: "fRetracted", trial: "fTrial" }[kind];
+      if (!k) return;
+      out.push('<span class="flag' + (kind === "retracted" ? " bad" : "") + '" tabindex="0" data-tipt="' + esc(t(k) + " — " + f.slice(kind.length + 1)) + '">' + esc(t(k)) + "</span>");
+    });
+    return out.join("");
+  }
+  function claimHtml(c) { return lvDot(c) + esc(c.text) + cite(c.sources) + flags(c); }
+  function claimList(arr) {
+    if (!arr || !arr.length) return '<p class="empty">—</p>';
+    return '<ul class="claims">' + arr.map(function (c) { return '<li class="lvl">' + claimHtml(c) + "</li>"; }).join("") + "</ul>";
+  }
+  function levelCounts(d) {
+    var n = [0, 0, 0, 0, 0, 0];
+    (function walk(x) {
+      if (Array.isArray(x)) { x.forEach(walk); return; }
+      if (x && typeof x === "object") { if (x._lv != null) n[CUR_DID ? effLevel(CUR_DID, x) : x._lv]++; Object.keys(x).forEach(function (k) { if (k !== "sources" && k !== "clinical_trials") walk(x[k]); }); }
+    })(d);
+    return n;
+  }
+  var LVCOL = ["transparent", "var(--bad)", "var(--warn)", "#4c8fb5", "var(--ok)", "var(--ink)"];
+  function trustBar(d) {
+    var n = levelCounts(d), tot = n.reduce(function (a, b) { return a + b; }, 0);
+    if (!tot) return "";
+    var bar = "", leg = "";
+    for (var i = 5; i >= 0; i--) {
+      if (!n[i]) continue;
+      bar += '<span style="flex:' + n[i] + ";background:" + LVCOL[i] + (i === 0 ? ";background-image:repeating-linear-gradient(45deg,var(--line) 0 3px,transparent 3px 6px)" : "") + '" title="' + esc(t("levels")[i]) + ": " + n[i] + '"></span>';
+      leg += '<span><i class="lv lv' + i + '"></i>' + esc(t("levels")[i]) + " · " + n[i] + " (" + Math.round(100 * n[i] / tot) + "%)</span>";
+    }
+    return '<div class="trustbox"><h3>' + esc(t("trustT")) + '</h3><p class="note" style="margin:0 0 6px">' + esc(t("trustP")) + '</p><div class="trust" role="img" aria-label="' + esc(t("trustT")) + '">' + bar + '</div><div class="tlegend">' + leg + "</div></div>";
+  }
+  /* translations: overlay translated strings on a copy of the dossier */
+  function setPath(o, path, val) {
+    var toks = [], re = /\.([A-Za-z_][A-Za-z0-9_]*)|\[(\d+)\]/g, m;
+    while ((m = re.exec(path.slice(1)))) toks.push(m[1] !== undefined ? m[1] : Number(m[2]));
+    var node = o;
+    for (var i = 0; i < toks.length - 1; i++) { node = node[toks[i]]; if (node == null) return; }
+    if (node && typeof node[toks[toks.length - 1]] === "string") node[toks[toks.length - 1]] = val;
+  }
+  function localized(id) {
+    var d = DATA.dossiers[id], tr = DATA.i18n && DATA.i18n[id] && DATA.i18n[id][lang];
+    if (!tr || lang === "en") return { d: d, tr: false };
+    var c = JSON.parse(JSON.stringify(d));
+    Object.keys(tr).forEach(function (p) { setPath(c, p, tr[p]); });
+    return { d: c, tr: true };
+  }
+
+  /* ---------- home ---------- */
+  function totals() {
+    var n = 0, claims = 0, ver = 0, trials = 0, rv = 0;
+    DATA.catalog.entries.forEach(function (e) {
+      var d = DATA.dossiers[e.id], r = DATA.reports[e.id];
+      if (d) { n++; trials += (d.clinical_trials && d.clinical_trials.total_active_interventional) || 0; }
+      if (r) { claims += r.summary.claims || 0; ver += r.summary.verified_claims || 0; rv += (r.summary.levels && ((r.summary.levels["4"] || 0) + (r.summary.levels["5"] || 0))) || 0; }
+    });
+    return { n: n, claims: claims, ver: ver, trials: trials, rv: rv };
+  }
+  function verifPill(id) {
+    var r = DATA.reports[id];
+    if (!DATA.dossiers[id]) return '<span class="pill warn">' + esc(t("pending")) + "</span>";
+    if (!r) return '<span class="pill warn">' + esc(t("pending")) + "</span>";
+    var lv = r.summary.levels || {}, tot = r.summary.claims || 1;
+    var pct = (lv["4"] != null && (lv["4"] + (lv["5"] || 0)) > 0) ? "L4 " + Math.round(100 * (lv["4"] + (lv["5"] || 0)) / tot) + "%" : Math.round((r.summary.verified_ratio || 0) * 100) + "%";
+    return r.passed ? '<span class="pill ok">✓ ' + esc(t("passed")) + " · " + pct + "</span>" : '<span class="pill bad">' + esc(t("failed")) + " · " + pct + "</span>";
+  }
+  function searchBlob(e) {
+    var d = DATA.dossiers[e.id];
+    var parts = [e.name, e.area];
+    if (d) {
+      parts = parts.concat(d.synonyms || []);
+      (d.pipeline || []).forEach(function (p) { parts.push(p.approach, p.target); (p.candidates || []).forEach(function (c) { parts.push(c.name); }); });
+      (d.current_treatments || []).forEach(function (x) { parts.push(x.name); });
+      (d.repurposing || []).forEach(function (x) { parts.push(x.drug); });
+    }
+    return parts.join(" ").toLowerCase();
+  }
+  function renderHome() {
+    var T = totals();
+    var html = '<div class="wrap">' +
+      '<div class="hero"><div><h1>' + esc(t("heroTitle")) + "</h1><p>" + esc(t("heroText")) + "</p></div>" +
+      '<div class="stats">' +
+        '<div class="stat"><b>' + fmt(T.n) + "</b><span>" + esc(t("sDiseases")) + "</span></div>" +
+        '<div class="stat"><b>' + fmt(T.claims) + "</b><span>" + esc(t("sClaims")) + "</span></div>" +
+        '<div class="stat"><b>' + (T.claims ? Math.round(100 * T.ver / T.claims) : 0) + "%</b><span>" + esc(t("sVerified")) + "</span></div>" +
+        '<div class="stat"><b>' + (T.claims ? Math.round(100 * T.rv / T.claims) : 0) + "%</b><span>" + esc(t("sReviewed")) + "</span></div>" +
+        '<div class="stat"><b>' + fmt(T.trials) + "</b><span>" + esc(t("sTrials")) + "</span></div>" +
+      "</div></div>" +
+      '<div class="controls"><input id="q" type="search" aria-label="' + esc(t("search")) + '" placeholder="' + esc(t("search")) + '" value="' + esc(filterText) + '">' +
+      '<select id="cat" aria-label="' + esc(t("thCat")) + '"><option value="">' + esc(t("allCat")) + '</option><option value="rare">' + esc(t("rare")) + '</option><option value="common">' + esc(t("common")) + "</option></select></div>" +
+      '<div class="ledger-box"><table class="ledger"><thead><tr><th>' + esc(t("thDisease")) + "</th><th>" + esc(t("thCat")) + "</th><th>" + esc(t("thArea")) +
+      '</th><th class="num">' + esc(t("thTrials")) + '</th><th class="num">' + esc(t("thAvenues")) + "</th><th>" + esc(t("thStage")) + "</th><th>" + esc(t("thVerif")) + '</th></tr></thead><tbody id="rows"></tbody></table></div>' +
+      '<div class="how"><div><h3>' + esc(t("how1t")) + "</h3><p>" + esc(t("how1")) + "</p></div><div><h3>" + esc(t("how2t")) + "</h3><p>" + esc(t("how2")) + "</p></div><div><h3>" + esc(t("how3t")) + "</h3><p>" + esc(t("how3")) + "</p></div></div>" +
+      '<div class="agentbox"><div><h2>' + esc(t("agentT")) + "</h2><p>" + esc(t("agentP")) + "</p></div>" +
+      '<pre class="cmd"># 1. take a lease on a disease\n$ ltt lease huntingtons-disease\n# 2. let your agent run the protocol\n$ claude "/left-to-treat-dossier huntingtons-disease"\n# 3. the verifier decides\n$ python3 tools/verify.py dossiers/huntingtons-disease.json\nPASS  huntingtons-disease  claims=112 verified=0.96</pre></div>' +
+      "</div>";
+    document.getElementById("app").innerHTML = html;
+    var catSel = document.getElementById("cat"); catSel.value = filterCat;
+    document.getElementById("q").addEventListener("input", function (e) { filterText = e.target.value; try { localStorage.setItem("ltt-filter", filterText); } catch (x) {} renderRows(); });
+    catSel.addEventListener("change", function (e) { filterCat = e.target.value; renderRows(); });
+    renderRows();
+  }
+  function renderRows() {
+    var q = filterText.toLowerCase().trim();
+    var rows = DATA.catalog.entries.filter(function (e) {
+      return (!filterCat || e.category === filterCat) && (!q || searchBlob(e).indexOf(q) >= 0);
+    }).map(function (e) {
+      var d = DATA.dossiers[e.id] || {};
+      var ct = (d.clinical_trials && d.clinical_trials.total_active_interventional);
+      var st = DATA.dossiers[e.id] ? stageOf(d) : null;
+      return '<tr data-id="' + esc(e.id) + '"><td><a class="dname" href="#d-' + esc(e.id) + '">' + esc(e.name) + "</a></td>" +
+        '<td><span class="pill ' + esc(e.category) + '">' + esc(t(e.category)) + "</span></td><td>" + esc(e.area) + "</td>" +
+        '<td class="num">' + (ct == null ? "—" : fmt(ct)) + '</td><td class="num">' + (d.pipeline ? d.pipeline.length : "—") + "</td>" +
+        "<td>" + (st ? '<span class="pill stage">' + esc(st) + "</span>" : "—") + "</td><td>" + verifPill(e.id) + "</td></tr>";
+    });
+    var tb = document.getElementById("rows");
+    tb.innerHTML = rows.join("") || '<tr><td colspan="7" class="empty">—</td></tr>';
+    tb.querySelectorAll("tr[data-id]").forEach(function (tr) {
+      tr.addEventListener("click", function (ev) { if (ev.target.tagName !== "A") location.hash = "d-" + tr.getAttribute("data-id"); });
+    });
+  }
+
+  /* ---------- dossier ---------- */
+  function section(id, inner, count) {
+    return '<section class="s" id="s-' + id + '"><h2>' + esc(t("nav")[id]) + "</h2>" + (t("subs")[id] ? '<p class="sub">' + esc(t("subs")[id]) + "</p>" : "") + inner + "</section>";
+  }
+  function phaseBar(byPhase) {
+    var total = 0; Object.keys(byPhase || {}).forEach(function (k) { total += byPhase[k]; });
+    if (!total) return "";
+    var segs = "", leg = "";
+    PHASES.forEach(function (p) {
+      var n = byPhase[p[0]] || 0; if (!n) return;
+      segs += '<span style="flex:' + n + ";background:" + p[1] + '" title="' + esc(p[0]) + ": " + n + '">' + (n / total > 0.06 ? n : "") + "</span>";
+      leg += '<span><i style="background:' + p[1] + '"></i>' + esc(p[0]) + " · " + n + "</span>";
+    });
+    Object.keys(byPhase).forEach(function (k) {
+      if (!PHASES.some(function (p) { return p[0] === k; })) { segs += '<span style="flex:' + byPhase[k] + ';background:#8a96a3">' + "</span>"; leg += '<span><i style="background:#8a96a3"></i>' + esc(k) + " · " + byPhase[k] + "</span>"; }
+    });
+    return '<div class="phasebar" role="img" aria-label="Trials by phase">' + segs + '</div><div class="legend">' + leg + "</div>";
+  }
+  function renderDossier(id) {
+    var entry = DATA.catalog.entries.filter(function (e) { return e.id === id; })[0];
+    var L = DATA.dossiers[id] ? localized(id) : { d: null, tr: false }, d = L.d;
+    if (!d) {
+      document.getElementById("app").innerHTML = '<div class="wrap dhead"><a class="back" href="#">' + esc(t("back")) + "</a><h1>" + esc(entry ? entry.name : id) + '</h1><p class="note">' + esc(t("pending")) + "</p></div>";
+      return;
+    }
+    resetRefs();
+    CUR_DID = id;
+    var rep = DATA.reports[id];
+    var idn = d.identity || {}, codes = idn.codes || {};
+    var codeHtml = [], cchk = (rep && rep.codes) || {};
+    function cmark(k, v) {
+      var c = cchk[k]; if (Array.isArray(c)) c = c.filter(function (x) { return String(x.value) === String(v); })[0];
+      if (!c) return { cls: "", tip: "" };
+      return { cls: c.status === "verified" ? " ok" : " q", tip: (c.status === "verified" ? "✓ " : "? ") + c.note };
+    }
+    function chip(k, v, label, href) {
+      var m = cmark(k, v), tipAttr = m.tip ? ' data-tipt="' + esc(m.tip) + '" tabindex="0"' : "";
+      var txt = (m.cls === " ok" ? "✓ " : "") + label;
+      return href ? '<a class="code' + m.cls + '"' + tipAttr + ' target="_blank" rel="noopener" href="' + esc(href) + '">' + esc(txt) + "</a>" : '<span class="code' + m.cls + '"' + tipAttr + ">" + esc(txt) + "</span>";
+    }
+    if (codes.orpha) { var on = String(codes.orpha).replace(/\D/g, ""); codeHtml.push(chip("orpha", on, "ORPHA:" + on, "https://www.orpha.net/en/disease/detail/" + on)); }
+    [].concat(codes.omim || []).forEach(function (o) { if (o) { var oo = String(o).replace(/\D/g, ""); codeHtml.push(chip("omim", oo, "OMIM:" + oo, "https://omim.org/entry/" + oo)); } });
+    if (codes.icd11) codeHtml.push(chip("icd11", codes.icd11, "ICD-11 " + codes.icd11));
+    if (codes.mondo) { var mo = String(codes.mondo).indexOf("MONDO") === 0 ? codes.mondo : "MONDO:" + codes.mondo; codeHtml.push(chip("mondo", mo, mo, "https://monarchinitiative.org/" + mo)); }
+
+    var S = [];
+    // overview
+    var noteTxt = L.tr ? t("trNote") : t("contentNote");
+    S.push(section("overview", (noteTxt ? '<div class="callout">' + esc(noteTxt) + "</div>" : "") + trustBar(d) + '<p class="prose">' + esc(d.overview.summary) + "</p>" + claimList(d.overview.claims)));
+    // identity
+    var idHtml = "";
+    ["epidemiology", "genetics", "clinical_course", "diagnosis", "unmet_need"].forEach(function (k) { idHtml += '<div class="subhead">' + esc(t(k)) + "</div>" + claimList(idn[k]); });
+    S.push(section("identity", idHtml));
+    // mechanisms
+    S.push(section("mechanisms", '<div class="cards">' + (d.mechanisms || []).map(function (m) {
+      var cls = { established: "ok", strong: "ok", emerging: "warn", hypothetical: "stage" }[m.evidence] || "common";
+      return '<div class="card"><h3>' + esc(m.name) + '</h3><div class="row"><span class="pill ' + cls + '">' + esc((t("evidence")[m.evidence]) || m.evidence) + "</span></div><p>" + esc(m.description) + "</p>" + claimList(m.claims) + "</div>";
+    }).join("") + "</div>"));
+    // treatments
+    var achk = {}; ((rep && rep.approvals) || []).forEach(function (a) { achk[a.path + "|" + a.year] = a; });
+    S.push(section("treatments", '<div class="cards">' + (d.current_treatments || []).map(function (x, xi) {
+      var appr = (x.approvals || []).map(function (a) {
+        var ck = /FDA/i.test(a.agency) ? achk["$.current_treatments[" + xi + "]|" + a.year] : null;
+        var ok = ck && ck.status === "verified";
+        return '<span class="code' + (ok ? " ok" : ck ? " q" : "") + '"' + (ck ? ' tabindex="0" data-tipt="' + esc((ok ? "✓ " : "? ") + ck.note) + '"' : "") + ">" + (ok ? "✓ " : "") + esc(a.agency) + " · " + esc(a.status) + (a.year ? " " + esc(a.year) : "") + "</span>";
+      }).join("");
+      return '<div class="card"><h3>' + esc(x.name) + '</h3><div class="row"><span class="pill ' + (x.category === "disease-modifying" ? "ok" : "common") + '">' + esc(t("tcat")[x.category] || x.category) + "</span>" + (appr || '<span class="note">' + esc(t("noApproval")) + "</span>") + "</div><p>" + esc(x.summary) + "</p>" + claimList(x.claims) + "</div>";
+    }).join("") + "</div>"));
+    // pipeline
+    S.push(section("pipeline", '<div class="cards">' + (d.pipeline || []).map(function (p) {
+      var cands = (p.candidates || []).length ? '<table class="cands"><tbody>' + p.candidates.map(function (c) { return "<tr><td><b>" + esc(c.name) + "</b>" + (c.sponsor ? ' <span class="note">' + esc(c.sponsor) + "</span>" : "") + '</td><td><span class="pill stage">' + esc(c.stage) + "</span></td></tr>"; }).join("") + "</tbody></table>" : "";
+      return '<div class="card"><h3>' + esc(p.approach) + '</h3><div class="row">' + (p.target ? '<span class="code">' + esc(p.target) + "</span>" : "") + '<span class="code">' + esc(p.modality) + "</span></div>" + cands +
+        "<p><b>" + esc(t("rationale")) + ".</b> " + esc(p.rationale) + "</p>" + (p.latest_result ? "<p><b>" + esc(t("latest")) + ".</b> " + esc(p.latest_result) + "</p>" : "") + claimList(p.claims) + "</div>";
+    }).join("") + "</div>"));
+    // trials
+    var ct = d.clinical_trials || {}, tr = ct.trials || [];
+    var trHtml = '<p><b class="mono">' + esc(tf("trialsTotal", { n: fmt(ct.total_active_interventional || tr.length) })) + "</b> · " + esc(tf("trialsShown", { k: tr.length })) + ' <span class="note">(' + esc(t("retrieved")) + " " + esc(ct.retrieved || "") + ")</span></p>" + phaseBar(ct.by_phase) +
+      '<div class="ledger-box"><table class="trials"><thead><tr><th>' + esc(t("thId")) + "</th><th>" + esc(t("thTitle")) + "</th><th>" + esc(t("thPhase")) + "</th><th>" + esc(t("thStatus")) + "</th><th>" + esc(t("thSponsor")) + "</th><th>" + esc(t("thCountries")) + "</th><th>" + esc(t("thEnd")) + "</th></tr></thead><tbody>" +
+      tr.map(function (x) {
+        var cs = x.countries || [];
+        return '<tr><td class="mono"><a target="_blank" rel="noopener" href="' + esc(x.url || ("https://clinicaltrials.gov/study/" + x.registry_id)) + '">' + esc(x.registry_id) + "</a></td><td>" + esc(x.title) +
+          (x.interventions && x.interventions.length ? '<div class="note">' + esc(x.interventions.map(function (i) { return i.name; }).join(" · ")) + "</div>" : "") + "</td><td>" + esc(x.phase) + "</td><td>" + esc(String(x.status || "").replace(/_/g, " ").toLowerCase()) + "</td><td>" + esc(x.sponsor) + "</td><td>" + esc(cs.slice(0, 4).join(", ")) + (cs.length > 4 ? " +" + (cs.length - 4) : "") + '</td><td class="mono">' + esc(x.primary_completion || "") + "</td></tr>";
+      }).join("") + "</tbody></table></div>";
+    S.push(section("trials", trHtml));
+    // failures
+    var fails = (d.failures || []).slice().sort(function (a, b) { return (parseInt(b.year, 10) || 0) - (parseInt(a.year, 10) || 0); });
+    S.push(section("failures", '<ol class="timeline">' + fails.map(function (f) {
+      return '<li><div class="yr">' + esc(f.year || "—") + "</div><div><h3>" + esc(f.intervention) + (f.target ? ' <span class="note">· ' + esc(f.target) + "</span>" : "") + ' <span class="pill common">' + esc(f.phase) + "</span></h3><p>" + esc(f.outcome) + '</p><p class="lesson"><b>' + esc(t("lesson")) + ".</b> " + esc(f.lesson) + "</p>" + claimList(f.claims) + "</div></li>";
+    }).join("") + "</ol>"));
+    // repurposing
+    S.push(section("repurposing", '<div class="callout">' + esc(t("repWarn")) + '</div><div class="cards">' + ((d.repurposing || []).map(function (r) {
+      return '<div class="card"><h3>' + esc(r.drug) + '</h3><div class="row"><span class="code">' + esc(r.approved_for) + '</span><span class="pill stage">' + esc(r.evidence_stage) + "</span></div><p>" + esc(r.rationale) + "</p>" + claimList(r.claims) + "</div>";
+    }).join("") || '<p class="empty">—</p>') + "</div>"));
+    // research
+    var rl = d.research_landscape || {}, rlHtml = "";
+    ["biomarkers", "models", "cohorts_registries", "consortia_funders"].forEach(function (k) { rlHtml += '<div class="subhead">' + esc(t(k)) + "</div>" + claimList(rl[k]); });
+    S.push(section("research", rlHtml));
+    // questions
+    S.push(section("questions", '<ol class="qlist">' + (d.open_questions || []).map(function (q) { return "<li><b>" + esc(q.question) + "</b><span>" + esc(q.why_it_matters) + "</span>" + claimList(q.claims) + "</li>"; }).join("") + "</ol>"));
+    // patients
+    var fp = d.for_patients || {};
+    var orgs = function (arr) { return (arr && arr.length) ? '<div class="orgs">' + arr.map(function (o) { return '<a target="_blank" rel="noopener" href="' + esc(o.url || "#") + '">' + esc(o.name) + "<small>" + esc(o.scope || "") + "</small></a>"; }).join("") + "</div>" : '<p class="empty">—</p>'; };
+    S.push(section("patients", '<div class="patients"><p class="prose">' + esc(fp.plain_summary) + '</p><div class="subhead">' + esc(t("orgs")) + "</div>" + orgs(fp.organizations) + '<div class="subhead">' + esc(t("networks")) + "</div>" + orgs(fp.care_networks) + '<div class="subhead">' + esc(t("findTrials")) + '</div><p class="prose">' + esc(fp.finding_trials) + "</p></div>"));
+    // sources & quality (built last so refList is complete)
+    var q = d.quality || {}, sm = rep ? rep.summary : {};
+    var qual = '<div class="qual">' +
+      "<div><b>" + fmt(sm.claims) + "</b><span>" + esc(t("qClaims")) + "</span></div>" +
+      "<div><b>" + Math.round((sm.verified_ratio || 0) * 100) + "%</b><span>" + esc(t("qVerified")) + "</span></div>" +
+      "<div><b>" + fmt(sm.pmids) + "</b><span>" + esc(t("qPmids")) + "</span></div>" +
+      "<div><b>" + fmt(sm.trials_listed) + "</b><span>" + esc(t("qTrials")) + "</span></div>" +
+      "<div><b>" + esc(q.confidence || "—") + "</b><span>" + esc(t("qConf")) + "</span></div>" +
+      '<div><b style="font-size:.95rem">' + esc(q.literature_searched_until || "—") + "</b><span>" + esc(t("qUntil")) + "</span></div></div>" +
+      '<p>' + verifPill(id) + "</p>" + trustBar(d) + checksHtml(rep) +
+      ((q.known_gaps || []).length ? '<div class="subhead">' + esc(t("gaps")) + '</div><ul class="claims">' + q.known_gaps.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + "</ul>" : "") +
+      ((q.queries || []).length ? '<div class="subhead">' + esc(t("queries")) + '</div><ul class="claims mono">' + q.queries.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + "</ul>" : "");
+    var srcSection = section("sources", qual + '<div class="subhead">' + esc(t("refs")) + '</div><ol class="refs">' + refList.map(function (s) {
+      var meta = (DATA.refs && DATA.refs[srcKey(s)]) || null;
+      var label = meta ? '<span class="t">' + esc(meta.title) + "</span> " + esc(meta.journal || "") + " " + esc(meta.year || "") : esc(s.id);
+      return '<li><a target="_blank" rel="noopener" href="' + esc(srcUrl(s)) + '">' + (s.type === "url" ? "URL" : s.type.toUpperCase()) + " " + esc(s.type === "url" ? "" : s.id) + "</a> " + label + "</li>";
+    }).join("") + "</ol>");
+    S.push(srcSection);
+
+    var counts = { mechanisms: (d.mechanisms || []).length, treatments: (d.current_treatments || []).length, pipeline: (d.pipeline || []).length, trials: ct.total_active_interventional || tr.length, failures: fails.length, repurposing: (d.repurposing || []).length, questions: (d.open_questions || []).length };
+    var rail = Object.keys(t("nav")).map(function (k) { return '<a href="#d-' + esc(id) + '" data-s="' + k + '">' + esc(t("nav")[k]) + (counts[k] != null ? '<span class="count">' + counts[k] + "</span>" : "") + "</a>"; }).join("");
+
+    document.getElementById("app").innerHTML = '<div class="wrap"><div class="dhead"><a class="back" href="#">' + esc(t("back")) + "</a>" +
+      '<div class="meta"><span class="pill ' + esc(d.category) + '">' + esc(t(d.category)) + '</span><span class="note">' + esc(d.therapeutic_area) + "</span>" + verifPill(id) + "</div>" +
+      "<h1>" + esc(d.name) + "</h1>" + '<a class="rvlink" href="#review/' + esc(id) + '">✓ ' + esc(rt("reviewThis")) + "</a>" + ((d.synonyms || []).length ? '<div class="syn">' + esc(d.synonyms.join(" · ")) + "</div>" : "") +
+      '<div class="meta">' + codeHtml.join("") + "</div>" +
+      '<p class="statusline">' + esc(d.overview.status_line) + "</p></div>" +
+      '<div class="dgrid"><nav class="rail" aria-label="Sections">' + rail + "</nav><div>" + S.join("") + "</div></div></div>";
+    document.querySelectorAll(".rail a").forEach(function (a) {
+      a.addEventListener("click", function (ev) { ev.preventDefault(); var el = document.getElementById("s-" + a.getAttribute("data-s")); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); });
+    });
+    window.scrollTo(0, 0);
+  }
+
+  function checksHtml(rep) {
+    if (!rep) return "";
+    var sm = rep.summary || {}, li = [];
+    var cs = []; Object.keys(rep.codes || {}).forEach(function (k) { [].concat(rep.codes[k]).forEach(function (c) { if (c && c.value) cs.push(c); }); });
+    if (cs.length) li.push("<li><b>" + cs.filter(function (c) { return c.status === "verified"; }).length + "/" + cs.length + "</b> " + esc(t("ckCodes")) + "</li>");
+    var ap = rep.approvals || [];
+    if (ap.length) li.push("<li><b>" + ap.filter(function (a) { return a.status === "verified"; }).length + "/" + ap.length + "</b> " + esc(t("ckFda")) + "</li>");
+    var fp = Object.keys(rep.flagged_papers || {}).filter(function (k) { return rep.flagged_papers[k].some(function (f) { return f !== "erratum"; }); });
+    li.push("<li><b>" + fmt(sm.pmids) + "</b> " + esc(t("ckPapers")) + (fp.length ? ' <span class="flag">' + fp.length + " " + esc(t("fConcern")) + "</span>" : "") + "</li>");
+    var rv = (sm.review_supported || 0) + (sm.review_partial || 0) + (sm.review_unsupported || 0) + (sm.review_contradicted || 0);
+    if (rv) li.push("<li><b>" + fmt(rv) + "</b> " + esc(t("ckReview")) + " — " + fmt(sm.review_supported || 0) + " ✓ · " + fmt(sm.review_partial || 0) + " " + esc(t("rvPartial").toLowerCase()) + " · " + fmt((sm.review_unsupported || 0) + (sm.review_contradicted || 0)) + " ✗" + (sm.review_pending ? " · " + fmt(sm.review_pending) + " " + esc(t("pending").toLowerCase()) : "") + "</li>");
+    var lk = (sm.links_ok || 0) + (sm.links_dead || 0) + (sm.links_unchecked || 0);
+    if (lk) li.push("<li><b>" + (sm.links_ok || 0) + "/" + lk + "</b> " + esc(t("ckLinks")) + "</li>");
+    return '<div class="subhead">' + esc(t("checksT")) + '</div><ul class="checks">' + li.join("") + "</ul>";
+  }
+
+  /* ---------- community review ---------- */
+  var RV = {
+    en: {
+      abstract: "Full abstract (free on PubMed)", abstractLoading: "Loading the abstract…", abstractNone: "No abstract available: open the record.",
+      nav: "Review", title: "Community review", lead: "Medical students, residents and physicians check, one claim at a time, that each sentence says exactly what its source says. Two validations including one by a resident or physician, and no open flag, give a claim level 5.",
+      off: "Sign in to claude.ai and open the shared atlas to take part in the review.", offLocal: "Community review works on the published atlas (claude.ai).", slow: "Reviews can't be reached yet; showing what is available.", readonly: "You can see the review, but your access does not allow you to submit. Ask the owner for contributor access.",
+      setupT: "Before you start", role: "You are", roles: { student: "Medical student", resident: "Resident (intern)", physician: "Physician" }, specialty: "Specialty (optional)", year: "Year (students)",
+      rules: "How to review: validate only if the quote supports the whole sentence (numbers, population, level of evidence, hedges). When in doubt, flag. You are not giving medical advice: you check that a sentence says what its source says.",
+      consent: "I understand that my role is self-declared and that my name appears in the reviewers' list.", start: "Start reviewing",
+      scope: "Disease", all: "All diseases", next: "Next claim", approve: "Validate", flag: "Flag", skip: "Skip", send: "Send flag", cancel: "Cancel",
+      reason: "Problem", reasons: { unsupported: "The source does not support it", overstated: "Overstated (a hedge or detail is wrong)", error: "Factual error", outdated: "Outdated", translation: "Translation problem", unclear: "Unclear", other: "Other" },
+      comment: "Comment (what exactly is wrong?)", machine: "What the automatic checks say", src: "Sources", noSrc: "No source",
+      empty: "Nothing left to review here. Thank you!", mine: "your reviews", total: "reviews in total", l5: "claims at level 5", flagsOpen: "open flags", top: "Top reviewers", someone: "Someone", you: "you",
+      progress: "Level 5 progress by disease", modT: "Moderation: open flags", modEmpty: "No open flag.", resolve: "Mark as handled", keys: "Shortcuts: V validate · S flag · P skip",
+      thanksOk: "Validated. Next one.", thanksFlag: "Flag sent. Thank you.", err: "Could not save. Check your connection and try again.", quota: "The review database is full. Tell the owner.",
+      communityFlag: "flagged by the community", reviewThis: "Review this disease", edit: "Edit profile", lvl: "Current level", validations: "validations"
+    },
+    fr: {
+      abstract: "Résumé complet (gratuit sur PubMed)", abstractLoading: "Chargement du résumé…", abstractNone: "Pas de résumé disponible : ouvre la notice.",
+      nav: "Relire", title: "Relecture communautaire", lead: "Étudiants en médecine, internes et médecins vérifient, une affirmation à la fois, que chaque phrase dit exactement ce que dit sa source. Deux validations dont une par un interne ou un médecin, et aucun signalement ouvert, font passer une affirmation au niveau 5.",
+      off: "Connecte-toi à claude.ai et ouvre l'atlas partagé pour participer à la relecture.", offLocal: "La relecture communautaire fonctionne sur l'atlas publié (claude.ai).", slow: "Les relectures ne sont pas encore joignables ; affichage de ce qui est disponible.", readonly: "Tu vois la relecture, mais ton accès ne permet pas d'envoyer. Demande un accès contributeur au propriétaire.",
+      setupT: "Avant de commencer", role: "Tu es", roles: { student: "Étudiant·e en médecine", resident: "Interne", physician: "Médecin" }, specialty: "Spécialité (facultatif)", year: "Année (étudiants)",
+      rules: "Comment relire : valide seulement si la citation soutient toute la phrase (chiffres, population, niveau de preuve, nuances). Dans le doute, signale. Tu ne donnes pas d'avis médical : tu vérifies qu'une phrase dit ce que dit sa source.",
+      consent: "Je comprends que mon rôle est déclaratif et que mon nom apparaît dans la liste des relecteurs.", start: "Commencer la relecture",
+      scope: "Maladie", all: "Toutes les maladies", next: "Affirmation suivante", approve: "Valider", flag: "Signaler", skip: "Passer", send: "Envoyer le signalement", cancel: "Annuler",
+      reason: "Problème", reasons: { unsupported: "La source ne le dit pas", overstated: "Exagéré (nuance ou détail faux)", error: "Erreur factuelle", outdated: "Dépassé", translation: "Problème de traduction", unclear: "Pas clair", other: "Autre" },
+      comment: "Commentaire (qu'est-ce qui ne va pas exactement ?)", machine: "Ce que disent les contrôles automatiques", src: "Sources", noSrc: "Aucune source",
+      empty: "Plus rien à relire ici. Merci !", mine: "tes relectures", total: "relectures au total", l5: "affirmations au niveau 5", flagsOpen: "signalements ouverts", top: "Meilleurs relecteurs", someone: "Quelqu'un", you: "toi",
+      progress: "Progression du niveau 5 par maladie", modT: "Modération : signalements ouverts", modEmpty: "Aucun signalement ouvert.", resolve: "Marquer comme traité", keys: "Raccourcis : V valider · S signaler · P passer",
+      thanksOk: "Validé. Suivante.", thanksFlag: "Signalement envoyé. Merci.", err: "Enregistrement impossible. Vérifie ta connexion et réessaie.", quota: "La base de relecture est pleine. Préviens le propriétaire.",
+      communityFlag: "signalée par la communauté", reviewThis: "Relire cette maladie", edit: "Modifier mon profil", lvl: "Niveau actuel", validations: "validations"
+    },
+    es: {
+      abstract: "Resumen completo (gratis en PubMed)", abstractLoading: "Cargando el resumen…", abstractNone: "Sin resumen disponible: abre el registro.",
+      nav: "Revisar", title: "Revisión comunitaria", lead: "Estudiantes de medicina, residentes y médicos comprueban, afirmación por afirmación, que cada frase dice exactamente lo que dice su fuente. Dos validaciones, una de ellas de un residente o médico, y ninguna alerta abierta, llevan una afirmación al nivel 5.",
+      off: "Inicia sesión en claude.ai y abre el atlas compartido para participar en la revisión.", offLocal: "La revisión comunitaria funciona en el atlas publicado (claude.ai).", slow: "Las revisiones aún no están disponibles; se muestra lo que hay.", readonly: "Puedes ver la revisión, pero tu acceso no permite enviar. Pide acceso de colaborador al propietario.",
+      setupT: "Antes de empezar", role: "Eres", roles: { student: "Estudiante de medicina", resident: "Residente (MIR)", physician: "Médico/a" }, specialty: "Especialidad (opcional)", year: "Curso (estudiantes)",
+      rules: "Cómo revisar: valida solo si la cita respalda toda la frase (cifras, población, nivel de evidencia, matices). Ante la duda, señala. No das consejo médico: compruebas que una frase dice lo que dice su fuente.",
+      consent: "Entiendo que mi rol es declarativo y que mi nombre aparece en la lista de revisores.", start: "Empezar a revisar",
+      scope: "Enfermedad", all: "Todas las enfermedades", next: "Siguiente afirmación", approve: "Validar", flag: "Señalar", skip: "Saltar", send: "Enviar alerta", cancel: "Cancelar",
+      reason: "Problema", reasons: { unsupported: "La fuente no lo dice", overstated: "Exagerado (matiz o detalle erróneo)", error: "Error factual", outdated: "Desactualizado", translation: "Problema de traducción", unclear: "Poco claro", other: "Otro" },
+      comment: "Comentario (¿qué falla exactamente?)", machine: "Lo que dicen los controles automáticos", src: "Fuentes", noSrc: "Sin fuente",
+      empty: "No queda nada por revisar aquí. ¡Gracias!", mine: "tus revisiones", total: "revisiones en total", l5: "afirmaciones en nivel 5", flagsOpen: "alertas abiertas", top: "Mejores revisores", someone: "Alguien", you: "tú",
+      progress: "Progreso del nivel 5 por enfermedad", modT: "Moderación: alertas abiertas", modEmpty: "Ninguna alerta abierta.", resolve: "Marcar como resuelta", keys: "Atajos: V validar · S señalar · P saltar",
+      thanksOk: "Validado. Siguiente.", thanksFlag: "Alerta enviada. Gracias.", err: "No se pudo guardar. Revisa tu conexión e inténtalo de nuevo.", quota: "La base de revisiones está llena. Avisa al propietario.",
+      communityFlag: "señalada por la comunidad", reviewThis: "Revisar esta enfermedad", edit: "Editar perfil", lvl: "Nivel actual", validations: "validaciones"
+    }
+  };
+  function rt(k) { var v = RV[lang][k]; return v === undefined ? RV.en[k] : v; }
+  var CR = { db: null, user: null, uid: null, state: "loading", docs: {}, mod: {}, agg: {}, names: {}, canWrite: null, owner: false, skipped: {}, msg: "" };
+  var PRO = { resident: 1, physician: 1 };
+
+  function ckey(did, c) { return did + "~" + c._h; }
+  function recompute() {
+    var agg = {};
+    Object.keys(CR.docs).forEach(function (uid) {
+      var d = CR.docs[uid] || {}, items = d.items || {}, pro = !!PRO[d.role];
+      Object.keys(items).forEach(function (k) {
+        var it = items[k] || {}, a = agg[k] || (agg[k] = { ok: 0, okPro: 0, flags: [] });
+        if (it.v === "ok") { a.ok++; if (pro) a.okPro++; }
+        else if (it.v === "flag") {
+          var m = CR.mod[k];
+          if (!(m && m.status === "resolved" && (m.t || "") >= (it.t || ""))) a.flags.push({ uid: uid, r: it.r, c: it.c, t: it.t, role: d.role });
+        }
+      });
+    });
+    CR.agg = agg;
+  }
+  function effLevel(did, c) {
+    if (c._lv == null) return null;
+    var a = c._h && CR.agg[ckey(did, c)];
+    if (a && a.ok >= 2 && a.okPro >= 1 && !a.flags.length && c._lv >= 3) return 5;
+    return c._lv;
+  }
+  function updateDots() {
+    document.querySelectorAll(".lv[data-k]").forEach(function (el) {
+      var k = el.getAttribute("data-k"), base = Number(el.getAttribute("data-b")), a = CR.agg[k];
+      var lv = (a && a.ok >= 2 && a.okPro >= 1 && !a.flags.length && base >= 3) ? 5 : base;
+      el.className = "lv lv" + lv;
+      el.setAttribute("data-tipt", t("levels")[lv] + " — " + t("levelsLong")[lv] + (a ? " · " + a.ok + " " + rt("validations") : ""));
+      var fl = el.parentNode && el.parentNode.querySelector(".cflag");
+      if (a && a.flags.length && !fl) { var s = document.createElement("span"); s.className = "flag bad cflag"; s.textContent = rt("communityFlag"); el.parentNode.appendChild(s); }
+      else if (fl && !(a && a.flags.length)) fl.remove();
+    });
+  }
+  function initCommunity() {
+    if (!window.claude || typeof window.claude.use !== "function") { CR.state = "local"; return; }
+    Promise.all([window.claude.use("db"), window.claude.use("user")]).then(function (r) {
+      CR.db = r[0]; CR.user = r[1];
+      if (!CR.db) { CR.state = "off"; onCommunity(); return; }
+      var idp = CR.user ? CR.user.id() : Promise.resolve(null);
+      Promise.all([idp, CR.user ? CR.user.can("data.write") : null, CR.user ? CR.user.isOwner() : false, CR.user ? CR.user.canEdit() : false]).then(function (v) {
+        CR.uid = v[0]; CR.canWrite = v[1]; CR.owner = !!(v[2] || v[3]);
+        var timer = setTimeout(function () { if (CR.state === "loading") { CR.state = "slow"; onCommunity(); } }, 10000);
+        CR.db.collection("reviews").onSnapshot(function (s) {
+          var d = {}; s.docs.forEach(function (x) { if (x.exists) d[x.id] = x.data(); });
+          CR.docs = d; if (!s.metadata.fromCache) clearTimeout(timer);
+          CR.state = "live"; recompute(); onCommunity();
+        }, function () { clearTimeout(timer); CR.state = "error"; onCommunity(); });
+        CR.db.collection("moderation").onSnapshot(function (s) {
+          var m = {}; s.docs.forEach(function (x) { if (x.exists) m[x.id] = x.data(); });
+          CR.mod = m; recompute(); onCommunity();
+        }, function () {});
+      });
+    }).catch(function () { CR.state = "off"; onCommunity(); });
+  }
+  function onCommunity() {
+    updateDots();
+    if (location.hash.indexOf("#review") === 0) { if (!document.getElementById("rv-card") || !CR.rendered) renderReview(); else { renderSide(); if (CR.needCard) renderCard(); } }
+  }
+  function me() { return (CR.uid && CR.docs[CR.uid]) || null; }
+
+  /* review queue */
+  function allClaims(scope) {
+    var out = [];
+    DATA.catalog.entries.forEach(function (e) {
+      if (!DATA.dossiers[e.id] || (scope && scope !== e.id)) return;
+      var L = localized(e.id), d = L.d;
+      (function walk(x, path) {
+        if (Array.isArray(x)) { x.forEach(function (v, i) { walk(v, path + "[" + i + "]"); }); return; }
+        if (x && typeof x === "object") {
+          if (x._h && x.text != null) out.push({ did: e.id, name: d.name, c: x, path: path });
+          Object.keys(x).forEach(function (k) { if (k !== "sources" && k !== "clinical_trials") walk(x[k], path + "." + k); });
+        }
+      })(d, "$");
+    });
+    return out;
+  }
+  function pickNext(scope) {
+    var mine = (me() && me().items) || {};
+    var list = allClaims(scope).filter(function (x) { var k = ckey(x.did, x.c); return !mine[k] && !CR.skipped[k]; });
+    list.sort(function (a, b) {
+      var ka = CR.agg[ckey(a.did, a.c)] || { ok: 0, flags: [] }, kb = CR.agg[ckey(b.did, b.c)] || { ok: 0, flags: [] };
+      var pa = (a.c._rv ? 0 : 1), pb = (b.c._rv ? 0 : 1);
+      if (pa !== pb) return pa - pb;
+      if (ka.ok !== kb.ok) return ka.ok - kb.ok;
+      if (a.c._lv !== b.c._lv) return a.c._lv - b.c._lv;
+      return a.c._h < b.c._h ? -1 : 1;
+    });
+    return { item: list[0] || null, left: list.length };
+  }
+  function sectionLabel(path) {
+    var m = path.match(/^\$\.([a-z_]+)(?:\.([a-z_]+))?/), top = m ? m[1] : "";
+    var map = { overview: "overview", identity: "identity", mechanisms: "mechanisms", current_treatments: "treatments", pipeline: "pipeline", failures: "failures", repurposing: "repurposing", research_landscape: "research", open_questions: "questions", for_patients: "patients" };
+    var s = t("nav")[map[top]] || top;
+    if (m && m[2] && t(m[2]) && typeof t(m[2]) === "string") s += " · " + t(m[2]);
+    return s;
+  }
+
+  function renderReview() {
+    var scope = (location.hash.split("/")[1] || "");
+    CR.scope = scope; CR.rendered = true;
+    var opts = '<option value="">' + esc(rt("all")) + "</option>" + DATA.catalog.entries.filter(function (e) { return DATA.dossiers[e.id]; }).map(function (e) { return '<option value="' + esc(e.id) + '"' + (e.id === scope ? " selected" : "") + ">" + esc(e.name) + "</option>"; }).join("");
+    document.getElementById("app").innerHTML = '<div class="wrap rv"><div class="dhead"><a class="back" href="#">' + esc(t("back")) + "</a><h1>" + esc(rt("title")) + '</h1><p class="statusline">' + esc(rt("lead")) + '</p></div>' +
+      '<div class="rvgrid"><div><div class="controls"><label class="note" for="rv-scope">' + esc(rt("scope")) + '</label><select id="rv-scope">' + opts + '</select></div><div id="rv-card"></div></div><aside id="rv-side"></aside></div></div>';
+    document.getElementById("rv-scope").addEventListener("change", function (e) { location.hash = "review" + (e.target.value ? "/" + e.target.value : ""); });
+    renderCard(); renderSide();
+    window.scrollTo(0, 0);
+  }
+  function banner() {
+    if (CR.state === "local") return '<div class="callout">' + esc(rt("offLocal")) + "</div>";
+    if (CR.state === "off" || CR.state === "error") return '<div class="callout">' + esc(rt("off")) + "</div>";
+    if (CR.state === "slow") return '<div class="callout">' + esc(rt("slow")) + "</div>";
+    if (CR.canWrite === false) return '<div class="callout">' + esc(rt("readonly")) + "</div>";
+    return "";
+  }
+  function renderCard() {
+    var box = document.getElementById("rv-card"); if (!box) return;
+    CR.needCard = false;
+    var b = banner();
+    if (CR.state === "loading") { box.innerHTML = '<p class="note">…</p>'; CR.needCard = true; return; }
+    if (CR.state !== "live" && CR.state !== "slow") { box.innerHTML = b; return; }
+    if (!me() && CR.canWrite !== false && CR.uid) { box.innerHTML = b + setupForm(); bindSetup(); return; }
+    var nx = pickNext(CR.scope), x = nx.item;
+    if (!x) { box.innerHTML = b + '<div class="rvcard"><p>' + esc(rt("empty")) + "</p></div>"; return; }
+    var k = ckey(x.did, x.c), a = CR.agg[k] || { ok: 0, flags: [] };
+    var srcs = (x.c.sources || []).map(function (s, i) {
+      var meta = (DATA.refs && DATA.refs[srcKey(s)]) || null;
+      return '<li><a target="_blank" rel="noopener" href="' + esc(srcUrl(s)) + '">' + esc((s.type === "url" ? "URL" : s.type.toUpperCase()) + " " + (s.type === "url" ? "" : s.id)) + "</a> " +
+        (meta ? '<span class="note">' + esc(meta.title) + " " + esc(meta.journal || "") + " " + esc(meta.year || "") + "</span>" : (s.type === "url" ? '<span class="note">' + esc(s.id) + "</span>" : "")) +
+        (s.quote ? '<blockquote>“' + esc(s.quote) + "”</blockquote>" : "") +
+        (s.type === "pmid" ? '<details class="rvabsd"' + (i === 0 ? " open" : "") + '><summary>' + esc(rt("abstract")) + '</summary><div class="rvabs" data-pmid="' + esc(s.id) + '" data-q="' + esc(s.quote || "") + '">' + esc(rt("abstractLoading")) + "</div></details>" : "") + "</li>";
+    }).join("");
+    var machine = [t("levels")[x.c._lv]];
+    if (x.c._rv) machine.push({ PARTIAL: t("rvPartial"), UNSUPPORTED: t("rvUnsup"), CONTRADICTED: t("rvContra") }[x.c._rv.verdict] + (x.c._rv.note ? " — " + x.c._rv.note : ""));
+    (x.c._fl || []).forEach(function (f) { machine.push(f.replace(/_/g, " ")); });
+    var dis = CR.canWrite === false || !CR.uid ? " disabled" : "";
+    box.innerHTML = b + '<div class="rvcard" data-k="' + esc(k) + '"><div class="rvmeta"><a href="#d-' + esc(x.did) + '">' + esc(x.name) + "</a> · " + esc(sectionLabel(x.path)) + ' <span class="note">· ' + a.ok + " " + esc(rt("validations")) + " · " + nx.left + " ↻</span></div>" +
+      '<p class="rvclaim">' + esc(x.c.text) + "</p>" +
+      '<div class="subhead">' + esc(rt("src")) + '</div><ul class="rvsrc">' + (srcs || "<li>" + esc(rt("noSrc")) + "</li>") + "</ul>" +
+      '<details class="note"><summary>' + esc(rt("machine")) + "</summary><ul>" + machine.map(function (m) { return "<li>" + esc(m) + "</li>"; }).join("") + "</ul></details>" +
+      '<div class="rvact"><button type="button" class="btn ok" id="rv-ok"' + dis + ">✓ " + esc(rt("approve")) + '</button><button type="button" class="btn bad" id="rv-flag"' + dis + ">⚑ " + esc(rt("flag")) + '</button><button type="button" class="btn" id="rv-skip">' + esc(rt("skip")) + "</button></div>" +
+      '<div id="rv-form" hidden><label class="note" for="rv-reason">' + esc(rt("reason")) + '</label><select id="rv-reason">' + Object.keys(rt("reasons")).map(function (r) { return '<option value="' + r + '">' + esc(rt("reasons")[r]) + "</option>"; }).join("") + '</select>' +
+      '<label class="note" for="rv-comment">' + esc(rt("comment")) + '</label><textarea id="rv-comment" rows="3" maxlength="800"></textarea><div class="rvact"><button type="button" class="btn bad" id="rv-send">' + esc(rt("send")) + '</button><button type="button" class="btn" id="rv-cancel">' + esc(rt("cancel")) + "</button></div></div>" +
+      '<p class="note" id="rv-msg" role="status">' + esc(CR.msg || rt("keys")) + "</p></div>";
+    CR.msg = "";
+    var cur = { k: k, did: x.did, h: x.c._h, path: x.path };
+    document.getElementById("rv-ok").addEventListener("click", function () { vote(cur, "ok"); });
+    document.getElementById("rv-flag").addEventListener("click", function () { document.getElementById("rv-form").hidden = false; document.getElementById("rv-comment").focus(); });
+    document.getElementById("rv-cancel").addEventListener("click", function () { document.getElementById("rv-form").hidden = true; });
+    document.getElementById("rv-send").addEventListener("click", function () { vote(cur, "flag", document.getElementById("rv-reason").value, document.getElementById("rv-comment").value.trim()); });
+    document.getElementById("rv-skip").addEventListener("click", function () { CR.skipped[k] = 1; renderCard(); });
+    CR.cur = cur;
+    fillAbstracts();
+  }
+  var busy = false;
+  function vote(cur, v, reason, comment) {
+    if (busy || !CR.db || !CR.uid) return;
+    busy = true;
+    var item = { v: v, t: new Date().toISOString(), d: cur.did, h: cur.h, p: cur.path, lang: lang };
+    if (v === "flag") { item.r = reason || "other"; item.c = (comment || "").slice(0, 800); }
+    var patch = { items: {} }; patch.items[cur.k] = item;
+    CR.db.doc("reviews/" + CR.uid).update(patch).then(function () {
+      var mine = me(); if (mine) { var cp = JSON.parse(JSON.stringify(mine)); cp.items = cp.items || {}; cp.items[cur.k] = item; CR.docs[CR.uid] = cp; recompute(); updateDots(); renderSide(); }
+      busy = false; CR.msg = v === "ok" ? rt("thanksOk") : rt("thanksFlag"); renderCard();
+    }).catch(function (e) {
+      busy = false; var m = document.getElementById("rv-msg"); if (m) m.textContent = (e && e.code === "quota_exceeded") ? rt("quota") : rt("err");
+    });
+  }
+  var ABS = null, absP = null;
+  function loadAbstracts() {
+    if (!absP) absP = fetch("abstracts.json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) { ABS = j; return j; }).catch(function () { absP = null; return null; });
+    return absP;
+  }
+  function highlight(text, quote) {
+    var out = esc(text);
+    String(quote || "").split(/\.\.\.|…/).map(function (f) { return f.trim().replace(/^[\s.,;:]+|[\s.,;:]+$/g, ""); }).filter(function (f) { return f.length > 8; }).forEach(function (f) {
+      var ef = esc(f), i = out.toLowerCase().indexOf(ef.toLowerCase());
+      if (i >= 0) out = out.slice(0, i) + "<mark>" + out.slice(i, i + ef.length) + "</mark>" + out.slice(i + ef.length);
+    });
+    return out;
+  }
+  function fillAbstracts() {
+    var boxes = document.querySelectorAll(".rvabs[data-pmid]");
+    if (!boxes.length) return;
+    loadAbstracts().then(function (j) {
+      boxes.forEach(function (b) {
+        var r = j && j[b.getAttribute("data-pmid")];
+        b.innerHTML = r && r.a ? "<b>" + esc(r.t) + "</b><p>" + highlight(r.a, b.getAttribute("data-q")).replace(/\n/g, "</p><p>") + "</p>" : '<span class="note">' + esc(rt("abstractNone")) + "</span>";
+      });
+    });
+  }
+  function setupForm() {
+    var p = me() || {};
+    return '<div class="rvcard"><h2>' + esc(rt("setupT")) + '</h2><p class="note">' + esc(rt("rules")) + '</p>' +
+      '<fieldset class="rvroles"><legend class="note">' + esc(rt("role")) + "</legend>" + Object.keys(rt("roles")).map(function (r) { return '<label><input type="radio" name="rv-role" value="' + r + '"' + (p.role === r ? " checked" : "") + "> " + esc(rt("roles")[r]) + "</label>"; }).join("") + "</fieldset>" +
+      '<label class="note" for="rv-spec">' + esc(rt("specialty")) + '</label><input id="rv-spec" maxlength="60" value="' + esc(p.specialty || "") + '">' +
+      '<label class="note" for="rv-year">' + esc(rt("year")) + '</label><select id="rv-year"><option value=""></option>' + [2, 3, 4, 5, 6].map(function (y) { return '<option value="' + y + '"' + (String(p.year) === String(y) ? " selected" : "") + ">" + y + "</option>"; }).join("") + "</select>" +
+      '<label class="rvconsent"><input type="checkbox" id="rv-consent"' + (p.consent ? " checked" : "") + "> " + esc(rt("consent")) + "</label>" +
+      '<div class="rvact"><button type="button" class="btn ok" id="rv-start" disabled>' + esc(rt("start")) + '</button></div><p class="note" id="rv-msg" role="status"></p></div>';
+  }
+  function bindSetup() {
+    var btn = document.getElementById("rv-start");
+    function chk() { btn.disabled = !(document.querySelector('input[name="rv-role"]:checked') && document.getElementById("rv-consent").checked); }
+    document.querySelectorAll('input[name="rv-role"], #rv-consent').forEach(function (el) { el.addEventListener("change", chk); }); chk();
+    btn.addEventListener("click", function () {
+      var prof = { role: document.querySelector('input[name="rv-role"]:checked').value, specialty: document.getElementById("rv-spec").value.trim().slice(0, 60), year: document.getElementById("rv-year").value || null, consent: true, since: new Date().toISOString() };
+      var ref = CR.db.doc("reviews/" + CR.uid), p = me();
+      btn.disabled = true;
+      (p ? ref.update(prof) : ref.set(Object.assign({ items: {} }, prof))).then(function () { CR.docs[CR.uid] = Object.assign({ items: {} }, p || {}, prof); renderCard(); renderSide(); })
+        .catch(function () { btn.disabled = false; document.getElementById("rv-msg").textContent = rt("err"); });
+    });
+  }
+  function renderSide() {
+    var side = document.getElementById("rv-side"); if (!side) return;
+    var mine = me(), myN = mine && mine.items ? Object.keys(mine.items).length : 0, total = 0, perUser = [];
+    Object.keys(CR.docs).forEach(function (u) { var n = Object.keys((CR.docs[u] || {}).items || {}).length; total += n; if (n) perUser.push([u, n]); });
+    perUser.sort(function (a, b) { return b[1] - a[1]; }); perUser = perUser.slice(0, 10);
+    var l5 = 0, open = 0, per = {};
+    DATA.catalog.entries.forEach(function (e) { if (DATA.dossiers[e.id]) per[e.id] = { n: 0, l5: 0, name: e.name }; });
+    allClaims("").forEach(function (x) { var p = per[x.did]; p.n++; if (effLevel(x.did, x.c) === 5) { p.l5++; l5++; } });
+    Object.keys(CR.agg).forEach(function (k) { if (CR.agg[k].flags.length) open++; });
+    var html = '<div class="rvstats"><div><b>' + fmt(myN) + "</b><span>" + esc(rt("mine")) + "</span></div><div><b>" + fmt(total) + "</b><span>" + esc(rt("total")) + "</span></div><div><b>" + fmt(l5) + "</b><span>" + esc(rt("l5")) + "</span></div><div><b>" + fmt(open) + "</b><span>" + esc(rt("flagsOpen")) + "</span></div></div>";
+    if (mine) html += '<p><button type="button" class="linkbtn" id="rv-edit">' + esc(rt("edit")) + "</button> · " + esc(rt("roles")[mine.role] || "") + "</p>";
+    html += '<div class="subhead">' + esc(rt("top")) + '</div><ol class="rvtop" id="rv-top">' + (perUser.map(function (pu) { return '<li data-u="' + esc(pu[0]) + '"><span class="nm">' + esc(pu[0] === CR.uid ? rt("you") : rt("someone")) + '</span> <span class="note">' + esc(rt("roles")[(CR.docs[pu[0]] || {}).role] || "") + "</span><b>" + fmt(pu[1]) + "</b></li>"; }).join("") || '<li class="note">—</li>') + "</ol>";
+    html += '<div class="subhead">' + esc(rt("progress")) + '</div><ul class="rvprog">' + Object.keys(per).map(function (id) { var p = per[id], pct = p.n ? Math.round(100 * p.l5 / p.n) : 0; return '<li><a href="#review/' + esc(id) + '">' + esc(p.name) + '</a><span class="bar"><i style="width:' + pct + '%"></i></span><span class="note">' + pct + "%</span></li>"; }).join("") + "</ul>";
+    if (CR.owner) html += modHtml();
+    side.innerHTML = html;
+    var ed = document.getElementById("rv-edit");
+    if (ed) ed.addEventListener("click", function () { var box = document.getElementById("rv-card"); box.innerHTML = setupForm(); bindSetup(); });
+    side.querySelectorAll("[data-resolve]").forEach(function (bt) { bt.addEventListener("click", function () { resolveFlag(bt.getAttribute("data-resolve"), bt); }); });
+    // names, resolved asynchronously; never stored
+    if (CR.user && perUser.length) CR.user.profiles(perUser.map(function (p) { return p[0]; })).then(function (ps) {
+      document.querySelectorAll("#rv-top li[data-u]").forEach(function (li) { var u = li.getAttribute("data-u"), pr = ps && ps[u]; if (u !== CR.uid && pr) li.querySelector(".nm").textContent = pr.name || rt("someone"); });
+    }).catch(function () {});
+  }
+  function modHtml() {
+    var rows = [];
+    Object.keys(CR.agg).forEach(function (k) {
+      var a = CR.agg[k]; if (!a.flags.length) return;
+      var parts = k.split("~"), did = parts[0], h = parts[1], claim = null;
+      allClaims(did).some(function (x) { if (x.c._h === h) { claim = x; return true; } return false; });
+      rows.push('<li><a href="#d-' + esc(did) + '">' + esc(did) + "</a>: " + esc(claim ? claim.c.text : h) + "<ul>" + a.flags.map(function (f) { return "<li><b>" + esc(rt("reasons")[f.r] || f.r) + "</b> · " + esc(rt("roles")[f.role] || "") + (f.c ? " — " + esc(f.c) : "") + "</li>"; }).join("") + '</ul><button type="button" class="btn" data-resolve="' + esc(k) + '">' + esc(rt("resolve")) + "</button></li>");
+    });
+    return '<div class="subhead">' + esc(rt("modT")) + '</div><ul class="rvmod">' + (rows.join("") || '<li class="note">' + esc(rt("modEmpty")) + "</li>") + "</ul>";
+  }
+  function resolveFlag(k, bt) {
+    if (!CR.db) return; bt.disabled = true;
+    CR.db.doc("moderation/" + k).set({ status: "resolved", t: new Date().toISOString(), by: CR.uid || "" }).catch(function () { bt.disabled = false; });
+  }
+  document.addEventListener("keydown", function (e) {
+    if (location.hash.indexOf("#review") !== 0 || /input|textarea|select/i.test((e.target && e.target.tagName) || "")) return;
+    var f = document.getElementById("rv-form");
+    if (e.key === "v" || e.key === "V") { var b = document.getElementById("rv-ok"); if (b && !b.disabled) b.click(); }
+    else if (e.key === "s" || e.key === "S") { var b2 = document.getElementById("rv-flag"); if (b2 && !b2.disabled) { e.preventDefault(); b2.click(); } }
+    else if ((e.key === "p" || e.key === "P") && !(f && !f.hidden)) { var b3 = document.getElementById("rv-skip"); if (b3) b3.click(); }
+  });
+
+  /* ---------- quote tooltip ---------- */
+  var tip = document.getElementById("tip");
+  document.addEventListener("mouseover", function (e) {
+    var a = e.target.closest && e.target.closest(".cite a, [data-tipt]");
+    if (!a) { tip.hidden = true; return; }
+    if (a.hasAttribute("data-tipt")) tip.textContent = a.getAttribute("data-tipt");
+    else {
+      var q = a.getAttribute("data-q"), src = a.getAttribute("data-src");
+      tip.innerHTML = "<em>" + esc(src) + (a.classList.contains("u") ? " · " + esc(t("unverified")) : "") + "</em>" + (q ? "“" + esc(q) + "”" : "");
+    }
+    tip.hidden = false;
+    var r = a.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+    var x = Math.min(Math.max(8, r.left), window.innerWidth - w - 8), y = r.bottom + 8;
+    if (y + h > window.innerHeight - 8) y = r.top - h - 8;
+    tip.style.left = x + "px"; tip.style.top = y + "px";
+  });
+
+  /* ---------- chrome ---------- */
+  function chrome() {
+    document.documentElement.lang = lang;
+    document.querySelectorAll("[data-i]").forEach(function (el) { el.textContent = t(el.getAttribute("data-i")); });
+    document.querySelectorAll(".lang button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang)); });
+    document.getElementById("nav-rv").textContent = "✓ " + rt("nav");
+    if (DATA) {
+      var T = totals();
+      document.getElementById("counter").innerHTML = tf("counter", { n: "<strong>" + fmt(T.n) + "</strong>", t: fmt(CATALOG_TARGET) });
+    }
+  }
+  function route() {
+    chrome();
+    if (!DATA) return;
+    var h = location.hash.replace(/^#/, "");
+    CR.rendered = false;
+    if (h.indexOf("review") === 0) renderReview();
+    else if (h.indexOf("d-") === 0) renderDossier(h.slice(2)); else { CUR_DID = ""; renderHome(); }
+  }
+  document.querySelectorAll(".lang button").forEach(function (b) {
+    b.addEventListener("click", function () { lang = b.getAttribute("data-lang"); try { localStorage.setItem("ltt-lang", lang); } catch (e) {} route(); });
+  });
+  window.addEventListener("hashchange", route);
+  chrome();
+  fetch("data.json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) { DATA = j; route(); initCommunity(); })
+    .catch(function () { document.getElementById("app").innerHTML = '<div class="wrap loading">The atlas data could not be loaded. Reload the page to try again.</div>'; });
+})();
+</script>
