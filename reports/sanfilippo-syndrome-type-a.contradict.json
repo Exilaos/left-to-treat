@@ -1217,7 +1217,57 @@
    "claim": "The 2026 FDA approval is for neurological manifestations in pediatric patients with preserved neurodevelopmental function; ongoing follow-up and postmarketing surveillance are needed to establish long-term efficacy, durability and safety.",
    "reviewer": "claude-sonnet-5-5 (re-review)",
    "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "a0d260b61965": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.clinical_course[5]",
+   "claim": "In Spain, epilepsy developed in 45% of MPS III patients (median onset 8.7 years) and age of death for MPS IIIA patients was a median 15 years.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
+  },
+  "deba0b7907fe": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[0]",
+   "claim": "Birth prevalence of all MPS types combined was 1.53 per 100,000 live births in Japan and 1.56 in Switzerland, and MPS III made up roughly 16% of MPS in Japan and 24% in Switzerland.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
+  },
+  "27c3950dc9bd": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.unmet_need[1]",
+   "claim": "A review stated that no disease-modifying therapy had yet been approved for MPS III.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
+  },
+  "f962816ef68d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[1].claims[0]",
+   "claim": "High-dose genistein was not associated with clinically meaningful reductions in CSF heparan sulfate and no clinical efficacy was detected in the randomised participants.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
+  },
+  "b54e027bc716": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[3]",
+   "claim": "As of 2024, a review stated there was no approved curative medication that could halt or reverse Sanfilippo syndrome.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
   }
  },
- "updated_at": "2026-11-30T09:50:28Z"
+ "updated_at": "2026-11-30T11:25:42Z"
 }

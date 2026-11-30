@@ -12,6 +12,8 @@ part a machine cannot do: **does the source say what the claim says?**
 `work/contradict/<id>/batch_NN.json`:
 - `claims[]`: `{key, path, claim, sources: [{ref, quote}]}`
 - `source_texts{ref: text}`: the full PubMed title + abstract, or a summary of the trial record
+- `fulltext_passage` (on a source, when present): the quote came from the paper's open full text, and this
+  is the surrounding passage with its section name. Judge the claim against that passage too.
 
 Use only these texts. Do not use your own memory to approve a claim: if the abstract does not
 contain it, it is not supported, even if you believe it is true.

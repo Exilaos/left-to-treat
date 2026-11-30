@@ -1326,7 +1326,17 @@
    "claim": "Brain parenchymal volume declines about 1.32% per year in syndromic CLN3 disease and, with gray matter volume, was among the most precise and responsive MRI metrics (preprint).",
    "reviewer": "claude-sonnet-5-5 (re-review)",
    "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "eff779f87924": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.diagnosis[5]",
+   "claim": "A 2026 international Delphi consensus produced recommendation statements covering eleven domains for diagnosis and management of CLN3 disease.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:41Z"
   }
  },
- "updated_at": "2026-11-30T09:50:28Z"
+ "updated_at": "2026-11-30T11:25:41Z"
 }

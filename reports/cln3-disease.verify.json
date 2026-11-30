@@ -1,6 +1,6 @@
 {
   "id": "cln3-disease",
-  "checked_at": "2026-11-30T09:51:12Z",
+  "checked_at": "2026-11-30T11:26:09Z",
   "passed": true,
   "summary": {
     "pmid_ok": 138,
@@ -10,8 +10,8 @@
     "nct_not_found": 0,
     "nct_bad_quote": 0,
     "url_unverified": 0,
-    "numbers_missing": 1,
-    "numbers_outside_quote": 19,
+    "numbers_missing": 0,
+    "numbers_outside_quote": 24,
     "trial_inconsistent": 0,
     "papers_retracted": 0,
     "papers_concern": 0,
@@ -20,6 +20,8 @@
     "review_unsupported": 0,
     "review_contradicted": 0,
     "review_pending": 0,
+    "quotes_from_fulltext": 0,
+    "papers_with_fulltext": 40,
     "claims": 117,
     "verified_claims": 117,
     "verified_ratio": 1.0,
@@ -28,9 +30,9 @@
     "levels": {
       "0": 0,
       "1": 0,
-      "2": 1,
+      "2": 0,
       "3": 0,
-      "4": 116,
+      "4": 117,
       "5": 0
     },
     "links_ok": 4,
@@ -38,12 +40,7 @@
     "links_unchecked": 1
   },
   "errors": [],
-  "warnings": [
-    {
-      "path": "$.identity.diagnosis[5]",
-      "msg": "numbers not found in cited sources: 53"
-    }
-  ],
+  "warnings": [],
   "claim_levels": {
     "$.overview.claims[0]": {
       "h": "a997285b42b2",
@@ -129,7 +126,9 @@
     "$.identity.clinical_course[2]": {
       "h": "3ed5b7393bc3",
       "level": 4,
-      "flags": []
+      "flags": [
+        "numbers_outside_quote:eight"
+      ]
     },
     "$.identity.clinical_course[3]": {
       "h": "5a0fdfc52f17",
@@ -156,7 +155,9 @@
     "$.identity.clinical_course[7]": {
       "h": "9dd98e1527b8",
       "level": 4,
-      "flags": []
+      "flags": [
+        "numbers_outside_quote:four"
+      ]
     },
     "$.identity.clinical_course[8]": {
       "h": "0d6f5924ae74",
@@ -172,7 +173,7 @@
       "h": "01dfafb7877f",
       "level": 4,
       "flags": [
-        "numbers_outside_quote:5.3"
+        "numbers_outside_quote:5.3,three"
       ]
     },
     "$.identity.diagnosis[2]": {
@@ -193,10 +194,10 @@
       ]
     },
     "$.identity.diagnosis[5]": {
-      "h": "21f2a2d326b5",
-      "level": 2,
+      "h": "eff779f87924",
+      "level": 4,
       "flags": [
-        "numbers_missing:53"
+        "numbers_outside_quote:2026"
       ]
     },
     "$.identity.unmet_need[0]": {
@@ -304,7 +305,9 @@
     "$.current_treatments[0].claims[1]": {
       "h": "6accc8993c0c",
       "level": 4,
-      "flags": []
+      "flags": [
+        "numbers_outside_quote:two"
+      ]
     },
     "$.current_treatments[1].claims[0]": {
       "h": "46e4e8af56b0",
@@ -346,7 +349,9 @@
     "$.pipeline[0].claims[1]": {
       "h": "76955094c934",
       "level": 4,
-      "flags": []
+      "flags": [
+        "numbers_outside_quote:six"
+      ]
     },
     "$.pipeline[0].claims[2]": {
       "h": "725c55bc538c",
@@ -453,7 +458,7 @@
       "h": "71fef3c4b0ce",
       "level": 4,
       "flags": [
-        "numbers_outside_quote:8"
+        "numbers_outside_quote:8,two"
       ]
     },
     "$.failures[0].claims[1]": {
@@ -492,7 +497,7 @@
       "h": "62a08a9e318a",
       "level": 4,
       "flags": [
-        "numbers_outside_quote:1,18"
+        "numbers_outside_quote:1,18,two"
       ]
     },
     "$.repurposing[1].claims[0]": {

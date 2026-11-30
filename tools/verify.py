@@ -6,7 +6,8 @@
 
 Checks, in order:
  1. Structure: required sections and fields, allowed enum values, every claim has >= 1 source.
- 2. PubMed sources: the PMID exists and the quote appears verbatim in its title + abstract
+ 2. PubMed sources: the PMID exists and the quote appears verbatim in its title + abstract, or in the
+    open-access full text (PubMed Central) when there is one
     ("..." may join fragments that appear in order). Matching ignores case, spacing, quote/dash style.
  3. Trial sources: the NCT id exists on ClinicalTrials.gov; a quote, if given, appears in the record.
  4. Trial list: every listed trial exists.
@@ -35,6 +36,7 @@ import time
 
 import deep_checks as dc
 from ltt_common import ROOT, quote_in
+from fulltext import fetch_fulltexts, passage
 from pubmed import fetch_abstracts
 from trials import get_study
 
@@ -215,6 +217,7 @@ def verify(path):
             ncts.add(rid)
 
     abstracts = fetch_abstracts(sorted(pmids), need_meta=True) if pmids else {}
+    fulltexts = fetch_fulltexts(sorted(pmids)) if pmids else {}
     studies = {}
     for n in sorted(ncts):
         studies[n] = get_study(n)
@@ -229,7 +232,8 @@ def verify(path):
              "nct_bad_quote": 0, "url_unverified": 0, "numbers_missing": 0, "numbers_outside_quote": 0,
              "trial_inconsistent": 0, "papers_retracted": 0, "papers_concern": 0,
              "review_supported": 0, "review_partial": 0, "review_unsupported": 0, "review_contradicted": 0,
-             "review_pending": 0}
+             "review_pending": 0, "quotes_from_fulltext": 0,
+             "papers_with_fulltext": sum(1 for v in fulltexts.values() if v)}
     claim_levels = {}
     flagged_papers = {}
     for cpath, c in claims:
@@ -252,14 +256,25 @@ def verify(path):
                     flags.append("concern:%s" % sid)
                 if pf:
                     flagged_papers[sid] = pf
+                ft = fulltexts.get(sid)
+                ab_text = rec["title"] + "\n" + rec["abstract"] + "\n(published %s)" % rec.get("year", "")
                 if qt and quote_in(qt, rec["title"] + "\n" + rec["abstract"]):
                     stats["pmid_ok"] += 1
                     ok_any = True
                     quotes.append(qt)
-                    src_text.append(rec["title"] + "\n" + rec["abstract"] + "\n(published %s)" % rec.get("year", ""))
+                    src_text.append(ab_text)
+                elif qt and ft and quote_in(qt, ft["text"]):
+                    stats["pmid_ok"] += 1
+                    stats["quotes_from_fulltext"] += 1
+                    ok_any = True
+                    quotes.append(qt)
+                    # numbers are checked against the abstract and the passage around the quote, not the whole paper
+                    src_text.append(ab_text + "\n" + passage(ft, qt, width=3000))
+                    flags.append("fulltext:" + sid)
                 elif qt:
                     stats["pmid_bad_quote"] += 1
-                    rep.err(cpath, "quote not found in PMID %s abstract: %r" % (sid, qt[:120]))
+                    rep.err(cpath, "quote not found in PMID %s %s: %r" % (
+                        sid, "abstract or open full text" if ft else "abstract (no open full text)", qt[:120]))
             elif t == "nct" and sid in studies:
                 st = studies[sid]
                 if st is None:

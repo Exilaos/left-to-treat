@@ -157,6 +157,7 @@ section.s > .sub { color: var(--muted); font-size: .88rem; margin: 0 0 14px; }
 .claims li.lvl { padding-left: 0; }
 .claims li.lvl::before { display: none; }
 .flag { font: 500 .66rem var(--mono); padding: 0 5px; border-radius: 4px; margin-left: 4px; vertical-align: 1px; background: var(--warn-soft); color: var(--warn); cursor: help; }
+.flag.info { background: var(--accent-soft); color: var(--accent); }
 .flag.bad { background: var(--bad-soft); color: var(--bad); }
 .trust { display: flex; height: 12px; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); margin: 6px 0; max-width: 620px; }
 .trust span { min-width: 0; }
@@ -275,11 +276,11 @@ footer { border-top: 1px solid var(--line); padding-block: 22px 40px; color: var
       contentNote: "",
       unverified: "Link source, not machine-verified",
       levels: ["Web source only", "Quote failed", "Verbatim quote", "Numbers checked", "Cross-examined by a 2nd agent", "Validated by the community"],
-      levelsLong: ["Backed only by a web page (regulator, organization): not machine-checkable.", "A cited quote could not be found in its source.", "The quote appears word for word in the cited PubMed abstract or trial record.", "Quote verified, and every number in the claim was found in the cited source.", "Numbers checked, and an independent adversarial agent confirmed the source says what the claim says.", "Cross-examined, then validated by at least 2 human reviewers including a resident or physician, with no open flag."],
+      levelsLong: ["Backed only by a web page (regulator, organization): not machine-checkable.", "A cited quote could not be found in its source.", "The quote appears word for word in the cited PubMed abstract, open full text or trial record.", "Quote verified, and every number in the claim was found in the cited source.", "Numbers checked, and an independent adversarial agent confirmed the source says what the claim says.", "Cross-examined, then validated by at least 2 human reviewers including a resident or physician, with no open flag."],
       trustT: "How sure is each claim?", trustP: "Every claim carries a dot showing the highest check it passed. Hover a dot for details.",
       checksT: "Automatic checks on this dossier",
       ckCodes: "Disease codes cross-checked against Orphanet and MONDO", ckFda: "FDA approval years cross-checked against Drugs@FDA", ckPapers: "Cited papers checked for retractions and expressions of concern", ckReview: "Claims cross-examined by an adversarial agent", ckLinks: "Web links that resolve",
-      fNumbers: "number not found in source", fConcern: "expression of concern on a cited paper", fRetracted: "retracted paper", fTrial: "differs from trial registry", fPartial: "partly supported", fOutside: "number found in the abstract, outside the quote",
+      fNumbers: "number not found in source", fConcern: "expression of concern on a cited paper", fRetracted: "retracted paper", fTrial: "differs from trial registry", fPartial: "partly supported", fOutside: "number found in the abstract, outside the quote", fFull: "full text",
       rvPartial: "Partly supported", rvUnsup: "Not supported by its source", rvContra: "Contradicted by its source",
       trNote: "Machine translation from the English reference, checked automatically (numbers and gene/drug names preserved). Quotes stay in their original language.",
       sReviewed: "claims cross-examined and confirmed",
@@ -315,11 +316,11 @@ footer { border-top: 1px solid var(--line); padding-block: 22px 40px; color: var
       contentNote: "Le contenu des dossiers est en anglais. Les traductions française et espagnole arrivent.",
       unverified: "Source lien, non vérifiée automatiquement",
       levels: ["Source web seule", "Citation introuvable", "Citation exacte", "Chiffres contrôlés", "Contre-vérifiée par un 2e agent", "Validée par la communauté"],
-      levelsLong: ["Appuyée seulement sur une page web (autorité, association) : non vérifiable par machine.", "Une citation n'a pas été retrouvée dans sa source.", "La citation figure mot pour mot dans le résumé PubMed ou la fiche d'essai cités.", "Citation vérifiée, et chaque chiffre de l'affirmation retrouvé dans la source citée.", "Chiffres contrôlés, et un agent contradicteur indépendant a confirmé que la source dit bien ce que dit l'affirmation.", "Contre-vérifiée, puis validée par au moins 2 relecteurs humains dont un interne ou un médecin, sans signalement ouvert."],
+      levelsLong: ["Appuyée seulement sur une page web (autorité, association) : non vérifiable par machine.", "Une citation n'a pas été retrouvée dans sa source.", "La citation figure mot pour mot dans le résumé PubMed, le texte intégral ouvert ou la fiche d'essai cités.", "Citation vérifiée, et chaque chiffre de l'affirmation retrouvé dans la source citée.", "Chiffres contrôlés, et un agent contradicteur indépendant a confirmé que la source dit bien ce que dit l'affirmation.", "Contre-vérifiée, puis validée par au moins 2 relecteurs humains dont un interne ou un médecin, sans signalement ouvert."],
       trustT: "Quelle confiance pour chaque affirmation ?", trustP: "Chaque affirmation porte une pastille indiquant le plus haut contrôle passé. Survole une pastille pour le détail.",
       checksT: "Contrôles automatiques sur ce dossier",
       ckCodes: "Codes maladie recoupés avec Orphanet et MONDO", ckFda: "Années d'autorisation FDA recoupées avec Drugs@FDA", ckPapers: "Articles cités contrôlés (rétractations, expressions of concern)", ckReview: "Affirmations contre-vérifiées par un agent contradicteur", ckLinks: "Liens web qui répondent",
-      fNumbers: "chiffre absent de la source", fConcern: "expression of concern sur un article cité", fRetracted: "article rétracté", fTrial: "diffère du registre d'essais", fPartial: "partiellement soutenue", fOutside: "chiffre trouvé dans le résumé, hors citation",
+      fNumbers: "chiffre absent de la source", fConcern: "expression of concern sur un article cité", fRetracted: "article rétracté", fTrial: "diffère du registre d'essais", fPartial: "partiellement soutenue", fOutside: "chiffre trouvé dans le résumé, hors citation", fFull: "texte intégral",
       rvPartial: "Partiellement soutenue", rvUnsup: "Non soutenue par sa source", rvContra: "Contredite par sa source",
       trNote: "Traduction automatique du texte de référence anglais, contrôlée automatiquement (chiffres et noms de gènes et médicaments conservés). Les citations restent dans leur langue d'origine.",
       sReviewed: "affirmations contre-vérifiées et confirmées",
@@ -355,11 +356,11 @@ footer { border-top: 1px solid var(--line); padding-block: 22px 40px; color: var
       contentNote: "El contenido de los dossieres está en inglés. Las traducciones al francés y al español llegarán pronto.",
       unverified: "Fuente enlace, no verificada automáticamente",
       levels: ["Solo fuente web", "Cita no encontrada", "Cita literal", "Cifras comprobadas", "Contrastada por un 2.º agente", "Validada por la comunidad"],
-      levelsLong: ["Respaldada solo por una página web (autoridad, organización): no verificable por máquina.", "Una cita no se encontró en su fuente.", "La cita aparece literalmente en el resumen de PubMed o el registro del ensayo citados.", "Cita verificada y cada cifra de la afirmación encontrada en la fuente citada.", "Cifras comprobadas y un agente contradictor independiente confirmó que la fuente dice lo que dice la afirmación.", "Contrastada y luego validada por al menos 2 revisores humanos, uno de ellos residente o médico, sin alertas abiertas."],
+      levelsLong: ["Respaldada solo por una página web (autoridad, organización): no verificable por máquina.", "Una cita no se encontró en su fuente.", "La cita aparece literalmente en el resumen de PubMed, el texto completo abierto o el registro del ensayo citados.", "Cita verificada y cada cifra de la afirmación encontrada en la fuente citada.", "Cifras comprobadas y un agente contradictor independiente confirmó que la fuente dice lo que dice la afirmación.", "Contrastada y luego validada por al menos 2 revisores humanos, uno de ellos residente o médico, sin alertas abiertas."],
       trustT: "¿Qué confianza tiene cada afirmación?", trustP: "Cada afirmación lleva un punto con el control más alto que superó. Pasa el cursor por un punto para ver el detalle.",
       checksT: "Controles automáticos de este dossier",
       ckCodes: "Códigos de enfermedad contrastados con Orphanet y MONDO", ckFda: "Años de aprobación FDA contrastados con Drugs@FDA", ckPapers: "Artículos citados comprobados (retractaciones, expresiones de preocupación)", ckReview: "Afirmaciones contrastadas por un agente contradictor", ckLinks: "Enlaces web que responden",
-      fNumbers: "cifra no encontrada en la fuente", fConcern: "expresión de preocupación sobre un artículo citado", fRetracted: "artículo retractado", fTrial: "difiere del registro de ensayos", fPartial: "parcialmente respaldada", fOutside: "cifra encontrada en el resumen, fuera de la cita",
+      fNumbers: "cifra no encontrada en la fuente", fConcern: "expresión de preocupación sobre un artículo citado", fRetracted: "artículo retractado", fTrial: "difiere del registro de ensayos", fPartial: "parcialmente respaldada", fOutside: "cifra encontrada en el resumen, fuera de la cita", fFull: "texto completo",
       rvPartial: "Parcialmente respaldada", rvUnsup: "No respaldada por su fuente", rvContra: "Contradicha por su fuente",
       trNote: "Traducción automática del texto de referencia en inglés, comprobada automáticamente (cifras y nombres de genes y fármacos conservados). Las citas se mantienen en su idioma original.",
       sReviewed: "afirmaciones contrastadas y confirmadas",
@@ -422,9 +423,9 @@ footer { border-top: 1px solid var(--line); padding-block: 22px 40px; color: var
       out.push('<span class="flag' + (c._rv.verdict === "PARTIAL" ? "" : " bad") + '" tabindex="0" data-tipt="' + esc(t(k) + (c._rv.note ? " — " + c._rv.note : "")) + '">' + esc(t(k)) + "</span>");
     }
     (c._fl || []).forEach(function (f) {
-      var kind = f.split(":")[0], k = { numbers_missing: "fNumbers", concern: "fConcern", retracted: "fRetracted", trial: "fTrial" }[kind];
+      var kind = f.split(":")[0], k = { numbers_missing: "fNumbers", concern: "fConcern", retracted: "fRetracted", trial: "fTrial", fulltext: "fFull" }[kind];
       if (!k) return;
-      out.push('<span class="flag' + (kind === "retracted" ? " bad" : "") + '" tabindex="0" data-tipt="' + esc(t(k) + " — " + f.slice(kind.length + 1)) + '">' + esc(t(k)) + "</span>");
+      out.push('<span class="flag' + (kind === "retracted" ? " bad" : kind === "fulltext" ? " info" : "") + '" tabindex="0" data-tipt="' + esc(t(k) + " — " + f.slice(kind.length + 1)) + '">' + esc(t(k)) + "</span>");
     });
     return out.join("");
   }

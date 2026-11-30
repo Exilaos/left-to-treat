@@ -17,7 +17,8 @@ import os
 import sys
 
 from deep_checks import claim_hash
-from ltt_common import ROOT, cache_get
+from fulltext import fetch_fulltexts, passage
+from ltt_common import ROOT, cache_get, norm, quote_in
 from verify import collect_claims
 
 VERDICTS = {"SUPPORTED", "PARTIAL", "UNSUPPORTED", "CONTRADICTED"}
@@ -89,12 +90,19 @@ def prepare(did, batch, only_pending):
         chunk = items[k:k + batch]
         texts = {}
         rows = []
+        fts = fetch_fulltexts(sorted({str(s.get("id")) for _, _, _, srcs in chunk for s in srcs if s["type"] == "pmid"}))
         for path, c, h, srcs in chunk:
             row = {"key": h, "path": path, "claim": c.get("text"), "sources": []}
             for s in srcs:
                 sid = str(s.get("id"))
                 ref = "%s:%s" % (s["type"], sid)
                 row["sources"].append({"ref": ref, "quote": s.get("quote", "")})
+                if s["type"] == "pmid":
+                    ab = cache_get("pubmed", sid) or {}
+                    q = s.get("quote", "")
+                    if q and not quote_in(q, ab.get("title", "") + "\n" + ab.get("abstract", "")):
+                        # quote taken from the open full text: give the reviewer the surrounding passage
+                        row["sources"][-1]["fulltext_passage"] = passage(fts.get(sid), q)
                 if ref not in texts:
                     if s["type"] == "pmid":
                         r = cache_get("pubmed", sid) or {}

@@ -45,7 +45,7 @@ Every claim is `{"text": ..., "sources": [...]}`, and gets the highest trust lev
 |---|---|
 | 0 | Backed only by a web page (regulator, patient organization): not machine-checkable |
 | 1 | A cited quote was not found in its source (blocks publication) |
-| 2 | The quote appears **word for word** in the cited PubMed abstract or ClinicalTrials.gov record |
+| 2 | The quote appears **word for word** in the cited PubMed abstract, the paper's open full text, or the ClinicalTrials.gov record |
 | 3 | …and **every number** in the claim is found in the cited source |
 | 4 | …and an **independent adversarial agent** confirmed the source says what the claim says |
 | 5 | …and **≥ 2 human reviewers** (including a resident or physician) validated it, with no open flag |
@@ -57,6 +57,16 @@ The verifier (`tools/verify.py`) also:
 - flags **retracted papers and expressions of concern**;
 - compares trial phase and status with the **registry**;
 - tests every link.
+
+### Full text
+
+Agents and the verifier read the **open full text** of cited papers from PubMed Central when it exists
+(`tools/fulltext.py`; NCBI PMC first, Europe PMC as fallback). Today that covers about 58% of the papers
+cited in the dossiers. The rest are behind publisher paywalls, and only their abstract can be checked.
+
+What is retrieved is the article body: methods, results, discussion, figure and table captions, and
+tables. References and supplementary files are not retrieved. It is cached locally for verification only:
+the site and the dossiers carry short verbatim quotes and a link to the paper, never the full text.
 
 ### What verification does *not* guarantee
 

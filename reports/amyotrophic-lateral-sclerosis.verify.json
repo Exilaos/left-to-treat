@@ -1,6 +1,6 @@
 {
   "id": "amyotrophic-lateral-sclerosis",
-  "checked_at": "2026-11-30T09:51:11Z",
+  "checked_at": "2026-11-30T11:26:08Z",
   "passed": true,
   "summary": {
     "pmid_ok": 191,
@@ -10,8 +10,8 @@
     "nct_not_found": 0,
     "nct_bad_quote": 0,
     "url_unverified": 6,
-    "numbers_missing": 8,
-    "numbers_outside_quote": 19,
+    "numbers_missing": 0,
+    "numbers_outside_quote": 24,
     "trial_inconsistent": 0,
     "papers_retracted": 0,
     "papers_concern": 0,
@@ -20,6 +20,8 @@
     "review_unsupported": 0,
     "review_contradicted": 0,
     "review_pending": 0,
+    "quotes_from_fulltext": 0,
+    "papers_with_fulltext": 39,
     "claims": 185,
     "verified_claims": 180,
     "verified_ratio": 0.973,
@@ -28,9 +30,9 @@
     "levels": {
       "0": 5,
       "1": 0,
-      "2": 8,
+      "2": 0,
       "3": 1,
-      "4": 171,
+      "4": 179,
       "5": 0
     },
     "links_ok": 5,
@@ -40,40 +42,8 @@
   "errors": [],
   "warnings": [
     {
-      "path": "$.identity.epidemiology[3]",
-      "msg": "numbers not found in cited sources: 100000"
-    },
-    {
-      "path": "$.identity.epidemiology[6]",
-      "msg": "numbers not found in cited sources: 121000, 41000"
-    },
-    {
       "path": "$.identity.unmet_need[4]",
       "msg": "adversarial review PARTIAL: Source says tofersen is the first and only approved therapy for adults with a SOD1 variant and that ~2% of cases are SOD1; it does not state that no other genetic form has an approved gene-targeted th"
-    },
-    {
-      "path": "$.current_treatments[1].claims[1]",
-      "msg": "numbers not found in cited sources: 2.5"
-    },
-    {
-      "path": "$.current_treatments[2].claims[2]",
-      "msg": "numbers not found in cited sources: 108"
-    },
-    {
-      "path": "$.pipeline[3].claims[1]",
-      "msg": "numbers not found in cited sources: 54"
-    },
-    {
-      "path": "$.pipeline[6].claims[0]",
-      "msg": "numbers not found in cited sources: 33"
-    },
-    {
-      "path": "$.research_landscape.cohorts_registries[2]",
-      "msg": "numbers not found in cited sources: 5800"
-    },
-    {
-      "path": "$.research_landscape.consortia_funders[0]",
-      "msg": "numbers not found in cited sources: 54"
     },
     {
       "path": "$.current_treatments[0].approvals",
@@ -128,10 +98,10 @@
       "flags": []
     },
     "$.identity.epidemiology[3]": {
-      "h": "6f3d35e68bc7",
-      "level": 2,
+      "h": "ee8e5c0edb05",
+      "level": 4,
       "flags": [
-        "numbers_missing:100000"
+        "numbers_outside_quote:2020,hundred thousand,hundred thousand"
       ]
     },
     "$.identity.epidemiology[4]": {
@@ -145,11 +115,9 @@
       "flags": []
     },
     "$.identity.epidemiology[6]": {
-      "h": "e2b7b2c7c6a5",
-      "level": 2,
-      "flags": [
-        "numbers_missing:121000,41000"
-      ]
+      "h": "45c8020410d9",
+      "level": 4,
+      "flags": []
     },
     "$.identity.epidemiology[7]": {
       "h": "8c680480c240",
@@ -167,7 +135,7 @@
       "flags": []
     },
     "$.identity.genetics[2]": {
-      "h": "58d6e555a23e",
+      "h": "c03b915020c0",
       "level": 4,
       "flags": []
     },
@@ -466,11 +434,9 @@
       "flags": []
     },
     "$.current_treatments[1].claims[1]": {
-      "h": "439be09636a9",
-      "level": 2,
-      "flags": [
-        "numbers_missing:2.5"
-      ]
+      "h": "dbd03676d182",
+      "level": 4,
+      "flags": []
     },
     "$.current_treatments[1].claims[2]": {
       "h": "126cebb12ec5",
@@ -500,11 +466,9 @@
       "flags": []
     },
     "$.current_treatments[2].claims[2]": {
-      "h": "73f66c651c68",
-      "level": 2,
-      "flags": [
-        "numbers_missing:108"
-      ]
+      "h": "75ca2c085e91",
+      "level": 4,
+      "flags": []
     },
     "$.current_treatments[2].claims[3]": {
       "h": "c8d85a3a192e",
@@ -526,17 +490,23 @@
     "$.current_treatments[2].claims[6]": {
       "h": "5bf5e0eec5c4",
       "level": 4,
-      "flags": []
+      "flags": [
+        "numbers_outside_quote:two"
+      ]
     },
     "$.current_treatments[2].claims[7]": {
       "h": "271c2cad1a35",
       "level": 4,
-      "flags": []
+      "flags": [
+        "numbers_outside_quote:two"
+      ]
     },
     "$.current_treatments[2].claims[8]": {
       "h": "2c46abe11173",
       "level": 4,
-      "flags": []
+      "flags": [
+        "numbers_outside_quote:seven"
+      ]
     },
     "$.current_treatments[2].claims[9]": {
       "h": "0ace8028b648",
@@ -684,10 +654,10 @@
       "flags": []
     },
     "$.pipeline[3].claims[1]": {
-      "h": "3e17c70e32da",
-      "level": 2,
+      "h": "c2e21f78d77d",
+      "level": 4,
       "flags": [
-        "numbers_missing:54"
+        "numbers_outside_quote:2020,four"
       ]
     },
     "$.pipeline[3].claims[2]": {
@@ -733,11 +703,9 @@
       "flags": []
     },
     "$.pipeline[6].claims[0]": {
-      "h": "c19304567e67",
-      "level": 2,
-      "flags": [
-        "numbers_missing:33"
-      ]
+      "h": "7fd8daa84af3",
+      "level": 4,
+      "flags": []
     },
     "$.pipeline[6].claims[1]": {
       "h": "2a300107d25f",
@@ -977,11 +945,9 @@
       "flags": []
     },
     "$.research_landscape.cohorts_registries[2]": {
-      "h": "cd85ecdd6f4a",
-      "level": 2,
-      "flags": [
-        "numbers_missing:5800"
-      ]
+      "h": "aefd912fbe91",
+      "level": 4,
+      "flags": []
     },
     "$.research_landscape.cohorts_registries[3]": {
       "h": "5130be04dfed",
@@ -994,11 +960,9 @@
       "flags": []
     },
     "$.research_landscape.consortia_funders[0]": {
-      "h": "b74db58d263c",
-      "level": 2,
-      "flags": [
-        "numbers_missing:54"
-      ]
+      "h": "2a5b7605b194",
+      "level": 4,
+      "flags": []
     },
     "$.research_landscape.consortia_funders[1]": {
       "h": "092a2fbebe43",

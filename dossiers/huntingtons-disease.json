@@ -559,12 +559,12 @@
           ]
         },
         {
-          "text": "Aberrant intron-1 splicing is one of the three recognised sources of toxicity.",
+          "text": "Aberrant intron-1 splicing of the HTT gene is one of the recognised sources of toxicity, alongside misfolding of full-length and N-terminal huntingtin and somatic expansion of the CAG repeat.",
           "sources": [
             {
               "type": "pmid",
               "id": "35716694",
-              "quote": "aberrant intron-1 splicing of the HTT gene"
+              "quote": "toxicity that arises from full-length expanded huntingtin and N-terminal fragments of huntingtin, which are both prone to misfolding due to proteolysis; aberrant intron-1 splicing of the HTT gene; and somatic expansion of the CAG repeat in the HTT gene"
             }
           ]
         }
@@ -767,7 +767,7 @@
           ]
         },
         {
-          "text": "The First-HD randomised trial enrolled 90 ambulatory adults at 34 Huntington Study Group sites.",
+          "text": "The First-HD randomised trial enrolled ambulatory adults at 34 Huntington Study Group sites.",
           "sources": [
             {
               "type": "pmid",

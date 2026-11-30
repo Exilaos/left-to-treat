@@ -1549,7 +1549,47 @@
    "claim": "Mid-region bepranemab showed high target occupancy.",
    "reviewer": "claude-sonnet-5-5 (re-review)",
    "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "d49b1bbbc9c5": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[3]",
+   "claim": "Among atypical parkinsonian syndromes, PSP, MSA and CBD have prevalence estimates mostly below 10 per hundred thousand and incidence around 1 per hundred thousand person-years, stable over past decades.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
+  },
+  "c7ebc7c28468": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[1]",
+   "claim": "A 2023 meta-analysis of studies with similar methodologies estimated pooled PSP prevalence at 6.92 per hundred thousand (confidence interval 4.33-11.06), with very high heterogeneity.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
+  },
+  "a2b3e143508a": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[0]",
+   "claim": "In a crossover trial of deep TMS in PSP, patients and caregivers appreciated gait improvements but only for about a week.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
+  },
+  "c86819542b35": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[0].claims[1]",
+   "claim": "Bepranemab, a mid-region tau antibody, was well tolerated in a phase 1b PSP trial (n=25) with an 80.41% reduction in mean free CSF tau.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
   }
  },
- "updated_at": "2026-11-30T09:50:28Z"
+ "updated_at": "2026-11-30T11:25:42Z"
 }

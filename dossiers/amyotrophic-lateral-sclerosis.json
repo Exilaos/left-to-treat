@@ -131,7 +131,7 @@
         ]
       },
       {
-        "text": "A 2020 meta-analysis estimated crude worldwide ALS prevalence at 4.42 per 100,000 population and incidence at 1.59 per 100,000 person-years.",
+        "text": "A 2020 meta-analysis estimated crude worldwide ALS prevalence at 4.42 per hundred thousand population and incidence at 1.59 per hundred thousand person-years.",
         "sources": [
           {
             "type": "pmid",
@@ -161,7 +161,7 @@
         ]
       },
       {
-        "text": "Across 22 countries in Europe, the Americas and Asia, about 121,000 prevalent and 41,000 incident ALS cases were estimated for 2020.",
+        "text": "Across 22 countries in Europe, the Americas and Asia, the estimated number of 2020 ALS cases was 121,028 prevalent and 41,128 incident cases.",
         "sources": [
           {
             "type": "pmid",
@@ -203,7 +203,7 @@
         ]
       },
       {
-        "text": "The four most common ALS genes are C9orf72, SOD1, TARDBP and FUS, and some ALS genes are shared with frontotemporal dementia.",
+        "text": "The most common ALS genes are C9orf72, SOD1, TARDBP and FUS, and some ALS genes are shared with frontotemporal dementia.",
         "sources": [
           {
             "type": "pmid",
@@ -976,7 +976,7 @@
           ]
         },
         {
-          "text": "In a follow-up phase 3 trial restricted to early-stage patients, edaravone slowed ALSFRS-R decline by about 2.5 points over 24 weeks.",
+          "text": "In a follow-up phase 3 trial restricted to early-stage patients, edaravone showed efficacy in a small subset of people with ALS who met criteria identified in post-hoc analysis of a previous phase 3 study.",
           "sources": [
             {
               "type": "pmid",
@@ -1060,7 +1060,7 @@
           ]
         },
         {
-          "text": "In the phase 3 VALOR trial (n=108), tofersen did not meet its primary ALSFRS-R endpoint at week 28 in the faster-progression subgroup (primary analysis; difference 1.2 points, P=0.97) despite reducing CSF SOD1 and plasma NfL.",
+          "text": "In the phase 3 VALOR trial, tofersen did not meet its primary ALSFRS-R endpoint at week 28 in the faster-progression subgroup (primary analysis; difference 1.2 points, P=0.97) despite reducing CSF SOD1 and plasma NfL.",
           "sources": [
             {
               "type": "pmid",
@@ -1545,7 +1545,7 @@
           ]
         },
         {
-          "text": "HEALEY launched in 2020 at 54 sites; results of the first four regimens were available within about 2 years.",
+          "text": "The HEALEY platform trial launched in 2020; results of the first four regimens were available within about 2 years.",
           "sources": [
             {
               "type": "pmid",
@@ -1708,7 +1708,7 @@
       "latest_result": "The first phase 3 trial of MSC-NTF missed its primary endpoint; a phase 3b trial (ENDURANCE) is registered.",
       "claims": [
         {
-          "text": "In a phase 3 trial of MSC-NTF, 33% versus 28% were responders at 28 weeks (P=.45), so the primary endpoint was not met.",
+          "text": "In a phase 3 trial of MSC-NTF, thirty-three percent versus 28% were responders at 28 weeks (P=.45), so the primary endpoint was not met.",
           "sources": [
             {
               "type": "pmid",
@@ -3616,7 +3616,7 @@
         ]
       },
       {
-        "text": "PRECISION-ALS holds data on more than 5800 patients with riluzole information.",
+        "text": "PRECISION-ALS holds data on 5842 patients with riluzole information.",
         "sources": [
           {
             "type": "pmid",
@@ -3648,7 +3648,7 @@
     ],
     "consortia_funders": [
       {
-        "text": "The Northeast ALS Consortium (NEALS) selected 54 sites for the HEALEY platform; the trehalose regimen was funded by organisations including the ALS Association, Tambourine ALS Collaborative and AMG Charitable Foundation.",
+        "text": "The Northeast ALS Consortium (NEALS) provided geographically diverse sites for the HEALEY platform; the trehalose regimen was funded by organisations including the ALS Association, Tambourine ALS Collaborative and AMG Charitable Foundation.",
         "sources": [
           {
             "type": "pmid",

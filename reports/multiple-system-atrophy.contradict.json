@@ -1604,7 +1604,59 @@
    "claim": "Both SEQUOIA and REDWOOD missed their primary endpoints; in the MSA subgroup, treatment failure did not differ significantly (40% placebo vs 15% ampreloxetine, p=0.11; Class III evidence), while on secondary endpoints placebo-randomized patients worsened and ampreloxetine-treated patients maintained function.",
    "reviewer": "claude-sonnet-5-5 (re-review)",
    "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "a2b8a7aae4a3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[3].claims[0]",
+   "claim": "Minocycline 200 mg/day for 48 weeks did not change UMSARS II or UPDRS III versus placebo in patients with MSA-P.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
+  },
+  "12a20417e5aa": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "causal_language"
+   ],
+   "note": "Source says MSC administration 'can be associated with' a painful implantation response (low back/leg pain with lumbar root thickening); 'caused' is stronger. Also phase I/II, Class IV evidence.",
+   "suggested_fix": "Replace 'caused' with 'was associated with'.",
+   "path": "$.pipeline[4].claims[0]",
+   "claim": "In early MSA patients, intrathecal autologous MSCs were safe and well tolerated but caused painful lumbar root reactions at high doses.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
+  },
+  "81484e58a486": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[0]",
+   "claim": "Prevalence estimates for MSA are mostly below 10 per hundred thousand and incidence is around 1 per hundred thousand person-years, stable over past decades.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
+  },
+  "ed4432db8718": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[4].claims[1]",
+   "claim": "CPAP adherence in neurodegenerative disease with obstructive sleep apnea is variable; 3 of the studies in a systematic review were in MSA.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
+  },
+  "10d4b6825c65": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[9].claims[0]",
+   "claim": "SEQUOIA and REDWOOD did not meet their primary endpoints in patients with MSA.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
   }
  },
- "updated_at": "2026-11-30T09:50:28Z"
+ "updated_at": "2026-11-30T11:25:42Z"
 }

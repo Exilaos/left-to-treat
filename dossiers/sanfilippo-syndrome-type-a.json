@@ -47,7 +47,7 @@
     },
     "epidemiology": [
       {
-        "text": "Birth prevalence of all MPS types combined was about 1.5 per 100,000 live births in Japan and Switzerland, and MPS III made up roughly 16% of MPS in Japan and 24% in Switzerland.",
+        "text": "Birth prevalence of all MPS types combined was 1.53 per 100,000 live births in Japan and 1.56 in Switzerland, and MPS III made up roughly 16% of MPS in Japan and 24% in Switzerland.",
         "sources": [
           {
             "type": "pmid",
@@ -207,6 +207,11 @@
             "type": "pmid",
             "id": "24314109",
             "quote": "Age of death for MPS IIIA patients was 15 years (11.5 - 26 years)."
+          },
+          {
+            "type": "pmid",
+            "id": "24314109",
+            "quote": "45% of patients presented epilepsy with a median age of 8.7 (2.5 – 37) years old"
           }
         ]
       },
@@ -295,7 +300,7 @@
         ]
       },
       {
-        "text": "As of a 2020 review, no disease-modifying therapy had yet been approved for MPS III.",
+        "text": "A review stated that no disease-modifying therapy had yet been approved for MPS III.",
         "sources": [
           {
             "type": "pmid",
@@ -602,7 +607,7 @@
           ]
         },
         {
-          "text": "Reviews before 2026 stated there was no approved curative medication that could halt or reverse Sanfilippo syndrome.",
+          "text": "As of 2024, a review stated there was no approved curative medication that could halt or reverse Sanfilippo syndrome.",
           "sources": [
             {
               "type": "pmid",
@@ -1369,7 +1374,7 @@
       "lesson": "Peripheral GAG reduction does not predict CNS benefit; CSF HS is the key pharmacodynamic marker.",
       "claims": [
         {
-          "text": "High-dose genistein was not associated with clinically meaningful reductions in CSF heparan sulfate and no clinical efficacy was detected in 21 randomised participants.",
+          "text": "High-dose genistein was not associated with clinically meaningful reductions in CSF heparan sulfate and no clinical efficacy was detected in the randomised participants.",
           "sources": [
             {
               "type": "pmid",

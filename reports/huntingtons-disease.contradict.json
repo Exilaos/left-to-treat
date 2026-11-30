@@ -2032,7 +2032,29 @@
    "claim": "Most experimental-model studies of HD show increased oxidative stress markers, decreased antioxidant substances, or both.",
    "reviewer": "claude-sonnet-5-5 (re-review)",
    "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "6cf845f5e128": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "other"
+   ],
+   "note": "The name 'First-HD' does not appear in the abstract (trial is only described as a deutetrabenazine vs placebo RCT, NCT01795859).",
+   "suggested_fix": "Say 'A randomised deutetrabenazine trial enrolled...' or cite a source naming First-HD.",
+   "path": "$.current_treatments[1].claims[1]",
+   "claim": "The First-HD randomised trial enrolled ambulatory adults at 34 Huntington Study Group sites.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
+  },
+  "8c7d29835b48": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.mechanisms[2].claims[1]",
+   "claim": "Aberrant intron-1 splicing of the HTT gene is one of the recognised sources of toxicity, alongside misfolding of full-length and N-terminal huntingtin and somatic expansion of the CAG repeat.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
   }
  },
- "updated_at": "2026-11-30T09:50:28Z"
+ "updated_at": "2026-11-30T11:25:42Z"
 }

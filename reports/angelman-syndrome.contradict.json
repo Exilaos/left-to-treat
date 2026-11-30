@@ -1107,7 +1107,17 @@
    "claim": "Different genetic types may show different phenotypes, which could offer an opportunity for individualized treatment.",
    "reviewer": "claude-sonnet-5-5 (re-review)",
    "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "6081422bbb8b": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[2]",
+   "claim": "In a crossover trial in children with Angelman syndrome, an exogenous ketone formulation appeared safe, and more data are needed to determine its utility.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:41Z"
   }
  },
- "updated_at": "2026-11-30T09:50:28Z"
+ "updated_at": "2026-11-30T11:25:41Z"
 }

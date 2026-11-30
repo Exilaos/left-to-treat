@@ -2146,7 +2146,49 @@
    "claim": "The SNO/EANO updated consensus review discusses the current management of patients with glioblastoma and future directions.",
    "reviewer": "claude-sonnet-5-5 (re-review)",
    "reviewed_at": "2026-11-30T09:50:39Z"
+  },
+  "64e31cc917b0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[6].claims[1]",
+   "claim": "In RTOG 0825, an increased symptom burden, a worse quality of life and a decline in neurocognitive function were more frequent over time in the bevacizumab group.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
+  },
+  "b5cc23a97ce4": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.failures[0].claims[1]",
+   "claim": "In RTOG 0825, median overall survival was 15.7 months with bevacizumab versus 16.1 months with placebo, with worse quality of life and neurocognition.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
+  },
+  "5040c4b53b19": {
+   "verdict": "PARTIAL",
+   "issues": [
+    "scope"
+   ],
+   "note": "Sources show NCI funding (RTOG 0825) and Roche grant plus EORTC fund (EORTC 26101); 'industry sponsors' plural and 'pivotal' are not in the sources.",
+   "suggested_fix": "Say 'an industry grant (F. Hoffmann-La Roche)'.",
+   "path": "$.research_landscape.consortia_funders[3]",
+   "claim": "Pivotal trials have been funded by the US National Cancer Institute (RTOG 0825), the EORTC Cancer Research Fund and industry sponsors.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
+  },
+  "22a36930d432": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.biomarkers[0]",
+   "claim": "In a pooled analysis of 1,231 glioblastoma patients, MGMT promoter methylation was significantly associated with better overall survival (pooled HR 1.66).",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:42Z"
   }
  },
- "updated_at": "2026-11-30T09:50:39Z"
+ "updated_at": "2026-11-30T11:25:42Z"
 }

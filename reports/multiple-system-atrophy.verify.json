@@ -1,6 +1,6 @@
 {
   "id": "multiple-system-atrophy",
-  "checked_at": "2026-11-30T09:51:19Z",
+  "checked_at": "2026-11-30T11:26:16Z",
   "passed": true,
   "summary": {
     "pmid_ok": 174,
@@ -10,16 +10,18 @@
     "nct_not_found": 0,
     "nct_bad_quote": 0,
     "url_unverified": 1,
-    "numbers_missing": 5,
-    "numbers_outside_quote": 29,
+    "numbers_missing": 0,
+    "numbers_outside_quote": 31,
     "trial_inconsistent": 0,
     "papers_retracted": 0,
     "papers_concern": 0,
-    "review_supported": 141,
-    "review_partial": 2,
+    "review_supported": 140,
+    "review_partial": 3,
     "review_unsupported": 0,
     "review_contradicted": 0,
     "review_pending": 0,
+    "quotes_from_fulltext": 0,
+    "papers_with_fulltext": 34,
     "claims": 144,
     "verified_claims": 143,
     "verified_ratio": 0.993,
@@ -28,9 +30,9 @@
     "levels": {
       "0": 1,
       "1": 0,
-      "2": 5,
-      "3": 2,
-      "4": 136,
+      "2": 0,
+      "3": 3,
+      "4": 140,
       "5": 0
     },
     "links_ok": 5,
@@ -40,32 +42,16 @@
   "errors": [],
   "warnings": [
     {
-      "path": "$.identity.epidemiology[0]",
-      "msg": "numbers not found in cited sources: 100000"
-    },
-    {
-      "path": "$.current_treatments[4].claims[1]",
-      "msg": "numbers not found in cited sources: 17"
-    },
-    {
       "path": "$.pipeline[1].claims[7]",
       "msg": "adversarial review PARTIAL: Record lists Tokyo University as sponsor; the recruiting site is not stated. Rest (phase 3, recruiting, MSA-01 = ubiquinol in phase 2 record, phase 2 met primary outcome) is supported."
     },
     {
       "path": "$.pipeline[4].claims[0]",
-      "msg": "numbers not found in cited sources: 24"
+      "msg": "adversarial review PARTIAL: Source says MSC administration 'can be associated with' a painful implantation response (low back/leg pain with lumbar root thickening); 'caused' is stronger. Also phase I/II, Class IV evidence."
     },
     {
       "path": "$.pipeline[9].claims[0]",
       "msg": "adversarial review PARTIAL: Record lists University of Salerno as sponsor; the recruiting site/location is not stated."
-    },
-    {
-      "path": "$.failures[3].claims[0]",
-      "msg": "numbers not found in cited sources: 63"
-    },
-    {
-      "path": "$.failures[9].claims[0]",
-      "msg": "numbers not found in cited sources: 73"
     }
   ],
   "claim_levels": {
@@ -85,10 +71,10 @@
       "flags": []
     },
     "$.identity.epidemiology[0]": {
-      "h": "74e0094a6c54",
-      "level": 2,
+      "h": "81484e58a486",
+      "level": 4,
       "flags": [
-        "numbers_missing:100000"
+        "numbers_outside_quote:hundred thousand,hundred thousand"
       ]
     },
     "$.identity.epidemiology[1]": {
@@ -361,11 +347,9 @@
       "flags": []
     },
     "$.current_treatments[4].claims[1]": {
-      "h": "43bf3ddb10db",
-      "level": 2,
-      "flags": [
-        "numbers_missing:17"
-      ]
+      "h": "ed4432db8718",
+      "level": 4,
+      "flags": []
     },
     "$.current_treatments[4].claims[2]": {
       "h": "c8cdbd586813",
@@ -498,10 +482,10 @@
       "flags": []
     },
     "$.pipeline[4].claims[0]": {
-      "h": "cdafa915020c",
-      "level": 2,
+      "h": "12a20417e5aa",
+      "level": 3,
       "flags": [
-        "numbers_missing:24"
+        "review:PARTIAL"
       ]
     },
     "$.pipeline[4].claims[1]": {
@@ -633,10 +617,10 @@
       "flags": []
     },
     "$.failures[3].claims[0]": {
-      "h": "008efba04d04",
-      "level": 2,
+      "h": "a2b8a7aae4a3",
+      "level": 4,
       "flags": [
-        "numbers_missing:63"
+        "numbers_outside_quote:48"
       ]
     },
     "$.failures[4].claims[0]": {
@@ -665,11 +649,9 @@
       "flags": []
     },
     "$.failures[9].claims[0]": {
-      "h": "13b5b63f3719",
-      "level": 2,
-      "flags": [
-        "numbers_missing:73"
-      ]
+      "h": "10d4b6825c65",
+      "level": 4,
+      "flags": []
     },
     "$.repurposing[0].claims[0]": {
       "h": "1ae43eb12931",

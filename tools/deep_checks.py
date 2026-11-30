@@ -44,6 +44,31 @@ ASOF = re.compile(r"\bas of (?:early |mid-|late |january |february |march |april
                   r"september |october |november |december )?(\d{4})", re.I)
 
 
+UNITS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9,
+         "ten": 10, "eleven": 11, "twelve": 12, "thirteen": 13, "fourteen": 14, "fifteen": 15, "sixteen": 16,
+         "seventeen": 17, "eighteen": 18, "nineteen": 19}
+TENS = {"twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90}
+WORDNUM_RE = re.compile(r"\b(?:(%s)(?:[- ](%s))?|(%s))(?:[- ](hundred|thousand|million))?\b" % (
+    "|".join(TENS), "|".join(list(UNITS)[:9]), "|".join(UNITS)), re.I)
+
+
+def word_numbers(text):
+    """Spelled-out numbers ("thirty-three", "fifteen", "hundred thousand") as (value, words) pairs.
+    'one' alone is skipped (too common as a pronoun)."""
+    out = []
+    for m in WORDNUM_RE.finditer(text):
+        tens, unit, single, mult = m.group(1), m.group(2), m.group(3), m.group(4)
+        v = TENS[tens.lower()] + (UNITS[unit.lower()] if unit else 0) if tens else UNITS[single.lower()]
+        if mult:
+            v *= {"hundred": 100, "thousand": 1000, "million": 1000000}[mult.lower()]
+        if m.group(0).lower() == "one":
+            continue
+        out.append((str(v), m.group(0).lower()))
+    for m in re.finditer(r"\b(?:a |one )?hundred thousand\b", text, re.I):
+        out.append(("100000", m.group(0).lower()))
+    return out
+
+
 def claim_numbers(text):
     """Numbers stated in a claim, normalized (no thousands separators). Skips 'phase 3', 'As of 2026', etc."""
     skip_spans = [m.span(1) for m in ASOF.finditer(text)]
@@ -62,7 +87,8 @@ def claim_numbers(text):
 
 def _norm_src(text):
     t = norm(text)
-    t = re.sub(r"(?<=\d)[, \u2009\u202f](?=\d{3}\b)", "", t)
+    t = re.sub(r"(?<=\d),(?=\d{3}\b)", "", t)                       # 1,200 -> 1200
+    t = re.sub(r"\b(\d{1,3})[ \u2009\u202f](\d{3})\b", r"\1\2", t)      # 1 200 -> 1200 (not "PBT2 250")
     return t
 
 
@@ -79,7 +105,8 @@ def number_in(num, text_normed):
 def check_numbers(text, quotes, sources_text):
     """Return (status, detail). status: none | in_quote | in_source | missing."""
     nums = claim_numbers(text)
-    if not nums:
+    words = word_numbers(text)
+    if not nums and not words:
         return "none", []
     q = _norm_src(" ".join(quotes))
     s = _norm_src(sources_text)
@@ -91,6 +118,16 @@ def check_numbers(text, quotes, sources_text):
             outside.append(n)
         else:
             missing.append(n)
+    # spelled-out numbers must appear in the source as words or as digits (written as words is no loophole)
+    for v, w in words:
+        alt = [w, w.replace("-", " "), w.replace(" ", "-")]
+        if any(re.search(r"\b" + re.escape(x) + r"\b", q) for x in alt) or number_in(v, q):
+            continue
+        if any(re.search(r"\b" + re.escape(x) + r"\b", s) for x in alt) or number_in(v, s) \
+                or (v == "100000" and re.search(r"10\s*/?\s*10\s*5|10\^?5|1,?00,?000|100 ?000", s)):
+            outside.append(w)
+        else:
+            missing.append(w)
     if missing:
         return "missing", missing
     if outside:

@@ -1,6 +1,6 @@
 {
   "id": "parkinsons-disease",
-  "checked_at": "2026-11-30T09:51:22Z",
+  "checked_at": "2026-11-30T11:26:19Z",
   "passed": true,
   "summary": {
     "pmid_ok": 183,
@@ -11,7 +11,7 @@
     "nct_bad_quote": 0,
     "url_unverified": 0,
     "numbers_missing": 0,
-    "numbers_outside_quote": 36,
+    "numbers_outside_quote": 37,
     "trial_inconsistent": 0,
     "papers_retracted": 0,
     "papers_concern": 0,
@@ -20,6 +20,8 @@
     "review_unsupported": 0,
     "review_contradicted": 0,
     "review_pending": 0,
+    "quotes_from_fulltext": 0,
+    "papers_with_fulltext": 42,
     "claims": 189,
     "verified_claims": 189,
     "verified_ratio": 1.0,
@@ -206,7 +208,7 @@
       "h": "d7a9c2476101",
       "level": 4,
       "flags": [
-        "numbers_outside_quote:10,27,9"
+        "numbers_outside_quote:10,27,9,two"
       ]
     },
     "$.identity.clinical_course[5]": {
@@ -663,7 +665,9 @@
     "$.pipeline[5].claims[0]": {
       "h": "403da733fb49",
       "level": 4,
-      "flags": []
+      "flags": [
+        "numbers_outside_quote:seven"
+      ]
     },
     "$.pipeline[5].claims[1]": {
       "h": "3b7e52bf1627",

@@ -1135,6 +1135,11 @@
               "type": "pmid",
               "id": "24552317",
               "quote": "Over time, an increased symptom burden, a worse quality of life, and a decline in neurocognitive function were more frequent in the bevacizumab group."
+            },
+            {
+              "type": "pmid",
+              "id": "24552317",
+              "quote": "we conducted a randomized, placebo-controlled, double-blind, phase 3 trial, called RTOG 0825, to test the hypothesis that antiangiogenic therapy improves the efficacy of the standard chemoradiotherapy for glioblastoma"
             }
           ]
         },
@@ -3154,6 +3159,11 @@
               "type": "pmid",
               "id": "24552317",
               "quote": "There was no significant difference in the duration of overall survival between the bevacizumab group and the placebo group (median, 15.7 and 16.1 months, respectively; hazard ratio for death in the bevacizumab group, 1.13)."
+            },
+            {
+              "type": "pmid",
+              "id": "24552317",
+              "quote": "we conducted a randomized, placebo-controlled, double-blind, phase 3 trial, called RTOG 0825, to test the hypothesis that antiangiogenic therapy improves the efficacy of the standard chemoradiotherapy for glioblastoma"
             }
           ]
         }
@@ -3611,7 +3621,7 @@
   "research_landscape": {
     "biomarkers": [
       {
-        "text": "In a pooled analysis of 14 studies with 1,231 glioblastoma patients, MGMT promoter methylation was significantly associated with better overall survival (pooled HR 1.66).",
+        "text": "In a pooled analysis of 1,231 glioblastoma patients, MGMT promoter methylation was significantly associated with better overall survival (pooled HR 1.66).",
         "sources": [
           {
             "type": "pmid",
@@ -3807,6 +3817,11 @@
             "type": "pmid",
             "id": "29141164",
             "quote": "Funded by an unrestricted educational grant from F. Hoffmann-La Roche and by the EORTC Cancer Research Fund"
+          },
+          {
+            "type": "pmid",
+            "id": "24552317",
+            "quote": "we conducted a randomized, placebo-controlled, double-blind, phase 3 trial, called RTOG 0825, to test the hypothesis that antiangiogenic therapy improves the efficacy of the standard chemoradiotherapy for glioblastoma"
           }
         ]
       }

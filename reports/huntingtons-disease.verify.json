@@ -1,6 +1,6 @@
 {
   "id": "huntingtons-disease",
-  "checked_at": "2026-11-30T09:51:16Z",
+  "checked_at": "2026-11-30T11:26:14Z",
   "passed": true,
   "summary": {
     "pmid_ok": 170,
@@ -10,16 +10,18 @@
     "nct_not_found": 0,
     "nct_bad_quote": 0,
     "url_unverified": 2,
-    "numbers_missing": 2,
+    "numbers_missing": 0,
     "numbers_outside_quote": 18,
     "trial_inconsistent": 0,
     "papers_retracted": 0,
     "papers_concern": 0,
-    "review_supported": 186,
-    "review_partial": 0,
+    "review_supported": 185,
+    "review_partial": 1,
     "review_unsupported": 0,
     "review_contradicted": 0,
     "review_pending": 0,
+    "quotes_from_fulltext": 0,
+    "papers_with_fulltext": 45,
     "claims": 188,
     "verified_claims": 186,
     "verified_ratio": 0.989,
@@ -28,9 +30,9 @@
     "levels": {
       "0": 2,
       "1": 0,
-      "2": 2,
-      "3": 0,
-      "4": 184,
+      "2": 0,
+      "3": 1,
+      "4": 185,
       "5": 0
     },
     "links_ok": 8,
@@ -41,11 +43,7 @@
   "warnings": [
     {
       "path": "$.current_treatments[1].claims[1]",
-      "msg": "numbers not found in cited sources: 90"
-    },
-    {
-      "path": "$.failures[7].claims[0]",
-      "msg": "numbers not found in cited sources: 250"
+      "msg": "adversarial review PARTIAL: The name 'First-HD' does not appear in the abstract (trial is only described as a deutetrabenazine vs placebo RCT, NCT01795859)."
     }
   ],
   "claim_levels": {
@@ -297,7 +295,7 @@
       "flags": []
     },
     "$.mechanisms[2].claims[1]": {
-      "h": "274e5df0fa45",
+      "h": "8c7d29835b48",
       "level": 4,
       "flags": []
     },
@@ -374,10 +372,10 @@
       "flags": []
     },
     "$.current_treatments[1].claims[1]": {
-      "h": "e3042cdc5280",
-      "level": 2,
+      "h": "6cf845f5e128",
+      "level": 3,
       "flags": [
-        "numbers_missing:90"
+        "review:PARTIAL"
       ]
     },
     "$.current_treatments[1].claims[2]": {
@@ -409,7 +407,7 @@
       "h": "576574117321",
       "level": 4,
       "flags": [
-        "numbers_outside_quote:2025"
+        "numbers_outside_quote:2025,seven"
       ]
     },
     "$.current_treatments[3].claims[1]": {
@@ -765,10 +763,8 @@
     },
     "$.failures[7].claims[0]": {
       "h": "27c9c78120e3",
-      "level": 2,
-      "flags": [
-        "numbers_missing:250"
-      ]
+      "level": 4,
+      "flags": []
     },
     "$.failures[8].claims[0]": {
       "h": "6273e37b9b97",

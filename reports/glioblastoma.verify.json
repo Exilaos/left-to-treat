@@ -1,25 +1,27 @@
 {
   "id": "glioblastoma",
-  "checked_at": "2026-11-30T09:51:14Z",
+  "checked_at": "2026-11-30T11:26:11Z",
   "passed": true,
   "summary": {
-    "pmid_ok": 187,
+    "pmid_ok": 190,
     "pmid_bad_quote": 0,
     "pmid_not_found": 0,
     "nct_ok": 24,
     "nct_not_found": 0,
     "nct_bad_quote": 0,
     "url_unverified": 0,
-    "numbers_missing": 4,
-    "numbers_outside_quote": 39,
+    "numbers_missing": 0,
+    "numbers_outside_quote": 40,
     "trial_inconsistent": 0,
     "papers_retracted": 0,
     "papers_concern": 0,
-    "review_supported": 189,
-    "review_partial": 0,
+    "review_supported": 188,
+    "review_partial": 1,
     "review_unsupported": 0,
     "review_contradicted": 0,
     "review_pending": 0,
+    "quotes_from_fulltext": 3,
+    "papers_with_fulltext": 44,
     "claims": 189,
     "verified_claims": 189,
     "verified_ratio": 1.0,
@@ -28,9 +30,9 @@
     "levels": {
       "0": 0,
       "1": 0,
-      "2": 4,
-      "3": 0,
-      "4": 185,
+      "2": 0,
+      "3": 1,
+      "4": 188,
       "5": 0
     },
     "links_ok": 4,
@@ -40,20 +42,8 @@
   "errors": [],
   "warnings": [
     {
-      "path": "$.current_treatments[6].claims[1]",
-      "msg": "numbers not found in cited sources: 0825"
-    },
-    {
-      "path": "$.failures[0].claims[1]",
-      "msg": "numbers not found in cited sources: 0825"
-    },
-    {
-      "path": "$.research_landscape.biomarkers[0]",
-      "msg": "numbers not found in cited sources: 14"
-    },
-    {
       "path": "$.research_landscape.consortia_funders[3]",
-      "msg": "numbers not found in cited sources: 0825"
+      "msg": "adversarial review PARTIAL: Sources show NCI funding (RTOG 0825) and Roche grant plus EORTC fund (EORTC 26101); 'industry sponsors' plural and 'pivotal' are not in the sources."
     }
   ],
   "claim_levels": {
@@ -399,7 +389,7 @@
       "h": "19312f92c42d",
       "level": 4,
       "flags": [
-        "numbers_outside_quote:60"
+        "numbers_outside_quote:60,six"
       ]
     },
     "$.current_treatments[1].claims[1]": {
@@ -450,7 +440,7 @@
       "h": "b34d0ac623db",
       "level": 4,
       "flags": [
-        "numbers_outside_quote:1430"
+        "numbers_outside_quote:1430,seven"
       ]
     },
     "$.current_treatments[2].claims[5]": {
@@ -527,10 +517,10 @@
       "flags": []
     },
     "$.current_treatments[6].claims[1]": {
-      "h": "f455ba16f3a0",
-      "level": 2,
+      "h": "64e31cc917b0",
+      "level": 4,
       "flags": [
-        "numbers_missing:0825"
+        "fulltext:24552317"
       ]
     },
     "$.current_treatments[6].claims[2]": {
@@ -551,7 +541,9 @@
     "$.pipeline[1].claims[0]": {
       "h": "4db04ff49925",
       "level": 4,
-      "flags": []
+      "flags": [
+        "numbers_outside_quote:two"
+      ]
     },
     "$.pipeline[1].claims[1]": {
       "h": "5faa0077e58f",
@@ -748,10 +740,10 @@
       "flags": []
     },
     "$.failures[0].claims[1]": {
-      "h": "933730deeb5c",
-      "level": 2,
+      "h": "b5cc23a97ce4",
+      "level": 4,
       "flags": [
-        "numbers_missing:0825"
+        "fulltext:24552317"
       ]
     },
     "$.failures[1].claims[0]": {
@@ -929,11 +921,9 @@
       "flags": []
     },
     "$.research_landscape.biomarkers[0]": {
-      "h": "f1f888fa1b63",
-      "level": 2,
-      "flags": [
-        "numbers_missing:14"
-      ]
+      "h": "22a36930d432",
+      "level": 4,
+      "flags": []
     },
     "$.research_landscape.biomarkers[1]": {
       "h": "a89192574ea7",
@@ -1025,10 +1015,11 @@
       "flags": []
     },
     "$.research_landscape.consortia_funders[3]": {
-      "h": "4d353a28e0d9",
-      "level": 2,
+      "h": "5040c4b53b19",
+      "level": 3,
       "flags": [
-        "numbers_missing:0825"
+        "fulltext:24552317",
+        "review:PARTIAL"
       ]
     },
     "$.open_questions[0].claims[0]": {

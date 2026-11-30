@@ -1,17 +1,17 @@
 {
   "id": "sanfilippo-syndrome-type-a",
-  "checked_at": "2026-11-30T09:51:24Z",
+  "checked_at": "2026-11-30T11:26:21Z",
   "passed": true,
   "summary": {
-    "pmid_ok": 101,
+    "pmid_ok": 102,
     "pmid_bad_quote": 0,
     "pmid_not_found": 0,
     "nct_ok": 8,
     "nct_not_found": 0,
     "nct_bad_quote": 0,
     "url_unverified": 0,
-    "numbers_missing": 5,
-    "numbers_outside_quote": 24,
+    "numbers_missing": 0,
+    "numbers_outside_quote": 30,
     "trial_inconsistent": 1,
     "papers_retracted": 0,
     "papers_concern": 0,
@@ -20,6 +20,8 @@
     "review_unsupported": 0,
     "review_contradicted": 0,
     "review_pending": 0,
+    "quotes_from_fulltext": 1,
+    "papers_with_fulltext": 21,
     "claims": 109,
     "verified_claims": 109,
     "verified_ratio": 1.0,
@@ -28,9 +30,9 @@
     "levels": {
       "0": 0,
       "1": 0,
-      "2": 5,
+      "2": 0,
       "3": 0,
-      "4": 104,
+      "4": 109,
       "5": 0
     },
     "links_ok": 3,
@@ -40,28 +42,8 @@
   "errors": [],
   "warnings": [
     {
-      "path": "$.identity.epidemiology[0]",
-      "msg": "numbers not found in cited sources: 1.5"
-    },
-    {
-      "path": "$.identity.clinical_course[5]",
-      "msg": "numbers not found in cited sources: 45"
-    },
-    {
-      "path": "$.identity.unmet_need[1]",
-      "msg": "numbers not found in cited sources: 2020"
-    },
-    {
-      "path": "$.current_treatments[1].claims[3]",
-      "msg": "numbers not found in cited sources: 2026"
-    },
-    {
       "path": "$.pipeline[0].claims[1]",
       "msg": "NCT02716246: claim says phase 1, registry says 2/3"
-    },
-    {
-      "path": "$.failures[1].claims[0]",
-      "msg": "numbers not found in cited sources: 21"
     }
   ],
   "claim_levels": {
@@ -73,10 +55,10 @@
       ]
     },
     "$.identity.epidemiology[0]": {
-      "h": "f65f025ec3fd",
-      "level": 2,
+      "h": "deba0b7907fe",
+      "level": 4,
       "flags": [
-        "numbers_missing:1.5"
+        "numbers_outside_quote:1.56,16,24"
       ]
     },
     "$.identity.epidemiology[1]": {
@@ -109,7 +91,9 @@
     "$.identity.genetics[2]": {
       "h": "dae79f563943",
       "level": 4,
-      "flags": []
+      "flags": [
+        "numbers_outside_quote:two"
+      ]
     },
     "$.identity.genetics[3]": {
       "h": "acdff052743c",
@@ -156,10 +140,10 @@
       "flags": []
     },
     "$.identity.clinical_course[5]": {
-      "h": "35e2681e32b8",
-      "level": 2,
+      "h": "a0d260b61965",
+      "level": 4,
       "flags": [
-        "numbers_missing:45"
+        "fulltext:24314109"
       ]
     },
     "$.identity.clinical_course[6]": {
@@ -179,7 +163,9 @@
     "$.identity.diagnosis[0]": {
       "h": "e9486b9f7b44",
       "level": 4,
-      "flags": []
+      "flags": [
+        "numbers_outside_quote:four"
+      ]
     },
     "$.identity.diagnosis[1]": {
       "h": "03bf6e0145a6",
@@ -209,11 +195,9 @@
       ]
     },
     "$.identity.unmet_need[1]": {
-      "h": "56bd85767e07",
-      "level": 2,
-      "flags": [
-        "numbers_missing:2020"
-      ]
+      "h": "27c3950dc9bd",
+      "level": 4,
+      "flags": []
     },
     "$.identity.unmet_need[2]": {
       "h": "c4984eaa5544",
@@ -339,11 +323,9 @@
       "flags": []
     },
     "$.current_treatments[1].claims[3]": {
-      "h": "cee1996d40c3",
-      "level": 2,
-      "flags": [
-        "numbers_missing:2026"
-      ]
+      "h": "b54e027bc716",
+      "level": 4,
+      "flags": []
     },
     "$.pipeline[0].claims[0]": {
       "h": "b2be361546ef",
@@ -479,7 +461,9 @@
     "$.failures[0].claims[0]": {
       "h": "51de977f23ac",
       "level": 4,
-      "flags": []
+      "flags": [
+        "numbers_outside_quote:three"
+      ]
     },
     "$.failures[0].claims[1]": {
       "h": "291e400fc718",
@@ -492,22 +476,22 @@
       "flags": []
     },
     "$.failures[1].claims[0]": {
-      "h": "bce9586dbef2",
-      "level": 2,
-      "flags": [
-        "numbers_missing:21"
-      ]
+      "h": "f962816ef68d",
+      "level": 4,
+      "flags": []
     },
     "$.failures[2].claims[0]": {
       "h": "3a4d51f7b60a",
       "level": 4,
-      "flags": []
+      "flags": [
+        "numbers_outside_quote:two"
+      ]
     },
     "$.failures[2].claims[1]": {
       "h": "140be467f3ce",
       "level": 4,
       "flags": [
-        "numbers_outside_quote:2.5"
+        "numbers_outside_quote:2.5,six"
       ]
     },
     "$.failures[2].claims[2]": {
@@ -526,7 +510,7 @@
       "h": "727e2443bfcc",
       "level": 4,
       "flags": [
-        "numbers_outside_quote:12,15"
+        "numbers_outside_quote:12,15,five"
       ]
     },
     "$.repurposing[0].claims[0]": {
@@ -542,7 +526,9 @@
     "$.repurposing[1].claims[1]": {
       "h": "2d8eeca54bb2",
       "level": 4,
-      "flags": []
+      "flags": [
+        "numbers_outside_quote:five"
+      ]
     },
     "$.repurposing[2].claims[0]": {
       "h": "409d6755f1e4",

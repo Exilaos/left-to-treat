@@ -1,6 +1,6 @@
 {
   "id": "angelman-syndrome",
-  "checked_at": "2026-11-30T09:51:11Z",
+  "checked_at": "2026-11-30T11:26:09Z",
   "passed": true,
   "summary": {
     "pmid_ok": 94,
@@ -10,7 +10,7 @@
     "nct_not_found": 0,
     "nct_bad_quote": 0,
     "url_unverified": 4,
-    "numbers_missing": 1,
+    "numbers_missing": 0,
     "numbers_outside_quote": 10,
     "trial_inconsistent": 0,
     "papers_retracted": 0,
@@ -20,6 +20,8 @@
     "review_unsupported": 0,
     "review_contradicted": 0,
     "review_pending": 0,
+    "quotes_from_fulltext": 0,
+    "papers_with_fulltext": 19,
     "claims": 103,
     "verified_claims": 101,
     "verified_ratio": 0.981,
@@ -28,9 +30,9 @@
     "levels": {
       "0": 2,
       "1": 0,
-      "2": 1,
+      "2": 0,
       "3": 0,
-      "4": 100,
+      "4": 101,
       "5": 0
     },
     "links_ok": 3,
@@ -39,10 +41,6 @@
   },
   "errors": [],
   "warnings": [
-    {
-      "path": "$.current_treatments[2].claims[2]",
-      "msg": "numbers not found in cited sources: 13"
-    },
     {
       "path": "$",
       "msg": "dead link: https://www.ionis.com/pipeline/"
@@ -302,11 +300,9 @@
       "flags": []
     },
     "$.current_treatments[2].claims[2]": {
-      "h": "d9aabda57c2c",
-      "level": 2,
-      "flags": [
-        "numbers_missing:13"
-      ]
+      "h": "6081422bbb8b",
+      "level": 4,
+      "flags": []
     },
     "$.current_treatments[2].claims[3]": {
       "h": "145d607c9440",

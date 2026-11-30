@@ -18,7 +18,9 @@ You are writing for three audiences at once: researchers (precision, completenes
 
 1. **No claim without a source.** A claim is one factual statement: `{"text": ..., "sources": [...]}`.
 2. **Quotes are copied, never written.** For a `pmid` source, `quote` is a verbatim passage from the
-   PubMed title or abstract, copied from the output of `python3 tools/pubmed.py abstract <PMID>`.
+   PubMed title or abstract (`python3 tools/pubmed.py abstract <PMID>`) or from the paper's open full
+   text (`python3 tools/fulltext.py show <PMID>`). Prefer the full text for precise results (numbers,
+   subgroups, adverse events, limitations): the verifier checks quotes against both.
    You may join two fragments of the same abstract with `...`. Never paraphrase inside `quote`.
 3. **Never invent identifiers.** Every PMID and NCT id must come from a tool output you actually saw.
 4. **Prefer recent high-level evidence**: reviews and trials from the last 5 years, landmark papers
@@ -36,6 +38,8 @@ You are writing for three audiences at once: researchers (precision, completenes
 ```bash
 python3 tools/pubmed.py search "<query>" --max 20 [--reviews] [--since 2021]
 python3 tools/pubmed.py abstract <PMID> [<PMID> ...]
+python3 tools/fulltext.py show <PMID> [--section results]   # open-access full text, by section
+python3 tools/fulltext.py find <PMID> "<words>"             # passages of the full text containing these words
 python3 tools/trials.py active "<condition>" --max 40 --out /tmp/<id>_trials.json
 python3 tools/trials.py show <NCT>
 python3 tools/codes.py lookup "<disease name>"     # ORPHA / MONDO codes (never guess a code)
@@ -64,6 +68,9 @@ Run at least these searches (adapt the disease term, use MeSH or [tiab]):
 - biomarkers: `"<disease>" AND biomarker`
 - repurposing: `"<disease>" AND (repurposing OR repositioning OR drug screen)`
 Fetch abstracts of the 30 to 80 most relevant PMIDs. Record every query in `quality.queries`.
+For the key papers (trials, meta-analyses, natural-history studies), also read the open full text when
+it exists (`tools/fulltext.py show`): the results, effect sizes, limitations and conflicts of interest are
+there, not in the abstract. About 60% of recent cited papers have one.
 
 ### Step 2: Identity
 `identity.codes` (ORPHA, OMIM, ICD-11, MONDO): take them from `tools/codes.py` (Orphanet lists the

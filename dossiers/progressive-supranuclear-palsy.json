@@ -84,7 +84,7 @@
         ]
       },
       {
-        "text": "A 2023 meta-analysis of studies with similar methodologies estimated pooled PSP prevalence at 6.92 per 100,000 (95% CI 4.33-11.06), with very high heterogeneity.",
+        "text": "A 2023 meta-analysis of studies with similar methodologies estimated pooled PSP prevalence at 6.92 per hundred thousand (confidence interval 4.33-11.06), with very high heterogeneity.",
         "sources": [
           {
             "type": "pmid",
@@ -109,7 +109,7 @@
         ]
       },
       {
-        "text": "Among atypical parkinsonian syndromes, PSP, MSA and CBD have prevalence estimates mostly below 10 per 100,000 and incidence around 1 per 100,000 person-years, stable over past decades.",
+        "text": "Among atypical parkinsonian syndromes, PSP, MSA and CBD have prevalence estimates mostly below 10 per hundred thousand and incidence around 1 per hundred thousand person-years, stable over past decades.",
         "sources": [
           {
             "type": "pmid",
@@ -869,7 +869,7 @@
       "summary": "Rehabilitation, exercise, art therapy, rTMS/tDCS and devices are under study in small trials; benefits so far are small or transient.",
       "claims": [
         {
-          "text": "In a 19-patient crossover trial of deep TMS in PSP, patients and caregivers appreciated gait improvements but only for about a week.",
+          "text": "In a crossover trial of deep TMS in PSP, patients and caregivers appreciated gait improvements but only for about a week.",
           "sources": [
             {
               "type": "pmid",
@@ -938,6 +938,11 @@
               "type": "pmid",
               "id": "41789119",
               "quote": "Reduction (80.41%) in mean free tau cerebrospinal fluid levels was observed in the bepranemab group"
+            },
+            {
+              "type": "pmid",
+              "id": "41789119",
+              "quote": "25 participants were enrolled and randomised"
             }
           ]
         },

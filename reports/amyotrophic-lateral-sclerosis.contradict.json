@@ -2019,7 +2019,97 @@
    "claim": "Glutamate may be involved in the pathogenesis of ALS, and riluzole is an antiglutamate agent.",
    "reviewer": "claude-sonnet-5-5 (re-review)",
    "reviewed_at": "2026-11-30T09:50:28Z"
+  },
+  "dbd03676d182": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[1].claims[1]",
+   "claim": "In a follow-up phase 3 trial restricted to early-stage patients, edaravone showed efficacy in a small subset of people with ALS who met criteria identified in post-hoc analysis of a previous phase 3 study.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:41Z"
+  },
+  "ee8e5c0edb05": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[3]",
+   "claim": "A 2020 meta-analysis estimated crude worldwide ALS prevalence at 4.42 per hundred thousand population and incidence at 1.59 per hundred thousand person-years.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:41Z"
+  },
+  "45c8020410d9": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.epidemiology[6]",
+   "claim": "Across 22 countries in Europe, the Americas and Asia, the estimated number of 2020 ALS cases was 121,028 prevalent and 41,128 incident cases.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:41Z"
+  },
+  "7fd8daa84af3": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[6].claims[0]",
+   "claim": "In a phase 3 trial of MSC-NTF, thirty-three percent versus 28% were responders at 28 weeks (P=.45), so the primary endpoint was not met.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:41Z"
+  },
+  "75ca2c085e91": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.current_treatments[2].claims[2]",
+   "claim": "In the phase 3 VALOR trial, tofersen did not meet its primary ALSFRS-R endpoint at week 28 in the faster-progression subgroup (primary analysis; difference 1.2 points, P=0.97) despite reducing CSF SOD1 and plasma NfL.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:41Z"
+  },
+  "c03b915020c0": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.identity.genetics[2]",
+   "claim": "The most common ALS genes are C9orf72, SOD1, TARDBP and FUS, and some ALS genes are shared with frontotemporal dementia.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:41Z"
+  },
+  "aefd912fbe91": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.cohorts_registries[2]",
+   "claim": "PRECISION-ALS holds data on 5842 patients with riluzole information.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:41Z"
+  },
+  "c2e21f78d77d": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.pipeline[3].claims[1]",
+   "claim": "The HEALEY platform trial launched in 2020; results of the first four regimens were available within about 2 years.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:41Z"
+  },
+  "2a5b7605b194": {
+   "verdict": "SUPPORTED",
+   "issues": [],
+   "note": "",
+   "suggested_fix": "",
+   "path": "$.research_landscape.consortia_funders[0]",
+   "claim": "The Northeast ALS Consortium (NEALS) provided geographically diverse sites for the HEALEY platform; the trehalose regimen was funded by organisations including the ALS Association, Tambourine ALS Collaborative and AMG Charitable Foundation.",
+   "reviewer": "claude-sonnet-5-5 (re-review)",
+   "reviewed_at": "2026-11-30T11:25:41Z"
   }
  },
- "updated_at": "2026-11-30T09:50:28Z"
+ "updated_at": "2026-11-30T11:25:41Z"
 }

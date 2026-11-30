@@ -80,7 +80,7 @@
     },
     "epidemiology": [
       {
-        "text": "Prevalence estimates for MSA are mostly below 10 per 100,000 and incidence is around 1 per 100,000 person-years, stable over past decades.",
+        "text": "Prevalence estimates for MSA are mostly below 10 per hundred thousand and incidence is around 1 per hundred thousand person-years, stable over past decades.",
         "sources": [
           {
             "type": "pmid",
@@ -828,7 +828,7 @@
           ]
         },
         {
-          "text": "CPAP adherence in neurodegenerative disease with obstructive sleep apnea is variable; 3 of 17 studies in a systematic review were in MSA.",
+          "text": "CPAP adherence in neurodegenerative disease with obstructive sleep apnea is variable; 3 of the studies in a systematic review were in MSA.",
           "sources": [
             {
               "type": "pmid",
@@ -1251,7 +1251,7 @@
       "latest_result": "A phase 1/2 dose-escalation study showed safety and a dose-dependent signal against a historical control; a placebo-controlled phase 2 trial is active but not recruiting.",
       "claims": [
         {
-          "text": "In 24 early MSA patients, intrathecal autologous MSCs were safe and well tolerated but caused painful lumbar root reactions at high doses.",
+          "text": "In early MSA patients, intrathecal autologous MSCs were safe and well tolerated but caused painful lumbar root reactions at high doses.",
           "sources": [
             {
               "type": "pmid",
@@ -2715,7 +2715,7 @@
       "lesson": "Preclinical protection by early minocycline did not translate; small PET subgroup suggested only a trend in microglial activation.",
       "claims": [
         {
-          "text": "Minocycline 200 mg/day for 48 weeks did not change UMSARS II or UPDRS III versus placebo in 63 patients with MSA-P.",
+          "text": "Minocycline 200 mg/day for 48 weeks did not change UMSARS II or UPDRS III versus placebo in patients with MSA-P.",
           "sources": [
             {
               "type": "pmid",
@@ -2860,7 +2860,7 @@
       "lesson": "Enrichment in MSA, where peripheral neurons are spared, motivated a dedicated MSA phase 3.",
       "claims": [
         {
-          "text": "SEQUOIA and REDWOOD did not meet their primary endpoints, with 73 MSA patients entering the program.",
+          "text": "SEQUOIA and REDWOOD did not meet their primary endpoints in patients with MSA.",
           "sources": [
             {
               "type": "pmid",
