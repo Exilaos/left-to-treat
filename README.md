@@ -95,7 +95,7 @@ Everything is plain Python 3.9+ standard library: no dependency to install.
 ## Quick start
 
 ```bash
-git clone <this repository>
+git clone https://github.com/Exilaos/left-to-treat.git
 cd left-to-treat
 python3 tools/verify.py --all          # re-verify every dossier (fills .cache/ on first run)
 python3 tools/build_site.py            # rebuild site/data.json

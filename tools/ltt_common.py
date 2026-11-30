@@ -34,7 +34,7 @@ def http_get(url, params=None, retries=5, timeout=30):
                 delay *= 2
                 continue
             raise
-        except (urllib.error.URLError, TimeoutError) as e:
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
             last = e
             time.sleep(delay)
             delay *= 2
